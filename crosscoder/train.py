@@ -1,0 +1,130 @@
+"""Train crosscoders and per-model SAEs over a grid of dictionary sizes and sparsity penalties.
+
+    python crosscoder/train.py --acts $CC/acts_10s.npz --out $CC/runs/10s \
+        --kinds cc cc_shuffled sae_lyrics sae_audio --feats 512 1024 2048 4096 --lams 0.02 0.05 0.1 0.2 0.5
+
+kinds: cc           crosscoder on paired (lyrics, audio) clips
+       cc_shuffled  null: same, but each clip's lyrics come from a different song (pairing destroyed)
+       sae_lyrics / sae_audio   one-source SAEs with the same objective
+Clips with fewer than --min-words words are dropped. Songs are split 80/10/10 (seeded), so no song's clips
+appear in two splits. Each source is centred and scaled so that E||x||^2 = 1 on train, which makes MSE = FVU.
+Each run writes <out>/<kind>_F<feats>_lam<lam>_s<seed>.pt (fp16 weights + normalisation) and a line in metrics.jsonl.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import time
+from pathlib import Path
+
+import numpy as np
+import torch
+
+from models import CrossCoder
+
+
+def load(acts: str, min_words: int, seed: int):
+    d = np.load(acts)
+    meta = d["meta"]; keep = meta[:, 2] >= min_words
+    X = {"lyrics": d["lyrics"][keep].astype(np.float32), "audio": d["audio"][keep].astype(np.float32)}
+    meta = meta[keep]; song = meta[:, 0].astype(int)
+    u = np.unique(song); rng = np.random.default_rng(seed); rng.shuffle(u)
+    n = len(u); part = {s: 0 for s in u[: int(.8 * n)]} | {s: 1 for s in u[int(.8 * n): int(.9 * n)]} | {s: 2 for s in u[int(.9 * n):]}
+    split = np.array([part[s] for s in song])
+    norm = {}
+    for k, x in X.items():
+        mu = x[split == 0].mean(0); sc = np.sqrt(((x[split == 0] - mu) ** 2).sum(1).mean())
+        X[k] = (x - mu) / sc; norm[k] = (mu, sc)
+    return X, meta, split, norm
+
+
+def shuffle_pairs(song: np.ndarray, split: np.ndarray, rng) -> np.ndarray:
+    """Index permutation that gives every clip the lyrics of a clip from another song in the same split."""
+    idx = np.arange(len(song))
+    for s in range(3):
+        m = np.where(split == s)[0]
+        for _ in range(20):
+            p = rng.permutation(m)
+            if (song[p] != song[m]).mean() > 0.99: break
+        idx[m] = p
+    return idx
+
+
+def run(kind, F, lam, seed, X, split, song, a, dev):
+    torch.manual_seed(seed); rng = np.random.default_rng(seed)
+    if kind == "sae_lyrics": srcs = [X["lyrics"]]
+    elif kind == "sae_audio": srcs = [X["audio"]]
+    elif kind == "cc": srcs = [X["lyrics"], X["audio"]]
+    else: srcs = [X["lyrics"][shuffle_pairs(song, split, rng)], X["audio"]]
+    T = [torch.tensor(s, device=dev) for s in srcs]
+    tr, va = np.where(split == 0)[0], np.where(split == 1)[0]
+    m = CrossCoder([s.shape[1] for s in srcs], F, seed=seed).to(dev)
+    opt = torch.optim.Adam(m.parameters(), lr=a.lr, betas=(0.9, 0.999))
+    steps_per_epoch = max(1, len(tr) // a.batch); total = a.epochs * steps_per_epoch; warm = int(.05 * total)
+    best, best_state, step = 1e9, None, 0
+
+    def evaluate(ix):
+        with torch.no_grad():
+            xs = [t[ix] for t in T]; f, xh = m(xs)
+            fvu = [(((p - x) ** 2).sum(-1).mean() / ((x - x.mean(0)) ** 2).sum(-1).mean()).item() for p, x in zip(xh, xs)]
+            return f, fvu
+
+    for ep in range(a.epochs):
+        perm = torch.tensor(rng.permutation(tr), device=dev)
+        for i in range(steps_per_epoch):
+            b = perm[i * a.batch:(i + 1) * a.batch]
+            l = lam * min(1.0, step / max(warm, 1))
+            loss, _ = m.loss([t[b] for t in T], l)
+            opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(m.parameters(), 1.0); opt.step(); step += 1
+        if (ep + 1) % 10 == 0 or ep == a.epochs - 1:
+            with torch.no_grad():
+                vl = m.loss([t[torch.tensor(va, device=dev)] for t in T], lam)[0].item()
+            if vl < best and step > warm:
+                best = vl; best_state = {k: v.detach().clone() for k, v in m.state_dict().items()}
+    m.load_state_dict(best_state)
+    f, fvu = evaluate(torch.tensor(va, device=dev))
+    ftr, _ = evaluate(torch.tensor(tr, device=dev))
+    rec = {"kind": kind, "F": F, "lam": lam, "seed": seed, "val_loss": best, "fvu": fvu,
+           "l0": (f > 0).float().sum(-1).mean().item(),
+           "dead_frac": ((ftr > 0).sum(0) == 0).float().mean().item(), "n_train": len(tr), "n_val": len(va)}
+    if kind.startswith("cc"):
+        n = m.dec_norms().detach(); alive = (ftr > 0).any(0)
+        r = (n[0] / (n[0] + n[1] + 1e-12))[alive].cpu().numpy()
+        rec |= {"n_alive": int(alive.sum()), "n_lyrics_only": int((r > .9).sum()), "n_audio_only": int((r < .1).sum()),
+                "n_shared": int(((r >= .3) & (r <= .7)).sum()), "rel_norm_hist": np.histogram(r, 20, (0, 1))[0].tolist()}
+    return m, rec
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--acts", required=True); p.add_argument("--out", required=True)
+    p.add_argument("--kinds", nargs="+", default=["cc", "cc_shuffled", "sae_lyrics", "sae_audio"])
+    p.add_argument("--feats", nargs="+", type=int, default=[512, 1024, 2048, 4096])
+    p.add_argument("--lams", nargs="+", type=float, default=[0.02, 0.05, 0.1, 0.2, 0.5])
+    p.add_argument("--seeds", nargs="+", type=int, default=[0])
+    p.add_argument("--epochs", type=int, default=200); p.add_argument("--batch", type=int, default=256)
+    p.add_argument("--lr", type=float, default=1e-3); p.add_argument("--min-words", type=int, default=3)
+    p.add_argument("--split-seed", type=int, default=42)
+    a = p.parse_args()
+    dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    X, meta, split, norm = load(a.acts, a.min_words, a.split_seed)
+    song = meta[:, 0].astype(int)
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    print(f"{len(meta)} clips, split sizes {np.bincount(split)}, device {dev}", flush=True)
+    for kind in a.kinds:
+        for F in a.feats:
+            for lam in a.lams:
+                for seed in a.seeds:
+                    tag = f"{kind}_F{F}_lam{lam:g}_s{seed}"
+                    if (out / f"{tag}.pt").exists(): continue
+                    t0 = time.time(); m, rec = run(kind, F, lam, seed, X, split, song, a, dev)
+                    rec["secs"] = round(time.time() - t0, 1); rec["tag"] = tag
+                    torch.save({"state": {k: v.half().cpu() for k, v in m.state_dict().items()}, "rec": rec,
+                                "norm": {k: (v[0].tolist(), float(v[1])) for k, v in norm.items()},
+                                "split_seed": a.split_seed, "min_words": a.min_words}, out / f"{tag}.pt")
+                    with open(out / "metrics.jsonl", "a") as fh: fh.write(json.dumps(rec) + "\n")
+                    print(json.dumps({k: rec[k] for k in rec if k != "rel_norm_hist"}), flush=True)
+
+
+if __name__ == "__main__":
+    main()
