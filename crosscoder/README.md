@@ -13,6 +13,8 @@ shuffled-pair crosscoder (null), over a sweep of dictionary size and sparsity, t
 | Classes, null, SAE matching, emotion probes, top songs, figures | `analyze.py` | anywhere (CPU) |
 | Sanity check with planted shared/private factors | `synthetic_check.py` | anywhere (CPU) |
 
+On BYU ORC, read and follow [BYU_ORC_AGENTS.md](../BYU_ORC_AGENTS.md) first; it overrides everything here.
+
 Data: the 2,568 catalogue songs with audio scores (`data/catalog_audio_scores.csv`, `data/previews.jsonl`).
 Labels: catalogue valence/arousal (fused, lyrics, audio; note these come from the same two models) and the
 100-song listening study (independent human placements). Songs are split 80/10/10 so no song spans splits.

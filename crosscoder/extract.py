@@ -12,8 +12,10 @@ For each catalogue song with an Apple preview (data/catalog_audio_scores.csv + d
     python crosscoder/extract.py embed --out $CC --bert va_model_state.bin --shard 0 --n-shards 4   # GPU
     python crosscoder/extract.py merge --out $CC
 
-Writes $CC/acts_{clip}s.npz (audio, lyrics: float16 [N, 768]) and $CC/clips_{clip}s.csv (song, start, n_words).
-Transcripts stay in $CC/transcripts (scratch only; lyrics are copyrighted and are never committed).
+Writes $CC/acts_{clip}s.npz (audio, lyrics: float16 [N, 768]; meta: song, start, n_words).
+Previews are kept in one tar ($CC/audio.tar) and transcripts in one jsonl per shard, to keep file counts low
+(BYU ORC storage rules). Transcripts stay on the cluster: lyrics are copyrighted and are never committed.
+On BYU ORC, follow BYU_ORC_AGENTS.md at the repo top level (Slurm for GPU work, login node only for downloads).
 """
 from __future__ import annotations
 
@@ -45,16 +47,20 @@ def songs() -> list[dict]:
 
 
 def download(a):
+    import io
+    import tarfile
     import requests
-    d = Path(a.out) / "audio"; d.mkdir(parents=True, exist_ok=True)
+    Path(a.out).mkdir(parents=True, exist_ok=True); tpath = Path(a.out) / "audio.tar"
+    have = set(tarfile.open(tpath).getnames()) if tpath.exists() else set()
     ss = songs(); bad = 0
-    for s in ss:
-        f = d / s["file"]
-        if f.exists() and f.stat().st_size > 10_000: continue
-        try:
-            r = requests.get(s["url"], timeout=30); r.raise_for_status(); f.write_bytes(r.content)
-        except Exception as e:
-            bad += 1; print("fail", s["title"], repr(e)[:80])
+    with tarfile.open(tpath, "a") as tar:
+        for s in ss:
+            if s["file"] in have: continue
+            try:
+                r = requests.get(s["url"], timeout=30); r.raise_for_status()
+                ti = tarfile.TarInfo(s["file"]); ti.size = len(r.content); tar.addfile(ti, io.BytesIO(r.content))
+            except Exception as e:
+                bad += 1; print("fail", s["title"], repr(e)[:80])
     import csv
     with open(Path(a.out) / "songs.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, [k for k in ss[0] if k != "url"], extrasaction="ignore"); w.writeheader(); w.writerows(ss)
@@ -79,7 +85,15 @@ def embed(a):
     from transformers import AutoModel, BertModel, BertTokenizer, Wav2Vec2FeatureExtractor
 
     dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    out = Path(a.out); (out / "transcripts").mkdir(exist_ok=True); (out / "shards").mkdir(exist_ok=True)
+    import tarfile
+    import tempfile
+    out = Path(a.out); (out / "shards").mkdir(exist_ok=True)
+    tar = tarfile.open(out / "audio.tar"); members = {m.name: m for m in tar.getmembers()}
+    tr_path = out / "shards" / f"transcripts_{a.shard}.jsonl"
+    cache = {}
+    if tr_path.exists():
+        for line in open(tr_path): r = json.loads(line); cache[r["file"]] = r["words"]
+    tr_out = open(tr_path, "a")
     ss = [s for s in csv.DictReader(open(out / "songs.csv"))][a.shard::a.n_shards]
     if a.limit: ss = ss[:a.limit]
 
@@ -110,18 +124,19 @@ def embed(a):
 
     res = {c: {"audio": [], "lyrics": [], "pred": [], "meta": []} for c, _ in CLIPS}
     for n, s in enumerate(ss):
-        f = out / "audio" / s["file"]
-        if not f.exists(): continue
-        tpath = out / "transcripts" / (s["file"] + ".json")
-        if tpath.exists():
-            words = json.load(open(tpath))
+        if s["file"] not in members: continue
+        with tempfile.NamedTemporaryFile(suffix=".m4a") as tmp:   # node-local scratch, removed on close
+            tmp.write(tar.extractfile(members[s["file"]]).read()); tmp.flush()
+            wav = decode(Path(tmp.name), MERT_SR); wav16 = decode(Path(tmp.name), 16000)
+        dur = len(wav) / MERT_SR
+        if s["file"] in cache:
+            words = cache[s["file"]]
         else:
-            r = asr.transcribe(str(f), language="en", word_timestamps=True, condition_on_previous_text=False,
+            r = asr.transcribe(wav16, language="en", word_timestamps=True, condition_on_previous_text=False,
                                fp16=dev.type == "cuda")
             words = [(w["word"].strip(), w["start"], w["end"]) for seg in r["segments"]
                      if seg["no_speech_prob"] < 0.6 for w in seg.get("words", [])]
-            json.dump(words, open(tpath, "w"))
-        wav = decode(f, MERT_SR); dur = len(wav) / MERT_SR
+            tr_out.write(json.dumps({"file": s["file"], "words": words}) + "\n"); tr_out.flush()
         for clip, hop in CLIPS:
             starts = [i * hop for i in range(int((dur - clip) // hop) + 1)]
             if not starts: continue
