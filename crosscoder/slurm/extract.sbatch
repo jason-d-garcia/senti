@@ -11,8 +11,9 @@
 # Follows BYU_ORC_AGENTS.md (repo top level). No partition on purpose. Run from the repo root:
 #   sbatch crosscoder/slurm/extract.sbatch          (test first: sbatch --array=0 --export=ALL,LIMIT=20 --time=00:20:00 ...)
 set -euo pipefail
-export CC=${CC:-$HOME/senti-cc/data} PYTHONNOUSERSITE=1 HF_HOME=$HOME/senti-cc/hf HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export CCDATA=${CCDATA:-$HOME/senti-cc/data} PYTHONNOUSERSITE=1 HF_HOME=$HOME/senti-cc/hf HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+type module >/dev/null 2>&1 || { set +u; source /etc/profile; set -u; }   # module() is missing when sbatch is run from a non-login shell
 module purge; module load miniforge3; eval "$(conda shell.bash hook)"; conda activate senti-cc
 which python; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
-srun python crosscoder/extract.py embed --out $CC --bert $CC/va_model_state.bin \
+/apps/slurm/latest/bin/srun python crosscoder/extract.py embed --out $CCDATA --bert $CCDATA/va_model_state.bin \
     --shard $SLURM_ARRAY_TASK_ID --n-shards ${NSHARDS:-4} --limit ${LIMIT:-0}

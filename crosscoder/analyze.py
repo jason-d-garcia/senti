@@ -1,6 +1,6 @@
 """Analyse a sweep from train.py: shared vs model-only features, SAE comparison, emotion alignment.
 
-    python crosscoder/analyze.py --acts $CC/acts_10s.npz --runs $CC/runs/10s --songs $CC/songs.csv \
+    python crosscoder/analyze.py --acts $CCDATA/acts_10s.npz --runs $CCDATA/runs/10s --songs $CCDATA/songs.csv \
         --study senti_ratings.csv --out crosscoder/results/10s [--F 2048 --lam 0.1]
 
 Without --F/--lam the main crosscoder is the one with val L0 closest to --target-l0 among the largest dictionary.

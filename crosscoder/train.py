@@ -1,6 +1,6 @@
 """Train crosscoders and per-model SAEs over a grid of dictionary sizes and sparsity penalties.
 
-    python crosscoder/train.py --acts $CC/acts_10s.npz --out $CC/runs/10s \
+    python crosscoder/train.py --acts $CCDATA/acts_10s.npz --out $CCDATA/runs/10s \
         --kinds cc cc_shuffled sae_lyrics sae_audio --feats 512 1024 2048 4096 --lams 0.02 0.05 0.1 0.2 0.5
 
 kinds: cc           crosscoder on paired (lyrics, audio) clips

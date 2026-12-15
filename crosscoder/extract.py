@@ -8,12 +8,12 @@ For each catalogue song with an Apple preview (data/catalog_audio_scores.csv + d
                lyrics = Senti's BERT valence-arousal model, pooler output (the live lyrics head's input),
                         read on the words sung inside that clip.
 
-    python crosscoder/extract.py download --out $CC
-    python crosscoder/extract.py embed --out $CC --bert va_model_state.bin --shard 0 --n-shards 4   # GPU
-    python crosscoder/extract.py merge --out $CC
+    python crosscoder/extract.py download --out $CCDATA
+    python crosscoder/extract.py embed --out $CCDATA --bert va_model_state.bin --shard 0 --n-shards 4   # GPU
+    python crosscoder/extract.py merge --out $CCDATA
 
-Writes $CC/acts_{clip}s.npz (audio, lyrics: float16 [N, 768]; meta: song, start, n_words).
-Previews are kept in one tar ($CC/audio.tar) and transcripts in one jsonl per shard, to keep file counts low
+Writes $CCDATA/acts_{clip}s.npz (audio, lyrics: float16 [N, 768]; meta: song, start, n_words).
+Previews are kept in one tar ($CCDATA/audio.tar) and transcripts in one jsonl per shard, to keep file counts low
 (BYU ORC storage rules). Transcripts stay on the cluster: lyrics are copyrighted and are never committed.
 On BYU ORC, follow BYU_ORC_AGENTS.md at the repo top level (Slurm for GPU work, login node only for downloads).
 """
@@ -171,7 +171,7 @@ def merge(a):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("step", choices=["download", "embed", "merge"])
-    p.add_argument("--out", default=os.environ.get("CC", "cc_data"))
+    p.add_argument("--out", default=os.environ.get("CCDATA", "cc_data"))
     p.add_argument("--bert", default="va_model_state.bin")
     p.add_argument("--whisper", default="turbo")
     p.add_argument("--shard", type=int, default=0)
