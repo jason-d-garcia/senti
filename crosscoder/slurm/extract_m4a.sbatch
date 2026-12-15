@@ -15,5 +15,5 @@ export CCDATA=${CCDATA:-$HOME/senti-cc/data} PYTHONNOUSERSITE=1 HF_HOME=$HOME/se
 type module >/dev/null 2>&1 || { set +u; source /etc/profile; set -u; }   # module() is missing when sbatch is run from a non-login shell
 module purge; module load miniforge3; eval "$(conda shell.bash hook)"; conda activate senti-cc
 which python; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
-/apps/slurm/latest/bin/srun python crosscoder/extract_m4a.py embed --sub $CCDATA/m4a --bert $CCDATA/va_model_state.bin \
+/apps/slurm/latest/bin/srun python crosscoder/extract_m4a.py embed --sub ${SUB:-$CCDATA/m4a} --bert $CCDATA/va_model_state.bin \
     --shard $SLURM_ARRAY_TASK_ID --n-shards ${NSHARDS:-4} --limit ${LIMIT:-0}

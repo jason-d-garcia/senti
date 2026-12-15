@@ -189,7 +189,7 @@ def main():
     fig, ax = plt.subplots(1, 3, figsize=(14, 4))
     ax[0].hist(rel[alive], 40, color="#4a6"); ax[0].set(title=f"Crosscoder F={F}, lam={lam:g}", xlabel="relative decoder norm (lyrics share)")
     if "null_rel_norm_hist" in res and res["null_rel_norm_hist"]:
-        h = np.array(res["null_rel_norm_hist"]); ax[0].step(np.linspace(0, 1, 21)[:-1], h * 2, where="post", color="k", label="shuffled pairs (x2 bins)"); ax[0].legend()
+        h = np.array(res["null_rel_norm_hist"]); ax[0].step(np.linspace(0, 1, 21)[:-1], h / 2, where="post", color="k", label="shuffled pairs (per 0.025 bin)"); ax[0].legend()
     for k, mk in [("cc", "o"), ("sae_lyrics", "s"), ("sae_audio", "^")]:
         rr = [r for r in recs if r["kind"] == k and r["seed"] == 0]
         if not rr: continue

@@ -35,7 +35,10 @@ def subset(a):
     genres = {r["id"]: r.get("genres", "") for r in read_tsv(root / "id_genres.csv")}
     ids = sorted(i for i in info if lang.get(i) == "en" and i in meta and (root / "audios" / f"{i}.mp3").exists()
                  and (root / "lyrics" / f"{i}.txt").exists())
-    random.Random(42).shuffle(ids); ids = ids[:a.n]
+    if a.ids:                               # explicit list (full-set chunks), kept in the given order
+        keep = set(ids); ids = [i for i in open(a.ids).read().split() if i in keep]
+    else:
+        random.Random(42).shuffle(ids); ids = ids[:a.n]
     with tarfile.open(out / "m4a.tar", "w") as tar, open(out / "songs.csv", "w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["song", "id", "title", "artist", "genres", "fused_v", "fused_a", "lyrics_v", "lyrics_a", "audio_v", "audio_a"])
@@ -43,7 +46,7 @@ def subset(a):
             tar.add(root / "audios" / f"{i}.mp3", arcname=f"{i}.mp3")
             tar.add(root / "lyrics" / f"{i}.txt", arcname=f"{i}.txt")
             v, e = 2 * float(meta[i]["valence"]) - 1, 2 * float(meta[i]["energy"]) - 1
-            w.writerow([k, i, info[i].get("song", ""), info[i].get("artist", ""), genres.get(i, ""), v, e, v, e, v, e])
+            w.writerow([k + a.offset, i, info[i].get("song", ""), info[i].get("artist", ""), genres.get(i, ""), v, e, v, e, v, e])
     print(f"{len(ids)} English songs packed")
 
 
@@ -97,12 +100,21 @@ def embed(a):
 
 
 def merge(a):
+    """--sub may list several dirs (comma-separated): the subset plus full-set chunks; --merged-out names the output."""
     import numpy as np
-    sub = Path(a.sub); d = [np.load(p) for p in sorted((sub / "shards").glob("acts_m4a_*.npz"))]
+    subs = [Path(x) for x in a.sub.split(",")]
+    d = [np.load(p) for s in subs for p in sorted((s / "shards").glob("acts_m4a_*.npz"))]
     cat = {k: np.concatenate([x[k] for x in d]) for k in ["audio", "lyrics", "lyrics_pred", "meta"]}
     o = np.lexsort((cat["meta"][:, 1], cat["meta"][:, 0]))
-    np.savez(sub / "acts_m4a.npz", **{k: v[o] for k, v in cat.items()})
-    print(f"{len(o)} clips from {len(set(cat['meta'][:, 0]))} songs")
+    out = Path(a.merged_out) if a.merged_out else subs[0] / "acts_m4a.npz"
+    np.savez(out, **{k: v[o] for k, v in cat.items()})
+    if len(subs) > 1:                       # one songs table, indexed by the global song id
+        rows = [r for s in subs for r in csv.DictReader(open(s / "songs.csv"))]
+        rows.sort(key=lambda r: int(r["song"]))
+        assert [int(r["song"]) for r in rows] == list(range(len(rows))), "song ids must be 0..N-1"
+        with open(out.with_name(out.stem + "_songs.csv"), "w", newline="") as fh:
+            w = csv.DictWriter(fh, rows[0].keys()); w.writeheader(); w.writerows(rows)
+    print(f"{len(o)} clips from {len(set(cat['meta'][:, 0]))} songs -> {out}")
 
 
 if __name__ == "__main__":
@@ -112,5 +124,6 @@ if __name__ == "__main__":
     p.add_argument("--sub"); p.add_argument("--bert", default="va_model_state.bin")
     p.add_argument("--shard", type=int, default=0); p.add_argument("--n-shards", type=int, default=1)
     p.add_argument("--limit", type=int, default=0)
+    p.add_argument("--ids"); p.add_argument("--merged-out"); p.add_argument("--offset", type=int, default=0)
     a = p.parse_args()
     {"subset": subset, "embed": embed, "merge": merge}[a.step](a)

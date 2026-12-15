@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 351,
+  "class": "shared",
+  "rel_norm": 0.4678710997104645,
+  "r_fused_v": -0.019651303321214654,
+  "r_fused_a": -0.14111606564333834,
+  "r_human_v": -0.09365746478540679,
+  "freq": 0.017424417262866376,
+  "top_songs": [
+   "You Make Me Feel Brand New - The Stylistics",
+   "He'll Have to Go - Jim Reeves",
+   "I Made It Through the Rain - Barry Manilow",
+   "Shower Me With Your Love - Surface",
+   "You Don't Know What You've Got (Until You Lose It) - Ral Donner",
+   "Love Won't Let Me Wait - Major Harris",
+   "How Deep Is Your Love - Bee Gees",
+   "Never My Love - The Association"
+  ]
+ },
+ {
+  "feature": 3064,
+  "class": "shared",
+  "rel_norm": 0.3398202955722809,
+  "r_fused_v": -0.11841099426030818,
+  "r_fused_a": -0.13243381111831554,
+  "r_human_v": -0.11396746606087128,
+  "freq": 0.020770828525271175,
+  "top_songs": [
+   "Here We Go Again - Ray Charles",
+   "Sorry Seems to Be the Hardest Word - Elton John",
+   "I Don't Know How to Love Him - Helen Reddy",
+   "Crying in the Chapel - Elvis Presley",
+   "If - Bread",
+   "I Wanna Be Around - Tony Bennett",
+   "Hold What You've Got - Joe Tex",
+   "Hello It's Me - Todd Rundgren"
+  ]
+ },
+ {
+  "feature": 1254,
+  "class": "shared",
+  "rel_norm": 0.55351722240448,
+  "r_fused_v": -0.13028019606366403,
+  "r_fused_a": -0.11796472332855155,
+  "r_human_v": -0.15172675275358724,
+  "freq": 0.01938610662358643,
+  "top_songs": [
+   "Sorry Seems to Be the Hardest Word - Elton John",
+   "If You Really Love Me - Stevie Wonder",
+   "Hello - Lionel Richie",
+   "Oh Girl - The Chi-Lites",
+   "You Don't Have to Say You Love Me - Dusty Springfield",
+   "Just a Little - The Beau Brummels",
+   "What in the World's Come Over You - Jack Scott",
+   "Glory of Love - Peter Cetera"
+  ]
+ },
+ {
+  "feature": 1240,
+  "class": "shared",
+  "rel_norm": 0.30679500102996826,
+  "r_fused_v": 0.020933226750747262,
+  "r_fused_a": -0.12494342792003935,
+  "r_human_v": 0.0983045870151402,
+  "freq": 0.009693053311793215,
+  "top_songs": [
+   "Always - Atlantic Starr",
+   "A Love Song - Anne Murray",
+   "Get Closer - Seals and Crofts",
+   "Daisy a Day - Jud Strunk",
+   "It Might Be You - Stephen Bishop",
+   "Morning Has Broken - Cat Stevens",
+   "Slow Hand - The Pointer Sisters",
+   "When I Need You - Leo Sayer"
+  ]
+ },
+ {
+  "feature": 996,
+  "class": "shared",
+  "rel_norm": 0.583583652973175,
+  "r_fused_v": -0.07707996212421138,
+  "r_fused_a": -0.11556793067115809,
+  "r_human_v": -0.017667700088349544,
+  "freq": 0.02492499423032541,
+  "top_songs": [
+   "I Don't Have the Heart - James Ingram",
+   "So Sad - The Everly Brothers",
+   "I'm So Proud - The Impressions",
+   "I Don't Need You - Kenny Rogers",
+   "I Can Dream About You - Dan Hartman",
+   "Always on My Mind - Willie Nelson",
+   "Solitaire - Laura Branigan",
+   "Eye in the Sky - The Alan Parsons Project"
+  ]
+ },
+ {
+  "feature": 3982,
+  "class": "shared",
+  "rel_norm": 0.3828563988208771,
+  "r_fused_v": -0.01984803894784195,
+  "r_fused_a": -0.11084087724583516,
+  "r_human_v": -0.050138352261133494,
+  "freq": 0.008077544426494346,
+  "top_songs": [
+   "My Cup Runneth Over - Ed Ames",
+   "I'm Easy - Keith Carradine",
+   "It's Now or Never - John Schneider",
+   "A Little Bit More - Dr. Hook",
+   "Three Times a Lady - Commodores",
+   "Blue Eyes - Elton John",
+   "It Was Almost Like a Song - Ronnie Milsap",
+   "Always on My Mind - Willie Nelson"
+  ]
+ },
+ {
+  "feature": 2943,
+  "class": "shared",
+  "rel_norm": 0.463571697473526,
+  "r_fused_v": -0.0206183139072691,
+  "r_fused_a": -0.10944998129902198,
+  "r_human_v": 0.059021433173238665,
+  "freq": 0.010616201246249712,
+  "top_songs": [
+   "She's Got You - Patsy Cline",
+   "Welcome To The Black Parade - My Chemical Romance",
+   "Evergreen (Love Theme from A Star Is Born ) - Barbra Streisand",
+   "Daydream Believer - The Monkees",
+   "Go Away Little Girl - Donny Osmond",
+   "See You in September - The Happenings",
+   "Hold What You've Got - Joe Tex",
+   "Alfie - Dionne Warwick"
+  ]
+ },
+ {
+  "feature": 3579,
+  "class": "shared",
+  "rel_norm": 0.5141409635543823,
+  "r_fused_v": -0.06824828501059926,
+  "r_fused_a": -0.10916443298197884,
+  "r_human_v": -0.08375447404114914,
+  "freq": 0.010616201246249712,
+  "top_songs": [
+   "He'll Have to Go - Jim Reeves",
+   "Easy - Commodores",
+   "A Million to One - Jimmy Charles",
+   "You've Made Me So Very Happy - Blood, Sweat & Tears",
+   "Weekend in New England - Barry Manilow",
+   "Theme from Mahogany (Do You Know Where You're Going To) - Diana Ross",
+   "When a Man Loves a Woman - Percy Sledge",
+   "Breaking Us in Two - Joe Jackson"
+  ]
+ },
+ {
+  "feature": 1358,
+  "class": "lyrics_only",
+  "rel_norm": 0.9885250329971313,
+  "r_fused_v": -0.2788365671873257,
+  "r_fused_a": -0.13597307501993725,
+  "r_human_v": -0.19747759833626283,
+  "freq": 0.0879298407569813,
+  "top_songs": [
+   "Just Don't Want to Be Lonely - The Main Ingredient",
+   "I Won't Hold You Back - Toto",
+   "Here I Go Again - Whitesnake",
+   "Love Is Here and Now You're Gone - The Supremes",
+   "She Hates Me - Puddle of Mudd",
+   "I Fall to Pieces - Patsy Cline",
+   "Oh Girl - The Chi-Lites",
+   "Ain't No Sunshine - Bill Withers"
+  ]
+ },
+ {
+  "feature": 2705,
+  "class": "lyrics_only",
+  "rel_norm": 0.9918177127838135,
+  "r_fused_v": 0.23410629700735958,
+  "r_fused_a": 0.1090807293384329,
+  "r_human_v": 0.13525577826459045,
+  "freq": 0.11620124624971151,
+  "top_songs": [
+   "Day Dreaming - Aretha Franklin",
+   "That's All You Gotta Do - Brenda Lee",
+   "Nite and Day - Al B. Sure!",
+   "Tie Me Kangaroo Down, Sport - Rolf Harris",
+   "Little Things - Bobby Goldsboro",
+   "You Can't Hurry Love - The Supremes",
+   "Motorcycle Mama - Sailcat",
+   "Surfin' Safari - The Beach Boys"
+  ]
+ },
+ {
+  "feature": 1796,
+  "class": "lyrics_only",
+  "rel_norm": 0.9863812923431396,
+  "r_fused_v": -0.2314865184747327,
+  "r_fused_a": -0.10269284845255161,
+  "r_human_v": -0.06355581803298738,
+  "freq": 0.06415878144472652,
+  "top_songs": [
+   "I'll Never Fall in Love Again - Tom Jones",
+   "Ring of Fire - Johnny Cash",
+   "Love Is Here and Now You're Gone - The Supremes",
+   "Baby It's You - The Shirelles",
+   "Blame It on the Rain - Milli Vanilli",
+   "Blue Moon - The Marcels",
+   "Patches - Clarence Carter",
+   "Total Eclipse of the Heart - Bonnie Tyler"
+  ]
+ },
+ {
+  "feature": 3755,
+  "class": "lyrics_only",
+  "rel_norm": 0.9811767339706421,
+  "r_fused_v": -0.22850632964184722,
+  "r_fused_a": -0.17105239613384862,
+  "r_human_v": -0.16850068885599231,
+  "freq": 0.09335333487191322,
+  "top_songs": [
+   "She Hates Me - Puddle of Mudd",
+   "If Not for You - Olivia Newton-John",
+   "Naughty Girls (Need Love Too) - Samantha Fox",
+   "Stay - Maurice Williams and the Zodiacs",
+   "I Won't Hold You Back - Toto",
+   "I Don't Know How to Love Him - Helen Reddy",
+   "Solitaire - Laura Branigan",
+   "All by Myself - Eric Carmen"
+  ]
+ },
+ {
+  "feature": 1541,
+  "class": "lyrics_only",
+  "rel_norm": 0.9886176586151123,
+  "r_fused_v": -0.22653786582061866,
+  "r_fused_a": -0.14859619066482968,
+  "r_human_v": -0.21452820063946496,
+  "freq": 0.08366028156012001,
+  "top_songs": [
+   "Love's Been a Little Bit Hard on Me - Juice Newton",
+   "Sad Eyes - Robert John",
+   "Total Eclipse of the Heart - Bonnie Tyler",
+   "Last Song - Edward Bear",
+   "Hurt So Bad - Linda Ronstadt",
+   "I Love the Way You Love - Marv Johnson",
+   "Hurt So Bad - The Lettermen",
+   "Breaking Up Is Hard to Do - Neil Sedaka"
+  ]
+ },
+ {
+  "feature": 946,
+  "class": "lyrics_only",
+  "rel_norm": 0.9920315742492676,
+  "r_fused_v": 0.22401721648742295,
+  "r_fused_a": 0.2098707218734494,
+  "r_human_v": 0.21942957527145604,
+  "freq": 0.1345488114470344,
+  "top_songs": [
+   "C'mon and Swim - Bobby Freeman",
+   "Kokomo - The Beach Boys",
+   "That's All You Gotta Do - Brenda Lee",
+   "Surfin' Safari - The Beach Boys",
+   "You Can't Sit Down - The Dovells",
+   "Strip That Down - Liam Payne featuring Quavo",
+   "Love You Inside Out - Bee Gees",
+   "Do the Bird - Dee Dee Sharp"
+  ]
+ },
+ {
+  "feature": 3188,
+  "class": "lyrics_only",
+  "rel_norm": 0.9884730577468872,
+  "r_fused_v": 0.21816564901985463,
+  "r_fused_a": 0.17925954981859454,
+  "r_human_v": 0.22225377321069906,
+  "freq": 0.085506577429033,
+  "top_songs": [
+   "Conga - Miami Sound Machine",
+   "Surfin' Safari - The Beach Boys",
+   "I Like It Like That - The Dave Clark Five",
+   "Dance With Me - Peter Brown",
+   "Kokomo - The Beach Boys",
+   "Strip That Down - Liam Payne featuring Quavo",
+   "I'm Gonna Make You Mine - Lou Christie",
+   "That's Rock 'n' Roll - Shaun Cassidy"
+  ]
+ },
+ {
+  "feature": 790,
+  "class": "lyrics_only",
+  "rel_norm": 0.990972101688385,
+  "r_fused_v": -0.20891979771515878,
+  "r_fused_a": -0.07250941374888088,
+  "r_human_v": -0.10197617399567771,
+  "freq": 0.10846988229863835,
+  "top_songs": [
+   "Owner of a Lonely Heart - Yes",
+   "Love Is Here and Now You're Gone - The Supremes",
+   "Baby It's You - The Shirelles",
+   "I'll Be There for You - Bon Jovi",
+   "Lonely Days - Bee Gees",
+   "Lonely Boy - Andrew Gold",
+   "Leave Me Alone (Ruby Red Dress) - Helen Reddy",
+   "Wild World - Cat Stevens"
+  ]
+ },
+ {
+  "feature": 781,
+  "class": "audio_only",
+  "rel_norm": 0.022396240383386612,
+  "r_fused_v": -0.1379829152397451,
+  "r_fused_a": -0.19464827383764757,
+  "r_human_v": 0.061571311759242235,
+  "freq": 0.02284791137779829,
+  "top_songs": [
+   "Let It Be Me - The Everly Brothers",
+   "Sorry Seems to Be the Hardest Word - Elton John",
+   "I Don't Need You - Kenny Rogers",
+   "Saving All My Love for You - Whitney Houston",
+   "She Believes in Me - Kenny Rogers",
+   "One More Try - George Michael",
+   "Trying to Hold on to My Woman - Lamont Dozier",
+   "Love on the Rocks - Neil Diamond"
+  ]
+ },
+ {
+  "feature": 186,
+  "class": "audio_only",
+  "rel_norm": 0.02163984812796116,
+  "r_fused_v": -0.0643278789118942,
+  "r_fused_a": -0.19367790338792795,
+  "r_human_v": -0.14237503222314213,
+  "freq": 0.027925225017309024,
+  "top_songs": [
+   "She Believes in Me - Kenny Rogers",
+   "I Love You More and More Every Day - Al Martino",
+   "Close Your Eyes - Peaches & Herb",
+   "It Might Be You - Stephen Bishop",
+   "Everything Is Beautiful - Ray Stevens",
+   "Daisy a Day - Jud Strunk",
+   "Moody River - Pat Boone",
+   "Stuck on You - Lionel Richie"
+  ]
+ },
+ {
+  "feature": 1950,
+  "class": "audio_only",
+  "rel_norm": 0.02433699741959572,
+  "r_fused_v": -0.09399190637653924,
+  "r_fused_a": -0.1918778200455939,
+  "r_human_v": -0.13423124239368264,
+  "freq": 0.035310408492961,
+  "top_songs": [
+   "A Summer Song - Chad & Jeremy",
+   "Key Largo - Bertie Higgins",
+   "You Take My Breath Away - Rex Smith",
+   "Time - The Alan Parsons Project",
+   "I Never Cry - Alice Cooper",
+   "In the Rain - The Dramatics",
+   "Me and Bobby McGee - Janis Joplin",
+   "Ferry Cross the Mersey - Gerry and the Pacemakers"
+  ]
+ },
+ {
+  "feature": 1997,
+  "class": "audio_only",
+  "rel_norm": 0.021784169599413872,
+  "r_fused_v": -0.10711950142799925,
+  "r_fused_a": -0.18970934891550767,
+  "r_human_v": -0.13069217532160732,
+  "freq": 0.020193861066235864,
+  "top_songs": [
+   "American Pie - Don McLean",
+   "Same Old Lang Syne - Dan Fogelberg",
+   "Superman (It's Not Easy) - Five for Fighting",
+   "Only the Lonely - Roy Orbison",
+   "(You're the) Devil in Disguise - Elvis Presley",
+   "Don't Let the Sun Go Down on Me - Elton John",
+   "I Won't Hold You Back - Toto",
+   "The Sweetest Thing (I've Ever Known) - Juice Newton"
+  ]
+ },
+ {
+  "feature": 668,
+  "class": "audio_only",
+  "rel_norm": 0.0342235341668129,
+  "r_fused_v": -0.09434185596847872,
+  "r_fused_a": -0.185967563398105,
+  "r_human_v": -0.21929885195596147,
+  "freq": 0.018232171705515807,
+  "top_songs": [
+   "Can't Help Falling in Love - Elvis Presley",
+   "Theme from Dr. Kildare (Three Stars Will Shine Tonight) - Richard Chamberlain",
+   "Greenfields - The Brothers Four",
+   "Portrait of My Love - Steve Lawrence",
+   "Rainy Night in Georgia - Brook Benton",
+   "You're the Reason I'm Living - Bobby Darin",
+   "What in the World's Come Over You - Jack Scott",
+   "In the Ghetto - Elvis Presley"
+  ]
+ },
+ {
+  "feature": 681,
+  "class": "audio_only",
+  "rel_norm": 0.021837690845131874,
+  "r_fused_v": -0.09339343802980231,
+  "r_fused_a": -0.17851433179811854,
+  "r_human_v": -0.046898875926812585,
+  "freq": 0.022155550426955918,
+  "top_songs": [
+   "Portrait of My Love - Steve Lawrence",
+   "It's Now or Never - John Schneider",
+   "Bridge Over Troubled Water - Simon & Garfunkel",
+   "He'll Have to Go - Jim Reeves",
+   "Burning Bridges - Jack Scott",
+   "It Was Almost Like a Song - Ronnie Milsap",
+   "In the Ghetto - Elvis Presley",
+   "Everybody Loves Somebody - Dean Martin"
+  ]
+ },
+ {
+  "feature": 3040,
+  "class": "audio_only",
+  "rel_norm": 0.03374020755290985,
+  "r_fused_v": -0.031281793533521285,
+  "r_fused_a": -0.1757482539820864,
+  "r_human_v": 0.02545857183403157,
+  "freq": 0.01661666282021694,
+  "top_songs": [
+   "I Just Can't Stop Loving You - Michael Jackson with Siedah Garrett",
+   "True Colors - Cyndi Lauper",
+   "Goin' Out of My Head / Can't Take My Eyes Off You - The Lettermen",
+   "Hush, Hush, Sweet Charlotte - Patti Page",
+   "Morning Has Broken - Cat Stevens",
+   "Lonely People - America",
+   "My Heart Belongs to Me - Barbra Streisand",
+   "I've Never Been to Me - Charlene"
+  ]
+ },
+ {
+  "feature": 2337,
+  "class": "audio_only",
+  "rel_norm": 0.018875738605856895,
+  "r_fused_v": -0.11750403277638136,
+  "r_fused_a": -0.16917252752007397,
+  "r_human_v": -0.09582989252956928,
+  "freq": 0.02273251788599123,
+  "top_songs": [
+   "He'll Have to Go - Jim Reeves",
+   "Three Times a Lady - Commodores",
+   "The House of the Rising Sun - The Animals",
+   "You Don't Know What You've Got (Until You Lose It) - Ral Donner",
+   "Candle in the Wind - Elton John",
+   "Hard Habit to Break - Chicago",
+   "Truly - Lionel Richie",
+   "Sorry Seems to Be the Hardest Word - Elton John"
+  ]
+ }
+]

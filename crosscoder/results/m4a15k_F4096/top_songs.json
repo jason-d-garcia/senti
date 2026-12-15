@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 1009,
+  "class": "shared",
+  "rel_norm": 0.41638419032096863,
+  "r_fused_v": -0.030363091644000036,
+  "r_fused_a": -0.06509246861494056,
+  "r_human_v": NaN,
+  "freq": 0.00514927563298738,
+  "top_songs": [
+   "Winter - Joshua Radin",
+   "You - Kyson",
+   "Same - Snow Patrol",
+   "Wind In The Wires - Patrick Wolf",
+   "ilusm - Gnash",
+   "Paris in the Rain - Lauv",
+   "My December - Linkin Park",
+   "ABQ - The Mar\u00edas"
+  ]
+ },
+ {
+  "feature": 1511,
+  "class": "shared",
+  "rel_norm": 0.6097599864006042,
+  "r_fused_v": -0.04081914482808749,
+  "r_fused_a": 0.06112175658365057,
+  "r_human_v": NaN,
+  "freq": 0.004695712494330461,
+  "top_songs": [
+   "No Way Out - Bullet for My Valentine",
+   "Burn MF - Five Finger Death Punch",
+   "Suffering Soul - Nails",
+   "Me Inside - Slipknot",
+   "Seven Enemies - Hatebreed",
+   "Eyeless - Slipknot",
+   "A Skeleton in the Closet - Anthrax",
+   "Paranoid And Aroused - Korn"
+  ]
+ },
+ {
+  "feature": 1648,
+  "class": "shared",
+  "rel_norm": 0.5828148126602173,
+  "r_fused_v": 0.057277784849200604,
+  "r_fused_a": 0.0023703162249027504,
+  "r_human_v": NaN,
+  "freq": 0.005296016648435207,
+  "top_songs": [
+   "Whole Lotta Shakin' Goin' On - Big Maybelle",
+   "Morning Train (Nine to Five) - Sheena Easton",
+   "Smooth Sailing - Ella Fitzgerald",
+   "Get on the Floor - Michael Jackson",
+   "Love Never Felt So Good - Michael Jackson",
+   "On the Loop - Dannii Minogue",
+   "My Doorbell - The White Stripes",
+   "That Man - Caro Emerald"
+  ]
+ },
+ {
+  "feature": 533,
+  "class": "shared",
+  "rel_norm": 0.4535965025424957,
+  "r_fused_v": -0.011328278466578629,
+  "r_fused_a": -0.05054333032701337,
+  "r_human_v": NaN,
+  "freq": 0.0016274912622395348,
+  "top_songs": [
+   "When I Fall in Love - Nat King Cole",
+   "All the Things You Are - Charlie Parker",
+   "Violets for Your Furs - Billie Holiday",
+   "She's Got You - Single Version - Patsy Cline",
+   "Goldfinger - Main Title - Shirley Bassey",
+   "A Blossom Fell - Nat King Cole",
+   "Joanna - Scott Walker",
+   "Chicago - Benny Goodman"
+  ]
+ },
+ {
+  "feature": 3570,
+  "class": "shared",
+  "rel_norm": 0.49381446838378906,
+  "r_fused_v": -0.028269572129588826,
+  "r_fused_a": 0.04966848269060214,
+  "r_human_v": NaN,
+  "freq": 0.005976361356420586,
+  "top_songs": [
+   "Release From Agony - Destruction",
+   "Black Wings And Withering Gloom - Satyricon",
+   "Babylon Fell (Jade Serpent) - Celtic Frost",
+   "American Waste - Black Flag",
+   "Black Magic - Slayer",
+   "Driven To Insanity - Repulsion",
+   "Beautiful And Strange - Mudvayne",
+   "Crucify Me - Primal Fear"
+  ]
+ },
+ {
+  "feature": 355,
+  "class": "shared",
+  "rel_norm": 0.421505868434906,
+  "r_fused_v": -0.025870347642545168,
+  "r_fused_a": -0.04916632293239192,
+  "r_human_v": NaN,
+  "freq": 0.0007870654464928897,
+  "top_songs": [
+   "Like Someone in Love - Frank Sinatra",
+   "I'll Never Be the Same - Remastered - Frank Sinatra",
+   "This Love Of Mine - 1998 Remastered - Frank Sinatra",
+   "Only the Lonely - Frank Sinatra",
+   "Mood Indigo - Frank Sinatra",
+   "When Your Lover Has Gone - Remastered - Frank Sinatra",
+   "What Is This Thing Called Love - Remastered - Frank Sinatra",
+   "Archie's Fades - Xiu Xiu"
+  ]
+ },
+ {
+  "feature": 3644,
+  "class": "shared",
+  "rel_norm": 0.5331095457077026,
+  "r_fused_v": -0.04063616963755548,
+  "r_fused_a": 0.04882955890436532,
+  "r_human_v": NaN,
+  "freq": 0.0031616018782849977,
+  "top_songs": [
+   "Chopped in Half - Obituary",
+   "Barbaric Bludgeonings - Cannibal Corpse",
+   "Wings of Funeral - Morbid",
+   "Infected - Obituary",
+   "Haemotological Allergy - Gorguts",
+   "Hacksaw Decapitation - Cannibal Corpse",
+   "Addicted to Vaginal Skin - Cannibal Corpse",
+   "Unleashing the Bloodthirsty - Cannibal Corpse"
+  ]
+ },
+ {
+  "feature": 1763,
+  "class": "shared",
+  "rel_norm": 0.4004164934158325,
+  "r_fused_v": 0.0022075825484724016,
+  "r_fused_a": -0.04777484576231403,
+  "r_human_v": NaN,
+  "freq": 0.002441236893359302,
+  "top_songs": [
+   "Colorado Girl - Townes Van Zandt",
+   "Stranger - Noah and the Whale",
+   "Lake Song - The Decemberists",
+   "Some Strange Angel - Car Seat Headrest",
+   "Pancho & Lefty - Townes Van Zandt",
+   "Candle in the Wind - Elton John",
+   "St. John the Gambler - Townes Van Zandt",
+   "Suzanne - Leonard Cohen"
+  ]
+ },
+ {
+  "feature": 3959,
+  "class": "lyrics_only",
+  "rel_norm": 0.9762003421783447,
+  "r_fused_v": -0.058180947542436925,
+  "r_fused_a": 0.15767709676932945,
+  "r_human_v": NaN,
+  "freq": 0.05159947706838131,
+  "top_songs": [
+   "Eraser - In Flames",
+   "Pissed Off - Fit for a King",
+   "Veniality - Epica",
+   "Seek & Destroy (Remastered) - Metallica",
+   "Attack - Thirty Seconds to Mars",
+   "Intrinsic - After Forever",
+   "The Negative - Demon Hunter",
+   "Police and Thieves - Junior Murvin"
+  ]
+ },
+ {
+  "feature": 3770,
+  "class": "lyrics_only",
+  "rel_norm": 0.9801663160324097,
+  "r_fused_v": -0.03970693110185081,
+  "r_fused_a": -0.15236911093876118,
+  "r_human_v": NaN,
+  "freq": 0.05253328353032203,
+  "top_songs": [
+   "An Autumn Tale (Kaimo K Remix) - Beat Service & Ana Criado",
+   "Springtime of the Year - Kacy & Clayton",
+   "The Circle - Ocean Colour Scene",
+   "Be Here to Love Me - Townes Van Zandt",
+   "The Kingfisher - Rosemary & Garlic",
+   "Music And Me - Michael Jackson",
+   "Waiting Underground - Patti Smith",
+   "Softly - Sibylle Baier"
+  ]
+ },
+ {
+  "feature": 723,
+  "class": "lyrics_only",
+  "rel_norm": 0.9783254265785217,
+  "r_fused_v": -0.13530336323165915,
+  "r_fused_a": 0.14012593936573695,
+  "r_human_v": NaN,
+  "freq": 0.0449961313732291,
+  "top_songs": [
+   "We Are Nil - Ulcerate",
+   "Mass Strangulation - Bloodbath",
+   "Pagan Saviour - Autopsy",
+   "Undying Evil - Enforcer",
+   "ABYSMAL AGONY - Venom Prison",
+   "Let The Stillborn Come To Me - Bloodbath",
+   "Thy Kingdom Come - Morbid Angel",
+   "Holy Death - Mr.Kitty"
+  ]
+ },
+ {
+  "feature": 3734,
+  "class": "lyrics_only",
+  "rel_norm": 0.9892353415489197,
+  "r_fused_v": 0.13427310473251178,
+  "r_fused_a": 0.005736761049128369,
+  "r_human_v": NaN,
+  "freq": 0.0950081374563112,
+  "top_songs": [
+   "I Want To Write You A Song - One Direction",
+   "I Do This for You - Giorgio Moroder",
+   "Candy Shop Medley - Live - Madonna",
+   "Auto Pilot - Queens of the Stone Age",
+   "Sun Is Shining - Bob Marley",
+   "Moaner - Underworld",
+   "OBLIVIUS - Moretti Remix - The Strokes",
+   "Becuz - Sonic Youth"
+  ]
+ },
+ {
+  "feature": 1593,
+  "class": "lyrics_only",
+  "rel_norm": 0.9873335957527161,
+  "r_fused_v": 0.13343583883122226,
+  "r_fused_a": 0.02768161276749022,
+  "r_human_v": NaN,
+  "freq": 0.06867479522958299,
+  "top_songs": [
+   "Hungry Eyes - Greyson Chance",
+   "Candy Shop Medley - Live - Madonna",
+   "Dance Like We're Making Love - Ciara",
+   "Dance With Me - Debelah Morgan",
+   "Dancing With The DJ - The Knocks",
+   "Pacific Coast Highway - Sonic Youth",
+   "Hungry Eyes - Eric Carmen",
+   "Sherry - Frankie Valli & the Four Seasons"
+  ]
+ },
+ {
+  "feature": 1432,
+  "class": "lyrics_only",
+  "rel_norm": 0.9851665496826172,
+  "r_fused_v": -0.08541789426410247,
+  "r_fused_a": 0.12847938603320674,
+  "r_human_v": NaN,
+  "freq": 0.06715402470585097,
+  "top_songs": [
+   "I Kill Children - Dead Kennedys",
+   "Off the Heezay - Bring Me the Horizon",
+   "Raisans - Dinosaur Jr.",
+   "Mandatory Butchery - Malevolent Creation",
+   "Killing for Love - Jos\u00e9 Gonz\u00e1lez",
+   "Confused Mind - Destruction",
+   "Aesthetics of Hate - Machine Head",
+   "Kick Me - Sleeping With Sirens"
+  ]
+ },
+ {
+  "feature": 3365,
+  "class": "lyrics_only",
+  "rel_norm": 0.9829038381576538,
+  "r_fused_v": 0.12686217063458763,
+  "r_fused_a": 0.03497982520406104,
+  "r_human_v": NaN,
+  "freq": 0.06113764307249006,
+  "top_songs": [
+   "Life's What You Make It - Hannah Montana",
+   "Levels (Skrillex Remix) - Avicii",
+   "Psychobilly Freakout - Reverend Horton Heat",
+   "City of New Orleans - Willie Nelson",
+   "Right In - Skrillex",
+   "The House Is Rockin' - Stevie Ray Vaughan",
+   "Kiss It Goodbye - The Used",
+   "Bang - Gorky Park"
+  ]
+ },
+ {
+  "feature": 1301,
+  "class": "lyrics_only",
+  "rel_norm": 0.9771502614021301,
+  "r_fused_v": 0.12667046100777507,
+  "r_fused_a": 0.025343617336416678,
+  "r_human_v": NaN,
+  "freq": 0.04114084469464529,
+  "top_songs": [
+   "Baby I'm a Star - Prince",
+   "Party in the U.S.A. - Miley Cyrus",
+   "Baby I'm a Star - Prince & The Revolution",
+   "Life's What You Make It - Hannah Montana",
+   "Step Up - The Cheetah Girls",
+   "Sing for Me - Christina Aguilera",
+   "Everybody (Backstreet's Back) - Radio Edit - Backstreet Boys",
+   "Diamond Heart - Lady Gaga"
+  ]
+ },
+ {
+  "feature": 2701,
+  "class": "audio_only",
+  "rel_norm": 0.024931320920586586,
+  "r_fused_v": -0.09043017444828255,
+  "r_fused_a": -0.2175655632426261,
+  "r_human_v": NaN,
+  "freq": 0.018889570715829352,
+  "top_songs": [
+   "Poor Souls - Owen",
+   "Gloomy Sunday - Billie Holiday",
+   "Meet You In The Maze - James Blake",
+   "Ready to Question - Gabrielle Aplin",
+   "Tempest - SOHN",
+   "Alone Together - Chet Baker",
+   "Cymbeline - Loreena McKennitt",
+   "Fold - Jos\u00e9 Gonz\u00e1lez"
+  ]
+ },
+ {
+  "feature": 1943,
+  "class": "audio_only",
+  "rel_norm": 0.02695647068321705,
+  "r_fused_v": -0.08496498512369695,
+  "r_fused_a": -0.21071885185363556,
+  "r_human_v": NaN,
+  "freq": 0.020663802993516715,
+  "top_songs": [
+   "Float On - Mark Kozelek",
+   "Lullaby - Tom Waits",
+   "Love's Been Good To Me - Johnny Cash",
+   "Carnival Town - Norah Jones",
+   "bEfOrE i ClOsE mY eYeS - XXXTentacion",
+   "We Used To - Dolly Parton",
+   "Moon River - Carla Bruni",
+   "Dirty Business - New Riders Of The Purple Sage"
+  ]
+ },
+ {
+  "feature": 1871,
+  "class": "audio_only",
+  "rel_norm": 0.03629443049430847,
+  "r_fused_v": -0.07171800126005386,
+  "r_fused_a": -0.20882861907164924,
+  "r_human_v": NaN,
+  "freq": 0.02025026013180011,
+  "top_songs": [
+   "Man in a Shed - Nick Drake",
+   "House Where Nobody Lives - Tom Waits",
+   "Heart Full of Wine - Angus & Julia Stone",
+   "Winter - Joshua Radin",
+   "Broken Together - Casting Crowns",
+   "Woe - Tom Waits",
+   "Fourth of July - Live - Sufjan Stevens",
+   "Moon Over Bourbon Street - Sting"
+  ]
+ },
+ {
+  "feature": 1708,
+  "class": "audio_only",
+  "rel_norm": 0.025537796318531036,
+  "r_fused_v": -0.06757648340018202,
+  "r_fused_a": -0.200554696603002,
+  "r_human_v": NaN,
+  "freq": 0.030175288812998587,
+  "top_songs": [
+   "You Are Song - Angel Olsen",
+   "After Hours - The Velvet Underground",
+   "Better Together - Us The Duo",
+   "Heart Full of Wine - Angus & Julia Stone",
+   "Close Your Eyes - Meghan Trainor",
+   "Come Back Home - 2NE1",
+   "Those Sweet Words - Norah Jones",
+   "Fly - C\u00e9line Dion"
+  ]
+ },
+ {
+  "feature": 3713,
+  "class": "audio_only",
+  "rel_norm": 0.015396852046251297,
+  "r_fused_v": -0.06792073530628948,
+  "r_fused_a": -0.20015152717181056,
+  "r_human_v": NaN,
+  "freq": 0.03727221792374803,
+  "top_songs": [
+   "Ramblin\u2019 (Wo)man - Cat Power",
+   "Requiem on Water - Imperial Mammoth",
+   "We Are the Dead - Ulver",
+   "When Poets Dreamed Of Angels - David Sylvian",
+   "Better With You - This Wild Life",
+   "Vincent - Don McLean",
+   "The Hammer Song - Nick Cave & The Bad Seeds",
+   "We've Only Just Begun - Carpenters"
+  ]
+ },
+ {
+  "feature": 2571,
+  "class": "audio_only",
+  "rel_norm": 0.03393438458442688,
+  "r_fused_v": -0.04805565349715958,
+  "r_fused_a": -0.18565413118396137,
+  "r_human_v": NaN,
+  "freq": 0.020530402070382328,
+  "top_songs": [
+   "Maybe Not - Cat Power",
+   "One Step Ahead - C\u00e9cile McLorin Salvant",
+   "Skin - Zola Jesus",
+   "Call Your Girlfriend - Clara Mae",
+   "Surrender - \u00d3l\u00f6f Arnalds",
+   "E-Mail My Heart - Britney Spears",
+   "Nothing Like Us - Bonus Track - Justin Bieber",
+   "Out Here On My Own - Irene Cara"
+  ]
+ },
+ {
+  "feature": 3335,
+  "class": "audio_only",
+  "rel_norm": 0.03938933461904526,
+  "r_fused_v": -0.05903142221461877,
+  "r_fused_a": -0.18558764237816022,
+  "r_human_v": NaN,
+  "freq": 0.01871614951575465,
+  "top_songs": [
+   "May As Well - Angel Olsen",
+   "Shine - Laura Marling",
+   "Not Alone - Sara Bareilles",
+   "Cannonball - Brandi Carlile",
+   "Endless Road - Bonus Track - Angel Olsen",
+   "Use Somebody - Pixie Lott",
+   "Thank You - Ashanti",
+   "Rabbit Hole - Eisley"
+  ]
+ },
+ {
+  "feature": 3089,
+  "class": "audio_only",
+  "rel_norm": 0.04238727316260338,
+  "r_fused_v": -0.05210535703586954,
+  "r_fused_a": -0.17832049990401708,
+  "r_human_v": NaN,
+  "freq": 0.02183773111709933,
+  "top_songs": [
+   "Polygraph Eyes - Unplugged - Yungblud",
+   "Messy - Stripped - Kiiara",
+   "Magnets, Pt. 2 - Slothrust",
+   "Lullaby for an Insomniac - Kate Nash",
+   "He Used To Be A Lovely Boy - Keane",
+   "Suzanne - Leonard Cohen",
+   "Fourth of July - Live - Sufjan Stevens",
+   "Act Like You Love Me - Shawn Mendes"
+  ]
+ }
+]

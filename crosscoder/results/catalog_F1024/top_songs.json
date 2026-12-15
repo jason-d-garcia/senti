@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 822,
+  "class": "shared",
+  "rel_norm": 0.6945593357086182,
+  "r_fused_v": 0.0356678907476904,
+  "r_fused_a": 0.1631205552238162,
+  "r_human_v": 0.03397545036287582,
+  "freq": 0.0462727902146319,
+  "top_songs": [
+   "The Safety Dance - Men Without Hats",
+   "Wanna Be Startin' Somethin' - Michael Jackson",
+   "The Jolly Green Giant - The Kingsmen",
+   "Kung Fu Fighting - Carl Douglas",
+   "You Can't Sit Down - The Dovells",
+   "Monkey - George Michael",
+   "Der Kommissar - After the Fire",
+   "Do It ('Til You're Satisfied) - B.T. Express"
+  ]
+ },
+ {
+  "feature": 996,
+  "class": "shared",
+  "rel_norm": 0.537562906742096,
+  "r_fused_v": -0.10696229442674472,
+  "r_fused_a": -0.15276783942730307,
+  "r_human_v": -0.13984369345729442,
+  "freq": 0.029425340410800832,
+  "top_songs": [
+   "Weekend in New England - Barry Manilow",
+   "Without You - Harry Nilsson",
+   "Always on My Mind - Willie Nelson",
+   "I Don't Know How to Love Him - Helen Reddy",
+   "I Don't Have the Heart - James Ingram",
+   "Wanted Dead or Alive - Bon Jovi",
+   "You Don't Own Me - Lesley Gore",
+   "Stand Tall - Burton Cummings"
+  ]
+ },
+ {
+  "feature": 251,
+  "class": "shared",
+  "rel_norm": 0.534853458404541,
+  "r_fused_v": -0.1057705256444351,
+  "r_fused_a": -0.13295212941903006,
+  "r_human_v": -0.036034507069425126,
+  "freq": 0.023078698361412416,
+  "top_songs": [
+   "You'll Lose a Good Thing - Barbara Lynn",
+   "You're in My Heart (The Final Acclaim) - Rod Stewart",
+   "Sandy - Larry Hall",
+   "Break Up to Make Up - The Stylistics",
+   "(You Don't Know) How Glad I Am - Nancy Wilson",
+   "Love Won't Let Me Wait - Major Harris",
+   "If Not for You - Olivia Newton-John",
+   "So Sad - The Everly Brothers"
+  ]
+ },
+ {
+  "feature": 424,
+  "class": "shared",
+  "rel_norm": 0.4601554870605469,
+  "r_fused_v": -0.07240932953137173,
+  "r_fused_a": -0.12249673137150244,
+  "r_human_v": -0.018820700512733074,
+  "freq": 0.016270482344795754,
+  "top_songs": [
+   "Where or When - Dion and the Belmonts",
+   "Only Sixteen - Dr. Hook",
+   "So Sad - The Everly Brothers",
+   "Laurie (Strange Things Happen) - Dickey Lee",
+   "Hurt So Bad - The Lettermen",
+   "Abilene - George Hamilton IV",
+   "What's Your Name - Don and Juan",
+   "Goin' Out of My Head / Can't Take My Eyes Off You - The Lettermen"
+  ]
+ },
+ {
+  "feature": 696,
+  "class": "shared",
+  "rel_norm": 0.6685281991958618,
+  "r_fused_v": -0.11827388353173038,
+  "r_fused_a": -0.11950694083919843,
+  "r_human_v": -0.11743885609170927,
+  "freq": 0.03623355642741749,
+  "top_songs": [
+   "Don't Pull Your Love - Hamilton, Joe Frank & Reynolds",
+   "If Ever You're in My Arms Again - Peabo Bryson",
+   "You'll Lose a Good Thing - Barbara Lynn",
+   "Blue Moon - The Marcels",
+   "My Heart Can't Tell You No - Rod Stewart",
+   "You've Got a Friend - James Taylor",
+   "Break Up to Make Up - The Stylistics",
+   "I Won't Hold You Back - Toto"
+  ]
+ },
+ {
+  "feature": 886,
+  "class": "shared",
+  "rel_norm": 0.3885402977466583,
+  "r_fused_v": -0.11731618151160107,
+  "r_fused_a": 0.03139278917967725,
+  "r_human_v": -0.03917479268077603,
+  "freq": 0.012462497115162705,
+  "top_songs": [
+   "Said Sum - Moneybagg Yo",
+   "Put It on da Floor Again - Latto featuring Cardi B",
+   "Cash Shit - Megan Thee Stallion featuring DaBaby",
+   "Yeah Glo! - GloRilla",
+   "Knife Talk - Drake featuring 21 Savage and Project Pat",
+   "Psycho - Post Malone featuring Ty Dolla Sign",
+   "Super Bass - Nicki Minaj",
+   "Big Energy - Latto"
+  ]
+ },
+ {
+  "feature": 11,
+  "class": "shared",
+  "rel_norm": 0.5949337482452393,
+  "r_fused_v": 0.11695506113032861,
+  "r_fused_a": 0.11595174480147731,
+  "r_human_v": 0.0403209493596927,
+  "freq": 0.018578352180936994,
+  "top_songs": [
+   "All Night Long (All Night) - Lionel Richie",
+   "Baby Workout - Jackie Wilson",
+   "Celebration - Kool & the Gang",
+   "Dance, Dance, Dance (Yowsah, Yowsah, Yowsah) - Chic",
+   "Enjoy Yourself - The Jacksons",
+   "Ladies' Night - Kool & the Gang",
+   "I Love the Nightlife - Alicia Bridges",
+   "Y.M.C.A. - Village People"
+  ]
+ },
+ {
+  "feature": 976,
+  "class": "shared",
+  "rel_norm": 0.30846044421195984,
+  "r_fused_v": -0.0780031639686067,
+  "r_fused_a": -0.11669557405139946,
+  "r_human_v": 0.06597340781374111,
+  "freq": 0.020309254558042927,
+  "top_songs": [
+   "(Our Love) Don't Throw It All Away - Andy Gibb",
+   "Homeward Bound - Simon & Garfunkel",
+   "Crying in the Chapel - Elvis Presley",
+   "Foolish Little Girl - The Shirelles",
+   "With or Without You - U2",
+   "Downtown - Petula Clark",
+   "Johnny Get Angry - Joanie Sommers",
+   "Kyrie - Mr. Mister"
+  ]
+ },
+ {
+  "feature": 1008,
+  "class": "lyrics_only",
+  "rel_norm": 0.9856884479522705,
+  "r_fused_v": -0.3048623354204668,
+  "r_fused_a": -0.1577081954804289,
+  "r_human_v": -0.16585109525288455,
+  "freq": 0.10766212785598893,
+  "top_songs": [
+   "Love Is Here and Now You're Gone - The Supremes",
+   "All by Myself - Eric Carmen",
+   "Hard Habit to Break - Chicago",
+   "I Fall to Pieces - Patsy Cline",
+   "Just Don't Want to Be Lonely - The Main Ingredient",
+   "You Don't Have to Say You Love Me - Dusty Springfield",
+   "Gypsys, Tramps & Thieves - Cher",
+   "Here I Go Again - Whitesnake"
+  ]
+ },
+ {
+  "feature": 206,
+  "class": "lyrics_only",
+  "rel_norm": 0.9912309646606445,
+  "r_fused_v": 0.2560632638522602,
+  "r_fused_a": 0.11490251624657585,
+  "r_human_v": 0.2658178642840487,
+  "freq": 0.16155088852988692,
+  "top_songs": [
+   "Baby, I Love You - Andy Kim",
+   "Boogie Woogie Bugle Boy - Bette Midler",
+   "Barbara Ann - The Beach Boys",
+   "Bang Bang (My Baby Shot Me Down) - Cher",
+   "Blame It on the Bossa Nova - Eydie Gorm\u00e9",
+   "Hey Little Cobra - The Rip Chords",
+   "Here Comes My Baby - The Tremeloes",
+   "Oh Sherrie - Steve Perry"
+  ]
+ },
+ {
+  "feature": 288,
+  "class": "lyrics_only",
+  "rel_norm": 0.9876620173454285,
+  "r_fused_v": -0.24501830162283397,
+  "r_fused_a": -0.17171240842839883,
+  "r_human_v": -0.1859734241564968,
+  "freq": 0.1147011308562197,
+  "top_songs": [
+   "If You Really Love Me - Stevie Wonder",
+   "Sad Eyes - Robert John",
+   "At This Moment - Billy Vera and the Beaters",
+   "Days of Wine and Roses - Henry Mancini",
+   "Down Under - Men at Work",
+   "Any Day Now - Ronnie Milsap",
+   "Hello, Dolly! - Louis Armstrong",
+   "Just When I Needed You Most - Randy VanWarmer"
+  ]
+ },
+ {
+  "feature": 63,
+  "class": "lyrics_only",
+  "rel_norm": 0.9868917465209961,
+  "r_fused_v": -0.24171100177224877,
+  "r_fused_a": -0.07371876060989012,
+  "r_human_v": -0.22951625926275862,
+  "freq": 0.1150473113316409,
+  "top_songs": [
+   "You Talk Too Much - Joe Jones",
+   "My True Story - The Jive Five",
+   "Judy's Turn to Cry - Lesley Gore",
+   "Society's Child - Janis Ian",
+   "Leave Me Alone (Ruby Red Dress) - Helen Reddy",
+   "Fool (If You Think It's Over) - Chris Rea",
+   "Listen to Your Heart - Roxette",
+   "Taxi - Harry Chapin"
+  ]
+ },
+ {
+  "feature": 847,
+  "class": "lyrics_only",
+  "rel_norm": 0.9911870956420898,
+  "r_fused_v": -0.23487314927087713,
+  "r_fused_a": -0.19058973050211464,
+  "r_human_v": -0.15171188892087878,
+  "freq": 0.11723978767597508,
+  "top_songs": [
+   "Fire and Rain - James Taylor",
+   "I Want You Back - The Jackson 5",
+   "Too Much Time on My Hands - Styx",
+   "Where Have All the Flowers Gone? - The Kingston Trio",
+   "The Lord's Prayer - Sister Janet Mead",
+   "Carry On Wayward Son - Kansas",
+   "Last Song - Edward Bear",
+   "Everybody Loves Me But You - Brenda Lee"
+  ]
+ },
+ {
+  "feature": 254,
+  "class": "lyrics_only",
+  "rel_norm": 0.9858360290527344,
+  "r_fused_v": -0.23309335939561227,
+  "r_fused_a": -0.07612790570823436,
+  "r_human_v": -0.23162288849625348,
+  "freq": 0.10881606277405954,
+  "top_songs": [
+   "Out of the Blue - Debbie Gibson",
+   "Total Eclipse of the Heart - Bonnie Tyler",
+   "I Still Can't Get Over Loving You - Ray Parker Jr.",
+   "I'll Never Fall in Love Again - Tom Jones",
+   "Sloop John B - The Beach Boys",
+   "Hurt So Bad - The Lettermen",
+   "My Angel Baby - Toby Beau",
+   "Walk On By - Dionne Warwick"
+  ]
+ },
+ {
+  "feature": 790,
+  "class": "lyrics_only",
+  "rel_norm": 0.991270124912262,
+  "r_fused_v": -0.23133168059577577,
+  "r_fused_a": -0.013734160602147698,
+  "r_human_v": -0.16448094504864663,
+  "freq": 0.15508885298869143,
+  "top_songs": [
+   "Leave Me Alone (Ruby Red Dress) - Helen Reddy",
+   "Baby It's You - The Shirelles",
+   "Owner of a Lonely Heart - Yes",
+   "The Race Is On - Jack Jones",
+   "Twistin' Matilda - Jimmy Soul",
+   "Born a Woman - Sandy Posey",
+   "(Our Love) Don't Throw It All Away - Andy Gibb",
+   "The Ballad of Bonnie and Clyde - Georgie Fame"
+  ]
+ },
+ {
+  "feature": 66,
+  "class": "lyrics_only",
+  "rel_norm": 0.9881091117858887,
+  "r_fused_v": 0.22792792490069094,
+  "r_fused_a": 0.19814292808994877,
+  "r_human_v": 0.1383961499925747,
+  "freq": 0.12335564274174937,
+  "top_songs": [
+   "Surfin' Safari - The Beach Boys",
+   "Strip That Down - Liam Payne featuring Quavo",
+   "Love in This Club - Usher featuring Young Jeezy",
+   "Make Me Lose Control - Eric Carmen",
+   "Thong Song - Sisq\u00f3",
+   "Two of Hearts - Stacey Q",
+   "Baby Workout - Jackie Wilson",
+   "C'mon and Swim - Bobby Freeman"
+  ]
+ },
+ {
+  "feature": 569,
+  "class": "audio_only",
+  "rel_norm": 0.01777333766222,
+  "r_fused_v": -0.12953373864880746,
+  "r_fused_a": -0.29838260881565315,
+  "r_human_v": -0.05333521423212901,
+  "freq": 0.058850680821601664,
+  "top_songs": [
+   "I Love You Because - Al Martino",
+   "Red Roses for a Blue Lady - Vic Dana",
+   "Theme from Dr. Kildare (Three Stars Will Shine Tonight) - Richard Chamberlain",
+   "He'll Have to Go - Jim Reeves",
+   "Vincent - Don McLean",
+   "Time in a Bottle - Jim Croce",
+   "Ode to Billie Joe - Bobbie Gentry",
+   "Sunshine on My Shoulders - John Denver"
+  ]
+ },
+ {
+  "feature": 695,
+  "class": "audio_only",
+  "rel_norm": 0.016765082255005836,
+  "r_fused_v": -0.10383325111832946,
+  "r_fused_a": -0.2682534263313728,
+  "r_human_v": -0.06635587966879483,
+  "freq": 0.048119086083544885,
+  "top_songs": [
+   "Are You Lonesome Tonight? - Elvis Presley",
+   "Greenfields - The Brothers Four",
+   "Red Roses for a Blue Lady - Vic Dana",
+   "The Way We Were/Try to Remember - Gladys Knight & the Pips",
+   "He'll Have to Go - Jim Reeves",
+   "Let It Be Me - The Everly Brothers",
+   "If You Really Love Me - Stevie Wonder",
+   "Superman (It's Not Easy) - Five for Fighting"
+  ]
+ },
+ {
+  "feature": 107,
+  "class": "audio_only",
+  "rel_norm": 0.015827946364879608,
+  "r_fused_v": -0.059985485876119064,
+  "r_fused_a": -0.2677221761663198,
+  "r_human_v": -0.16413251086538955,
+  "freq": 0.05700438495268867,
+  "top_songs": [
+   "It Might Be You - Stephen Bishop",
+   "Superman (It's Not Easy) - Five for Fighting",
+   "Moody River - Pat Boone",
+   "Ballerina Girl - Lionel Richie",
+   "Heart of Gold - Neil Young",
+   "Close Your Eyes - Peaches & Herb",
+   "Lost in Love - Air Supply",
+   "Morning Has Broken - Cat Stevens"
+  ]
+ },
+ {
+  "feature": 663,
+  "class": "audio_only",
+  "rel_norm": 0.01171049289405346,
+  "r_fused_v": -0.10370397503048509,
+  "r_fused_a": -0.24017083568090286,
+  "r_human_v": -0.07323454269373539,
+  "freq": 0.05746595891991692,
+  "top_songs": [
+   "Time in a Bottle - Jim Croce",
+   "Sunny - Bobby Hebb",
+   "Don't Let the Sun Go Down on Me - Elton John",
+   "Five O'Clock World - The Vogues",
+   "Red Roses for a Blue Lady - Vic Dana",
+   "Mr. Tambourine Man - The Byrds",
+   "Hold What You've Got - Joe Tex",
+   "Shannon - Henry Gross"
+  ]
+ },
+ {
+  "feature": 760,
+  "class": "audio_only",
+  "rel_norm": 0.017038419842720032,
+  "r_fused_v": -0.09498629558855982,
+  "r_fused_a": -0.23524631304236907,
+  "r_human_v": -0.14509217773941446,
+  "freq": 0.05988922224786522,
+  "top_songs": [
+   "I Won't Hold You Back - Toto",
+   "Love on the Rocks - Neil Diamond",
+   "Dedicated to the One I Love - The Mamas & the Papas",
+   "Can't Get It Out of My Head - Electric Light Orchestra",
+   "Sealed with a Kiss - Gary Lewis & the Playboys",
+   "A Little Bit More - Dr. Hook",
+   "Truly - Lionel Richie",
+   "This Girl's in Love With You - Dionne Warwick"
+  ]
+ },
+ {
+  "feature": 113,
+  "class": "audio_only",
+  "rel_norm": 0.020953314378857613,
+  "r_fused_v": -0.09179697759650202,
+  "r_fused_a": -0.23451742096947845,
+  "r_human_v": -0.08363986728699346,
+  "freq": 0.06531271636279713,
+  "top_songs": [
+   "A Summer Song - Chad & Jeremy",
+   "Slip Slidin' Away - Paul Simon",
+   "Colors of the Wind - Vanessa Williams",
+   "Love Letters - Ketty Lester",
+   "Daisy a Day - Jud Strunk",
+   "Key Largo - Bertie Higgins",
+   "50 Ways to Leave Your Lover - Paul Simon",
+   "Still - Commodores"
+  ]
+ },
+ {
+  "feature": 233,
+  "class": "audio_only",
+  "rel_norm": 0.021443339064717293,
+  "r_fused_v": -0.1131800740650422,
+  "r_fused_a": -0.23344571621985846,
+  "r_human_v": -0.13471380179008147,
+  "freq": 0.04500346180475421,
+  "top_songs": [
+   "American Pie - Don McLean",
+   "Still - Commodores",
+   "Hard to Say I'm Sorry - Chicago",
+   "You Are So Beautiful - Joe Cocker",
+   "I Made It Through the Rain - Barry Manilow",
+   "If You Really Love Me - Stevie Wonder",
+   "Dream Weaver - Gary Wright",
+   "Hold On to the Nights - Richard Marx"
+  ]
+ },
+ {
+  "feature": 875,
+  "class": "audio_only",
+  "rel_norm": 0.01878407411277294,
+  "r_fused_v": -0.11360559401883681,
+  "r_fused_a": -0.2326081278481033,
+  "r_human_v": -0.010764674393684517,
+  "freq": 0.049734594968843755,
+  "top_songs": [
+   "In Too Deep - Genesis",
+   "September Morn - Neil Diamond",
+   "Hard to Say I'm Sorry - Chicago",
+   "Perfect - Ed Sheeran",
+   "Never Gonna Let You Go - S\u00e9rgio Mendes",
+   "18 and Life - Skid Row",
+   "Nothing's Gonna Change My Love for You - Glenn Medeiros",
+   "One More Night - Phil Collins"
+  ]
+ }
+]

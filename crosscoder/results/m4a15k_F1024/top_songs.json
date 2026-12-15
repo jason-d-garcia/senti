@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 302,
+  "class": "shared",
+  "rel_norm": 0.42355889081954956,
+  "r_fused_v": -0.026641430258437175,
+  "r_fused_a": -0.06765708920098967,
+  "r_human_v": NaN,
+  "freq": 0.0031082415090312424,
+  "top_songs": [
+   "I Exist I Exist I Exist - Flatsound",
+   "Sad Eyes - Mini Dresses",
+   "Dead Inside - Mudvayne",
+   "Strange And Unprepared - Copeland",
+   "Summer or Spring - Flatsound",
+   "Alone Time - TEMPOREX",
+   "trees - TomppaBeats",
+   "Where is the Love - Mojave 3"
+  ]
+ },
+ {
+  "feature": 634,
+  "class": "shared",
+  "rel_norm": 0.4733356833457947,
+  "r_fused_v": -0.05291693654584071,
+  "r_fused_a": -0.05744137894302875,
+  "r_human_v": NaN,
+  "freq": 0.007417091326271978,
+  "top_songs": [
+   "The Reckoning of Man - Burzum",
+   "Bloom - HVOB",
+   "Forever I've Known - The Maccabees",
+   "Falling - Angelo Badalamenti",
+   "Medicine - Broods",
+   "Free - Sarah Brightman",
+   "I'll Show You - Justin Bieber",
+   "I Will Follow You - Toulouse"
+  ]
+ },
+ {
+  "feature": 342,
+  "class": "shared",
+  "rel_norm": 0.3179679811000824,
+  "r_fused_v": -0.05091525422362568,
+  "r_fused_a": 0.03384088551647998,
+  "r_human_v": NaN,
+  "freq": 0.006443264587390945,
+  "top_songs": [
+   "Beneath Broken Earth - Paradise Lost",
+   "Kiss of Death - Watain",
+   "Abandoned - Amon Amarth",
+   "Window Paine - The Smashing Pumpkins",
+   "Final Solution - Black Label Society",
+   "Scarecrow - Ministry",
+   "Cast Down the Heretic - Nile",
+   "The Earth At Its Knees - Ulcerate"
+  ]
+ },
+ {
+  "feature": 166,
+  "class": "shared",
+  "rel_norm": 0.566818356513977,
+  "r_fused_v": -0.030316637739394414,
+  "r_fused_a": -0.04692624359948249,
+  "r_human_v": NaN,
+  "freq": 0.005322696833062085,
+  "top_songs": [
+   "It's Happening Again - Agnes Obel",
+   "Lunacy - Swans",
+   "Liquid Pig - Lisa Germano",
+   "Where The End Begins - Sopor Aeternus & The Ensemble of Shadows",
+   "Taboo To Love - Stevie Wonder",
+   "Forgive Me - Demo - City and Colour",
+   "Mara - Devendra Banhart",
+   "Broken Sound - New Found Glory"
+  ]
+ },
+ {
+  "feature": 682,
+  "class": "shared",
+  "rel_norm": 0.6589294075965881,
+  "r_fused_v": -0.015541069909594874,
+  "r_fused_a": -0.04637226034352201,
+  "r_human_v": NaN,
+  "freq": 0.008697740188362103,
+  "top_songs": [
+   "Sunshine On My Back - The National",
+   "crash with me - Gnash",
+   "All Of The Places - Travis",
+   "If I Fell - The Beatles",
+   "Hope - Old Sea Brigade",
+   "Xavia - The Submarines",
+   "Casper - Jessica Pratt",
+   "Fallin' Apart - The All-American Rejects"
+  ]
+ },
+ {
+  "feature": 877,
+  "class": "shared",
+  "rel_norm": 0.6812222599983215,
+  "r_fused_v": -0.04222708473984902,
+  "r_fused_a": 0.035626720262631,
+  "r_human_v": NaN,
+  "freq": 0.01199274298978149,
+  "top_songs": [
+   "Keep Your Rifle by Your Side (Reinterpretation) - Hammock",
+   "Enduring the Eternal Molestation of Flame - Nile",
+   "The Explanation - XXXTentacion",
+   "The Unburnt - Myrath",
+   "The Takeover - Born of Osiris",
+   "All We Love We Leave Behind - Converge",
+   "Waking The Fallen - Avenged Sevenfold",
+   "Dead But Rising - Volbeat"
+  ]
+ },
+ {
+  "feature": 2,
+  "class": "shared",
+  "rel_norm": 0.5530545711517334,
+  "r_fused_v": -0.0008527174572105158,
+  "r_fused_a": -0.040755528595473565,
+  "r_human_v": NaN,
+  "freq": 0.011219017635602038,
+  "top_songs": [
+   "Gone South - Alex Cameron",
+   "Love to Blame - Dido",
+   "Still - Foo Fighters",
+   "Another Lonely Day - Ben Harper",
+   "Avenue - Agnes Obel",
+   "Natural Collie - Freddie McGregor",
+   "The Deadlock - Live - iamamiwhoami",
+   "Like a Stone - Chris Cornell"
+  ]
+ },
+ {
+  "feature": 205,
+  "class": "shared",
+  "rel_norm": 0.4995441734790802,
+  "r_fused_v": 0.0404523225271344,
+  "r_fused_a": 0.03256357729527348,
+  "r_human_v": NaN,
+  "freq": 0.007323710680077906,
+  "top_songs": [
+   "Floorshow - The Sisters of Mercy",
+   "Bully Bones - The Birthday Party",
+   "Mr. Clarinet - The Birthday Party",
+   "Long Hair - Drowners",
+   "Wreckin' Bar (Ra Ra Ra) - The Vaccines",
+   "Distinct Complicity - Bikini Kill",
+   "Thank You - The Calling",
+   "Just a Touch - R.E.M."
+  ]
+ },
+ {
+  "feature": 58,
+  "class": "lyrics_only",
+  "rel_norm": 0.984855055809021,
+  "r_fused_v": -0.11755739405113318,
+  "r_fused_a": 0.18566571699861678,
+  "r_human_v": NaN,
+  "freq": 0.09798297804220805,
+  "top_songs": [
+   "Seven Enemies - Hatebreed",
+   "She Wolf (Falling to Pieces) [feat. Sia] - David Guetta",
+   "Half Full Glass Of Wine - Tame Impala",
+   "The Hero - Amon Amarth",
+   "No Stars Over Bethlehem - Protest the Hero",
+   "A Most Profound Quiet - Alesana",
+   "Suffocate - Daybreak Embrace",
+   "The Treason Wall - Dark Tranquillity"
+  ]
+ },
+ {
+  "feature": 723,
+  "class": "lyrics_only",
+  "rel_norm": 0.9861030578613281,
+  "r_fused_v": -0.1442220781860494,
+  "r_fused_a": 0.17679678007812605,
+  "r_human_v": NaN,
+  "freq": 0.0857634534830981,
+  "top_songs": [
+   "Unnatural - Cannibal Corpse",
+   "Pagan Saviour - Autopsy",
+   "Death Dealer - Thy Art Is Murder",
+   "Mass Strangulation - Bloodbath",
+   "Enemy of God - Kreator",
+   "Chronic Infection - Pestilence",
+   "Undying Evil - Enforcer",
+   "Ridden With Disease - Autopsy"
+  ]
+ },
+ {
+  "feature": 310,
+  "class": "lyrics_only",
+  "rel_norm": 0.9824488162994385,
+  "r_fused_v": -0.0284835181671038,
+  "r_fused_a": -0.16644834859274307,
+  "r_human_v": NaN,
+  "freq": 0.06523305141271578,
+  "top_songs": [
+   "An Autumn Tale (Kaimo K Remix) - Beat Service & Ana Criado",
+   "If The Stars Were Mine - Melody Gardot",
+   "First of May - Bee Gees",
+   "A Holly Jolly Christmas - Single Version - Burl Ives",
+   "Softly - Sibylle Baier",
+   "Springtime of the Year - Kacy & Clayton",
+   "The Christmas Song - Christina Aguilera",
+   "The Kingfisher - Rosemary & Garlic"
+  ]
+ },
+ {
+  "feature": 533,
+  "class": "lyrics_only",
+  "rel_norm": 0.9780831933021545,
+  "r_fused_v": -0.05621919010469306,
+  "r_fused_a": -0.15847571287812254,
+  "r_human_v": NaN,
+  "freq": 0.06225821082681892,
+  "top_songs": [
+   "Tin Angel - Joni Mitchell",
+   "Red Paint - The Promise Ring",
+   "Woe - Tom Waits",
+   "Passing Afternoon - Demo - Iron & Wine",
+   "An Autumn Tale (Kaimo K Remix) - Beat Service & Ana Criado",
+   "Come in Stranger - Johnny Cash",
+   "Passing Afternoon - Iron & Wine",
+   "Someone Is Missed - Motorama"
+  ]
+ },
+ {
+  "feature": 99,
+  "class": "lyrics_only",
+  "rel_norm": 0.9786574840545654,
+  "r_fused_v": -0.071790915935291,
+  "r_fused_a": 0.15030844593082346,
+  "r_human_v": NaN,
+  "freq": 0.06824791227555295,
+  "top_songs": [
+   "Thundergods - Sabaton",
+   "Metal Meltdown - Judas Priest",
+   "Stormbringer - Deep Purple",
+   "Invaders - Iron Maiden",
+   "The Last With Pagan Blood - Amon Amarth",
+   "A Warrior's Call - Volbeat",
+   "Titanium (feat. Sia) - David Guetta",
+   "Heart Of Fire - Black Veil Brides"
+  ]
+ },
+ {
+  "feature": 558,
+  "class": "lyrics_only",
+  "rel_norm": 0.9894052147865295,
+  "r_fused_v": 0.14731826382881844,
+  "r_fused_a": 0.010026834470925046,
+  "r_human_v": NaN,
+  "freq": 0.1050132066913903,
+  "top_songs": [
+   "Big Jet Plane - radio edit - Angus & Julia Stone",
+   "I Want To Write You A Song - One Direction",
+   "Big Jet Plane - Angus & Julia Stone",
+   "California High - Billy",
+   "Feel The Way I Do - The Jungle Giants",
+   "No Rush - Brave Girls",
+   "Bugatti - Tiga",
+   "Sooner or Later - Madonna"
+  ]
+ },
+ {
+  "feature": 6,
+  "class": "lyrics_only",
+  "rel_norm": 0.9791311621665955,
+  "r_fused_v": 0.14659354476837116,
+  "r_fused_a": 0.023615094157512125,
+  "r_human_v": NaN,
+  "freq": 0.0631786771964462,
+  "top_songs": [
+   "Celebration - Kylie Minogue",
+   "Big Fun - Inner City",
+   "Funtime - Iggy Pop",
+   "Happy Boys & Girls - Aqua",
+   "Let's Get High - Lenny Kravitz",
+   "Summer Jam 2003 - The Underdog Project",
+   "Sunshine - Matt Costa",
+   "Gimme Some Lovin' - The Spencer Davis Group"
+  ]
+ },
+ {
+  "feature": 206,
+  "class": "lyrics_only",
+  "rel_norm": 0.9862610697746277,
+  "r_fused_v": 0.13867371683718563,
+  "r_fused_a": 0.02334568852819345,
+  "r_human_v": NaN,
+  "freq": 0.07734585523331822,
+  "top_songs": [
+   "City of New Orleans - Willie Nelson",
+   "Cherry Bomb - Joan Jett and the Blackhearts",
+   "Baby, Baby - The Lemon Twigs",
+   "You Came, You Saw, You Conquered - The Ronettes",
+   "Let Me See Ya Girl - Cole Swindell",
+   "Cool Cat - Queen",
+   "Soul Finger - The Bar-Kays",
+   "Bowtie (Postlude) - OutKast"
+  ]
+ },
+ {
+  "feature": 287,
+  "class": "audio_only",
+  "rel_norm": 0.02170541137456894,
+  "r_fused_v": -0.09646468407598353,
+  "r_fused_a": -0.2649447790156091,
+  "r_human_v": NaN,
+  "freq": 0.035898188415463834,
+  "top_songs": [
+   "Poor Souls - Owen",
+   "Summer in the City - Regina Spektor",
+   "The Songwriter - Father John Misty",
+   "Meet You In The Maze - James Blake",
+   "Not That You'd Even Notice - Keaton Henson",
+   "Solitude - Billie Holiday",
+   "Someone Told Me - Jake Bugg",
+   "Rich Girl - Nina Simone"
+  ]
+ },
+ {
+  "feature": 721,
+  "class": "audio_only",
+  "rel_norm": 0.0250488743185997,
+  "r_fused_v": -0.10096113236707635,
+  "r_fused_a": -0.24057416614559182,
+  "r_human_v": NaN,
+  "freq": 0.03465755983031402,
+  "top_songs": [
+   "500 Miles - Peter, Paul & Mary",
+   "The End of the World - Julie London",
+   "Endless Road - Bonus Track - Angel Olsen",
+   "I Let the Music Speak - ABBA",
+   "Little Sister - Jewel",
+   "Sleep Well, My Angel - We Are the Fallen",
+   "Have to Stay - Dido",
+   "Evening Falls - Enya"
+  ]
+ },
+ {
+  "feature": 887,
+  "class": "audio_only",
+  "rel_norm": 0.01949242502450943,
+  "r_fused_v": -0.08011523770147962,
+  "r_fused_a": -0.23113182324258713,
+  "r_human_v": NaN,
+  "freq": 0.03597822896934447,
+  "top_songs": [
+   "Slow Moves - Jos\u00e9 Gonz\u00e1lez",
+   "Good to Go - Elliott Smith",
+   "Blues Run The Game - Nick Drake",
+   "Who cares if you exist - Peacock Affect",
+   "Between the Bars - Elliott Smith",
+   "Man in a Shed - Nick Drake",
+   "Little Bit of Lovin' - Elle King",
+   "The Box - Damien Rice"
+  ]
+ },
+ {
+  "feature": 913,
+  "class": "audio_only",
+  "rel_norm": 0.029004966840147972,
+  "r_fused_v": -0.09838127510552803,
+  "r_fused_a": -0.22819944354186686,
+  "r_human_v": NaN,
+  "freq": 0.04211467143352632,
+  "top_songs": [
+   "Rabbit Hole - Eisley",
+   "Thank You - Ashanti",
+   "Night Cries - Arctic Lake",
+   "Devil Side - Foxes",
+   "Screams and Dreams - Faye",
+   "Make It Easy - Mallu Magalh\u00e3es",
+   "Everybody Does - Julien Baker",
+   "Messy - Stripped - Kiiara"
+  ]
+ },
+ {
+  "feature": 378,
+  "class": "audio_only",
+  "rel_norm": 0.015993697568774223,
+  "r_fused_v": -0.045466845658791506,
+  "r_fused_a": -0.22016774473019798,
+  "r_human_v": NaN,
+  "freq": 0.05688215362450308,
+  "top_songs": [
+   "Ramblin\u2019 (Wo)man - Cat Power",
+   "Requiem on Water - Imperial Mammoth",
+   "Violets for Your Furs - Billie Holiday",
+   "Messy - Stripped - Kiiara",
+   "Fairy Tale - Saint Asonia",
+   "I Can't See New York - Tori Amos",
+   "Words I Don't Remember - How to Dress Well",
+   "Paris in the Rain - Lauv"
+  ]
+ },
+ {
+  "feature": 276,
+  "class": "audio_only",
+  "rel_norm": 0.02303197607398033,
+  "r_fused_v": -0.1066824870957852,
+  "r_fused_a": -0.2183393240948437,
+  "r_human_v": NaN,
+  "freq": 0.036805314692777674,
+  "top_songs": [
+   "In Every Dream Home a Heartache - Roxy Music",
+   "Sex in the City - Hobo Johnson",
+   "Skin - Zola Jesus",
+   "Well Worn Hand - Editors",
+   "I Know You Care - Ellie Goulding",
+   "Ghosts That We Knew - Mumford & Sons",
+   "Wildfire - Tiny Moving Parts",
+   "One more time - Short radio edit - Daft Punk"
+  ]
+ },
+ {
+  "feature": 25,
+  "class": "audio_only",
+  "rel_norm": 0.037368495017290115,
+  "r_fused_v": -0.08762112017826056,
+  "r_fused_a": -0.20983483985207832,
+  "r_human_v": NaN,
+  "freq": 0.024465729302846774,
+  "top_songs": [
+   "Angel - Jimi Hendrix",
+   "Paralysed - SOHN",
+   "Ocean Gypsy - Renaissance",
+   "untitled-oct19 - Teen Suicide",
+   "Slow and Steady Wins The Race - Pedro the Lion",
+   "Lullaby for Lucifer - Angra",
+   "We Used To - Dolly Parton",
+   "Always Is Always - Psychic TV"
+  ]
+ },
+ {
+  "feature": 569,
+  "class": "audio_only",
+  "rel_norm": 0.023457039147615433,
+  "r_fused_v": -0.032589946633186075,
+  "r_fused_a": -0.20904535314893263,
+  "r_human_v": NaN,
+  "freq": 0.03651183266188202,
+  "top_songs": [
+   "Good Guy - Frank Ocean",
+   "Box Of Stones - Benjamin Francis Leftwich",
+   "Fourth of July - Live - Sufjan Stevens",
+   "Won't Live Here - Daniel Caesar",
+   "One - Ed Sheeran",
+   "Fiddle and the Drum - A Perfect Circle",
+   "Not Dark Yet - Calum Scott",
+   "Coconut - Remastered - Harry Nilsson"
+  ]
+ }
+]
