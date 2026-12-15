@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 590,
+  "class": "shared",
+  "rel_norm": 0.4050230383872986,
+  "r_fused_v": -0.050647153402068976,
+  "r_fused_a": -0.094021931105189,
+  "r_human_v": NaN,
+  "freq": 0.008192788213758908,
+  "top_songs": [
+   "Fools Like Me - Vanessa Carlton",
+   "Never Is a Long Time - Roxette",
+   "Solitaire - Carpenters",
+   "A Summer Song - Chad & Jeremy",
+   "Smoke Signals - James Blunt",
+   "The Cry of the Lone Wolf - Katie Melua",
+   "I Call Your Name - The Mamas & the Papas",
+   "Much Too Soon - Michael Jackson"
+  ]
+ },
+ {
+  "feature": 1008,
+  "class": "shared",
+  "rel_norm": 0.3668193221092224,
+  "r_fused_v": -0.09143384035608633,
+  "r_fused_a": -0.05957768679875905,
+  "r_human_v": NaN,
+  "freq": 0.014768344914606622,
+  "top_songs": [
+   "Sleeper - whenyoung",
+   "Cruz - Christina Aguilera",
+   "99 Times - Kate Voegele",
+   "Back at Your Door - Maroon 5",
+   "Hide Away - Hilary Duff",
+   "Instant Crush - Natalie Imbruglia",
+   "I Wish It Would Rain Down - 2016 Remastered - Phil Collins",
+   "One Last Cry - Marina Elali"
+  ]
+ },
+ {
+  "feature": 538,
+  "class": "shared",
+  "rel_norm": 0.5396285057067871,
+  "r_fused_v": -0.050248361804299604,
+  "r_fused_a": -0.08621578895586117,
+  "r_human_v": NaN,
+  "freq": 0.00911692050685102,
+  "top_songs": [
+   "Cursive - Billie Marten",
+   "Driving - Everything But the Girl",
+   "My Life - Dido",
+   "What'll I Do - Cher",
+   "Mothers Pride - George Michael",
+   "The Rose - Westlife",
+   "The Rose - Bette Midler",
+   "Let Him Fly - Jessica Simpson"
+  ]
+ },
+ {
+  "feature": 950,
+  "class": "shared",
+  "rel_norm": 0.3696379065513611,
+  "r_fused_v": 0.06397443173834987,
+  "r_fused_a": 0.039478735823531626,
+  "r_human_v": NaN,
+  "freq": 0.015816879631768824,
+  "top_songs": [
+   "Scandalous - Mis-Teeq",
+   "Scandalous (Stargate Radio Mix) - Mis-Teeq",
+   "My Love is Like... Wo - M\u00fda",
+   "Fly By - Blue",
+   "Hey Porsche - Nelly",
+   "Sexy Ladies - SUPERFRUIT",
+   "Fly By II - Blue",
+   "Feels - Calvin Harris"
+  ]
+ },
+ {
+  "feature": 424,
+  "class": "shared",
+  "rel_norm": 0.6521543860435486,
+  "r_fused_v": -0.03592672948331147,
+  "r_fused_a": -0.05910050155098617,
+  "r_human_v": NaN,
+  "freq": 0.00668218735005065,
+  "top_songs": [
+   "All Time Love - Will Young",
+   "Touch The One You Love - Michael Jackson",
+   "Can't Control - Texas",
+   "Dreams - Loreen",
+   "Best Of Me - Daniel Powter",
+   "I Can't Breathe - Bea Miller",
+   "affection - Between Friends",
+   "Shirtsleeves - Ed Sheeran"
+  ]
+ },
+ {
+  "feature": 65,
+  "class": "shared",
+  "rel_norm": 0.414065957069397,
+  "r_fused_v": 0.05728411409886197,
+  "r_fused_a": 0.024971378628668713,
+  "r_human_v": NaN,
+  "freq": 0.009863335051271571,
+  "top_songs": [
+   "Fever - Kylie Minogue",
+   "Play - Jennifer Lopez",
+   "City Games - Kylie Minogue",
+   "Harajuku Girls - Gwen Stefani",
+   "Touching My Body - Danity Kane",
+   "Still Standing - Kylie Minogue",
+   "Chewing Gum - Vocal Mix - Annie",
+   "You Love It - Becky G"
+  ]
+ },
+ {
+  "feature": 114,
+  "class": "shared",
+  "rel_norm": 0.320671409368515,
+  "r_fused_v": -0.052935474796634414,
+  "r_fused_a": -0.028202863606322744,
+  "r_human_v": NaN,
+  "freq": 0.011516110113917077,
+  "top_songs": [
+   "Till I Found You - Josef Salvat",
+   "I Don't Want You Now - KT Tunstall",
+   "Bittersweet Tragedy - Melanie Martinez",
+   "Friend of Mine - Lily Allen",
+   "Gave It All Away - Boyzone",
+   "Empty House - Billy Lockett",
+   "Let Me Touch Your Fire - A R I Z O N A",
+   "Reality - Lost Frequencies"
+  ]
+ },
+ {
+  "feature": 199,
+  "class": "shared",
+  "rel_norm": 0.5667080879211426,
+  "r_fused_v": -0.010463163220064698,
+  "r_fused_a": -0.05266740736577057,
+  "r_human_v": NaN,
+  "freq": 0.006362295402441842,
+  "top_songs": [
+   "Ben - Michael Jackson",
+   "Ben - Single Version - Michael Jackson",
+   "Ben (Single Version) - Michael Jackson",
+   "Lady Luck - Richard Swift",
+   "You and Me - Niall Horan",
+   "Straight From The Heart - Bonnie Tyler",
+   "The World Starts Tonight - Bonnie Tyler",
+   "Me and My Imagination (Orchestral Version) - Sophie Ellis-Bextor"
+  ]
+ },
+ {
+  "feature": 452,
+  "class": "lyrics_only",
+  "rel_norm": 0.986269474029541,
+  "r_fused_v": 0.14312213302555737,
+  "r_fused_a": 0.1434677535677124,
+  "r_human_v": NaN,
+  "freq": 0.11521441646377224,
+  "top_songs": [
+   "Superbad - Jesse McCartney",
+   "The King of Rock 'N' Roll - Prefab Sprout",
+   "Shake Your Love - Debbie Gibson",
+   "Fire Starter - Demi Lovato",
+   "Make the World Move (feat. Cee Lo Green) - Christina Aguilera",
+   "Cream - Prince",
+   "She Bop - Cyndi Lauper",
+   "Like a Champion - Selena Gomez"
+  ]
+ },
+ {
+  "feature": 160,
+  "class": "lyrics_only",
+  "rel_norm": 0.9852078557014465,
+  "r_fused_v": -0.11073772839641785,
+  "r_fused_a": -0.14083115914940925,
+  "r_human_v": NaN,
+  "freq": 0.07858678846256376,
+  "top_songs": [
+   "Fly - Ciara",
+   "First of May - Bee Gees",
+   "Little Favours - KT Tunstall",
+   "Season Cycle - XTC",
+   "Come on Home - Cyndi Lauper",
+   "Not What Your Dad Wants to Know - Nina Nesbitt",
+   "Two Birds - Regina Spektor",
+   "Good Wife - Mika"
+  ]
+ },
+ {
+  "feature": 238,
+  "class": "lyrics_only",
+  "rel_norm": 0.9887071847915649,
+  "r_fused_v": 0.1345768544708407,
+  "r_fused_a": 0.1324906515284624,
+  "r_human_v": NaN,
+  "freq": 0.09783362064369369,
+  "top_songs": [
+   "How I Roll - Britney Spears",
+   "Hook It Up - Vanessa Hudgens",
+   "One More Night - Bella Thorne",
+   "Dirty Dancing - New Kids on the Block",
+   "Beautiful, Dirty, Rich - Lady Gaga",
+   "All Night Dancin' - The Jacksons",
+   "Pound the Alarm - Nicki Minaj",
+   "My Money - Radio Edit - Serebro"
+  ]
+ },
+ {
+  "feature": 653,
+  "class": "lyrics_only",
+  "rel_norm": 0.9859890341758728,
+  "r_fused_v": -0.09986427442307738,
+  "r_fused_a": -0.13014226220956587,
+  "r_human_v": NaN,
+  "freq": 0.08486022499066982,
+  "top_songs": [
+   "Make My Bed - King Princess",
+   "October - a-ha",
+   "Morning - Janet Jackson",
+   "I Can't Wait - The Sundays",
+   "The Sound of Silence - Brooke Fraser",
+   "The Only - Sasha Sloan",
+   "Alone - C\u00e9line Dion",
+   "Walkin' After Midnight - Cyndi Lauper"
+  ]
+ },
+ {
+  "feature": 467,
+  "class": "lyrics_only",
+  "rel_norm": 0.9809486269950867,
+  "r_fused_v": -0.08195113908655394,
+  "r_fused_a": -0.12832239679276466,
+  "r_human_v": NaN,
+  "freq": 0.05480815369030905,
+  "top_songs": [
+   "Fields of Gold - Sting",
+   "If You Go Away - Neil Diamond",
+   "My Lover's Gone - Dido",
+   "Dancing Girls - Nik Kershaw",
+   "Grace - Will Young",
+   "Soldiers - ABBA",
+   "Jesus Wept - Sia",
+   "Blue Velvet - Bobby Vinton"
+  ]
+ },
+ {
+  "feature": 147,
+  "class": "lyrics_only",
+  "rel_norm": 0.9884823560714722,
+  "r_fused_v": 0.12547858057855155,
+  "r_fused_a": 0.11519222244212371,
+  "r_human_v": NaN,
+  "freq": 0.14809219996801082,
+  "top_songs": [
+   "We Own the Night - The Wanted",
+   "Bring Night - Sia",
+   "Secret Place Interlude - Danity Kane",
+   "Sweet Like Chocolate - Shanks & Bigfoot",
+   "Let's Dance - Miley Cyrus",
+   "Thursday - Pet Shop Boys",
+   "Appetite - Katharine McPhee",
+   "Candy Shop - Madonna"
+  ]
+ },
+ {
+  "feature": 641,
+  "class": "lyrics_only",
+  "rel_norm": 0.9907044768333435,
+  "r_fused_v": 0.12365488459305266,
+  "r_fused_a": 0.07852714497151216,
+  "r_human_v": NaN,
+  "freq": 0.11512555758943646,
+  "top_songs": [
+   "Hot - Avril Lavigne",
+   "Hungry Eyes - Greyson Chance",
+   "Faster - Matt Nathanson",
+   "I've Got My Eyes on You - Jessica Simpson",
+   "Perfect Lover - Britney Spears",
+   "Sherry - Frankie Valli & the Four Seasons",
+   "Take Me - Donna Summer",
+   "Domino - Jessie J"
+  ]
+ },
+ {
+  "feature": 196,
+  "class": "lyrics_only",
+  "rel_norm": 0.9840779304504395,
+  "r_fused_v": -0.11343931979296887,
+  "r_fused_a": -0.12317929389358707,
+  "r_human_v": NaN,
+  "freq": 0.10849668556398727,
+  "top_songs": [
+   "Here With Me - Michelle Branch",
+   "One Day In Your Life - Michael Jackson",
+   "Make It Real - The Jets",
+   "raindrops (an angel cried) - Ariana Grande",
+   "The Songs That We Sing - Charlotte Gainsbourg",
+   "Be Happy - frnd",
+   "With This Tear - C\u00e9line Dion",
+   "The Way It Used to Be - Mike Posner"
+  ]
+ },
+ {
+  "feature": 276,
+  "class": "audio_only",
+  "rel_norm": 0.018848448991775513,
+  "r_fused_v": -0.18033386708269342,
+  "r_fused_a": -0.24823975625703898,
+  "r_human_v": NaN,
+  "freq": 0.03908013293287601,
+  "top_songs": [
+   "Make My Bed - King Princess",
+   "Bright Blue Eyes - Nina Nesbitt",
+   "It Comes and It Goes - Dido",
+   "ilusm - Gnash",
+   "Hold Your Breath - Ruelle",
+   "Never Got Away - Colbie Caillat",
+   "World - Julia Holter",
+   "lonely again - Gnash"
+  ]
+ },
+ {
+  "feature": 528,
+  "class": "audio_only",
+  "rel_norm": 0.025424225255846977,
+  "r_fused_v": -0.13790135018205368,
+  "r_fused_a": -0.2444480284392922,
+  "r_human_v": NaN,
+  "freq": 0.03732072722102756,
+  "top_songs": [
+   "She's Out of My Life - Michael Jackson",
+   "Candle in the Wind - Elton John",
+   "She's Out Of My Life - Single Version - Michael Jackson",
+   "Army Dreamers - Kate Bush",
+   "What Remains? - Anna Ternheim",
+   "Ashes - Claire Guerreso",
+   "You've Lost That Lovin' Feelin' - The Righteous Brothers",
+   "Green Green Grass Of Home - Tom Jones"
+  ]
+ },
+ {
+  "feature": 995,
+  "class": "audio_only",
+  "rel_norm": 0.028300274163484573,
+  "r_fused_v": -0.14934107072069916,
+  "r_fused_a": -0.2346035472621115,
+  "r_human_v": NaN,
+  "freq": 0.027919458316302048,
+  "top_songs": [
+   "Turn Your Face - Little Mix",
+   "The National Manthem - Little Mix",
+   "Jar of Hearts - Christina Perri",
+   "The One That Got Away - Brielle Von Hugel",
+   "The Other Guy - Jesse McCartney",
+   "raindrops (an angel cried) - Ariana Grande",
+   "I'll Tell the Man in the Street - Barbra Streisand",
+   "A Taste of Honey - Barbra Streisand"
+  ]
+ },
+ {
+  "feature": 14,
+  "class": "audio_only",
+  "rel_norm": 0.02939191833138466,
+  "r_fused_v": -0.1404288037866002,
+  "r_fused_a": -0.23206649716571812,
+  "r_human_v": NaN,
+  "freq": 0.02857701398638682,
+  "top_songs": [
+   "You Ruin Me - The Veronicas",
+   "Fair Game - Sia",
+   "I Know You Care - Ellie Goulding",
+   "Things I Say When You Sleep - Nina Nesbitt",
+   "Chandelier - Piano Version - Sia",
+   "Something - Marina Kaye",
+   "Lost & Found - Pia Mia",
+   "On My Way - Foxes"
+  ]
+ },
+ {
+  "feature": 740,
+  "class": "audio_only",
+  "rel_norm": 0.023077670484781265,
+  "r_fused_v": -0.13728270428724937,
+  "r_fused_a": -0.2289741883697349,
+  "r_human_v": NaN,
+  "freq": 0.03726741189642609,
+  "top_songs": [
+   "Sealed with a Kiss - Gary Lewis & The Playboys",
+   "You'll End Up Crying - a-ha",
+   "Haven't Got Time for the Pain - Carly Simon",
+   "All I Know - Art Garfunkel",
+   "I Don't Want To Talk About It - Everything But the Girl",
+   "Never Again - Justin Timberlake",
+   "Twilight - Vanessa Carlton",
+   "What'll I Do - Cher"
+  ]
+ },
+ {
+  "feature": 913,
+  "class": "audio_only",
+  "rel_norm": 0.02666671760380268,
+  "r_fused_v": -0.1411219102948682,
+  "r_fused_a": -0.22884928040011399,
+  "r_human_v": NaN,
+  "freq": 0.03170484636300627,
+  "top_songs": [
+   "hope is a dangerous thing for a woman like me to have - but i have it - Lana Del Rey",
+   "You Are My Sunshine - Jasmine Thompson",
+   "Cherry Wine - Jasmine Thompson",
+   "Save Me from Myself - Christina Aguilera",
+   "Wish You Were Here - Delta Goodrem",
+   "Joy - Ellie Goulding",
+   "Rather Be - Jasmine Thompson",
+   "Bittersweet Tragedy - Melanie Martinez"
+  ]
+ },
+ {
+  "feature": 233,
+  "class": "audio_only",
+  "rel_norm": 0.03190154582262039,
+  "r_fused_v": -0.0873401289916105,
+  "r_fused_a": -0.21246219284213747,
+  "r_human_v": NaN,
+  "freq": 0.02905685190780003,
+  "top_songs": [
+   "Bad Enough - Kate Stewart",
+   "Boys Like You - Anna Clendening",
+   "Satellites - Beyonc\u00e9",
+   "She's Out of My Life - Michael Jackson",
+   "She's Out Of My Life - Single Version - Michael Jackson",
+   "Wherever I Live - Alessia Cara",
+   "Writer in the Dark - Lorde",
+   "Near You Always - Jewel"
+  ]
+ },
+ {
+  "feature": 355,
+  "class": "audio_only",
+  "rel_norm": 0.02629080042243004,
+  "r_fused_v": -0.08634918016441562,
+  "r_fused_a": -0.20996285099429093,
+  "r_human_v": NaN,
+  "freq": 0.03867138211093142,
+  "top_songs": [
+   "Latch (Acoustic) - Sam Smith",
+   "I Got Trouble - Christina Aguilera",
+   "When I Need You - Leo Sayer",
+   "High Hopes - Paolo Nutini",
+   "Giving Up Ground - Chelsea Cutler",
+   "I Can't Breathe - Bea Miller",
+   "Velvet Rope - Rita Ora",
+   "(Our Love) Don't Throw It All Away - Bee Gees"
+  ]
+ }
+]

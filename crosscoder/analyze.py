@@ -48,8 +48,14 @@ def acts(m, xs, bs=4096):
 
 
 def song_mean(F, song, n):
-    s = np.zeros((n, F.shape[1])); c = np.bincount(song, minlength=n)
-    np.add.at(s, song, F); return s / np.maximum(c, 1)[:, None], c > 0
+    """Mean activation per song. reduceat over song-sorted rows (np.add.at is far too slow at 420k x 4096)."""
+    o = np.argsort(song, kind="stable"); ss = song[o]
+    starts = np.r_[0, np.flatnonzero(np.diff(ss)) + 1]
+    sums = np.add.reduceat(F[o], starts, axis=0)
+    cnt = np.diff(np.r_[starts, len(ss)])
+    out = np.zeros((n, F.shape[1]), np.float32); has = np.zeros(n, bool)
+    out[ss[starts]] = sums / cnt[:, None]; has[ss[starts]] = True
+    return out, has
 
 
 def probe(Xtr, ytr, Xte, yte):
@@ -57,6 +63,8 @@ def probe(Xtr, ytr, Xte, yte):
     from sklearn.pipeline import make_pipeline
     from sklearn.preprocessing import StandardScaler
     if Xtr.shape[1] == 0: return None
+    if len(Xtr) > 20000:            # keeps the 84k-song set tractable on CPU; 20k songs is plenty for a linear probe
+        k = np.random.default_rng(0).choice(len(Xtr), 20000, replace=False); Xtr, ytr = Xtr[k], ytr[k]
     p = make_pipeline(StandardScaler(), RidgeCV(alphas=np.logspace(-2, 4, 13))).fit(Xtr, ytr)
     return float(np.corrcoef(p.predict(Xte), yte)[0, 1])
 
@@ -65,6 +73,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--acts", required=True); ap.add_argument("--runs", required=True)
     ap.add_argument("--songs", required=True); ap.add_argument("--study", default=None)
+    ap.add_argument("--labels", nargs="+", default=["fused_v", "fused_a", "lyrics_v", "lyrics_a", "audio_v", "audio_a"],
+                    help="Music4All: fused_v fused_a only (all six columns hold the same Spotify values)")
     ap.add_argument("--out", required=True)
     ap.add_argument("--F", type=int); ap.add_argument("--lam", type=float); ap.add_argument("--target-l0", type=float, default=30)
     a = ap.parse_args()
@@ -103,7 +113,7 @@ def main():
         res["null_rel_norm_hist"] = rs.get("rel_norm_hist")
 
     # ---------------------------------------------------------------- emotion alignment
-    lab = {k: np.array([float(s[k]) for s in songs]) for k in ["fused_v", "fused_a", "lyrics_v", "lyrics_a", "audio_v", "audio_a"]}
+    lab = {k: np.array([float(s[k]) for s in songs]) for k in a.labels}
     if a.study:
         acc = defaultdict(list)
         for r in csv.DictReader(open(a.study)):

@@ -105,15 +105,17 @@ def merge(a):
     subs = [Path(x) for x in a.sub.split(",")]
     d = [np.load(p) for s in subs for p in sorted((s / "shards").glob("acts_m4a_*.npz"))]
     cat = {k: np.concatenate([x[k] for x in d]) for k in ["audio", "lyrics", "lyrics_pred", "meta"]}
-    o = np.lexsort((cat["meta"][:, 1], cat["meta"][:, 0]))
     out = Path(a.merged_out) if a.merged_out else subs[0] / "acts_m4a.npz"
-    np.savez(out, **{k: v[o] for k, v in cat.items()})
-    if len(subs) > 1:                       # one songs table, indexed by the global song id
+    if len(subs) > 1:                       # one songs table; chunks can skip ids, so renumber songs 0..N-1
         rows = [r for s in subs for r in csv.DictReader(open(s / "songs.csv"))]
         rows.sort(key=lambda r: int(r["song"]))
-        assert [int(r["song"]) for r in rows] == list(range(len(rows))), "song ids must be 0..N-1"
+        new_id = {int(r["song"]): k for k, r in enumerate(rows)}
+        cat["meta"][:, 0] = [new_id[int(x)] for x in cat["meta"][:, 0]]
+        for k, r in enumerate(rows): r["song"] = k
         with open(out.with_name(out.stem + "_songs.csv"), "w", newline="") as fh:
             w = csv.DictWriter(fh, rows[0].keys()); w.writeheader(); w.writerows(rows)
+    o = np.lexsort((cat["meta"][:, 1], cat["meta"][:, 0]))
+    np.savez(out, **{k: v[o] for k, v in cat.items()})
     print(f"{len(o)} clips from {len(set(cat['meta'][:, 0]))} songs -> {out}")
 
 

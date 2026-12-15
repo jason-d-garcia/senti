@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 934,
+  "class": "shared",
+  "rel_norm": 0.4749666452407837,
+  "r_fused_v": -0.0776440118761509,
+  "r_fused_a": -0.14492042368895597,
+  "r_human_v": NaN,
+  "freq": 0.02494791388428869,
+  "top_songs": [
+   "Chasing After Deer - Midlake",
+   "Same - Snow Patrol",
+   "Passenger Seat - Death Cab for Cutie",
+   "Karl Blau - The Microphones",
+   "Sleep Spent - Death Cab for Cutie",
+   "The Movement of a Hand - Bright Eyes",
+   "Her Voice Is Beyond Her Years - Mew",
+   "Talking Bird - Death Cab for Cutie"
+  ]
+ },
+ {
+  "feature": 25,
+  "class": "shared",
+  "rel_norm": 0.5157272219657898,
+  "r_fused_v": -0.05452816715519578,
+  "r_fused_a": -0.12732110050528261,
+  "r_human_v": NaN,
+  "freq": 0.019819434798867462,
+  "top_songs": [
+   "Naples - Yo La Tengo",
+   "My Little Corner of the World - Yo La Tengo",
+   "Time Above the Earth - The Kooks",
+   "Thanksgiving - Pinegrove",
+   "Green Eyes, Red Face - Lucy Dacus",
+   "Lamplight - Bombay Bicycle Club",
+   "sycamore - American Pleasure Club",
+   "On a Slow Night - Metric"
+  ]
+ },
+ {
+  "feature": 980,
+  "class": "shared",
+  "rel_norm": 0.3490975797176361,
+  "r_fused_v": -0.06963251389686588,
+  "r_fused_a": -0.11488058511848434,
+  "r_human_v": NaN,
+  "freq": 0.012607511084993856,
+  "top_songs": [
+   "Awful Bliss - Guided by Voices",
+   "Sunrise, Sunset - Bright Eyes",
+   "Here Comes the Night Time II - Arcade Fire",
+   "Black Flowers - Yo La Tengo",
+   "If You Will Have Me - Kaiser Chiefs",
+   "Karl Blau - The Microphones",
+   "Stab - Built to Spill",
+   "Intro - alt-J"
+  ]
+ },
+ {
+  "feature": 624,
+  "class": "shared",
+  "rel_norm": 0.5479381084442139,
+  "r_fused_v": -0.05871963561905992,
+  "r_fused_a": -0.1146273369325074,
+  "r_human_v": NaN,
+  "freq": 0.021742614455900422,
+  "top_songs": [
+   "She's Gone - Tindersticks",
+   "A Night In - Tindersticks",
+   "Blood - The Middle East",
+   "Darkness - Pinegrove",
+   "The Meeting Place - The Last Shadow Puppets",
+   "Square - Mitski",
+   "Solid Ground - Maps & Atlases",
+   "Summer Teeth - Wilco"
+  ]
+ },
+ {
+  "feature": 611,
+  "class": "shared",
+  "rel_norm": 0.5039770007133484,
+  "r_fused_v": -0.026559423821617665,
+  "r_fused_a": -0.09819821161285054,
+  "r_human_v": NaN,
+  "freq": 0.014477269084887013,
+  "top_songs": [
+   "Constant - Meg Myers",
+   "The Socialites - Dirty Projectors",
+   "East - Sleeping at Last",
+   "Homecoming Queen - Sparklehorse",
+   "Swept Inside - Future Islands",
+   "Plastic Flowers - Beach Fossils",
+   "Menswear - The 1975",
+   "One Last Time - The Kooks"
+  ]
+ },
+ {
+  "feature": 755,
+  "class": "shared",
+  "rel_norm": 0.5653901100158691,
+  "r_fused_v": -0.050415473222278205,
+  "r_fused_a": -0.09813092905112161,
+  "r_human_v": NaN,
+  "freq": 0.010791174742240504,
+  "top_songs": [
+   "Birds - Electrelane",
+   "Baby - Born Without Bones",
+   "Haze - Amber Run",
+   "Spacewoman - The Breeders",
+   "Silver Ecstasy - Never Shout Never",
+   "I Want You - Mitski",
+   "&Serenading - Mineral",
+   "Wondrous Place - The Last Shadow Puppets"
+  ]
+ },
+ {
+  "feature": 777,
+  "class": "shared",
+  "rel_norm": 0.4026145040988922,
+  "r_fused_v": -0.053004105115201164,
+  "r_fused_a": -0.09753075158223108,
+  "r_human_v": NaN,
+  "freq": 0.013729365884929751,
+  "top_songs": [
+   "Piano Bench - Pedro the Lion",
+   "Change - White Lies",
+   "Is There Somebody Who Can Watch You - The 1975",
+   "Big Day Coming - Yo La Tengo",
+   "Colombia - Local Natives",
+   "Awful Bliss - Guided by Voices",
+   "Old Soul, Young Heart - Said the Whale",
+   "I Wouldn't Be - Kodaline"
+  ]
+ },
+ {
+  "feature": 409,
+  "class": "shared",
+  "rel_norm": 0.38371437788009644,
+  "r_fused_v": -0.0498893895708939,
+  "r_fused_a": -0.09492227248106194,
+  "r_human_v": NaN,
+  "freq": 0.017629146856135477,
+  "top_songs": [
+   "Road To Madrid - Seam",
+   "Return - Tigers Jaw",
+   "Strange And Unprepared - Copeland",
+   "Ask Me Anything - The Strokes",
+   "California - Copeland",
+   "Sweetest Kill - Broken Social Scene",
+   "The Cold Part - Modest Mouse",
+   "Steep Air - Sleater-Kinney"
+  ]
+ },
+ {
+  "feature": 187,
+  "class": "lyrics_only",
+  "rel_norm": 0.9743713140487671,
+  "r_fused_v": -0.08134583531622143,
+  "r_fused_a": -0.11798686796260285,
+  "r_human_v": NaN,
+  "freq": 0.07452321171002725,
+  "top_songs": [
+   "Break Us - Mando Diao",
+   "Petulia - The Kooks",
+   "Woodwork - Sleeping at Last",
+   "Baby - Basement Revolver",
+   "American Mary - The National",
+   "Bluer Than Midnight - The The",
+   "If You Will Have Me - Kaiser Chiefs",
+   "Letting Go - Wild Nothing"
+  ]
+ },
+ {
+  "feature": 380,
+  "class": "lyrics_only",
+  "rel_norm": 0.9431675672531128,
+  "r_fused_v": -0.08969839215160558,
+  "r_fused_a": -0.10206329954821607,
+  "r_human_v": NaN,
+  "freq": 0.058069341310967464,
+  "top_songs": [
+   "Watching You Well - The National",
+   "Gone - Thirteen Senses",
+   "Lay Me Back Down - Portugal. The Man",
+   "Drunk - Mating Ritual",
+   "&Serenading - Mineral",
+   "Slowly One - The Maccabees",
+   "The Ice Is Getting Thinner - Death Cab for Cutie",
+   "Sun in Your Eyes - Grizzly Bear"
+  ]
+ },
+ {
+  "feature": 688,
+  "class": "lyrics_only",
+  "rel_norm": 0.9779738783836365,
+  "r_fused_v": 0.06461232815732121,
+  "r_fused_a": 0.09775068947187687,
+  "r_human_v": NaN,
+  "freq": 0.07692718628131845,
+  "top_songs": [
+   "Fearless - The Bravery",
+   "Gold Star For Robot Boy - Guided by Voices",
+   "Comeback Kid - Sleigh Bells",
+   "Nobody Move, Nobody Get Hurt - We Are Scientists",
+   "What You Want - Bombay Bicycle Club",
+   "Greek Tragedy - The Wombats",
+   "This Boy - Franz Ferdinand",
+   "Here It Goes Again - OK Go"
+  ]
+ },
+ {
+  "feature": 477,
+  "class": "lyrics_only",
+  "rel_norm": 0.9616439938545227,
+  "r_fused_v": -0.024746733308128592,
+  "r_fused_a": -0.09373317537184271,
+  "r_human_v": NaN,
+  "freq": 0.04840002136866286,
+  "top_songs": [
+   "Blizzard of '77 - Nada Surf",
+   "Then Again - Pinegrove",
+   "Blacking Out the Friction - Death Cab for Cutie",
+   "Steadier Footing - Death Cab for Cutie",
+   "Waveform - Pinegrove",
+   "The Bones of an Idol - The New Pornographers",
+   "Passenger Seat - Death Cab for Cutie",
+   "The Pull - The Microphones"
+  ]
+ },
+ {
+  "feature": 531,
+  "class": "lyrics_only",
+  "rel_norm": 0.9688039422035217,
+  "r_fused_v": -0.027973632544562727,
+  "r_fused_a": -0.09176329460511364,
+  "r_human_v": NaN,
+  "freq": 0.052460067311287994,
+  "top_songs": [
+   "Paterson & Leo - Pinegrove",
+   "Old Soul, Young Heart - Said the Whale",
+   "Stab - Built to Spill",
+   "Arrival in Nara - alt-J",
+   "I'm the Man Who Loves You - Wilco",
+   "Make Me a Song - Eleanor Friedberger",
+   "For Elise - Saint Motel",
+   "To the East - Electrelane"
+  ]
+ },
+ {
+  "feature": 9,
+  "class": "lyrics_only",
+  "rel_norm": 0.9596390724182129,
+  "r_fused_v": -0.03784957481030697,
+  "r_fused_a": -0.09138449582755559,
+  "r_human_v": NaN,
+  "freq": 0.042577060740424166,
+  "top_songs": [
+   "Lullaby - Sleeping at Last",
+   "Baby I'm Yours - Arctic Monkeys",
+   "Book Of Revelation - The Drums",
+   "You May Know Him - Cat Power",
+   "Golden Slumbers - Elbow",
+   "Truth - Bloc Party",
+   "Paterson & Leo - Pinegrove",
+   "All Day All Night - Moon Taxi"
+  ]
+ },
+ {
+  "feature": 160,
+  "class": "lyrics_only",
+  "rel_norm": 0.9860332012176514,
+  "r_fused_v": -0.027119473374717224,
+  "r_fused_a": -0.09108815694326339,
+  "r_human_v": NaN,
+  "freq": 0.10086008867995085,
+  "top_songs": [
+   "Talking Bird - Death Cab for Cutie",
+   "Equus - Blonde Redhead",
+   "La Breeze - Simian",
+   "Golden Slumbers - Elbow",
+   "Summersong - The Decemberists",
+   "Indians Never Die - Black Belt Eagle Scout",
+   "This Is Our Lot - Wild Beasts",
+   "Host of a Ghost - Porter"
+  ]
+ },
+ {
+  "feature": 168,
+  "class": "lyrics_only",
+  "rel_norm": 0.978481650352478,
+  "r_fused_v": -0.030923351892698885,
+  "r_fused_a": -0.09002145405458566,
+  "r_human_v": NaN,
+  "freq": 0.054970885196858804,
+  "top_songs": [
+   "Summer Skin - Death Cab for Cutie",
+   "How the Leopard Got Its Spots - Portugal. The Man",
+   "Nervous Young Inhumans (Single Edit) - Car Seat Headrest",
+   "Favourite Food - Tokyo Police Club",
+   "Woodwork - Sleeping at Last",
+   "Scientist Studies - Death Cab for Cutie",
+   "Myriad Harbour - The New Pornographers",
+   "Neighbors (Acoustic) - Now, Now"
+  ]
+ },
+ {
+  "feature": 14,
+  "class": "audio_only",
+  "rel_norm": 0.021176451817154884,
+  "r_fused_v": -0.1516713543170061,
+  "r_fused_a": -0.3008908605002256,
+  "r_human_v": NaN,
+  "freq": 0.04327154228324163,
+  "top_songs": [
+   "Is There Somebody Who Can Watch You - The 1975",
+   "Someone to Watch over Me - Sleeping at Last",
+   "Surrounded By Heads and Bodies - The 1975",
+   "400 Bones - Frightened Rabbit",
+   "Alive and A Well - Vagabon",
+   "If All We Share (Means Nothing) - The Drums",
+   "If All We Share - Means Nothing - The Drums",
+   "Peeling Off The Bark - Pinegrove"
+  ]
+ },
+ {
+  "feature": 569,
+  "class": "audio_only",
+  "rel_norm": 0.015278120525181293,
+  "r_fused_v": -0.08046606568930524,
+  "r_fused_a": -0.2823587550468684,
+  "r_human_v": NaN,
+  "freq": 0.05908435279662375,
+  "top_songs": [
+   "I Will Follow You Into The Dark - Death Cab for Cutie",
+   "My Heart Might Stop - The Black Heart Procession",
+   "Dust on the Ground - Bombay Bicycle Club",
+   "Constant - Meg Myers",
+   "Passenger Seat - Death Cab for Cutie",
+   "Normal American Kids - Wilco",
+   "Northern Lights - Acoustic - Death Cab for Cutie",
+   "Alive and A Well - Vagabon"
+  ]
+ },
+ {
+  "feature": 287,
+  "class": "audio_only",
+  "rel_norm": 0.024731215089559555,
+  "r_fused_v": -0.09276634886226486,
+  "r_fused_a": -0.25337364321597566,
+  "r_human_v": NaN,
+  "freq": 0.046102890111651265,
+  "top_songs": [
+   "Fire Escape - Foster the People",
+   "Is There Somebody Who Can Watch You - The 1975",
+   "Gasoline Horseys - Sparklehorse",
+   "Old Soul, Young Heart - Said the Whale",
+   "Silver Ecstasy - Never Shout Never",
+   "Equally Damaged - Blonde Redhead",
+   "Your Legs Grow - Nada Surf",
+   "Snow - Sleeping at Last"
+  ]
+ },
+ {
+  "feature": 233,
+  "class": "audio_only",
+  "rel_norm": 0.020834026858210564,
+  "r_fused_v": -0.10709801701454895,
+  "r_fused_a": -0.24895476295701488,
+  "r_human_v": NaN,
+  "freq": 0.05646669159677333,
+  "top_songs": [
+   "Waveform - Pinegrove",
+   "Lamplight - Bombay Bicycle Club",
+   "Picture Frame - The Kooks",
+   "Basic - Declan McKenna",
+   "Last Leaf - OK Go",
+   "California - Copeland",
+   "Golden Slumbers - Elbow",
+   "Rosie - The Kooks"
+  ]
+ },
+ {
+  "feature": 936,
+  "class": "audio_only",
+  "rel_norm": 0.017844226211309433,
+  "r_fused_v": -0.0786522150273313,
+  "r_fused_a": -0.24631471475998418,
+  "r_human_v": NaN,
+  "freq": 0.07142475559591858,
+  "top_songs": [
+   "No One's Gonna Love You (Stockholm Version) - Band of Horses",
+   "Snow - Sleeping at Last",
+   "Happy Accidents - Saint Motel",
+   "I Will Follow You Into The Dark - Death Cab for Cutie",
+   "Sugartown - The Fratellis",
+   "Every Little Thing She Does Is Magic - Sleeping at Last",
+   "Girl Harbor - Manchester Orchestra",
+   "We Can't Be Beat - The Walkmen"
+  ]
+ },
+ {
+  "feature": 127,
+  "class": "audio_only",
+  "rel_norm": 0.018613286316394806,
+  "r_fused_v": -0.09377037685331627,
+  "r_fused_a": -0.23772079263528087,
+  "r_human_v": NaN,
+  "freq": 0.05780223302526844,
+  "top_songs": [
+   "Your Church Is Red - The Black Heart Procession",
+   "Dust on the Ground - Bombay Bicycle Club",
+   "I Would Hurt a Fly - Built to Spill",
+   "Nobody Else Will Be There - The National",
+   "Passenger Seat - Death Cab for Cutie",
+   "Same - Snow Patrol",
+   "The Twist - Frightened Rabbit",
+   "Zurich Is Stained - Pavement"
+  ]
+ },
+ {
+  "feature": 780,
+  "class": "audio_only",
+  "rel_norm": 0.015513463877141476,
+  "r_fused_v": -0.11070254896902448,
+  "r_fused_a": -0.232775779681174,
+  "r_human_v": NaN,
+  "freq": 0.05924461776804316,
+  "top_songs": [
+   "human being - Stef Chura",
+   "Last Words of a Shooting Star - Mitski",
+   "Time Above the Earth - The Kooks",
+   "Observations - The Raveonettes",
+   "My Little Corner of the World - Yo La Tengo",
+   "Somebody's In Love - Yo La Tengo",
+   "60 & Punk - Death Cab for Cutie",
+   "Calculation Theme - Metric"
+  ]
+ },
+ {
+  "feature": 1011,
+  "class": "audio_only",
+  "rel_norm": 0.017944321036338806,
+  "r_fused_v": -0.11201800243109945,
+  "r_fused_a": -0.23074534622261986,
+  "r_human_v": NaN,
+  "freq": 0.060099364282280035,
+  "top_songs": [
+   "Wasp Nest - The National",
+   "Rubber Ball - Cage the Elephant",
+   "Swan Dive - Waxahatchee",
+   "If All We Share (Means Nothing) - The Drums",
+   "If All We Share - Means Nothing - The Drums",
+   "Yes, I Would - Frightened Rabbit",
+   "Grew Up At Midnight - The Maccabees",
+   "Map on a Wall - Lucy Dacus"
+  ]
+ }
+]

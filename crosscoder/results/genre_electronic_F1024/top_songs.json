@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 18,
+  "class": "shared",
+  "rel_norm": 0.41484975814819336,
+  "r_fused_v": -0.08029131364581282,
+  "r_fused_a": -0.13247281856903342,
+  "r_human_v": NaN,
+  "freq": 0.01838440111420613,
+  "top_songs": [
+   "Sequential Circuits - Panda Bear",
+   "Firelight - Hundred Waters",
+   "Wait for Me - Moby",
+   "Send Me Out (Girl Unit Mix) - Kelela",
+   "Echo's Answer - Broadcast",
+   "Goodbye - Apparat",
+   "Hide And Seek - Imogen Heap",
+   "Lindisfarne I - James Blake"
+  ]
+ },
+ {
+  "feature": 673,
+  "class": "shared",
+  "rel_norm": 0.4602670669555664,
+  "r_fused_v": 0.10437133697501134,
+  "r_fused_a": 0.04576233314544548,
+  "r_human_v": NaN,
+  "freq": 0.015801468726259812,
+  "top_songs": [
+   "Watch the Tapes - LCD Soundsystem",
+   "Gringo - Parov Stelar",
+   "Impossible - Edyta G\u00f3rniak",
+   "Ruff in the Jungle Bizness - The Prodigy",
+   "Runabout - Little Dragon",
+   "Good Time - Brazilian Girls",
+   "Meet Me In A House Of Love - Cut Copy",
+   "Little Man - Little Dragon"
+  ]
+ },
+ {
+  "feature": 286,
+  "class": "shared",
+  "rel_norm": 0.5402462482452393,
+  "r_fused_v": 0.025192635199155797,
+  "r_fused_a": 0.0981521943807379,
+  "r_human_v": NaN,
+  "freq": 0.020460876171182578,
+  "top_songs": [
+   "Colours - The Prodigy",
+   "Time to Dance - The Shoes",
+   "Colours - Live - The Prodigy",
+   "Rise Up - Radio Edit - Yves Larock",
+   "Revolution of Love - Lorena Simpson",
+   "Sunlight - Bag Raiders",
+   "Two Months Off - Underworld",
+   "We Are the Night - The Chemical Brothers"
+  ]
+ },
+ {
+  "feature": 725,
+  "class": "shared",
+  "rel_norm": 0.36343899369239807,
+  "r_fused_v": -0.06866019020609306,
+  "r_fused_a": -0.09094298146340744,
+  "r_human_v": NaN,
+  "freq": 0.018586984046594073,
+  "top_songs": [
+   "Devour - Mr.Kitty",
+   "X Marks the Spot (feat. Nadine Shah) - Ghostpoet",
+   "Running From the Sun - Chromatics",
+   "Sleep - Anja Garbarek",
+   "Day Dreaming - Marie Davidson",
+   "Stop The Dams - Gorillaz",
+   "Coward - Hayden Calnin",
+   "Blue Faces - Archive"
+  ]
+ },
+ {
+  "feature": 883,
+  "class": "shared",
+  "rel_norm": 0.5229844450950623,
+  "r_fused_v": 0.020492055347643274,
+  "r_fused_a": 0.09035406205251659,
+  "r_human_v": NaN,
+  "freq": 0.015598885793871866,
+  "top_songs": [
+   "Ya Mama - Fatboy Slim",
+   "Leave Home - The Chemical Brothers",
+   "More Girls - The Prodigy",
+   "Girls - The Prodigy",
+   "Bodyrock - Moby",
+   "Get Off the Internet - Le Tigre",
+   "D.A.N.C.E (Radio Edit) - Justice",
+   "D.A.N.C.E - Justice"
+  ]
+ },
+ {
+  "feature": 990,
+  "class": "shared",
+  "rel_norm": 0.35812345147132874,
+  "r_fused_v": -0.055620242694872896,
+  "r_fused_a": -0.08656018575500957,
+  "r_human_v": NaN,
+  "freq": 0.01286401620663459,
+  "top_songs": [
+   "Dark Matter (with Choir & Organ) - Bj\u00f6rk",
+   "Small Time Shot Away - Massive Attack",
+   "Cloud of Unknowing (Feat. Bobby Womack and sinfonia ViVA) - Gorillaz",
+   "The Mother Lode - Thom Yorke",
+   "Blue Faces - Archive",
+   "The 2nd Law: Isolated System - Muse",
+   "Sea Of Voices - Porter Robinson",
+   "Harm of Will - Bj\u00f6rk"
+  ]
+ },
+ {
+  "feature": 953,
+  "class": "shared",
+  "rel_norm": 0.44815924763679504,
+  "r_fused_v": -0.06069377396719852,
+  "r_fused_a": -0.08406277616011902,
+  "r_human_v": NaN,
+  "freq": 0.014130159534059255,
+  "top_songs": [
+   "Heavy - Majical Cloudz",
+   "Violent Dreams - Crystal Castles",
+   "My Last Day - Gary Numan",
+   "Echo's Answer - Broadcast",
+   "Complaint Department - Lykke Li",
+   "Clair De Lune - Flight Facilities",
+   "8 Ball - Underworld",
+   "Heaven - Majical Cloudz"
+  ]
+ },
+ {
+  "feature": 744,
+  "class": "shared",
+  "rel_norm": 0.5310077667236328,
+  "r_fused_v": 0.07956795972221686,
+  "r_fused_a": 0.013351312758669359,
+  "r_human_v": NaN,
+  "freq": 0.014535325398835149,
+  "top_songs": [
+   "Around The World (Radio Edit) - Daft Punk",
+   "Around the World - Daft Punk",
+   "Oslo In The Summertime - of Montreal",
+   "Downtown - Peaches",
+   "The Bay - Metronomy",
+   "All Night - Example",
+   "Day Tripper - Yellow Magic Orchestra",
+   "Fiji Water - Owl City"
+  ]
+ },
+ {
+  "feature": 641,
+  "class": "lyrics_only",
+  "rel_norm": 0.9866511225700378,
+  "r_fused_v": 0.13019568151758865,
+  "r_fused_a": 0.10440392651428804,
+  "r_human_v": NaN,
+  "freq": 0.09759432767789314,
+  "top_songs": [
+   "Turn Up the Love - Far East Movement",
+   "Aerodynamic (Daft Punk remix) - Daft Punk",
+   "Summer Jam 2003 - The Underdog Project",
+   "Pump Up the Jam - Technotronic",
+   "Get Lucky (feat. Pharrell Williams) - Daft Punk",
+   "Get Lucky - Daft Punk",
+   "Party Like It's Your Birthday - Studio Killers",
+   "Summer Jam - Radio Edit - The Underdog Project"
+  ]
+ },
+ {
+  "feature": 239,
+  "class": "lyrics_only",
+  "rel_norm": 0.9748837351799011,
+  "r_fused_v": 0.11540336947917604,
+  "r_fused_a": 0.0772944923876932,
+  "r_human_v": NaN,
+  "freq": 0.05981261078754115,
+  "top_songs": [
+   "House Party - 3OH!3",
+   "Voice of Hell - Little Big",
+   "Dancing on My Own - Robyn",
+   "Born To Be Wasted - 009 Sound System",
+   "Amsterdam - Nadia Oh",
+   "Pop Bitches - Rebecca & Fiona",
+   "Burn - Pet Shop Boys",
+   "Hello - will.i.am"
+  ]
+ },
+ {
+  "feature": 470,
+  "class": "lyrics_only",
+  "rel_norm": 0.9838634133338928,
+  "r_fused_v": 0.10566031122875638,
+  "r_fused_a": 0.10964895213858654,
+  "r_human_v": NaN,
+  "freq": 0.09035198784502406,
+  "top_songs": [
+   "M1 A1 - Gorillaz",
+   "Horse Tears - Goldfrapp",
+   "Ode to the Bouncer - Studio Killers",
+   "In The Middle - Kazaky",
+   "Push - Little Dragon",
+   "BLocKs - Marshmello",
+   "Hey Boy Hey Girl - The Chemical Brothers",
+   "Physical - The Glimmers"
+  ]
+ },
+ {
+  "feature": 741,
+  "class": "lyrics_only",
+  "rel_norm": 0.9846058487892151,
+  "r_fused_v": 0.09485502961357238,
+  "r_fused_a": 0.09648729076147497,
+  "r_human_v": NaN,
+  "freq": 0.08285641934667004,
+  "top_songs": [
+   "Hey Boy Hey Girl - The Chemical Brothers",
+   "Here Come the Runts - Awolnation",
+   "We Make It Bounce - Dillon Francis",
+   "I See You Baby (feat. Gram'ma Funk) - Fatboy Slim Radio Edit - Groove Armada",
+   "I See You Baby - Groove Armada",
+   "Holdin On - Flume",
+   "Fixin To Thrill - Dragonette",
+   "Make it Better - 2018 Mix - The Knocks"
+  ]
+ },
+ {
+  "feature": 727,
+  "class": "lyrics_only",
+  "rel_norm": 0.9738633632659912,
+  "r_fused_v": -0.026899516572108997,
+  "r_fused_a": -0.09416499645029913,
+  "r_human_v": NaN,
+  "freq": 0.05125348189415042,
+  "top_songs": [
+   "Be With Me Now - GusGus",
+   "Anti-Lullaby - Karen O",
+   "It's Your Day - Tricky",
+   "Moving On - Marshmello",
+   "Why Go? - Faithless",
+   "Crazy English Summer - Faithless",
+   "Sleep - Anja Garbarek",
+   "Remember Me - Blue Boy"
+  ]
+ },
+ {
+  "feature": 196,
+  "class": "lyrics_only",
+  "rel_norm": 0.9823867678642273,
+  "r_fused_v": -0.091046710068407,
+  "r_fused_a": -0.0893441626497698,
+  "r_human_v": NaN,
+  "freq": 0.08878197011901748,
+  "top_songs": [
+   "Father Ocean - Monolink",
+   "Last Night I Heard Everything In Slow Motion - Oliver Tank",
+   "Night Cries - Arctic Lake",
+   "25th December - Everything But the Girl",
+   "Such Great Heights - The Postal Service",
+   "Bridge of Bones - Crystal Fighters",
+   "Such Great Heights - Remastered - The Postal Service",
+   "Statues - Moloko"
+  ]
+ },
+ {
+  "feature": 546,
+  "class": "lyrics_only",
+  "rel_norm": 0.9815844297409058,
+  "r_fused_v": -0.04429043773497961,
+  "r_fused_a": -0.09005133907066243,
+  "r_human_v": NaN,
+  "freq": 0.10053178019751836,
+  "top_songs": [
+   "Something About Us - Daft Punk",
+   "Boo Hoo - Nite Jewel",
+   "You've Been Flirting Again - Bj\u00f6rk",
+   "Something About Us (Love Theme From Interstella 5555) - Daft Punk",
+   "Time Stands Still - Cut Copy",
+   "Perfect Fit - Njomza",
+   "Two Minds - Nero",
+   "Out of Sight - Hooverphonic"
+  ]
+ },
+ {
+  "feature": 189,
+  "class": "lyrics_only",
+  "rel_norm": 0.9860190749168396,
+  "r_fused_v": 0.037961070407752665,
+  "r_fused_a": 0.08639619962555796,
+  "r_human_v": NaN,
+  "freq": 0.0875664725246898,
+  "top_songs": [
+   "Alberto Balsalm - Aphex Twin",
+   "Old Thorn - Gazelle Twin",
+   "Get Your Fight On (Re EQ) - The Prodigy",
+   "It's the Beat - Simian Mobile Disco",
+   "Ya Mama - Fatboy Slim",
+   "I Love Acid - Luke Vibert",
+   "Jackie Cane - Hooverphonic",
+   "Planet of the Shapes - Orbital"
+  ]
+ },
+ {
+  "feature": 875,
+  "class": "audio_only",
+  "rel_norm": 0.021418560296297073,
+  "r_fused_v": -0.12274270361565504,
+  "r_fused_a": -0.23184493721542113,
+  "r_human_v": NaN,
+  "freq": 0.05216510508989618,
+  "top_songs": [
+   "Youth - The Midnight",
+   "Death Is All I Think About - Atena",
+   "I Can Give You Heaven - Honne",
+   "Give Me My Month - James Blake",
+   "Rust (Interlude) - Twin Shadow",
+   "wonder - Eden",
+   "Child I Will Hurt You - Crystal Castles",
+   "Meet You In The Maze - James Blake"
+  ]
+ },
+ {
+  "feature": 233,
+  "class": "audio_only",
+  "rel_norm": 0.017074787989258766,
+  "r_fused_v": -0.09663445057441189,
+  "r_fused_a": -0.22477737907463963,
+  "r_human_v": NaN,
+  "freq": 0.060420359584704986,
+  "top_songs": [
+   "I Am The Spring - Morcheeba",
+   "This Is The Future - Owl City",
+   "Vanilla Twilight - Owl City",
+   "Zero - Lamb",
+   "Over and Over - Morcheeba",
+   "Sino - Palmistry",
+   "Losing My Mind - Beacon",
+   "I Remember - Saint Saviour"
+  ]
+ },
+ {
+  "feature": 705,
+  "class": "audio_only",
+  "rel_norm": 0.014331134967505932,
+  "r_fused_v": 0.2106776962338536,
+  "r_fused_a": 0.053256198074830854,
+  "r_human_v": NaN,
+  "freq": 0.06153456571283869,
+  "top_songs": [
+   "Boy From School - Hot Chip",
+   "306 \u25d1 - Honne",
+   "Crimewave - Crystal Castles",
+   "If I Ever Feel Better - Phoenix",
+   "Around The World (Radio Edit) - Daft Punk",
+   "Around the World - Daft Punk",
+   "Abscond - Baths",
+   "Losing My Edge - LCD Soundsystem"
+  ]
+ },
+ {
+  "feature": 408,
+  "class": "audio_only",
+  "rel_norm": 0.017642736434936523,
+  "r_fused_v": -0.09055675095099892,
+  "r_fused_a": -0.2093974378656451,
+  "r_human_v": NaN,
+  "freq": 0.05702709546720689,
+  "top_songs": [
+   "Submarine - Bj\u00f6rk",
+   "The Real World - Owl City",
+   "Teen Heat - Kimbra",
+   "Like Someone in Love - Bj\u00f6rk",
+   "Anti-Lullaby - Karen O",
+   "Noise Above Our Heads - James Blake",
+   "Destroying Angel - Sneaker Pimps",
+   "Alone with You, Pt. 2 - RKCB"
+  ]
+ },
+ {
+  "feature": 14,
+  "class": "audio_only",
+  "rel_norm": 0.020152872428297997,
+  "r_fused_v": -0.13011453495443406,
+  "r_fused_a": -0.20791144409356244,
+  "r_human_v": NaN,
+  "freq": 0.04355533046340846,
+  "top_songs": [
+   "Running From the Sun - Chromatics",
+   "Nothing Else - Archive",
+   "Over and Over - Morcheeba",
+   "You've Been Flirting Again - Bj\u00f6rk",
+   "Zero - Lamb",
+   "Until You Were Gone - The Chainsmokers",
+   "No More Sweet Music - Hooverphonic",
+   "Statues - Moloko"
+  ]
+ },
+ {
+  "feature": 976,
+  "class": "audio_only",
+  "rel_norm": 0.011771728284657001,
+  "r_fused_v": -0.14818919236737563,
+  "r_fused_a": -0.2070365289456923,
+  "r_human_v": NaN,
+  "freq": 0.0683210939478349,
+  "top_songs": [
+   "Little by Little - Blue Foundation",
+   "Faking The Books - Lali Puna",
+   "Losing You - Aquilo",
+   "Pilots - Goldfrapp",
+   "Nonphenomenal Lineage - Grandaddy",
+   "Drowning - GANGLY",
+   "Break the Chain - Oh Land",
+   "Trailblazer - Oh Land"
+  ]
+ },
+ {
+  "feature": 879,
+  "class": "audio_only",
+  "rel_norm": 0.021593451499938965,
+  "r_fused_v": -0.12525402781206035,
+  "r_fused_a": -0.20210282033854174,
+  "r_human_v": NaN,
+  "freq": 0.06599139022537351,
+  "top_songs": [
+   "Monster Love - Goldfrapp",
+   "Disappeared - Majical Cloudz",
+   "Statues - Moloko",
+   "You Don't Have To - John Grant",
+   "Over and Over - Morcheeba",
+   "This Will Make You Love Again - IAMX",
+   "Blue Faces - Archive",
+   "Broken Little Sister - Death in Vegas"
+  ]
+ },
+ {
+  "feature": 532,
+  "class": "audio_only",
+  "rel_norm": 0.017673157155513763,
+  "r_fused_v": -0.09203833459934792,
+  "r_fused_a": -0.2013030731741471,
+  "r_human_v": NaN,
+  "freq": 0.07936186376297796,
+  "top_songs": [
+   "Walls Could Talk - Halsey",
+   "Just Friends - Morgan Saint",
+   "Forge - Glasser",
+   "Look - Onuka",
+   "I Know Why - Marian Hill",
+   "Fantasy - Black Atlass",
+   "INTRO - Njomza",
+   "If We're in Love - R\u00f3is\u00edn Murphy"
+  ]
+ }
+]

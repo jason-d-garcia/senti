@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 116,
+  "class": "shared",
+  "rel_norm": 0.43710556626319885,
+  "r_fused_v": -0.03214718277581251,
+  "r_fused_a": -0.09785879185548259,
+  "r_human_v": NaN,
+  "freq": 0.010692119125854065,
+  "top_songs": [
+   "In a New Bed - Matt Maltese",
+   "Eleanor Rigby - Remastered 2009 - The Beatles",
+   "Two Ghosts - Harry Styles",
+   "We Never Change - Coldplay",
+   "Leave Me In the Dark - The Vines",
+   "Home - Foo Fighters",
+   "Forever Blue - Chris Isaak",
+   "St. Patrick's Day - John Mayer"
+  ]
+ },
+ {
+  "feature": 874,
+  "class": "shared",
+  "rel_norm": 0.30417299270629883,
+  "r_fused_v": -0.06070960257520765,
+  "r_fused_a": -0.09532401316349061,
+  "r_human_v": NaN,
+  "freq": 0.010613884107860011,
+  "top_songs": [
+   "Be Quiet and Drive (Far Away) (Acoustic) - Deftones",
+   "Bury me deep inside - Him",
+   "It's a Wonderful Life - Sparklehorse",
+   "We Never Change - Coldplay",
+   "Everywhere - Bootstraps",
+   "Today - The Smashing Pumpkins",
+   "Wing - Patti Smith",
+   "Katie's Rhodes - Sam Evian"
+  ]
+ },
+ {
+  "feature": 421,
+  "class": "shared",
+  "rel_norm": 0.5205411911010742,
+  "r_fused_v": -0.008704437906159487,
+  "r_fused_a": -0.09111938238826409,
+  "r_human_v": NaN,
+  "freq": 0.01001408230323893,
+  "top_songs": [
+   "Blood - My Chemical Romance",
+   "Blood - Hidden Track - My Chemical Romance",
+   "Simple Man - Shinedown",
+   "Gravity - Chase Atlantic",
+   "Lullaby - Creed",
+   "Heartbreaker - The Cardigans",
+   "Treat Me Well - Heart",
+   "Why Don't We Do It in the Road? - The Beatles"
+  ]
+ },
+ {
+  "feature": 628,
+  "class": "shared",
+  "rel_norm": 0.6628319621086121,
+  "r_fused_v": 0.016182304682306994,
+  "r_fused_a": -0.08986326319340365,
+  "r_human_v": NaN,
+  "freq": 0.013326031398320556,
+  "top_songs": [
+   "Peggy-O - Simon & Garfunkel",
+   "You've Got Her in Your Pocket - The White Stripes",
+   "Good Company - Queen",
+   "Come and Buy My Toys - David Bowie",
+   "Temporary Secretary - Paul McCartney",
+   "Cats in the Cradle - Ugly Kid Joe",
+   "Phenomenal Cat - The Kinks",
+   "Auctioneer (Another Engine) - R.E.M."
+  ]
+ },
+ {
+  "feature": 14,
+  "class": "shared",
+  "rel_norm": 0.4624525308609009,
+  "r_fused_v": -0.04998689895698498,
+  "r_fused_a": -0.0897998616382807,
+  "r_human_v": NaN,
+  "freq": 0.010327022375215147,
+  "top_songs": [
+   "Has Anyone Ever Written Anything for You - Stevie Nicks",
+   "I Think I'm A Mother - PJ Harvey",
+   "Anarchist - Unplugged - Yungblud",
+   "Interlude - My Chemical Romance",
+   "Lonely - The Maine",
+   "The Love We Make - Prince",
+   "Here She Comes Now - The Velvet Underground",
+   "Keep - Pity Sex"
+  ]
+ },
+ {
+  "feature": 898,
+  "class": "shared",
+  "rel_norm": 0.3028046786785126,
+  "r_fused_v": -0.027557632024087494,
+  "r_fused_a": -0.08814492383746511,
+  "r_human_v": NaN,
+  "freq": 0.006858603244145413,
+  "top_songs": [
+   "Love Me - Elvis Presley",
+   "Innocent When You Dream (Barroom) - Tom Waits",
+   "Don't - Elvis Presley",
+   "Bright Night Flowers - Jon Fratelli",
+   "Sorrow's Child - Nick Cave & The Bad Seeds",
+   "Lament - Nick Cave & The Bad Seeds",
+   "A Little Rain - Tom Waits",
+   "Brompton Oratory - Nick Cave & The Bad Seeds"
+  ]
+ },
+ {
+  "feature": 976,
+  "class": "shared",
+  "rel_norm": 0.3019513785839081,
+  "r_fused_v": -0.06994540341842577,
+  "r_fused_a": -0.07979601586103063,
+  "r_human_v": NaN,
+  "freq": 0.007301935012778387,
+  "top_songs": [
+   "Van Diemen's Land - U2",
+   "In a New Bed - Matt Maltese",
+   "Love Is All We Have Left - U2",
+   "Concrete and Gold - Foo Fighters",
+   "Whiskeyclone, Hotel City 1997 - Beck",
+   "Unobstructed Views - Death Cab for Cutie",
+   "I Hope You Die - Wye Oak",
+   "Color of Blood - Chelsea Wolfe"
+  ]
+ },
+ {
+  "feature": 509,
+  "class": "shared",
+  "rel_norm": 0.633449375629425,
+  "r_fused_v": -0.05258014264681523,
+  "r_fused_a": -0.07521062163423314,
+  "r_human_v": NaN,
+  "freq": 0.008605851979345954,
+  "top_songs": [
+   "Ill Wind - Radiohead",
+   "Be Still - The Killers",
+   "Table for Glasses - Jimmy Eat World",
+   "Look Out - James Vincent McMorrow",
+   "Catapult - R.E.M.",
+   "Windows - Angel Olsen",
+   "Soldier On - The Temper Trap",
+   "Horses in My Dreams - PJ Harvey"
+  ]
+ },
+ {
+  "feature": 36,
+  "class": "lyrics_only",
+  "rel_norm": 0.9862194061279297,
+  "r_fused_v": -0.0780412164505986,
+  "r_fused_a": -0.1572787580193529,
+  "r_human_v": NaN,
+  "freq": 0.0699421060866844,
+  "top_songs": [
+   "Be Still - The Fray",
+   "The End of All Things - Panic! at the Disco",
+   "Apple Blossom - The White Stripes",
+   "The Bed - Lou Reed",
+   "Treat Me Well - Heart",
+   "Boats (Swept Away) - I Am Not Lefthanded",
+   "Winterlong - Pixies",
+   "Lady's Bridge - Richard Hawley"
+  ]
+ },
+ {
+  "feature": 374,
+  "class": "lyrics_only",
+  "rel_norm": 0.9678196907043457,
+  "r_fused_v": 0.13073133624443622,
+  "r_fused_a": 0.01858154320761297,
+  "r_human_v": NaN,
+  "freq": 0.04529807541855735,
+  "top_songs": [
+   "Good Golly Miss Molly - Little Richard",
+   "Steady Rollin' Man - Eric Clapton",
+   "Muskrat Love - America",
+   "Too Pooped to Pop - Chuck Berry",
+   "Willie And The Hand Jive - Eric Clapton",
+   "Baby Got Going - Liz Phair",
+   "Easy Wind - Grateful Dead",
+   "Showdown - Thin Lizzy"
+  ]
+ },
+ {
+  "feature": 486,
+  "class": "lyrics_only",
+  "rel_norm": 0.9874550104141235,
+  "r_fused_v": 0.12326407985948505,
+  "r_fused_a": 0.047504360556802336,
+  "r_human_v": NaN,
+  "freq": 0.08798831690397955,
+  "top_songs": [
+   "Come On, Come On - Billy Idol",
+   "Tornado - Garbage",
+   "God Gave Me Everything - Mick Jagger",
+   "Get Off - The Dandy Warhols",
+   "Get What You Need - Jet",
+   "Accidentally in Love - Counting Crows",
+   "Legs - ZZ Top",
+   "Caroline - Status Quo"
+  ]
+ },
+ {
+  "feature": 63,
+  "class": "lyrics_only",
+  "rel_norm": 0.9765597581863403,
+  "r_fused_v": -0.04832249316142375,
+  "r_fused_a": -0.11442959192478191,
+  "r_human_v": NaN,
+  "freq": 0.05541647107912168,
+  "top_songs": [
+   "Heartbreak Hotel - Elvis Presley",
+   "Why Don't You Write Me - Simon & Garfunkel",
+   "A Boy's Best Friend - The White Stripes",
+   "Scar Tissue - Red Hot Chili Peppers",
+   "Sure Got Cold After The Rain Fell - ZZ Top",
+   "Is This Real? - Wipers",
+   "Sorry Son - The Cranberries",
+   "I Had A Real Good Lover - The Shouting Matches"
+  ]
+ },
+ {
+  "feature": 32,
+  "class": "lyrics_only",
+  "rel_norm": 0.9853801131248474,
+  "r_fused_v": 0.11332779093174873,
+  "r_fused_a": 0.0427163657369279,
+  "r_human_v": NaN,
+  "freq": 0.095368486934752,
+  "top_songs": [
+   "Dancing in the Street - David Bowie",
+   "The Lovely Linda - Paul McCartney",
+   "Party Hard - Andrew W.K.",
+   "Downtown Girl - Hot Chelle Rae",
+   "Special Secret Song Inside - Red Hot Chili Peppers",
+   "Martell - The Cribs",
+   "Are You Gonna Be My Girl - Jet",
+   "Are You Gonna Be My Girl? - Jet"
+  ]
+ },
+ {
+  "feature": 641,
+  "class": "lyrics_only",
+  "rel_norm": 0.9836427569389343,
+  "r_fused_v": 0.11302750724941778,
+  "r_fused_a": 0.040983220724451076,
+  "r_human_v": NaN,
+  "freq": 0.06936838262139466,
+  "top_songs": [
+   "Come On, Come On - Billy Idol",
+   "You Drive Me Wild - The Runaways",
+   "Caroline - Status Quo",
+   "Get Off - The Dandy Warhols",
+   "Butterfly - Crazy Town",
+   "Accidentally in Love - Counting Crows",
+   "Fire And Ice - Pat Benatar",
+   "I Didn't Mean to Turn You On - Robert Palmer"
+  ]
+ },
+ {
+  "feature": 239,
+  "class": "lyrics_only",
+  "rel_norm": 0.9795803427696228,
+  "r_fused_v": 0.11176272979693799,
+  "r_fused_a": 0.04825953585443468,
+  "r_human_v": NaN,
+  "freq": 0.0557815678297606,
+  "top_songs": [
+   "Party Hard - Andrew W.K.",
+   "Let's Dance - David Bowie",
+   "Dance Commander - Electric Six",
+   "Let's Get High - Lenny Kravitz",
+   "Dance, Dance, Dance - Red Hot Chili Peppers",
+   "Rip It Up - Elvis Presley",
+   "Live to Party - Jonas Brothers",
+   "Rip It Up - Little Richard"
+  ]
+ },
+ {
+  "feature": 727,
+  "class": "lyrics_only",
+  "rel_norm": 0.9848077893257141,
+  "r_fused_v": -0.05271418745008314,
+  "r_fused_a": -0.11048829900190361,
+  "r_human_v": NaN,
+  "freq": 0.08950086058519793,
+  "top_songs": [
+   "Thank You Mom - Good Charlotte",
+   "I'll Always Be Right There - Bryan Adams",
+   "For Anyone - Beady Eye",
+   "The Sky Lit Up - PJ Harvey",
+   "Forever Reign - Chris August",
+   "Your Star Will Shine - The Stone Roses",
+   "(David Bowie I Love You) Since I Was Six - The Brian Jonestown Massacre",
+   "Driving Home for Christmas - Chris Rea"
+  ]
+ },
+ {
+  "feature": 852,
+  "class": "audio_only",
+  "rel_norm": 0.01597042754292488,
+  "r_fused_v": -0.14524946786026888,
+  "r_fused_a": -0.26785527546649823,
+  "r_human_v": NaN,
+  "freq": 0.031476555572941115,
+  "top_songs": [
+   "The Secret Marriage - Sting",
+   "You Take My Breath Away - Queen",
+   "Be Still - The Fray",
+   "Rock a Little (Go Ahead Lily) - Stevie Nicks",
+   "You & I - Jeff Buckley",
+   "Barcelona - Freddie Mercury",
+   "Cementality - King Krule",
+   "The Kick Inside - Kate Bush"
+  ]
+ },
+ {
+  "feature": 934,
+  "class": "audio_only",
+  "rel_norm": 0.01923692598938942,
+  "r_fused_v": -0.09497869703807305,
+  "r_fused_a": -0.2636605412477407,
+  "r_human_v": NaN,
+  "freq": 0.04670630574245032,
+  "top_songs": [
+   "Lady's Bridge - Richard Hawley",
+   "Out In Space - Travis",
+   "Wild Charms - The Kills",
+   "Gondry - hyukoh",
+   "See You Soon - Coldplay",
+   "It's All in Your Mind - Beck",
+   "Until the Last Falling Star - Matthew Perryman Jones",
+   "Less and Less - Matt Maltese"
+  ]
+ },
+ {
+  "feature": 276,
+  "class": "audio_only",
+  "rel_norm": 0.023320699110627174,
+  "r_fused_v": -0.10631916189603294,
+  "r_fused_a": -0.22971218500153193,
+  "r_human_v": NaN,
+  "freq": 0.031424398894278414,
+  "top_songs": [
+   "Caroline Says II - Lou Reed",
+   "Cementality - King Krule",
+   "The Bed - Lou Reed",
+   "Anarchist - Unplugged - Yungblud",
+   "Come Back - Foo Fighters",
+   "Eyepennies - Sparklehorse",
+   "POST-APOCALYPTO THEME - Tenacious D",
+   "Guarded - Kevin Daniel"
+  ]
+ },
+ {
+  "feature": 528,
+  "class": "audio_only",
+  "rel_norm": 0.019615618512034416,
+  "r_fused_v": -0.08407906429527064,
+  "r_fused_a": -0.22509127570621448,
+  "r_human_v": NaN,
+  "freq": 0.03875241224638815,
+  "top_songs": [
+   "Corpus Christi Carol - Jeff Buckley",
+   "Saturation - John Frusciante",
+   "Left Behind - Bedhead",
+   "Sleeping By Myself - Eddie Vedder",
+   "Silence - PJ Harvey",
+   "In My Memory - Beat Happening",
+   "Dear Darkness - PJ Harvey",
+   "Been Insane - John Frusciante"
+  ]
+ },
+ {
+  "feature": 287,
+  "class": "audio_only",
+  "rel_norm": 0.021486300975084305,
+  "r_fused_v": -0.0770921199524935,
+  "r_fused_a": -0.21774894839107226,
+  "r_human_v": NaN,
+  "freq": 0.04308141657539248,
+  "top_songs": [
+   "POST-APOCALYPTO THEME - Tenacious D",
+   "Call Me on Your Way Back Home - Ryan Adams",
+   "You & I - Jeff Buckley",
+   "Sharp Scratch - The Slow Show",
+   "Anne - John Frusciante",
+   "A Murder Of One - Counting Crows",
+   "You Cause As Much Sorrow - Sin\u00e9ad O'Connor",
+   "Planet Earth - Prince"
+  ]
+ },
+ {
+  "feature": 569,
+  "class": "audio_only",
+  "rel_norm": 0.025806980207562447,
+  "r_fused_v": -0.06838710055986345,
+  "r_fused_a": -0.2106758893491823,
+  "r_human_v": NaN,
+  "freq": 0.03718771188650707,
+  "top_songs": [
+   "Dear Friends - Queen",
+   "Razor - Foo Fighters",
+   "You & I - Jeff Buckley",
+   "Mama, You Been On My Mind - Jeff Buckley",
+   "Monotov's Private Opera - Third Eye Blind",
+   "I'll Be - Boyce Avenue",
+   "Love Of My Life - Remastered 2011 - Queen",
+   "Fault Line - Black Rebel Motorcycle Club"
+  ]
+ },
+ {
+  "feature": 122,
+  "class": "audio_only",
+  "rel_norm": 0.015542912296950817,
+  "r_fused_v": -0.10433681516842074,
+  "r_fused_a": -0.20255669417069927,
+  "r_human_v": NaN,
+  "freq": 0.05361706566525844,
+  "top_songs": [
+   "Unchained Melody - Boyce Avenue",
+   "All of Me - Boyce Avenue",
+   "Wherever You Will Go - Boyce Avenue",
+   "Hundred - The Fray",
+   "Just the Way You Are - Boyce Avenue",
+   "Thinking out Loud - Boyce Avenue",
+   "Closer - Boyce Avenue",
+   "Chasing Cars - Boyce Avenue"
+  ]
+ },
+ {
+  "feature": 981,
+  "class": "audio_only",
+  "rel_norm": 0.018575599417090416,
+  "r_fused_v": -0.13802003863158332,
+  "r_fused_a": -0.19943700384814678,
+  "r_human_v": NaN,
+  "freq": 0.037161633547175714,
+  "top_songs": [
+   "I'm So Lonesome I Could Cry - Cowboy Junkies",
+   "Mary Jane - Alanis Morissette",
+   "Lilac Wine - Jeff Buckley",
+   "Purple People - Tori Amos",
+   "Immune - Melanie C",
+   "One Big Mob - Red Hot Chili Peppers",
+   "Caroline Says II - Lou Reed",
+   "Them - The Cranberries"
+  ]
+ }
+]

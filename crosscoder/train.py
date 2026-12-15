@@ -63,11 +63,24 @@ def run(kind, F, lam, seed, X, split, song, a, dev):
     steps_per_epoch = max(1, len(tr) // a.batch); total = a.epochs * steps_per_epoch; warm = int(.05 * total)
     best, best_state, step = 1e9, None, 0
 
-    def evaluate(ix):
+    def evaluate(ix, bs=8192):
+        """Batched (the full Music4All set does not fit on a 16 GB GPU at once): FVU, mean L0, which features fired."""
+        ix = torch.tensor(ix, device=dev)
         with torch.no_grad():
-            xs = [t[ix] for t in T]; f, xh = m(xs)
-            fvu = [(((p - x) ** 2).sum(-1).mean() / ((x - x.mean(0)) ** 2).sum(-1).mean()).item() for p, x in zip(xh, xs)]
-            return f, fvu
+            mu = [t[ix].mean(0) for t in T]
+            sse, var, l0 = [0.0] * len(T), [0.0] * len(T), 0.0
+            fired = torch.zeros(F, dtype=torch.bool, device=dev)
+            for i in range(0, len(ix), bs):
+                xs = [t[ix[i:i + bs]] for t in T]; f, xh = m(xs)
+                for j, (p, x) in enumerate(zip(xh, xs)):
+                    sse[j] += ((p - x) ** 2).sum().item(); var[j] += ((x - mu[j]) ** 2).sum().item()
+                l0 += (f > 0).float().sum().item(); fired |= (f > 0).any(0)
+        return [a / b for a, b in zip(sse, var)], l0 / len(ix), fired
+
+    def val_loss(bs=8192):
+        with torch.no_grad():
+            return sum(m.loss([t[torch.tensor(va[i:i + bs], device=dev)] for t in T], lam)[0].item() * len(va[i:i + bs])
+                       for i in range(0, len(va), bs)) / len(va)
 
     for ep in range(a.epochs):
         perm = torch.tensor(rng.permutation(tr), device=dev)
@@ -77,18 +90,16 @@ def run(kind, F, lam, seed, X, split, song, a, dev):
             loss, _ = m.loss([t[b] for t in T], l)
             opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(m.parameters(), 1.0); opt.step(); step += 1
         if (ep + 1) % 10 == 0 or ep == a.epochs - 1:
-            with torch.no_grad():
-                vl = m.loss([t[torch.tensor(va, device=dev)] for t in T], lam)[0].item()
+            vl = val_loss()
             if vl < best and step > warm:
                 best = vl; best_state = {k: v.detach().clone() for k, v in m.state_dict().items()}
     m.load_state_dict(best_state)
-    f, fvu = evaluate(torch.tensor(va, device=dev))
-    ftr, _ = evaluate(torch.tensor(tr, device=dev))
-    rec = {"kind": kind, "F": F, "lam": lam, "seed": seed, "val_loss": best, "fvu": fvu,
-           "l0": (f > 0).float().sum(-1).mean().item(),
-           "dead_frac": ((ftr > 0).sum(0) == 0).float().mean().item(), "n_train": len(tr), "n_val": len(va)}
+    fvu, l0, _ = evaluate(va)
+    _, _, alive = evaluate(tr)
+    rec = {"kind": kind, "F": F, "lam": lam, "seed": seed, "val_loss": best, "fvu": fvu, "l0": l0,
+           "dead_frac": 1 - alive.float().mean().item(), "n_train": len(tr), "n_val": len(va)}
     if kind.startswith("cc"):
-        n = m.dec_norms().detach(); alive = (ftr > 0).any(0)
+        n = m.dec_norms().detach()
         r = (n[0] / (n[0] + n[1] + 1e-12))[alive].cpu().numpy()
         rec |= {"n_alive": int(alive.sum()), "n_lyrics_only": int((r > .9).sum()), "n_audio_only": int((r < .1).sum()),
                 "n_shared": int(((r >= .3) & (r <= .7)).sum()), "rel_norm_hist": np.histogram(r, 20, (0, 1))[0].tolist()}

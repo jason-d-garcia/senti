@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 1463,
+  "class": "shared",
+  "rel_norm": 0.6339786052703857,
+  "r_fused_v": -0.006357346629167562,
+  "r_fused_a": -0.01781757980497251,
+  "r_human_v": NaN,
+  "freq": 5.949462882490969e-05,
+  "top_songs": [
+   "I Fall In Love Too Easily - Vocal Version - Chet Baker",
+   "I Fall in Love Too Easliy - Caleb Belkin",
+   "I Fall in Love Too Easily - Chet Baker",
+   "rosemary - Eevee",
+   "I Fall In Love Too Easily - Miles Davis",
+   "Caught in a Moment - Sugababes",
+   "To Where You Are - Josh Groban",
+   "Could Well Be In - The Streets"
+  ]
+ },
+ {
+  "feature": 2722,
+  "class": "shared",
+  "rel_norm": 0.3601585626602173,
+  "r_fused_v": -0.01743876285079826,
+  "r_fused_a": -0.006845499156452619,
+  "r_human_v": NaN,
+  "freq": 0.0015587592752126338,
+  "top_songs": [
+   "JEFFER DRIVE - $uicideboy$",
+   "Behold a Pale Horse - $uicideboy$",
+   "AITE, BET. - $uicideboy$",
+   "Kill Yourself - Part II - $uicideboy$",
+   "Magazine - $uicideboy$",
+   "THE CRESCENT MOON AND THE RISING SUN - $uicideboy$",
+   "FUCK BOY BLOOD BATH - $uicideboy$",
+   "I Will Celebrate for Stepping on Broken Glass and Slipping on Stomach Soaked Floors - $uicideboy$"
+  ]
+ },
+ {
+  "feature": 543,
+  "class": "shared",
+  "rel_norm": 0.3874455392360687,
+  "r_fused_v": 0.01647738162612835,
+  "r_fused_a": 0.009490699677417367,
+  "r_human_v": NaN,
+  "freq": 0.000773430174723826,
+  "top_songs": [
+   "Mr Disco - New Order",
+   "Mr Disco - 2015 Remastered Version - New Order",
+   "Mr. Disco - New Order",
+   "Lost Faith - Bob Mould",
+   "I'm Eighteen - Alice Cooper",
+   "The Getaway - Hilary Duff",
+   "Under the Gun - Electric Guest",
+   "Messiah (Ao Vivo) - Wanessa"
+  ]
+ },
+ {
+  "feature": 628,
+  "class": "shared",
+  "rel_norm": 0.46535831689834595,
+  "r_fused_v": 0.0027896745678194722,
+  "r_fused_a": -0.015450627457398678,
+  "r_human_v": NaN,
+  "freq": 0.000190382812239711,
+  "top_songs": [
+   "Blowin' in the Wind - Bob Dylan",
+   "See That My Grave Is Kept Clean - Bob Dylan",
+   "Blowin' In the Wind - Peter, Paul & Mary",
+   "Fixin' to Die - Bob Dylan",
+   "House of the Risin' Sun - Bob Dylan",
+   "Blowin' in the Wind - Cher",
+   "Honey, Just Allow Me One More Chance - Bob Dylan",
+   "Just One Fix - Ministry"
+  ]
+ },
+ {
+  "feature": 3397,
+  "class": "shared",
+  "rel_norm": 0.41176527738571167,
+  "r_fused_v": -0.005881949449381741,
+  "r_fused_a": -0.014350409304835044,
+  "r_human_v": NaN,
+  "freq": 9.043183581386273e-05,
+  "top_songs": [
+   "Are You Lonesome Tonight? - Elvis Presley",
+   "Are You Lonesome Tonight - Elvis Presley",
+   "Are You Lonesome Tonight? - Remastered - Elvis Presley",
+   "Are You Lonesome Tonight? (First 'Sit-Down' Show) - Live - Elvis Presley",
+   "Keep Me There - Nicolas Jaar",
+   "Awkward Conversations (Best Day) - Never Shout Never",
+   "I Never Talk to Strangers - Tom Waits",
+   "gray - slenderbodies"
+  ]
+ },
+ {
+  "feature": 2905,
+  "class": "shared",
+  "rel_norm": 0.381621390581131,
+  "r_fused_v": 0.013993432179840084,
+  "r_fused_a": 0.008070798070005662,
+  "r_human_v": NaN,
+  "freq": 0.00036886669871444007,
+  "top_songs": [
+   "Dancing in the Street - David Bowie",
+   "Slave to the Rhythm (original version) - Michael Jackson",
+   "Suitable - Nick J.D. Hodgson",
+   "Smut! - Neon Indian",
+   "Bring Night - Sia",
+   "Living for the Night - Marietta Fafouti",
+   "We're Not Gonna Sleep Tonight - Emma Bunton",
+   "Angel Eyes - Love and Theft"
+  ]
+ },
+ {
+  "feature": 3077,
+  "class": "shared",
+  "rel_norm": 0.3351387083530426,
+  "r_fused_v": -0.008269807303134449,
+  "r_fused_a": -0.013798104056502588,
+  "r_human_v": NaN,
+  "freq": 0.00010947011703783382,
+  "top_songs": [
+   "On The Evening Train - Johnny Cash",
+   "Razor - Foo Fighters",
+   "I'm Free from the Chain Gang Now - Johnny Cash",
+   "Annabelle Lee - Marissa Nadler",
+   "As Embers Dress The Sky - Agalloch",
+   "untitled 01 | 08.19.2014. - Kendrick Lamar",
+   "Hope - Old Sea Brigade",
+   "Rivers and Roads - The Head and the Heart"
+  ]
+ },
+ {
+  "feature": 2330,
+  "class": "shared",
+  "rel_norm": 0.49303463101387024,
+  "r_fused_v": 0.01371932769026209,
+  "r_fused_a": -0.004924118618797564,
+  "r_human_v": NaN,
+  "freq": 5.71148436719133e-05,
+  "top_songs": [
+   "Why Don't We Do It in the Road - The Beatles",
+   "Why Don't We Do It in the Road? - The Beatles",
+   "Why Don't We Do It In The Road? - Remastered 2009 - The Beatles",
+   "Why Don't We Do It In The Road? - 2018 Mix - The Beatles",
+   "Visions Of China - Japan",
+   "One Night - Elvis Presley",
+   "Wonders - The Script",
+   "Worker's Song - Dropkick Murphys"
+  ]
+ },
+ {
+  "feature": 3770,
+  "class": "lyrics_only",
+  "rel_norm": 0.9817339181900024,
+  "r_fused_v": -0.03414197872095447,
+  "r_fused_a": -0.17980080740170923,
+  "r_human_v": NaN,
+  "freq": 0.06301671085134435,
+  "top_songs": [
+   "Swallow Song - Vashti Bunyan",
+   "Have Yourself a Merry Little Christmas - Sam Smith",
+   "Sisotowbell Lane - Joni Mitchell",
+   "Summer Wind - Frank Sinatra",
+   "Hickory Wind - The Byrds",
+   "Softly - Sibylle Baier",
+   "The Summer Wind - Madeleine Peyroux",
+   "A Distant Flame Before the Sun - Summoning"
+  ]
+ },
+ {
+  "feature": 833,
+  "class": "lyrics_only",
+  "rel_norm": 0.9853712916374207,
+  "r_fused_v": -0.10415951909732128,
+  "r_fused_a": 0.1678444325799425,
+  "r_human_v": NaN,
+  "freq": 0.10419175356848784,
+  "top_songs": [
+   "Cave Canem - Stick to Your Guns",
+   "Hands Of Gold - Delain",
+   "No One - Fear Factory",
+   "Whisper - The Dear Hunter",
+   "Le Vertige Du Vide - Rome",
+   "The Rapture Of Ghosts - Immolation",
+   "Zero Signal - Fear Factory",
+   "Predict the Day - Ladytron"
+  ]
+ },
+ {
+  "feature": 1093,
+  "class": "lyrics_only",
+  "rel_norm": 0.9728533625602722,
+  "r_fused_v": -0.140008682202569,
+  "r_fused_a": 0.1520191144295339,
+  "r_human_v": NaN,
+  "freq": 0.06817846484819351,
+  "top_songs": [
+   "Plastic Plant - Thee Oh Sees",
+   "Cleanse The Soul - Slayer",
+   "Seeker's Reflection - Waste of Space Orchestra",
+   "The Drone Kingdom - The Moth Gatherer",
+   "Vessels - Julien Baker",
+   "Strength of Fates - Neurosis",
+   "Convergence - Obscura",
+   "The Last Milestone - Leprous"
+  ]
+ },
+ {
+  "feature": 1432,
+  "class": "lyrics_only",
+  "rel_norm": 0.9842860698699951,
+  "r_fused_v": -0.09218868210762467,
+  "r_fused_a": 0.1520062350384305,
+  "r_human_v": NaN,
+  "freq": 0.09528897731112836,
+  "top_songs": [
+   "Apnea - Currents",
+   "Internet Friends - Knife Party",
+   "Waiting Around To Die - Power Trip",
+   "Sweet Revenge - Mot\u00f6rhead",
+   "Craft of Mourning - Cult Leader",
+   "Richard - Bratmobile",
+   "Platypus (I Hate You) - Green Day",
+   "Do Your Worst - Zebrahead"
+  ]
+ },
+ {
+  "feature": 2274,
+  "class": "lyrics_only",
+  "rel_norm": 0.980139970779419,
+  "r_fused_v": 0.1467059568049637,
+  "r_fused_a": 0.038909830790752484,
+  "r_human_v": NaN,
+  "freq": 0.07043688095838707,
+  "top_songs": [
+   "Toys and Flavors - The Hellacopters",
+   "On a Slow Night - Metric",
+   "Hooray for Hollywood - Neon Trees",
+   "The Bucket - Kings of Leon",
+   "Agent Orange - Tori Amos",
+   "Nu-di-ty - Kylie Minogue",
+   "Bellbottoms - The Jon Spencer Blues Explosion",
+   "Top Of The Pops - The Rezillos"
+  ]
+ },
+ {
+  "feature": 6,
+  "class": "lyrics_only",
+  "rel_norm": 0.974733293056488,
+  "r_fused_v": 0.13949702302307146,
+  "r_fused_a": -0.01457687533726117,
+  "r_human_v": NaN,
+  "freq": 0.07070579668067567,
+  "top_songs": [
+   "Down South Jukin' - Lynyrd Skynyrd",
+   "Long Tall Sally - The Beatles",
+   "Sunshine - Matt Costa",
+   "Come Dance with Me - Frank Sinatra",
+   "Long Tall Sally - Elvis Presley",
+   "Sunday Girl - Blondie",
+   "Maybe So, Maybe No - Mayer Hawthorne",
+   "Come On Over To My Place - The Drifters"
+  ]
+ },
+ {
+  "feature": 1247,
+  "class": "lyrics_only",
+  "rel_norm": 0.9745928049087524,
+  "r_fused_v": -0.09765943099820854,
+  "r_fused_a": 0.13832928774951891,
+  "r_human_v": NaN,
+  "freq": 0.05288834524019172,
+  "top_songs": [
+   "Suffocate - Daybreak Embrace",
+   "Nuclear - Mike Oldfield",
+   "Give up on Joy - Shadow Domain",
+   "Message in Blood - Pantera",
+   "Massacre - Thin Lizzy",
+   "Fire Lances of the Ancient Hyperzephyrians - The Sword",
+   "The Trauma - Pestilence",
+   "A Demon's Fate - Within Temptation"
+  ]
+ },
+ {
+  "feature": 3265,
+  "class": "lyrics_only",
+  "rel_norm": 0.9660633206367493,
+  "r_fused_v": 0.13596988689413908,
+  "r_fused_a": 0.028732484712765762,
+  "r_human_v": NaN,
+  "freq": 0.06676249268216065,
+  "top_songs": [
+   "want more - ShyGirl",
+   "Sooner or Later - Madonna",
+   "Show It 2 Me - Night Club",
+   "Take Me - Aly & AJ",
+   "All Over - CRUISR",
+   "Bugatti - Tiga",
+   "Dirty Mind - Boy Epic",
+   "Secret (Take You Home) - Kylie Minogue"
+  ]
+ },
+ {
+  "feature": 2701,
+  "class": "audio_only",
+  "rel_norm": 0.03811224550008774,
+  "r_fused_v": -0.07698068090590698,
+  "r_fused_a": -0.23634352975949363,
+  "r_human_v": NaN,
+  "freq": 0.022784063054787414,
+  "top_songs": [
+   "Jesus Loves Me - Film Version - Whitney Houston",
+   "Chemicals - Gregory Alan Isakov",
+   "You Will Become - Glen Hansard",
+   "Purple Rain - Piano & A Microphone 1983 Version - Prince",
+   "Oxford Town - Bob Dylan",
+   "I'm Getting Ready - Michael Kiwanuka",
+   "In the Warm Room - Kate Bush",
+   "Marie - Randy Newman"
+  ]
+ },
+ {
+  "feature": 3713,
+  "class": "audio_only",
+  "rel_norm": 0.02242111600935459,
+  "r_fused_v": -0.07119424302830958,
+  "r_fused_a": -0.22238115787001111,
+  "r_human_v": NaN,
+  "freq": 0.04022312865594494,
+  "top_songs": [
+   "Santa Fe - Jeremy Jordan",
+   "My Own Face Inside The Trees - The Clientele",
+   "Ramblin\u2019 (Wo)man - Cat Power",
+   "Congratulations - Paul Simon",
+   "It's Easy to Remember - Billie Holiday",
+   "The Old Man's Back Again (Dedicated To The Neo-Stalinist Regime) - Scott Walker",
+   "Purple People - Tori Amos",
+   "Requiem on Water - Imperial Mammoth"
+  ]
+ },
+ {
+  "feature": 3507,
+  "class": "audio_only",
+  "rel_norm": 0.05848274379968643,
+  "r_fused_v": -0.09656824235003028,
+  "r_fused_a": -0.20157519579766964,
+  "r_human_v": NaN,
+  "freq": 0.022013012665216585,
+  "top_songs": [
+   "Don't Go to Strangers - Joni Mitchell",
+   "Beauty And The Beast - Angela Lansbury",
+   "Catch You (Orchestral Version) - Sophie Ellis-Bextor",
+   "My Funny Valentine - Ella Fitzgerald",
+   "Don't Explain - Billie Holiday",
+   "How Does A Moment Last Forever - C\u00e9line Dion",
+   "Someone To Watch Over Me - Ella Fitzgerald",
+   "Letter Home - Childish Gambino"
+  ]
+ },
+ {
+  "feature": 1442,
+  "class": "audio_only",
+  "rel_norm": 0.07400023937225342,
+  "r_fused_v": -0.08090274534852857,
+  "r_fused_a": -0.19310709617847083,
+  "r_human_v": NaN,
+  "freq": 0.019326235227483664,
+  "top_songs": [
+   "One More Time To Live - The Moody Blues",
+   "The Banished Heart - Oceans of Slumber",
+   "Lord Can You Hear Me? - Spacemen 3",
+   "Courtyard - Bobbie Gentry",
+   "Turning Backs - Vashti Bunyan",
+   "Wish I Could - Norah Jones",
+   "Honeybee - Connie Converse",
+   "Someday Sometimes - Syd Matters"
+  ]
+ },
+ {
+  "feature": 2132,
+  "class": "audio_only",
+  "rel_norm": 0.03217393532395363,
+  "r_fused_v": -0.06408888535327514,
+  "r_fused_a": -0.18526336315185277,
+  "r_human_v": NaN,
+  "freq": 0.01764848669462121,
+  "top_songs": [
+   "Agent Orange - Tori Amos",
+   "You Are My Sunshine - Jasmine Thompson",
+   "Thank You - Ashanti",
+   "I'm Not That Girl - Idina Menzel",
+   "Anti-Lullaby - Karen O",
+   "I Have a Dream - Amanda Seyfried",
+   "hymn 2 - Teen Suicide",
+   "If I Fell - Evan Rachel Wood"
+  ]
+ },
+ {
+  "feature": 3335,
+  "class": "audio_only",
+  "rel_norm": 0.044026292860507965,
+  "r_fused_v": -0.075688882537321,
+  "r_fused_a": -0.1849320407422019,
+  "r_human_v": NaN,
+  "freq": 0.011418209164076668,
+  "top_songs": [
+   "I've Got A Crush On You - Ella Fitzgerald",
+   "Have Yourself a Merry Little Christmas - Sam Smith",
+   "Endless Road - Bonus Track - Angel Olsen",
+   "Last Night When We Were Young - Frank Sinatra",
+   "In Love With Another Man - Jazmine Sullivan",
+   "Endless Road - Angel Olsen",
+   "God Bless The Child - Shania Twain",
+   "Can't Help Falling In Love - Pentatonix"
+  ]
+ },
+ {
+  "feature": 1712,
+  "class": "audio_only",
+  "rel_norm": 0.04539058357477188,
+  "r_fused_v": -0.08782161775784908,
+  "r_fused_a": 0.17683879024970103,
+  "r_human_v": NaN,
+  "freq": 0.027393706896141415,
+  "top_songs": [
+   "Looking Down The Barrel Of Today - Hatebreed",
+   "Chaos Reigns - Trivium",
+   "Gates of Paradise - While She Sleeps",
+   "Protomech - Fear Factory",
+   "The Ocean Above - Fallujah",
+   "Architects of Hate - Flotsam and Jetsam",
+   "Vanitas - Revocation",
+   "Greater Distance - The Ghost Inside"
+  ]
+ },
+ {
+  "feature": 3113,
+  "class": "audio_only",
+  "rel_norm": 0.04863414913415909,
+  "r_fused_v": -0.07732192425718587,
+  "r_fused_a": -0.1762760910928204,
+  "r_human_v": NaN,
+  "freq": 0.01802925231910063,
+  "top_songs": [
+   "Perfectly out of Key - The Maine",
+   "Lost Souls - Loreena McKennitt",
+   "Sailing Away - Avec",
+   "Night - Adna",
+   "Stop And Stare - Fenech-Soler",
+   "Keep on Walking - Passenger",
+   "Organs - Of Monsters and Men",
+   "She Used to be Mine - Sara Bareilles"
+  ]
+ }
+]

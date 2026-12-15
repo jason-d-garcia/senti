@@ -1,4 +1,4 @@
-# Crosscoder results (first pass: catalogue and 15k-song Music4All subset)
+# Crosscoder results: catalogue, Music4All (15k and full 84k), and two follow-ups
 
 Run on BYU ORC, 2026-12-14. Per-run numbers: `results/sweep_*.jsonl`; per-dataset reports, figures and top songs:
 `results/<dataset>_F<size>/`. Full Music4All (84k English songs) is running and will be added.
@@ -64,7 +64,68 @@ shuffled-pair null) also finds many cross-model pairs (Music4All F=4096: 879 of 
 those matched features are no more emotional than the rest (median |r| 0.017 vs 0.022). The crosscoder gives a
 direct per-feature shared/specific label and a null to compare against, which post-hoc matching does not.
 
+## 6. Full Music4All (84,075 English songs, 420,206 clips)
+Trimmed sweep (F 1024/4096, λ 0.1/0.2/0.5, 10 epochs). Shared features vs the shuffled-pair null:
+
+| F | λ | shared (real) | shared (null) |
+|---|---|---|---|
+| 4096 | 0.1 | 499 | 184 |
+| 4096 | 0.2 | 808 | 110 |
+| 4096 | 0.5 | 431 | 15 |
+| 1024 | 0.2 | 15 | 0 |
+| 1024 | 0.5 | 87 | 1 |
+
+The excess over the null is the clearest of any run (7x at F=4096, λ=0.2). But these shared features carry almost no
+emotion: median |r| with Spotify valence/energy is 0.004 (lyrics-only 0.035, audio-only 0.046), and a probe on the
+shared class alone predicts valence at r=0.02 and energy at r=0.03 (lyrics-only 0.41/0.46, audio-only 0.63/0.79).
+Their top songs show why: at this scale many shared features are **song-identity detectors**. They fire on one song
+and its remasters, live takes and covers ("Are You Lonesome Tonight?" x4, "Why Don't We Do It in the Road?" x4,
+"I Fall in Love Too Easily" by Chet Baker and Miles Davis) or on one artist ($uicideboy$, Bob Dylan). Music4All holds
+many versions of the same song with identical lyrics and near-identical audio, so "this song" is the cheapest thing
+both models agree on. Separate SAEs agree: 454 of 3,247 lyrics features match an audio feature above the null, and
+those matched features are less emotional than the rest (median |r| 0.008 vs 0.014).
+
+## 7. Follow-up A: hierarchical / residual crosscoder
+Idea: if the first crosscoder's shared layer is genre, subtract what it reconstructs from both models and train a
+second crosscoder on the residual to find finer shared structure (related to feature splitting, Matryoshka SAEs and
+stacked/residual SAEs). Result: the first layer's 1,170 shared features (relative norm 0.3 to 0.7, F=4096, λ=0.2)
+explain only 0.6% of lyrics variance and 0.8% of audio variance. Removing them barely changes the data, and the
+second crosscoder finds almost the same picture again: 767 shared vs 102 null, shared-class probes r≈0 for valence and
+energy. So the shared layer is a sparse set of rare, specific features rather than a broad genre subspace, and linear
+subtraction does not peel it off. A version that works would need to remove the *direction* of shared features from
+the inputs (projection) or train the second layer on the first layer's codes; that is the natural next step.
+
+## 8. Follow-up B: crosscoders within one genre
+Same pipeline on songs whose first Music4All genre tag is pop (11,258 songs), rock (7,672), electronic (3,951) or
+indie rock (3,745); F=1024, 40 epochs, each with its own null.
+
+| Genre | shared (real, λ=0.2) | shared (null) | probe valence: shared / lyrics / audio / all | probe energy: shared / lyrics / audio / all |
+|---|---|---|---|---|
+| pop | 91 | 29 | 0.27 / 0.32 / 0.65 / 0.64 | 0.28 / 0.39 / 0.73 / 0.74 |
+| rock | 129 | 54 | 0.27 / 0.28 / 0.56 / 0.57 | 0.39 / 0.36 / 0.73 / 0.74 |
+| electronic | 244 | 120 | 0.37 / 0.25 / 0.58 / 0.59 | 0.37 / 0.23 / 0.65 / 0.65 |
+| indie rock | 236 | 120 | 0.30 / 0.17 / 0.53 / 0.52 | 0.47 / 0.17 / 0.71 / 0.70 |
+
+With genre held fixed the two models still share 2 to 3 times more features than chance, and here the shared features
+do carry some emotion: their probes match or beat the lyrics-only features in every genre (electronic and indie rock
+clearly), though the audio-only features stay best. Top songs of within-genre shared features look like quiet,
+acoustic, low-energy subclusters (Vanessa Carlton, Billie Marten, Everything But the Girl in pop; Simon & Garfunkel,
+an acoustic Deftones, Matt Maltese in rock), with mostly negative correlation to energy. Taking genre out of the
+picture therefore lets a softness/intensity axis show up as shared, which is the closest thing to a shared
+emotion feature in this project.
+
+## Overall
+1. Lyrics BERT and audio MERT share real, sparse features (every data set beats the shuffled null).
+2. Across the whole collection, those features are style and song identity, not mood: genre on the 15k subset, specific
+   songs and artists on the full 84k set.
+3. Emotion lives mostly in model-specific features, the audio side especially.
+4. Holding genre fixed exposes shared features with some arousal content; peeling off the first layer by subtraction
+   does not.
+
 ## Caveats
 - Music4All pairing is within-song, not time-aligned; the catalogue's is time-aligned but small.
 - One seed per configuration so far; F=4096 on the catalogue is heavily overcomplete for 7k clips.
 - The relative-norm thresholds (0.1 / 0.3 / 0.7 / 0.9) are a convention; the null comparison is what carries weight.
+- Music4All has many duplicate recordings of one song (remasters, live takes, covers). They were not deduplicated,
+  and they drive many of the 84k shared features; deduplicating by title before training is the obvious fix.
+- The 84k and residual sweeps ran 10 epochs; the within-genre ones 40.
