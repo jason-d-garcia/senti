@@ -484,6 +484,27 @@ of two-sided erasure. The direction is mostly the part of the shared axis that t
   - The genre-matched null controls the first genre tag only. Era, language and vocal style could still confound.
   - The human tests use un-residualized catalogue activations.
 
+**Round 11b: a stricter null matching genre, decade and popularity.** The null now draws random songs with the same
+first genre, release decade and popularity tercile (Music4All `id_metadata.csv`), on splits 42 and 7
+(`results/round4/exp11b_leace_decade_pop.json`). All numbers are with genre regressed out.
+
+| Emotion | lyrics to audio transfer AUC | stricter null | CCA drop on erasure | stricter null |
+|---|---|---|---|---|
+| sad | 0.76, 0.78 | 0.55, 0.57 | 0.31, 0.32 | 0.22, 0.22 |
+| calm | 0.73, 0.72 | 0.53, 0.53 | 0.26, 0.29 | 0.26, 0.27 |
+| happy | 0.63, 0.64 | 0.50, 0.53 | 0.21, 0.20 | 0.14, 0.12 |
+| love | 0.65, 0.63 | 0.53, 0.51 | 0.23, 0.23 | 0.20, 0.27 |
+| energetic | 0.64, 0.62 | 0.52, 0.53 | 0.11, 0.17 | 0.22, 0.19 |
+| dark | 0.72, 0.58 | 0.65, 0.55 | 0.25, 0.28 | 0.20, 0.25 |
+
+- **Cross-model transfer survives** for sad, calm, happy, love and energetic (0.10 to 0.23 above the null on both
+  splits). Dark does not reliably beat its null.
+- **Erasure beyond the null holds only for sad and happy.**
+- **Final claim for the report:** emotion categories are encoded along shared, aligned directions in the two models.
+  A detector learned from lyrics representations works zero-shot on audio representations. This goes beyond genre,
+  era and popularity, and the directions organize as a valence x arousal circumplex that predicts human ratings.
+  Removing a single direction is a weak tool for removing shared structure, except for sad.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.

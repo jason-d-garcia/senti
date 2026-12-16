@@ -669,8 +669,8 @@ def exp11(a):
     from sklearn.linear_model import LogisticRegression
     from sklearn.metrics import roc_auc_score
     rows_id = {int(r["song"]): r["id"] for r in csv.DictReader(open(a.songs))}
-    tg = {r["id"]: r for r in csv.DictReader(open(a.tags))}; fams = [k for k in next(iter(tg.values())) if k != "id"]
-    Wb, bb = bert_readout(a.bert); res = {"families": fams, "seeds": {}}
+    tg = {r["id"]: r for r in csv.DictReader(open(a.tags))}; fams = [k for k in next(iter(tg.values())) if k not in ("id", "year", "popularity")]
+    Wb, bb = bert_readout(a.bert); res = {"families": fams, "seeds": {}, "match_by": a.match_by}
     for seed in a.seeds_split:
         S = load_songs(a.acts, a.songs, seed=seed)
         T = np.array([[int(tg[rows_id[int(s_)]][f]) if rows_id[int(s_)] in tg else 0 for f in fams] for s_ in S["ids"]]).astype(bool)
@@ -687,6 +687,15 @@ def exp11(a):
         reg = lambda Z, y: np.linalg.lstsq(np.c_[Z[tr], np.ones(len(tr))], y[tr], rcond=None)[0][:-1]
         ref = {"bert_valence": reg(U, bv), "bert_arousal": reg(U, ba), "spotify_valence_v": reg(V, S["v"]), "spotify_energy_v": reg(V, S["e"])}
         rng = np.random.default_rng(seed)
+        mkey = S["genre"].astype(object)
+        if a.match_by != "genre":      # stronger null: same first genre AND decade (AND popularity tercile)
+            def g(s_, k_, dflt=""):
+                r_ = tg.get(rows_id[int(s_)]); return r_[k_] if r_ and r_.get(k_) else dflt
+            yr = np.array([int(float(g(s_, "year", "0")) // 10) for s_ in S["ids"]])
+            mkey = np.array([f"{ge}|{y}" for ge, y in zip(S["genre"], yr)], dtype=object)
+            if a.match_by == "genre_decade_pop":
+                pp = np.array([float(g(s_, "popularity", "0")) for s_ in S["ids"]]); qp = np.quantile(pp[tr], [1 / 3, 2 / 3])
+                mkey = np.array([f"{k_}|{t}" for k_, t in zip(mkey, np.digitize(pp, qp))], dtype=object)
 
         def cca10(A_, B_): Wu, Wv = cca_fit(A_[tr], B_[tr], 1e-3); return float(np.sum(cca_test(Wu, Wv, A_[te], B_[te], 10)))
         def po(M, v_): q = v_ / np.linalg.norm(v_); return M - np.outer(M @ q, q)
@@ -695,8 +704,8 @@ def exp11(a):
             out = np.zeros(len(m), bool)
             for sp in (tr, va, te):
                 if not genre_matched: out[rng.choice(sp, int(m[sp].sum()), replace=False)] = True; continue
-                for g in np.unique(S["genre"][sp][m[sp]]):
-                    need = int((S["genre"][sp][m[sp]] == g).sum()); pool = sp[(S["genre"][sp] == g) & ~m[sp]]
+                for g_ in np.unique(mkey[sp][m[sp]]):
+                    need = int((mkey[sp][m[sp]] == g_).sum()); pool = sp[(mkey[sp] == g_) & ~m[sp]]
                     if len(pool): out[rng.choice(pool, min(need, len(pool)), replace=False)] = True
             return out
         def xfer(m, A_, B_):     # fit on A_ (train), score B_ (test)
@@ -919,6 +928,7 @@ if __name__ == "__main__":
     ap.add_argument("--dshared", type=int, default=32); ap.add_argument("--sae-f", type=int, nargs="+", default=[32, 64])
     ap.add_argument("--topk", type=int, default=3); ap.add_argument("--draws", type=int, default=10)
     ap.add_argument("--moodpair-space", action="store_true")
+    ap.add_argument("--match-by", default="genre", choices=["genre", "genre_decade", "genre_decade_pop"])
     ap.add_argument("--seeds-split", type=int, nargs="+", default=[42, 7, 13])
     ap.add_argument("--tags"); ap.add_argument("--m-atoms", type=int, default=3)
     ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
