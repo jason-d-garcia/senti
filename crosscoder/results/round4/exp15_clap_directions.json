@@ -1,0 +1,889 @@
+{
+ "families": [
+  "sad",
+  "happy",
+  "calm",
+  "love",
+  "dark",
+  "energetic"
+ ],
+ "seeds": {
+  "42": {
+   "base": {
+    "cca": 0.5585978144040857,
+    "cca_genre_removed": 0.3577557697652484
+   },
+   "emotions": {
+    "sad": {
+     "n": 211,
+     "cca_drop": 0.07405723019283555,
+     "cca_drop_genre_removed": 0.09028192685572511,
+     "cca_drop_lyrics_side_only": 0.07537179710212472,
+     "auc_v_after_u_only_erasure": 0.5885151116951379,
+     "auc_u": 0.5100394218134033,
+     "auc_v": 0.5885151116951379,
+     "cos_u_v": 0.636363435989731,
+     "xfer_lyrics_to_audio": 0.6207621550591327,
+     "xfer_audio_to_lyrics": 0.50688567674113,
+     "xfer_genre_removed_l2a": 0.6155847568988173,
+     "cos_with_refs": {
+      "bert_valence": -0.46105062832444704,
+      "bert_arousal": -0.5638127235517283,
+      "spotify_valence_v": -0.5480360859259431,
+      "spotify_energy_v": -0.6195288301799954
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.03162664298166794,
+        0.04165593118855378
+       ],
+       "cca_drop_genre_removed": [
+        0.06174522618856104,
+        0.04643226757402261
+       ],
+       "cos_u_v": [
+        0.18430876839408555,
+        0.14845882979397998
+       ],
+       "xfer_lyrics_to_audio": [
+        0.4983810775295664,
+        0.03051942025526617
+       ],
+       "xfer_genre_removed_l2a": [
+        0.49587647831800263,
+        0.030534235801510694
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.05614613732021613,
+        0.02470190789304868
+       ],
+       "cca_drop_genre_removed": [
+        0.06321020219794846,
+        0.023210917774828848
+       ],
+       "cos_u_v": [
+        0.28342133059662367,
+        0.12208732229366379
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5772140048680022,
+        0.06301338937879934
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5647319478250015,
+        0.07167603918048897
+       ]
+      }
+     }
+    },
+    "happy": {
+     "n": 86,
+     "cca_drop": 0.10544144755333723,
+     "cca_drop_genre_removed": 0.056712212313891786,
+     "cca_drop_lyrics_side_only": 0.039283413449640814,
+     "auc_v_after_u_only_erasure": 0.4311053428509626,
+     "auc_u": 0.553969284014709,
+     "auc_v": 0.4311053428509626,
+     "cos_u_v": -0.01202935251208205,
+     "xfer_lyrics_to_audio": 0.4516547696301103,
+     "xfer_audio_to_lyrics": 0.563811377893143,
+     "xfer_genre_removed_l2a": 0.46019900497512434,
+     "cos_with_refs": {
+      "bert_valence": 0.1535756461521382,
+      "bert_arousal": 0.203283980245632,
+      "spotify_valence_v": 0.45962729142374076,
+      "spotify_energy_v": 0.21902803656155093
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.004962075324753079,
+        0.030260475441674907
+       ],
+       "cca_drop_genre_removed": [
+        0.03528766076755844,
+        0.01913352492022449
+       ],
+       "cos_u_v": [
+        0.10378229267060957,
+        0.12872936848943659
+       ],
+       "xfer_lyrics_to_audio": [
+        0.46294613887086306,
+        0.049275086945686934
+       ],
+       "xfer_genre_removed_l2a": [
+        0.4535582954791261,
+        0.04058726183511253
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.07550837569158386,
+        0.057223436677627325
+       ],
+       "cca_drop_genre_removed": [
+        0.023468294170258107,
+        0.03634969662260974
+       ],
+       "cos_u_v": [
+        0.23787007536941332,
+        0.13049955196176724
+       ],
+       "xfer_lyrics_to_audio": [
+        NaN,
+        NaN
+       ],
+       "xfer_genre_removed_l2a": [
+        NaN,
+        NaN
+       ]
+      }
+     }
+    },
+    "calm": {
+     "n": 394,
+     "cca_drop": 0.1344016390692485,
+     "cca_drop_genre_removed": 0.13713920524229445,
+     "cca_drop_lyrics_side_only": 0.13440901672079197,
+     "auc_v_after_u_only_erasure": 0.6755892497844208,
+     "auc_u": 0.5587393408067451,
+     "auc_v": 0.6755892497844208,
+     "cos_u_v": 0.6946848708592707,
+     "xfer_lyrics_to_audio": 0.7085968190092938,
+     "xfer_audio_to_lyrics": 0.5077668391300182,
+     "xfer_genre_removed_l2a": 0.6330003832518923,
+     "cos_with_refs": {
+      "bert_valence": -0.17696877003864092,
+      "bert_arousal": -0.7167513903741338,
+      "spotify_valence_v": -0.2423327307677733,
+      "spotify_energy_v": -0.8655309777682354
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.02202503399706628,
+        0.019291529863213017
+       ],
+       "cca_drop_genre_removed": [
+        0.05570044562694888,
+        0.018387492363649886
+       ],
+       "cos_u_v": [
+        0.17211656000559267,
+        0.19069720445418759
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5179110376544984,
+        0.02918957497730893
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5152402510299894,
+        0.026199798912801622
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.07472371449369261,
+        0.014084439273502612
+       ],
+       "cca_drop_genre_removed": [
+        0.023955347415266715,
+        0.037881463878424004
+       ],
+       "cos_u_v": [
+        0.3594520605293056,
+        0.1523235445612624
+       ],
+       "xfer_lyrics_to_audio": [
+        0.502600978201017,
+        0.03825030382896061
+       ],
+       "xfer_genre_removed_l2a": [
+        0.4515304635118064,
+        0.029173666301414325
+       ]
+      }
+     }
+    },
+    "love": {
+     "n": 463,
+     "cca_drop": 0.1771733547038985,
+     "cca_drop_genre_removed": 0.06412725395241536,
+     "cca_drop_lyrics_side_only": 0.11282081780158415,
+     "auc_v_after_u_only_erasure": 0.6482855990318677,
+     "auc_u": 0.6725645421540944,
+     "auc_v": 0.6482855990318677,
+     "cos_u_v": 0.7622922630572048,
+     "xfer_lyrics_to_audio": 0.6073315853166601,
+     "xfer_audio_to_lyrics": 0.6923305768455021,
+     "xfer_genre_removed_l2a": 0.5528640580879387,
+     "cos_with_refs": {
+      "bert_valence": 0.4589292349515386,
+      "bert_arousal": -0.17132365830483534,
+      "spotify_valence_v": 0.2904223503236647,
+      "spotify_energy_v": -0.44042848070699686
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.05190308140337213,
+        0.03425135398023312
+       ],
+       "cca_drop_genre_removed": [
+        0.06695331819731179,
+        0.027511726698278168
+       ],
+       "cos_u_v": [
+        0.12807997447246938,
+        0.1244614797132734
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5124354578459056,
+        0.041160779446025586
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5068091972569585,
+        0.041006689976052446
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.22253980641113252,
+        0.01653765895002043
+       ],
+       "cca_drop_genre_removed": [
+        0.0849678562962356,
+        0.020339209111216592
+       ],
+       "cos_u_v": [
+        0.7093325860988887,
+        0.041599576820881404
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5918934253491118,
+        0.04133044099862536
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5141532155346101,
+        0.03317432158712631
+       ]
+      }
+     }
+    },
+    "dark": {
+     "n": 100,
+     "cca_drop": 0.142351741828513,
+     "cca_drop_genre_removed": 0.12418496274790433,
+     "cca_drop_lyrics_side_only": 0.08816121288459017,
+     "auc_v_after_u_only_erasure": 0.5808067664281067,
+     "auc_u": 0.49466493168510084,
+     "auc_v": 0.5808067664281067,
+     "cos_u_v": 0.30239941293277683,
+     "xfer_lyrics_to_audio": 0.529017566688354,
+     "xfer_audio_to_lyrics": 0.48028627195836043,
+     "xfer_genre_removed_l2a": 0.5629147690305791,
+     "cos_with_refs": {
+      "bert_valence": -0.6148500271061742,
+      "bert_arousal": -0.2032348454541358,
+      "spotify_valence_v": -0.48643096618042464,
+      "spotify_energy_v": 0.0016237527390807692
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.045671041428798353,
+        0.02964641789420822
+       ],
+       "cca_drop_genre_removed": [
+        0.07029238032789312,
+        0.018428743572598907
+       ],
+       "cos_u_v": [
+        0.2138199291340866,
+        0.14361420847280518
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5266948601171112,
+        0.043907840736936314
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5229082628497073,
+        0.05704422745210987
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.08353863482181792,
+        0.03487108031183863
+       ],
+       "cca_drop_genre_removed": [
+        0.07369447988748981,
+        0.009302406318140746
+       ],
+       "cos_u_v": [
+        0.16656028377753135,
+        0.15066681904579537
+       ],
+       "xfer_lyrics_to_audio": [
+        NaN,
+        NaN
+       ],
+       "xfer_genre_removed_l2a": [
+        NaN,
+        NaN
+       ]
+      }
+     }
+    },
+    "energetic": {
+     "n": 146,
+     "cca_drop": 0.0843732147008806,
+     "cca_drop_genre_removed": 0.09769251646255045,
+     "cca_drop_lyrics_side_only": 0.04169355548180764,
+     "auc_v_after_u_only_erasure": 0.5278354479046521,
+     "auc_u": 0.4352172241445598,
+     "auc_v": 0.5278354479046521,
+     "cos_u_v": -0.042794164848287665,
+     "xfer_lyrics_to_audio": 0.37335640138408305,
+     "xfer_audio_to_lyrics": 0.6205690119184929,
+     "xfer_genre_removed_l2a": 0.3533256439830834,
+     "cos_with_refs": {
+      "bert_valence": -0.06599209588745324,
+      "bert_arousal": 0.11172240333854071,
+      "spotify_valence_v": 0.3741415213709746,
+      "spotify_energy_v": 0.17372718502964252
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.020699993736387513,
+        0.026352719877754772
+       ],
+       "cca_drop_genre_removed": [
+        0.04508212556200057,
+        0.013715145764701706
+       ],
+       "cos_u_v": [
+        0.05427150008543925,
+        0.20519690168407928
+       ],
+       "xfer_lyrics_to_audio": [
+        0.4539407920030758,
+        0.06972815415508687
+       ],
+       "xfer_genre_removed_l2a": [
+        0.4516339869281046,
+        0.06729222855640453
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.041597237651174665,
+        0.04344766589367705
+       ],
+       "cca_drop_genre_removed": [
+        0.030225449551354845,
+        0.03324200536673117
+       ],
+       "cos_u_v": [
+        0.3818033301859858,
+        0.1328638935308202
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5778984323971261,
+        0.03830866935379768
+       ],
+       "xfer_genre_removed_l2a": [
+        0.523754898758981,
+        0.04150731217023197
+       ]
+      }
+     }
+    }
+   },
+   "cos_between_emotions_u": {
+    "sad|happy": -0.236,
+    "sad|calm": 0.611,
+    "sad|love": 0.072,
+    "sad|dark": 0.441,
+    "sad|energetic": -0.076,
+    "happy|calm": -0.076,
+    "happy|love": 0.094,
+    "happy|dark": -0.335,
+    "happy|energetic": -0.312,
+    "calm|love": 0.549,
+    "calm|dark": 0.075,
+    "calm|energetic": -0.179,
+    "love|dark": -0.361,
+    "love|energetic": -0.216,
+    "dark|energetic": 0.19
+   },
+   "cos_between_emotions_v": {
+    "sad|happy": -0.34,
+    "sad|calm": 0.675,
+    "sad|love": -0.023,
+    "sad|dark": 0.271,
+    "sad|energetic": -0.421,
+    "happy|calm": -0.238,
+    "happy|love": 0.33,
+    "happy|dark": -0.244,
+    "happy|energetic": 0.483,
+    "calm|love": 0.449,
+    "calm|dark": 0.303,
+    "calm|energetic": -0.127,
+    "love|dark": -0.108,
+    "love|energetic": 0.279,
+    "dark|energetic": -0.076
+   }
+  },
+  "7": {
+   "base": {
+    "cca": 0.7123312491539328,
+    "cca_genre_removed": 0.4482056931796723
+   },
+   "emotions": {
+    "sad": {
+     "n": 211,
+     "cca_drop": 0.1988950024642222,
+     "cca_drop_genre_removed": 0.12887433462028836,
+     "cca_drop_lyrics_side_only": 0.08995299430047432,
+     "auc_v_after_u_only_erasure": 0.5829590969777886,
+     "auc_u": 0.6571185823522272,
+     "auc_v": 0.5829590969777886,
+     "cos_u_v": 0.5937971858746227,
+     "xfer_lyrics_to_audio": 0.5110753732249059,
+     "xfer_audio_to_lyrics": 0.5743718897924506,
+     "xfer_genre_removed_l2a": 0.5075858720718534,
+     "cos_with_refs": {
+      "bert_valence": -0.5730193491559799,
+      "bert_arousal": -0.6027093657114077,
+      "spotify_valence_v": -0.5424475185594058,
+      "spotify_energy_v": -0.6081227113401988
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.054830409167697144,
+        0.03137496153788775
+       ],
+       "cca_drop_genre_removed": [
+        0.054438866144596684,
+        0.016618944641185178
+       ],
+       "cos_u_v": [
+        0.22873095044897704,
+        0.14300723351688413
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5354472630173565,
+        0.041563814906365786
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5420378686733827,
+        0.046124748592158114
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.07820699417191564,
+        0.030898814462815793
+       ],
+       "cca_drop_genre_removed": [
+        0.03482708332966324,
+        0.03155234458971921
+       ],
+       "cos_u_v": [
+        0.22814248248592336,
+        0.17332702128888172
+       ],
+       "xfer_lyrics_to_audio": [
+        0.46761807917528664,
+        0.06623529851068057
+       ],
+       "xfer_genre_removed_l2a": [
+        0.4824573091623128,
+        0.0758933257015378
+       ]
+      }
+     }
+    },
+    "happy": {
+     "n": 86,
+     "cca_drop": 0.07268204875045803,
+     "cca_drop_genre_removed": 0.03287181895564312,
+     "cca_drop_lyrics_side_only": 0.019771484340331047,
+     "auc_v_after_u_only_erasure": 0.5536541005291005,
+     "auc_u": 0.6589781746031745,
+     "auc_v": 0.5536541005291005,
+     "cos_u_v": 0.29111627245702737,
+     "xfer_lyrics_to_audio": 0.4717261904761905,
+     "xfer_audio_to_lyrics": 0.6040839947089947,
+     "xfer_genre_removed_l2a": 0.4624669312169313,
+     "cos_with_refs": {
+      "bert_valence": 0.29858674573568655,
+      "bert_arousal": 0.3423612443840165,
+      "spotify_valence_v": 0.2942374353784461,
+      "spotify_energy_v": 0.15850030836289036
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.035456845120827696,
+        0.026431974718074163
+       ],
+       "cca_drop_genre_removed": [
+        0.03762609430993532,
+        0.022876858195035377
+       ],
+       "cos_u_v": [
+        0.28191848845238027,
+        0.09595534238059795
+       ],
+       "xfer_lyrics_to_audio": [
+        0.4809027777777778,
+        0.09473254419636859
+       ],
+       "xfer_genre_removed_l2a": [
+        0.45947420634920644,
+        0.09956487862413294
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.0668104371591822,
+        0.029837622880868074
+       ],
+       "cca_drop_genre_removed": [
+        0.004080396233720751,
+        0.02044807753566776
+       ],
+       "cos_u_v": [
+        0.21682329958557572,
+        0.15285232546625035
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5464451058201057,
+        0.05311250639414347
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5292328042328042,
+        0.04009849375232409
+       ]
+      }
+     }
+    },
+    "calm": {
+     "n": 394,
+     "cca_drop": 0.11719685138472513,
+     "cca_drop_genre_removed": 0.04143835389013223,
+     "cca_drop_lyrics_side_only": 0.061898339799054125,
+     "auc_v_after_u_only_erasure": 0.7019691524408505,
+     "auc_u": 0.6239330637915543,
+     "auc_v": 0.7019691524408505,
+     "cos_u_v": 0.66405860626874,
+     "xfer_lyrics_to_audio": 0.6716831386642709,
+     "xfer_audio_to_lyrics": 0.5643530997304582,
+     "xfer_genre_removed_l2a": 0.6293800539083557,
+     "cos_with_refs": {
+      "bert_valence": -0.06778854546797394,
+      "bert_arousal": -0.5866800008960512,
+      "spotify_valence_v": -0.2661977591441299,
+      "spotify_energy_v": -0.876091467851117
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.05095353626316594,
+        0.030267251700502477
+       ],
+       "cca_drop_genre_removed": [
+        0.05344826225886752,
+        0.029821187675136317
+       ],
+       "cos_u_v": [
+        0.3388885928615499,
+        0.08325647880945818
+       ],
+       "xfer_lyrics_to_audio": [
+        0.47689802336028747,
+        0.05119294567391206
+       ],
+       "xfer_genre_removed_l2a": [
+        0.4767932015573525,
+        0.050041811187697335
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.08943215294722888,
+        0.026847329315791896
+       ],
+       "cca_drop_genre_removed": [
+        0.013483207694941124,
+        0.019987389615725597
+       ],
+       "cos_u_v": [
+        0.3885720199763823,
+        0.07816409982744542
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5363700251516497,
+        0.06342768686583773
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5155015534842433,
+        0.05985940495777379
+       ]
+      }
+     }
+    },
+    "love": {
+     "n": 463,
+     "cca_drop": 0.15979207019501984,
+     "cca_drop_genre_removed": 0.0428622984968301,
+     "cca_drop_lyrics_side_only": 0.08344161920083715,
+     "auc_v_after_u_only_erasure": 0.6473018038502351,
+     "auc_u": 0.6568894952251023,
+     "auc_v": 0.6473018038502351,
+     "cos_u_v": 0.856472789878674,
+     "xfer_lyrics_to_audio": 0.643777474609671,
+     "xfer_audio_to_lyrics": 0.6542746703046839,
+     "xfer_genre_removed_l2a": 0.5401950381486536,
+     "cos_with_refs": {
+      "bert_valence": 0.4901216650475499,
+      "bert_arousal": -0.10972503975673832,
+      "spotify_valence_v": 0.28062820177794373,
+      "spotify_energy_v": -0.397175477196251
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.02211030523568285,
+        0.016970699924104663
+       ],
+       "cca_drop_genre_removed": [
+        0.036894340209932895,
+        0.02507482224631314
+       ],
+       "cos_u_v": [
+        0.21438566895581385,
+        0.25088094837751906
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5365873376787429,
+        0.03522229017174803
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5344310545197313,
+        0.03751514019539854
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.22613099981801196,
+        0.04055720301551496
+       ],
+       "cca_drop_genre_removed": [
+        0.03376752399935555,
+        0.0168420284801076
+       ],
+       "cos_u_v": [
+        0.5132146955562202,
+        0.06040301783652473
+       ],
+       "xfer_lyrics_to_audio": [
+        0.6094697462119572,
+        0.02843010300938503
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5062038682093283,
+        0.022178695317947278
+       ]
+      }
+     }
+    },
+    "dark": {
+     "n": 100,
+     "cca_drop": 0.12827140504319356,
+     "cca_drop_genre_removed": 0.050555195171125944,
+     "cca_drop_lyrics_side_only": 0.14503119642028028,
+     "auc_v_after_u_only_erasure": 0.43656765676567655,
+     "auc_u": 0.539009900990099,
+     "auc_v": 0.43656765676567655,
+     "cos_u_v": 0.20938800620668271,
+     "xfer_lyrics_to_audio": 0.37821782178217817,
+     "xfer_audio_to_lyrics": 0.4879207920792079,
+     "xfer_genre_removed_l2a": 0.38957095709570955,
+     "cos_with_refs": {
+      "bert_valence": -0.5242174572705337,
+      "bert_arousal": -0.09067605453499085,
+      "spotify_valence_v": -0.5388418092164337,
+      "spotify_energy_v": -0.13791015991853803
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.03636820793158677,
+        0.018330657013074084
+       ],
+       "cca_drop_genre_removed": [
+        0.01693045084998296,
+        0.012254989089135608
+       ],
+       "cos_u_v": [
+        0.19887002913720875,
+        0.11034979832105374
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5771089108910891,
+        0.09299584114449296
+       ],
+       "xfer_genre_removed_l2a": [
+        0.5861650165016503,
+        0.09887728500303158
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.10977610125092133,
+        0.038561188072448564
+       ],
+       "cca_drop_genre_removed": [
+        0.05156055954842838,
+        0.0374498030359759
+       ],
+       "cos_u_v": [
+        0.21031256813420093,
+        0.13010763605633252
+       ],
+       "xfer_lyrics_to_audio": [
+        NaN,
+        NaN
+       ],
+       "xfer_genre_removed_l2a": [
+        NaN,
+        NaN
+       ]
+      }
+     }
+    },
+    "energetic": {
+     "n": 146,
+     "cca_drop": 0.11628382887251909,
+     "cca_drop_genre_removed": 0.07267234709070747,
+     "cca_drop_lyrics_side_only": 0.03932475139995395,
+     "auc_v_after_u_only_erasure": 0.5780707598443142,
+     "auc_u": 0.6094884112346155,
+     "auc_v": 0.5780707598443142,
+     "cos_u_v": 0.21716146520650784,
+     "xfer_lyrics_to_audio": 0.44363406851572634,
+     "xfer_audio_to_lyrics": 0.652442231494793,
+     "xfer_genre_removed_l2a": 0.47894386198674566,
+     "cos_with_refs": {
+      "bert_valence": 0.03569039560036442,
+      "bert_arousal": 0.23512999754338146,
+      "spotify_valence_v": 0.37026684753224254,
+      "spotify_energy_v": 0.261641396478504
+     },
+     "human": {},
+     "controls": {
+      "random": {
+       "cca_drop": [
+        0.047235186421603334,
+        0.055748656265416335
+       ],
+       "cca_drop_genre_removed": [
+        0.04183967195629168,
+        0.04937632144953009
+       ],
+       "cos_u_v": [
+        0.0589621250577167,
+        0.1182548200974617
+       ],
+       "xfer_lyrics_to_audio": [
+        0.5258424208422455,
+        0.05369950453360794
+       ],
+       "xfer_genre_removed_l2a": [
+        0.526557733440864,
+        0.05377488322226207
+       ]
+      },
+      "genre_matched": {
+       "cca_drop": [
+        0.07254374016468668,
+        0.03593543702929299
+       ],
+       "cca_drop_genre_removed": [
+        0.03832320245290609,
+        0.03327084290353715
+       ],
+       "cos_u_v": [
+        0.21105573305210332,
+        0.13397090802344036
+       ],
+       "xfer_lyrics_to_audio": [
+        0.4833744276153575,
+        0.07500040289041798
+       ],
+       "xfer_genre_removed_l2a": [
+        0.4484012367422018,
+        0.08832518009893699
+       ]
+      }
+     }
+    }
+   },
+   "cos_between_emotions_u": {
+    "sad|happy": -0.337,
+    "sad|calm": 0.293,
+    "sad|love": -0.25,
+    "sad|dark": 0.292,
+    "sad|energetic": -0.237,
+    "happy|calm": -0.043,
+    "happy|love": 0.054,
+    "happy|dark": -0.075,
+    "happy|energetic": 0.045,
+    "calm|love": 0.369,
+    "calm|dark": -0.071,
+    "calm|energetic": -0.293,
+    "love|dark": -0.489,
+    "love|energetic": -0.08,
+    "dark|energetic": 0.227
+   },
+   "cos_between_emotions_v": {
+    "sad|happy": -0.388,
+    "sad|calm": 0.621,
+    "sad|love": -0.011,
+    "sad|dark": 0.436,
+    "sad|energetic": -0.274,
+    "happy|calm": -0.16,
+    "happy|love": 0.376,
+    "happy|dark": -0.191,
+    "happy|energetic": 0.354,
+    "calm|love": 0.326,
+    "calm|dark": 0.382,
+    "calm|energetic": -0.291,
+    "love|dark": -0.026,
+    "love|energetic": 0.43,
+    "dark|energetic": -0.05
+   }
+  }
+ },
+ "match_by": "genre_decade_pop"
+}

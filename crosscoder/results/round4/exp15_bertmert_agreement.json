@@ -1,0 +1,382 @@
+{
+ "bertmert_vs_songshuf": {
+  "threshold_null_p99": 0.11254925280809402,
+  "n_selected_real": 93,
+  "n_selected_null": 4,
+  "n_alive_real": 537,
+  "cross_fvu_real": [
+   0.9500477910041809,
+   0.9567711353302002
+  ],
+  "cross_fvu_null": [
+   1.0078526735305786,
+   1.035685658454895
+  ],
+  "top_agreement_real": [
+   0.33799999952316284,
+   0.35100001096725464,
+   0.3529999852180481,
+   0.3919999897480011,
+   0.3959999978542328
+  ],
+  "spotify_valence": {
+   "selected": 0.5685419875101314,
+   "random_same_size": 0.43602628578232705
+  },
+  "spotify_energy": {
+   "selected": 0.7114136766691963,
+   "random_same_size": 0.4555855531827594
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.13968560593752358,
+   "lyrics_half_energy": 0.1201306704804128,
+   "audio_half_valence": 0.17789491405804586,
+   "audio_half_energy": 0.18268369363081724
+  },
+  "per_side_label_r_same_sign_frac_energy": 0.7849462365591398,
+  "top_features": [
+   {
+    "feature": 826,
+    "agree": 0.3963105380535126,
+    "r_valence": 0.14993274895294714,
+    "r_energy": 0.01153873910841929,
+    "top_songs": [
+     "Really - BLACKPINK",
+     "Do It Like a Dude - Jessie J",
+     "Wifey - Qveen Herby",
+     "Bad Time - Sabrina Carpenter",
+     "On My Mind - Pia Mia",
+     "Relationship Goals - Vanessa White"
+    ]
+   },
+   {
+    "feature": 723,
+    "agree": 0.3917311131954193,
+    "r_valence": -0.17952090300279425,
+    "r_energy": 0.2763083358975664,
+    "top_songs": [
+     "Code of the Slashers - Cannibal Corpse",
+     "Titanium (feat. Sia) - David Guetta",
+     "Barbaric Bludgeonings - Cannibal Corpse",
+     "Into the Fire - Sabaton",
+     "Last Man Standing - Overkill",
+     "Eye of the Tiger - Survivor"
+    ]
+   },
+   {
+    "feature": 306,
+    "agree": 0.3530128300189972,
+    "r_valence": 0.045595131108239415,
+    "r_energy": -0.027047037384103648,
+    "top_songs": [
+     "Where Them $ @ - Dreezy",
+     "D-Boi (Interlude) - OutKast",
+     "Juice & Gin - Valee",
+     "Pasta - AJ Tracey",
+     "Chi Chi - Azealia Banks",
+     "asmr - 21 Savage"
+    ]
+   },
+   {
+    "feature": 572,
+    "agree": 0.35057875514030457,
+    "r_valence": -0.1511576404553458,
+    "r_energy": -0.28498804675046596,
+    "top_songs": [
+     "Some Day One Day - Queen",
+     "Nocturne - Secret Garden",
+     "Fields Of Gold - Eva Cassidy",
+     "The Shadow Of Your Smile - Scott Hamilton",
+     "Carnival Town - Norah Jones",
+     "Girl with the Red Balloon - The Civil Wars"
+    ]
+   },
+   {
+    "feature": 542,
+    "agree": 0.33835098147392273,
+    "r_valence": -0.2253249177193213,
+    "r_energy": 0.21908841954996694,
+    "top_songs": [
+     "What Lies Beyond - Hate Eternal",
+     "Prophet of Hatred - Bolt Thrower",
+     "Anti - Mayhem",
+     "Unholy Paragon - Tsjuder",
+     "The Will to Potency - Krisiun",
+     "Baphomet - Belphegor"
+    ]
+   },
+   {
+    "feature": 558,
+    "agree": 0.3021716773509979,
+    "r_valence": 0.23028894811052605,
+    "r_energy": 0.004573875820351139,
+    "top_songs": [
+     "Rush Rush - Paula Abdul",
+     "Can't Get Enough - Remastered Version - Bad Company",
+     "Fantasy - Mariah Carey",
+     "I Want It All - Karmin",
+     "Fantasy (feat. O.D.B.) - Mariah Carey",
+     "I Want Her - Keith Sweat"
+    ]
+   },
+   {
+    "feature": 516,
+    "agree": 0.2892986238002777,
+    "r_valence": 0.12188267417753244,
+    "r_energy": 0.15063613644386228,
+    "top_songs": [
+     "Let There Be Love - Christina Aguilera",
+     "Superstar - Big Time Rush",
+     "Hit My Heart - Radio Edit - Benassi Bros.",
+     "On the Metro - Girls Aloud",
+     "Perfect Nightmare - Shontelle",
+     "California Gurls - feat. Snoop Dogg - Katy Perry"
+    ]
+   },
+   {
+    "feature": 224,
+    "agree": 0.28785356879234314,
+    "r_valence": 0.29200442234795515,
+    "r_energy": 0.08341090333436463,
+    "top_songs": [
+     "Hoedown Throwdown - Miley Cyrus",
+     "Hey You - Bachman-Turner Overdrive",
+     "Step Up - The Cheetah Girls",
+     "New Day - Alicia Keys",
+     "Red Balloon - Never Shout Never",
+     "Top Of The Pops - The Rezillos"
+    ]
+   }
+  ]
+ },
+ "bertmert_vs_genreshuf": {
+  "threshold_null_p99": 0.3048112690448761,
+  "n_selected_real": 5,
+  "n_selected_null": 8,
+  "n_alive_real": 537,
+  "cross_fvu_real": [
+   0.9500477910041809,
+   0.9567711353302002
+  ],
+  "cross_fvu_null": [
+   0.98051518201828,
+   0.978411078453064
+  ],
+  "top_agreement_real": [
+   0.33799999952316284,
+   0.35100001096725464,
+   0.3529999852180481,
+   0.3919999897480011,
+   0.3959999978542328
+  ],
+  "spotify_valence": {
+   "selected": 0.32009903663806527,
+   "random_same_size": 0.09505336580386484
+  },
+  "spotify_energy": {
+   "selected": 0.3848373335280909,
+   "random_same_size": 0.09877080601311103
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.15633002139872393,
+   "lyrics_half_energy": 0.20511699345947157,
+   "audio_half_valence": 0.1822953534798529,
+   "audio_half_energy": 0.2519197611501283
+  },
+  "per_side_label_r_same_sign_frac_energy": 1.0,
+  "top_features": [
+   {
+    "feature": 826,
+    "agree": 0.3963105380535126,
+    "r_valence": 0.14993274895294714,
+    "r_energy": 0.01153873910841929,
+    "top_songs": [
+     "Really - BLACKPINK",
+     "Do It Like a Dude - Jessie J",
+     "Wifey - Qveen Herby",
+     "Bad Time - Sabrina Carpenter",
+     "On My Mind - Pia Mia",
+     "Relationship Goals - Vanessa White"
+    ]
+   },
+   {
+    "feature": 723,
+    "agree": 0.3917311131954193,
+    "r_valence": -0.17952090300279425,
+    "r_energy": 0.2763083358975664,
+    "top_songs": [
+     "Code of the Slashers - Cannibal Corpse",
+     "Titanium (feat. Sia) - David Guetta",
+     "Barbaric Bludgeonings - Cannibal Corpse",
+     "Into the Fire - Sabaton",
+     "Last Man Standing - Overkill",
+     "Eye of the Tiger - Survivor"
+    ]
+   },
+   {
+    "feature": 306,
+    "agree": 0.3530128300189972,
+    "r_valence": 0.045595131108239415,
+    "r_energy": -0.027047037384103648,
+    "top_songs": [
+     "Where Them $ @ - Dreezy",
+     "D-Boi (Interlude) - OutKast",
+     "Juice & Gin - Valee",
+     "Pasta - AJ Tracey",
+     "Chi Chi - Azealia Banks",
+     "asmr - 21 Savage"
+    ]
+   },
+   {
+    "feature": 572,
+    "agree": 0.35057875514030457,
+    "r_valence": -0.1511576404553458,
+    "r_energy": -0.28498804675046596,
+    "top_songs": [
+     "Some Day One Day - Queen",
+     "Nocturne - Secret Garden",
+     "Fields Of Gold - Eva Cassidy",
+     "The Shadow Of Your Smile - Scott Hamilton",
+     "Carnival Town - Norah Jones",
+     "Girl with the Red Balloon - The Civil Wars"
+    ]
+   },
+   {
+    "feature": 542,
+    "agree": 0.33835098147392273,
+    "r_valence": -0.2253249177193213,
+    "r_energy": 0.21908841954996694,
+    "top_songs": [
+     "What Lies Beyond - Hate Eternal",
+     "Prophet of Hatred - Bolt Thrower",
+     "Anti - Mayhem",
+     "Unholy Paragon - Tsjuder",
+     "The Will to Potency - Krisiun",
+     "Baphomet - Belphegor"
+    ]
+   }
+  ]
+ },
+ "bertmert_vs_moodshuf": {
+  "threshold_null_p99": 0.2959875464439392,
+  "n_selected_real": 6,
+  "n_selected_null": 9,
+  "n_alive_real": 537,
+  "cross_fvu_real": [
+   0.9500477910041809,
+   0.9567711353302002
+  ],
+  "cross_fvu_null": [
+   0.989918053150177,
+   0.9902344346046448
+  ],
+  "top_agreement_real": [
+   0.33799999952316284,
+   0.35100001096725464,
+   0.3529999852180481,
+   0.3919999897480011,
+   0.3959999978542328
+  ],
+  "spotify_valence": {
+   "selected": 0.3472842006519589,
+   "random_same_size": 0.10119391534495863
+  },
+  "spotify_energy": {
+   "selected": 0.38437425391535535,
+   "random_same_size": 0.11018995659053046
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.17434432231943198,
+   "lyrics_half_energy": 0.19310794668919715,
+   "audio_half_valence": 0.1957524220944339,
+   "audio_half_energy": 0.20319696810294097
+  },
+  "per_side_label_r_same_sign_frac_energy": 0.8333333333333334,
+  "top_features": [
+   {
+    "feature": 826,
+    "agree": 0.3963105380535126,
+    "r_valence": 0.14993274895294714,
+    "r_energy": 0.01153873910841929,
+    "top_songs": [
+     "Really - BLACKPINK",
+     "Do It Like a Dude - Jessie J",
+     "Wifey - Qveen Herby",
+     "Bad Time - Sabrina Carpenter",
+     "On My Mind - Pia Mia",
+     "Relationship Goals - Vanessa White"
+    ]
+   },
+   {
+    "feature": 723,
+    "agree": 0.3917311131954193,
+    "r_valence": -0.17952090300279425,
+    "r_energy": 0.2763083358975664,
+    "top_songs": [
+     "Code of the Slashers - Cannibal Corpse",
+     "Titanium (feat. Sia) - David Guetta",
+     "Barbaric Bludgeonings - Cannibal Corpse",
+     "Into the Fire - Sabaton",
+     "Last Man Standing - Overkill",
+     "Eye of the Tiger - Survivor"
+    ]
+   },
+   {
+    "feature": 306,
+    "agree": 0.3530128300189972,
+    "r_valence": 0.045595131108239415,
+    "r_energy": -0.027047037384103648,
+    "top_songs": [
+     "Where Them $ @ - Dreezy",
+     "D-Boi (Interlude) - OutKast",
+     "Juice & Gin - Valee",
+     "Pasta - AJ Tracey",
+     "Chi Chi - Azealia Banks",
+     "asmr - 21 Savage"
+    ]
+   },
+   {
+    "feature": 572,
+    "agree": 0.35057875514030457,
+    "r_valence": -0.1511576404553458,
+    "r_energy": -0.28498804675046596,
+    "top_songs": [
+     "Some Day One Day - Queen",
+     "Nocturne - Secret Garden",
+     "Fields Of Gold - Eva Cassidy",
+     "The Shadow Of Your Smile - Scott Hamilton",
+     "Carnival Town - Norah Jones",
+     "Girl with the Red Balloon - The Civil Wars"
+    ]
+   },
+   {
+    "feature": 542,
+    "agree": 0.33835098147392273,
+    "r_valence": -0.2253249177193213,
+    "r_energy": 0.21908841954996694,
+    "top_songs": [
+     "What Lies Beyond - Hate Eternal",
+     "Prophet of Hatred - Bolt Thrower",
+     "Anti - Mayhem",
+     "Unholy Paragon - Tsjuder",
+     "The Will to Potency - Krisiun",
+     "Baphomet - Belphegor"
+    ]
+   },
+   {
+    "feature": 558,
+    "agree": 0.3021716773509979,
+    "r_valence": 0.23028894811052605,
+    "r_energy": 0.004573875820351139,
+    "top_songs": [
+     "Rush Rush - Paula Abdul",
+     "Can't Get Enough - Remastered Version - Bad Company",
+     "Fantasy - Mariah Carey",
+     "I Want It All - Karmin",
+     "Fantasy (feat. O.D.B.) - Mariah Carey",
+     "I Want Her - Keith Sweat"
+    ]
+   }
+  ]
+ }
+}

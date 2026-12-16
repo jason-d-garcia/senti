@@ -1,0 +1,452 @@
+{
+ "clap_vs_songshuf": {
+  "threshold_null_p99": 0.056732289493083954,
+  "n_selected_real": 45,
+  "n_selected_null": 4,
+  "n_alive_real": 751,
+  "cross_fvu_real": [
+   0.9780786633491516,
+   1.0029858350753784
+  ],
+  "cross_fvu_null": [
+   1.1820549964904785,
+   1.0043559074401855
+  ],
+  "top_agreement_real": [
+   0.1589999943971634,
+   0.16200000047683716,
+   0.16200000047683716,
+   0.1679999977350235,
+   0.1850000023841858
+  ],
+  "spotify_valence": {
+   "selected": 0.2971777570986869,
+   "random_same_size": 0.15050079893080595
+  },
+  "spotify_energy": {
+   "selected": 0.47682634129684465,
+   "random_same_size": 0.26964545432886283
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.08854222413705967,
+   "lyrics_half_energy": 0.02884233313063081,
+   "audio_half_valence": 0.13695673883625617,
+   "audio_half_energy": 0.27373062246608304
+  },
+  "per_side_label_r_same_sign_frac_energy": 0.8222222222222222,
+  "top_features": [
+   {
+    "feature": 388,
+    "agree": 0.18450097739696503,
+    "r_valence": -0.130553954737863,
+    "r_energy": 0.39675557256985333,
+    "top_songs": [
+     "Reptilian - Converge",
+     "Elite - Deftones",
+     "Volition - 2x4",
+     "Ghoul - Tsjuder",
+     "Our Lesions - Street Sects",
+     "Paragon - Northlane"
+    ]
+   },
+   {
+    "feature": 708,
+    "agree": 0.16766232252120972,
+    "r_valence": -0.2104920171071583,
+    "r_energy": 0.11138367455323656,
+    "top_songs": [
+     "Chasm - Wolfheart",
+     "Anti - Mayhem",
+     "Sacred & Wild - Epica",
+     "Clouds - Enslaved",
+     "What Lies Beyond - Hate Eternal",
+     "Call Of The Winter - Wolfheart"
+    ]
+   },
+   {
+    "feature": 993,
+    "agree": 0.1622386872768402,
+    "r_valence": -0.16076856997852645,
+    "r_energy": 0.3517569378330233,
+    "top_songs": [
+     "Forging Towards the Sunset - Anaal Nathrakh",
+     "Something in the Sky - Mothlite",
+     "Twenty Four Seven - Tina Turner",
+     "Hope Street - Converge",
+     "Empire - Queensr\u00ffche",
+     "We Who Wait - Jay Reatard"
+    ]
+   },
+   {
+    "feature": 349,
+    "agree": 0.16171731054782867,
+    "r_valence": 0.12242220789981653,
+    "r_energy": -0.101217029260941,
+    "top_songs": [
+     "Colombian King & Queen - Jessie Reyez",
+     "Make My Heart - Toni Braxton",
+     "I'm Going Home - Live At Woodstock - Ten Years After",
+     "MX - Deftones",
+     "Even In His Youth - B-Side - Nirvana",
+     "Speak to Me - Pink Floyd"
+    ]
+   },
+   {
+    "feature": 511,
+    "agree": 0.15873079001903534,
+    "r_valence": -0.1548571759368228,
+    "r_energy": 0.368982657130531,
+    "top_songs": [
+     "Holy Mountains - System of a Down",
+     "Hope Street - Converge",
+     "The Synarchy of Molten Bones - Deathspell Omega",
+     "Annihilated - Sectioned",
+     "Gun - St. Lucia",
+     "Epilogue of a Car Crash - Orchid"
+    ]
+   },
+   {
+    "feature": 539,
+    "agree": 0.14831261336803436,
+    "r_valence": 0.13303333422394684,
+    "r_energy": -0.031009921436256575,
+    "top_songs": [
+     "Count Five or Six - Cornelius",
+     "Love Island - Fatboy Slim",
+     "Battle for the Sun - Placebo",
+     "Beautiful, Dirty, Rich - Lady Gaga",
+     "Almost Home (Blisko Domu) - The Flaming Lips",
+     "Immodium (Breed) - Smart Sessions - Nirvana"
+    ]
+   },
+   {
+    "feature": 662,
+    "agree": 0.14083945751190186,
+    "r_valence": 0.1142446384387819,
+    "r_energy": -0.15517463040089988,
+    "top_songs": [
+     "Just For Now - Imogen Heap",
+     "All I Really Want to Do - Cher",
+     "Head Above Water - Theory of a Deadman",
+     "Don't Hide Your Love - Cher",
+     "Thank You - Ashanti",
+     "Node - Between the Buried and Me"
+    ]
+   },
+   {
+    "feature": 852,
+    "agree": 0.12670031189918518,
+    "r_valence": 0.024494612561240154,
+    "r_energy": -0.0970975330902107,
+    "top_songs": [
+     "Would You...? - Touch and Go",
+     "Another Wave from You - M83",
+     "Angsty - Best Coast",
+     "I Follow Rivers (The Magician remix) - Lykke Li",
+     "I Want You (She's So Heavy) - Eddie Hazel",
+     "I Feel So - Box Car Racer"
+    ]
+   }
+  ]
+ },
+ "clap_vs_genreshuf": {
+  "threshold_null_p99": 0.08392396569252014,
+  "n_selected_real": 16,
+  "n_selected_null": 4,
+  "n_alive_real": 751,
+  "cross_fvu_real": [
+   0.9780786633491516,
+   1.0029858350753784
+  ],
+  "cross_fvu_null": [
+   1.0918694734573364,
+   1.0058467388153076
+  ],
+  "top_agreement_real": [
+   0.1589999943971634,
+   0.16200000047683716,
+   0.16200000047683716,
+   0.1679999977350235,
+   0.1850000023841858
+  ],
+  "spotify_valence": {
+   "selected": 0.2723304293651142,
+   "random_same_size": 0.09145565829399478
+  },
+  "spotify_energy": {
+   "selected": 0.4495146006168038,
+   "random_same_size": 0.17485145215627135
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.12664647481387026,
+   "lyrics_half_energy": 0.04571939863129401,
+   "audio_half_valence": 0.13876690314429446,
+   "audio_half_energy": 0.2761864424426807
+  },
+  "per_side_label_r_same_sign_frac_energy": 0.9375,
+  "top_features": [
+   {
+    "feature": 388,
+    "agree": 0.18450097739696503,
+    "r_valence": -0.130553954737863,
+    "r_energy": 0.39675557256985333,
+    "top_songs": [
+     "Reptilian - Converge",
+     "Elite - Deftones",
+     "Volition - 2x4",
+     "Ghoul - Tsjuder",
+     "Our Lesions - Street Sects",
+     "Paragon - Northlane"
+    ]
+   },
+   {
+    "feature": 708,
+    "agree": 0.16766232252120972,
+    "r_valence": -0.2104920171071583,
+    "r_energy": 0.11138367455323656,
+    "top_songs": [
+     "Chasm - Wolfheart",
+     "Anti - Mayhem",
+     "Sacred & Wild - Epica",
+     "Clouds - Enslaved",
+     "What Lies Beyond - Hate Eternal",
+     "Call Of The Winter - Wolfheart"
+    ]
+   },
+   {
+    "feature": 993,
+    "agree": 0.1622386872768402,
+    "r_valence": -0.16076856997852645,
+    "r_energy": 0.3517569378330233,
+    "top_songs": [
+     "Forging Towards the Sunset - Anaal Nathrakh",
+     "Something in the Sky - Mothlite",
+     "Twenty Four Seven - Tina Turner",
+     "Hope Street - Converge",
+     "Empire - Queensr\u00ffche",
+     "We Who Wait - Jay Reatard"
+    ]
+   },
+   {
+    "feature": 349,
+    "agree": 0.16171731054782867,
+    "r_valence": 0.12242220789981653,
+    "r_energy": -0.101217029260941,
+    "top_songs": [
+     "Colombian King & Queen - Jessie Reyez",
+     "Make My Heart - Toni Braxton",
+     "I'm Going Home - Live At Woodstock - Ten Years After",
+     "MX - Deftones",
+     "Even In His Youth - B-Side - Nirvana",
+     "Speak to Me - Pink Floyd"
+    ]
+   },
+   {
+    "feature": 511,
+    "agree": 0.15873079001903534,
+    "r_valence": -0.1548571759368228,
+    "r_energy": 0.368982657130531,
+    "top_songs": [
+     "Holy Mountains - System of a Down",
+     "Hope Street - Converge",
+     "The Synarchy of Molten Bones - Deathspell Omega",
+     "Annihilated - Sectioned",
+     "Gun - St. Lucia",
+     "Epilogue of a Car Crash - Orchid"
+    ]
+   },
+   {
+    "feature": 539,
+    "agree": 0.14831261336803436,
+    "r_valence": 0.13303333422394684,
+    "r_energy": -0.031009921436256575,
+    "top_songs": [
+     "Count Five or Six - Cornelius",
+     "Love Island - Fatboy Slim",
+     "Battle for the Sun - Placebo",
+     "Beautiful, Dirty, Rich - Lady Gaga",
+     "Almost Home (Blisko Domu) - The Flaming Lips",
+     "Immodium (Breed) - Smart Sessions - Nirvana"
+    ]
+   },
+   {
+    "feature": 662,
+    "agree": 0.14083945751190186,
+    "r_valence": 0.1142446384387819,
+    "r_energy": -0.15517463040089988,
+    "top_songs": [
+     "Just For Now - Imogen Heap",
+     "All I Really Want to Do - Cher",
+     "Head Above Water - Theory of a Deadman",
+     "Don't Hide Your Love - Cher",
+     "Thank You - Ashanti",
+     "Node - Between the Buried and Me"
+    ]
+   },
+   {
+    "feature": 852,
+    "agree": 0.12670031189918518,
+    "r_valence": 0.024494612561240154,
+    "r_energy": -0.0970975330902107,
+    "top_songs": [
+     "Would You...? - Touch and Go",
+     "Another Wave from You - M83",
+     "Angsty - Best Coast",
+     "I Follow Rivers (The Magician remix) - Lykke Li",
+     "I Want You (She's So Heavy) - Eddie Hazel",
+     "I Feel So - Box Car Racer"
+    ]
+   }
+  ]
+ },
+ "clap_vs_moodshuf": {
+  "threshold_null_p99": 0.0956420749425888,
+  "n_selected_real": 13,
+  "n_selected_null": 4,
+  "n_alive_real": 751,
+  "cross_fvu_real": [
+   0.9780786633491516,
+   1.0029858350753784
+  ],
+  "cross_fvu_null": [
+   1.0986779928207397,
+   1.0086742639541626
+  ],
+  "top_agreement_real": [
+   0.1589999943971634,
+   0.16200000047683716,
+   0.16200000047683716,
+   0.1679999977350235,
+   0.1850000023841858
+  ],
+  "spotify_valence": {
+   "selected": 0.2727677753939567,
+   "random_same_size": 0.07852961848188109
+  },
+  "spotify_energy": {
+   "selected": 0.44871102456583445,
+   "random_same_size": 0.0522200799874956
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.14388162709957847,
+   "lyrics_half_energy": 0.05436183421068426,
+   "audio_half_valence": 0.14153782128916026,
+   "audio_half_energy": 0.27373062246608304
+  },
+  "per_side_label_r_same_sign_frac_energy": 0.9230769230769231,
+  "top_features": [
+   {
+    "feature": 388,
+    "agree": 0.18450097739696503,
+    "r_valence": -0.130553954737863,
+    "r_energy": 0.39675557256985333,
+    "top_songs": [
+     "Reptilian - Converge",
+     "Elite - Deftones",
+     "Volition - 2x4",
+     "Ghoul - Tsjuder",
+     "Our Lesions - Street Sects",
+     "Paragon - Northlane"
+    ]
+   },
+   {
+    "feature": 708,
+    "agree": 0.16766232252120972,
+    "r_valence": -0.2104920171071583,
+    "r_energy": 0.11138367455323656,
+    "top_songs": [
+     "Chasm - Wolfheart",
+     "Anti - Mayhem",
+     "Sacred & Wild - Epica",
+     "Clouds - Enslaved",
+     "What Lies Beyond - Hate Eternal",
+     "Call Of The Winter - Wolfheart"
+    ]
+   },
+   {
+    "feature": 993,
+    "agree": 0.1622386872768402,
+    "r_valence": -0.16076856997852645,
+    "r_energy": 0.3517569378330233,
+    "top_songs": [
+     "Forging Towards the Sunset - Anaal Nathrakh",
+     "Something in the Sky - Mothlite",
+     "Twenty Four Seven - Tina Turner",
+     "Hope Street - Converge",
+     "Empire - Queensr\u00ffche",
+     "We Who Wait - Jay Reatard"
+    ]
+   },
+   {
+    "feature": 349,
+    "agree": 0.16171731054782867,
+    "r_valence": 0.12242220789981653,
+    "r_energy": -0.101217029260941,
+    "top_songs": [
+     "Colombian King & Queen - Jessie Reyez",
+     "Make My Heart - Toni Braxton",
+     "I'm Going Home - Live At Woodstock - Ten Years After",
+     "MX - Deftones",
+     "Even In His Youth - B-Side - Nirvana",
+     "Speak to Me - Pink Floyd"
+    ]
+   },
+   {
+    "feature": 511,
+    "agree": 0.15873079001903534,
+    "r_valence": -0.1548571759368228,
+    "r_energy": 0.368982657130531,
+    "top_songs": [
+     "Holy Mountains - System of a Down",
+     "Hope Street - Converge",
+     "The Synarchy of Molten Bones - Deathspell Omega",
+     "Annihilated - Sectioned",
+     "Gun - St. Lucia",
+     "Epilogue of a Car Crash - Orchid"
+    ]
+   },
+   {
+    "feature": 539,
+    "agree": 0.14831261336803436,
+    "r_valence": 0.13303333422394684,
+    "r_energy": -0.031009921436256575,
+    "top_songs": [
+     "Count Five or Six - Cornelius",
+     "Love Island - Fatboy Slim",
+     "Battle for the Sun - Placebo",
+     "Beautiful, Dirty, Rich - Lady Gaga",
+     "Almost Home (Blisko Domu) - The Flaming Lips",
+     "Immodium (Breed) - Smart Sessions - Nirvana"
+    ]
+   },
+   {
+    "feature": 662,
+    "agree": 0.14083945751190186,
+    "r_valence": 0.1142446384387819,
+    "r_energy": -0.15517463040089988,
+    "top_songs": [
+     "Just For Now - Imogen Heap",
+     "All I Really Want to Do - Cher",
+     "Head Above Water - Theory of a Deadman",
+     "Don't Hide Your Love - Cher",
+     "Thank You - Ashanti",
+     "Node - Between the Buried and Me"
+    ]
+   },
+   {
+    "feature": 852,
+    "agree": 0.12670031189918518,
+    "r_valence": 0.024494612561240154,
+    "r_energy": -0.0970975330902107,
+    "top_songs": [
+     "Would You...? - Touch and Go",
+     "Another Wave from You - M83",
+     "Angsty - Best Coast",
+     "I Follow Rivers (The Magician remix) - Lykke Li",
+     "I Want You (She's So Heavy) - Eddie Hazel",
+     "I Feel So - Box Car Racer"
+    ]
+   }
+  ]
+ }
+}

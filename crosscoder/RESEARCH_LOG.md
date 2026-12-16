@@ -583,6 +583,101 @@ MERT is self-supervised, BERT was trained on valence/arousal only, and CCA uses 
   - So the discrete clusters are a useful *map*, but cluster membership is not itself strong evidence of cross-model
     emotion. Round 11's continuous directions, with their zero-shot transfer, remain the stronger result.
 
+### 2026-12-16 (evening): round 14, the shared emotion feature as one 2-D feature; valence congruence
+These are lit-review directions 1 and 2 (`research/` lit review; `round4.py exp14`, `results/round4/exp14_plane.json`,
+split 42). Plane = the mood-pair CCA variates 1 and 2 with genre removed (as exp4), on held-out songs.
+- **(1a) Irreducibility.** Can any rotation split the plane into two independent 1-D parts, or into "one axis at a
+  time" sparse support?
+
+| plane | min mutual information over rotations | max mixture index |
+|---|---|---|
+| mood-pair plane | 0.039 | 0.19 |
+| genre-only-pair plane | 0.030 | 0.19 |
+| random 2-D planes of the shared space | 0.021 | 0.17 |
+| Gaussian, same covariance | 0.017 | 0.16 |
+
+  - No rotation makes the two coordinates independent. The emotion plane has the *most* leftover dependence of any
+    plane tested.
+  - No rotation gives sparse support either: the mixture index is at the Gaussian or genre level.
+  - So it is a dense, irreducible 2-D feature in the sense of Engels et al. This is why SAEs and crosscoders split it
+    into genre and scene pieces instead of finding "a valence latent" (rounds 5, 7b and 10).
+  - Caveat: binned mutual information is crude, and the effect is modest.
+- **(1b) Circumplex order.** Angles of the six tag directions in the plane are compared with the angles of the same
+  tagged songs in metadata space. The comparison is Fisher-Lee circular correlation, with an exact permutation null
+  over all 720 label orders.
+  - Against Spotify (valence, energy), which is independent of both embeddings: **0.93, p = 0.0014** (1/720, the best
+    possible).
+  - Against BERT (valence, arousal): **0.75, p = 0.014**.
+  - The plane arranges the six emotions in circumplex order (sad, dark, energetic, happy, love, calm around the
+    circle).
+- **(2) Valence congruence.** Held-out songs are split by whether lyric valence (BERT) and audio valence (Spotify)
+  agree, defined as both in the top tercile or both in the bottom (n = 2,305), or sit at opposite extremes (n = 1,333).
+
+| | congruent | incongruent | random, same size | energy-matched |
+|---|---|---|---|---|
+| mood-plane cross-model r, variates 1 / 2 | 0.54 / 0.60 | 0.35 / 0.29 | 0.44 to 0.45 / 0.46 to 0.47 | 0.44 to 0.45 / 0.46 to 0.48 |
+| lyrics->audio transfer AUC, happy | 0.66 | **0.52** | 0.65 | 0.64 (congruent), 0.71 (incongruent) |
+| dark | 0.78 | **0.61** | 0.71 | 0.73 |
+| sad | 0.79 | 0.74 | 0.76 to 0.78 | 0.75 to 0.78 |
+| calm | 0.67 | 0.77 | 0.72 to 0.74 | 0.74 |
+
+  - **Valence transfer depends on congruence; arousal does not.** For the valence directions, happy falls to chance
+    and dark drops 0.17 when lyrics and music disagree. The sad and calm directions, which load on arousal
+    (round 11), barely move.
+  - Energy matching does not explain this: energy-matched groups stay at 0.64 to 0.73.
+  - This fits the music-psychology account: arousal is carried by both lyrics and sound, while valence is often set
+    against the music.
+  - *Caveat:* the groups are selected on valence agreement, so any valence-loaded axis gains correlation in the
+    congruent group mechanically. The clean part is the contrast with the arousal-loaded directions, which face the
+    same selection but do not change.
+
+### 2026-12-16 (evening): round 15, CLAP (jointly trained audio-text) vs BERT x MERT
+This is lit-review direction 5: sparse shared emotion units have only been seen in jointly trained models (CLIP).
+- *Setup:*
+  - `extract_clap.py`, with `laion/larger_clap_music` on the Music4All 15k subset (74,721 clips).
+  - Same clip format as BERT x MERT: CLAP audio embedding of each 10 s clip, and CLAP text embedding of the same lyric
+    window (the text encoder truncates at 77 tokens). Both are 512-d joint-space features.
+  - Compared on the *same 15k songs* with BERT x MERT (`slurm/clap_analysis.sbatch`, `clap_directions.sbatch`).
+  - *Crosscoders:* dropout crosscoder, F=1024, lam=0.2, 30 epochs, artist split. Nulls: song-shuffled,
+    genre-matched and mood-matched. Score = held-out agreement above the null's 99th percentile (exp3).
+  - *Emotion directions (exp11):* nulls are random-song directions and the genre + decade + popularity matched null;
+    splits 42 and 7.
+  - *Data:* `results/round4/exp15_{clap,bertmert}_{agreement,directions}.json`.
+- **Crosscoder features beyond the strict nulls:**
+
+| | song null | genre-matched null | mood-matched null | top agreement |
+|---|---|---|---|---|
+| CLAP | 45 vs 4 | **16 vs 4** | **13 vs 4** | 0.13 to 0.18 |
+| BERT x MERT | 93 vs 4 | 5 vs 8 | 6 vs 9 | 0.30 to 0.40 |
+
+  - CLAP has a few sparse cross-model features that survive genre- and mood-matching. BERT x MERT has none, which
+    reproduces round 4's result at this scale.
+  - CLAP's selected features still predict Spotify valence and energy above size-matched random features (r 0.27 and
+    0.45, vs 0.08 and 0.05).
+  - The top CLAP features read as *heaviness/intensity*, not emotion: Converge, Deftones and black-metal songs, energy
+    r +0.35 to +0.40. Their agreement is weak (0.13 to 0.18).
+- **Emotion-direction transfer, lyrics to audio, AUC with genre removed (split 42 / split 7):**
+
+| | sad | calm | dark | energetic | happy | love |
+|---|---|---|---|---|---|---|
+| CLAP | 0.62 / 0.51 | **0.63 / 0.63** | 0.56 / 0.39 | 0.35 / 0.48 | 0.46 / 0.46 | 0.55 / 0.54 |
+| BERT x MERT | **0.66 / 0.73** | **0.55 / 0.68** | **0.56 / 0.73** | **0.60 / 0.59** | 0.56 / 0.52 | **0.68 / 0.52** |
+| strict null (range) | 0.42 to 0.59 | | | | | |
+
+  - BERT x MERT directions transfer for more emotions. CLAP transfers only "calm" reliably.
+  - CLAP's erasure effect is also smaller: the CCA drop with genre removed is 0.04 to 0.14, vs 0.09 to 0.33 for
+    BERT x MERT.
+- **Reading:**
+  - Joint training buys a few sparse shared features that survive the strict nulls, but they encode timbral
+    intensity, not emotion.
+  - For emotion itself, the separately trained pair with an emotion-tuned BERT carries *more* shared signal.
+  - So "sparse shared emotion units" did not appear even in CLAP on lyrics.
+- *Caveats:*
+  - CLAP's text tower was trained on captions, not lyrics, and sees only 77 tokens.
+  - The 15k songs give few tagged examples (happy 86, dark 100), so per-emotion AUCs are noisy; several matched nulls
+    are empty (nan).
+  - This is one CLAP checkpoint, and the crosscoders use one seed.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.

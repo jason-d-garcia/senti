@@ -1,0 +1,136 @@
+{
+ "irreducibility": {
+  "mood_pairs": {
+   "min_mi_over_rotations": 0.03894626120563143,
+   "max_mixture_index": 0.18636647904940587
+  },
+  "genre_only_pairs": {
+   "min_mi_over_rotations": 0.02989414226340505,
+   "max_mixture_index": 0.18749218261413383
+  },
+  "random_planes_mean": {
+   "min_mi_over_rotations": 0.020765457548349464,
+   "max_mixture_index": 0.16799874921826138
+  },
+  "gaussian_same_cov": {
+   "min_mi_over_rotations": 0.016752664442727334,
+   "max_mixture_index": 0.15859912445278299
+  }
+ },
+ "circumplex": {
+  "spotify_valence_energy": {
+   "circ_corr": 0.9328664677098115,
+   "perm_p": 0.001388888888888889,
+   "plane_angles_deg": {
+    "sad": -179.0,
+    "happy": 35.0,
+    "calm": 145.0,
+    "love": 130.0,
+    "dark": -125.0,
+    "energetic": -53.0
+   },
+   "ref_angles_deg": {
+    "sad": -130.0,
+    "happy": 23.0,
+    "calm": -109.0,
+    "love": -89.0,
+    "dark": -149.0,
+    "energetic": 119.0
+   }
+  },
+  "bert_valence_arousal": {
+   "circ_corr": 0.7458714640067958,
+   "perm_p": 0.013888888888888888,
+   "plane_angles_deg": {
+    "sad": -179.0,
+    "happy": 35.0,
+    "calm": 145.0,
+    "love": 130.0,
+    "dark": -125.0,
+    "energetic": -53.0
+   },
+   "ref_angles_deg": {
+    "sad": -124.0,
+    "happy": 23.0,
+    "calm": -68.0,
+    "love": -17.0,
+    "dark": -164.0,
+    "energetic": 53.0
+   }
+  }
+ },
+ "congruence": {
+  "congruent": {
+   "n": 2305,
+   "mood_plane_r_v1_v2": [
+    0.5435909074532852,
+    0.6030314924499942
+   ],
+   "spotify_energy_mean": 0.43679843817787417,
+   "xfer_happy": 0.6594309742245522,
+   "xfer_dark": 0.7770596797671033,
+   "xfer_sad": 0.787007490890986,
+   "xfer_calm": 0.6717619258602865
+  },
+  "incongruent": {
+   "n": 1333,
+   "mood_plane_r_v1_v2": [
+    0.35196343055026785,
+    0.28967474329766774
+   ],
+   "spotify_energy_mean": 0.30348229557389345,
+   "xfer_happy": 0.5248681235870385,
+   "xfer_dark": 0.6075574060055513,
+   "xfer_sad": 0.743878132118451,
+   "xfer_calm": 0.7697261754638802
+  },
+  "random_like_congruent": {
+   "n": 2305.0,
+   "mood_plane_r_v1_v2": [
+    0.4444191589760364,
+    0.4589956121473322
+   ],
+   "spotify_energy_mean": 0.37860438394793927,
+   "xfer_happy": 0.646520721049391,
+   "xfer_dark": 0.7134653298651166,
+   "xfer_sad": 0.7577216747458688,
+   "xfer_calm": 0.7243038482039129
+  },
+  "energy_matched_like_congruent": {
+   "n": 2305.0,
+   "mood_plane_r_v1_v2": [
+    0.4442953663571541,
+    0.4762729203242726
+   ],
+   "spotify_energy_mean": 0.4364037201735359,
+   "xfer_happy": 0.6379375589260393,
+   "xfer_dark": 0.7306537803195955,
+   "xfer_sad": 0.7758545149186008,
+   "xfer_calm": 0.7416401669942901
+  },
+  "random_like_incongruent": {
+   "n": 1333.0,
+   "mood_plane_r_v1_v2": [
+    0.45193681672710645,
+    0.47189834765681304
+   ],
+   "spotify_energy_mean": 0.3816264163540885,
+   "xfer_happy": 0.6559717811445069,
+   "xfer_dark": 0.7140854318275017,
+   "xfer_sad": 0.7814002527446016,
+   "xfer_calm": 0.742978948325491
+  },
+  "energy_matched_like_incongruent": {
+   "n": 1333.0,
+   "mood_plane_r_v1_v2": [
+    0.4497437049989588,
+    0.46088872621943633
+   ],
+   "spotify_energy_mean": 0.30487380795198804,
+   "xfer_happy": 0.7146058883095714,
+   "xfer_dark": 0.7293412027853983,
+   "xfer_sad": 0.7480053157679375,
+   "xfer_calm": 0.7355349805897147
+  }
+ }
+}

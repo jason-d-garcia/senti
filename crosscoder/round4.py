@@ -679,11 +679,16 @@ def exp11(a):
         Wx, Wy = cca_fit(X[tr], Y[tr], 1e-3); d = a.dshared
         U, V = X @ Wx[:, :d], Y @ Wy[:, :d]; mu, sdu, mv, sdv = U[tr].mean(0), U[tr].std(0), V[tr].mean(0), V[tr].std(0)
         U, V = (U - mu) / sdu, (V - mv) / sdv
-        C = load_catalogue(a.cat_acts, a.cat_songs, a.study, S["train_titles"])
-        Uc, Vc = ((wl(C["L"]) @ Wx[:, :d]) - mu) / sdu, ((wa(C["A"]) @ Wy[:, :d]) - mv) / sdv
+        if a.cat_acts:
+            C = load_catalogue(a.cat_acts, a.cat_songs, a.study, S["train_titles"])
+            Uc, Vc = ((wl(C["L"]) @ Wx[:, :d]) - mu) / sdu, ((wa(C["A"]) @ Wy[:, :d]) - mv) / sdv
         vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]; OH = onehot(S["genre"], vocab)
         Ug, Vg = residualize(U[tr], OH[tr], U, OH), residualize(V[tr], OH[tr], V, OH)
-        bv, ba = S["L"] @ Wb[0] + bb[0], S["L"] @ Wb[1] + bb[1]
+        if a.ref_acts:                  # other embedding space (CLAP): BERT V/A from the BERT x MERT acts of the same songs
+            R_ = load_songs(a.ref_acts, a.songs, seed=seed); pos = {int(x): i for i, x in enumerate(R_["ids"])}
+            LB = np.array([R_["L"][pos[int(x)]] if int(x) in pos else R_["L"].mean(0) for x in S["ids"]])
+        else: LB = S["L"]
+        bv, ba = LB @ Wb[0] + bb[0], LB @ Wb[1] + bb[1]
         reg = lambda Z, y: np.linalg.lstsq(np.c_[Z[tr], np.ones(len(tr))], y[tr], rcond=None)[0][:-1]
         ref = {"bert_valence": reg(U, bv), "bert_arousal": reg(U, ba), "spotify_valence_v": reg(V, S["v"]), "spotify_energy_v": reg(V, S["e"])}
         rng = np.random.default_rng(seed)
@@ -727,7 +732,7 @@ def exp11(a):
                  "xfer_genre_removed_l2a": xfer(m, Ug, Vg),
                  "cos_with_refs": {k_: float(du @ r_ / np.linalg.norm(du) / np.linalg.norm(r_)) if k_.startswith("bert") else
                                    float(dv @ r_ / np.linalg.norm(dv) / np.linalg.norm(r_)) for k_, r_ in ref.items()},
-                 "human": {f"{side}_{h}": float(np.corrcoef(Zc @ dd, C[hk])[0, 1]) for side, Zc, dd in [("lyr", Uc, du), ("aud", Vc, dv)]
+                 "human": {} if not a.cat_acts else {f"{side}_{h}": float(np.corrcoef(Zc @ dd, C[hk])[0, 1]) for side, Zc, dd in [("lyr", Uc, du), ("aud", Vc, dv)]
                            for h, hk in [("valence", "hv"), ("arousal", "ha")]}}
             ctl = {"random": [], "genre_matched": []}
             for kind in ctl:
@@ -737,7 +742,7 @@ def exp11(a):
                                       "cca_drop_genre_removed": base["cca_genre_removed"] - cca10(po(Ug, md(Ug, r_)), po(Vg, md(Vg, r_))),
                                       "cos_u_v": float(ru @ rv / np.linalg.norm(ru) / np.linalg.norm(rv)),
                                       "xfer_lyrics_to_audio": xfer(r_, U, V), "xfer_genre_removed_l2a": xfer(r_, Ug, Vg)})
-            e["controls"] = {k_: {kk: [float(np.mean([x[kk] for x in v_])), float(np.std([x[kk] for x in v_]))] for kk in v_[0]} for k_, v_ in ctl.items()}
+            e["controls"] = {k_: {kk: [float(np.mean([x[kk] for x in v_ if x[kk] is not None] or [np.nan])), float(np.std([x[kk] for x in v_ if x[kk] is not None] or [np.nan]))] for kk in v_[0]} for k_, v_ in ctl.items()}
             out["emotions"][f] = e
             print(seed, f, json.dumps(e), flush=True)
         out["cos_between_emotions_u"] = {f"{f1}|{f2}": round(float(dirs_u[f1] @ dirs_u[f2] / np.linalg.norm(dirs_u[f1]) / np.linalg.norm(dirs_u[f2])), 3)
@@ -888,6 +893,112 @@ def exp13(a):
             out_seed[variant] = row
             print(seed, variant, json.dumps({k_: v_ for k_, v_ in row.items() if k_ != "clusters"}), flush=True)
         res[str(seed)] = out_seed
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
+# ------------------------------------------------------------------ exp14: irreducible 2-D feature, circumplex order, congruence
+def circ_corr(a1, a2):
+    """Fisher-Lee circular-circular correlation (invariant to rotating either variable)."""
+    n = len(a1); num, d1, d2 = 0.0, 0.0, 0.0
+    for i in range(n):
+        for j in range(i + 1, n):
+            num += np.sin(a1[i] - a1[j]) * np.sin(a2[i] - a2[j]); d1 += np.sin(a1[i] - a1[j]) ** 2; d2 += np.sin(a2[i] - a2[j]) ** 2
+    return num / np.sqrt(d1 * d2)
+
+
+def exp14(a):
+    """Lit-review directions 1 and 2.
+    (1a) Irreducibility of the shared emotion plane (mood-pair CCA variates 1-2, genre removed, as exp4): over all
+         rotations, the minimum binned mutual information between the two coordinates (Engels-style separability;
+         low = splits into independent 1-D parts) and the best 'mixture index' (fraction of songs lying near one
+         rotated axis, |other| < 0.1 sd). Nulls: the genre-only-pair plane, random 2-D planes of the shared space,
+         and a Gaussian with the same covariance.
+    (1b) Circumplex order: angles of the six Last.fm emotion directions inside that plane (mean differences, as
+         exp11) vs reference angles from (i) the tagged songs' mean Spotify (valence, energy), metadata independent of
+         both embeddings, and (ii) their mean BERT (valence, arousal). Fisher-Lee circular correlation, max over
+         reflection; exact permutation null over the 720 label orders.
+    (2)  Congruence: held-out songs split by whether lyric valence (BERT) and audio valence (Spotify) agree (both top
+         or both bottom tercile) or disagree (opposite extreme terciles). Score the mood-pair CCA variates and the
+         lyrics->audio transfer of the happy and dark directions on each group, vs size-matched random groups and an
+         energy-matched random group."""
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.metrics import roc_auc_score
+    import itertools
+    S = load_songs(a.acts, a.songs, seed=a.split_seed); W, b = bert_readout(a.bert)
+    rows_id = {int(r["song"]): r["id"] for r in csv.DictReader(open(a.songs))}
+    tg = {r["id"]: r for r in csv.DictReader(open(a.tags))}; fams = [k for k in next(iter(tg.values())) if k not in ("id", "year", "popularity")]
+    T = np.array([[int(tg[rows_id[int(s_)]][f]) if rows_id[int(s_)] in tg else 0 for f in fams] for s_ in S["ids"]]).astype(bool)
+    tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+    vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]; OH = onehot(S["genre"], vocab)
+    Lr, Ar = residualize(S["L"][tr], OH[tr], S["L"], OH), residualize(S["A"][tr], OH[tr], S["A"], OH)
+    wl, wa = Whiten(Lr[tr], a.k), Whiten(Ar[tr], a.k); X, Y = wl(Lr), wa(Ar)
+    full = np.array(["|".join(sorted(t.strip() for t in g.split(","))) for g in S["genres_all"]])
+    fv = {g: i for i, g in enumerate(np.unique(full))}; GF = np.array([fv[g] for g in full])
+    bv, ba = S["L"] @ W[0] + b[0], S["L"] @ W[1] + b[1]
+    q1, q2 = np.quantile(bv[tr], [.2, .4, .6, .8]), np.quantile(ba[tr], [.2, .4, .6, .8])
+    planes = {}
+    for nm, grp in [("mood_pairs", GF * 25 + np.digitize(bv, q1) * 5 + np.digitize(ba, q2)), ("genre_only_pairs", GF)]:
+        ptr = partners(tr, grp, S["art"], np.random.default_rng(0)); ok = ptr >= 0
+        Wx, Wy = cca_fit(X[ptr[ok]], Y[tr][ok], 0.1)
+        U, V = X @ Wx[:, :8], Y @ Wy[:, :8]; U, V = U / U[tr].std(0), V / V[tr].std(0); planes[nm] = (U, V)
+    res = {}
+    # (1a)
+    def sep(P):
+        P = (P - P.mean(0)) / P.std(0); best_mi, best_mix = 9, 0
+        for th in np.linspace(0, np.pi / 2, 46):
+            R = np.array([[np.cos(th), -np.sin(th)], [np.sin(th), np.cos(th)]]); Q = P @ R
+            h, _, _ = np.histogram2d(Q[:, 0], Q[:, 1], bins=20); p_ = h / h.sum(); px, py = p_.sum(1), p_.sum(0)
+            nz = p_ > 0; mi = float((p_[nz] * np.log(p_[nz] / (px[:, None] * py[None])[nz])).sum())
+            mix = float(((np.abs(Q[:, 0]) < .1) | (np.abs(Q[:, 1]) < .1)).mean())
+            best_mi, best_mix = min(best_mi, mi), max(best_mix, mix)
+        return {"min_mi_over_rotations": best_mi, "max_mixture_index": best_mix}
+    rng = np.random.default_rng(0); out = {}
+    for nm, (U, V) in planes.items():
+        Zp = ((U + V) / 2)[te][:, :2]; out[nm] = sep(Zp)
+    Ur, Vr = planes["mood_pairs"]; Zall = ((Ur + Vr) / 2)[te]
+    rp = [sep(Zall @ np.linalg.qr(rng.standard_normal((8, 2)))[0]) for _ in range(20)]
+    out["random_planes_mean"] = {k_: float(np.mean([x[k_] for x in rp])) for k_ in rp[0]}
+    G = rng.multivariate_normal(np.zeros(2), np.cov(Zall[:, :2].T), len(te)); out["gaussian_same_cov"] = sep(G)
+    res["irreducibility"] = out; print("irreducibility", json.dumps(out), flush=True)
+    # (1b)
+    U, V = planes["mood_pairs"]; Zp = ((U + V) / 2)[:, :2]
+    ang = np.array([np.arctan2(*(Zp[tr][T[tr, j]].mean(0) - Zp[tr].mean(0))[::-1]) for j in range(len(fams))])
+    refs = {"spotify_valence_energy": np.c_[S["v"], S["e"]], "bert_valence_arousal": np.c_[bv, ba]}
+    cb = {}
+    for rn, R_ in refs.items():
+        Rz = (R_ - R_[tr].mean(0)) / R_[tr].std(0)
+        rang = np.array([np.arctan2(*(Rz[tr][T[tr, j]].mean(0))[::-1]) for j in range(len(fams))])
+        stat = max(circ_corr(ang, rang), circ_corr(-ang, rang))
+        null = [max(circ_corr(ang[list(pm)], rang), circ_corr(-ang[list(pm)], rang)) for pm in itertools.permutations(range(len(fams)))]
+        cb[rn] = {"circ_corr": float(stat), "perm_p": float(np.mean(np.array(null) >= stat - 1e-12)),
+                  "plane_angles_deg": dict(zip(fams, np.degrees(ang).round(0).tolist())), "ref_angles_deg": dict(zip(fams, np.degrees(rang).round(0).tolist()))}
+    res["circumplex"] = cb; print("circumplex", json.dumps(cb), flush=True)
+    # (2)
+    tl, ta = np.quantile(bv[tr], [1 / 3, 2 / 3]), np.quantile(S["v"][tr], [1 / 3, 2 / 3])
+    cl, ca = np.digitize(bv, tl), np.digitize(S["v"], ta)
+    cl, ca = cl[te], ca[te]
+    groups = {"congruent": te[((cl == 0) & (ca == 0)) | ((cl == 2) & (ca == 2))], "incongruent": te[((cl == 0) & (ca == 2)) | ((cl == 2) & (ca == 0))]}
+    Wx, Wy = cca_fit(X[tr], Y[tr], 1e-2)                 # real-pair CCA for transfer coordinates
+    Ur_, Vr_ = X @ Wx[:, :32], Y @ Wy[:, :32]; Ur_, Vr_ = Ur_ / Ur_[tr].std(0), Vr_ / Vr_[tr].std(0)
+    clfs = {f: LogisticRegression(max_iter=500).fit(Ur_[tr], T[tr, fams.index(f)]) for f in ("happy", "dark", "sad", "calm")}
+    def score(idx):
+        r12 = [float(np.corrcoef(U[idx, j], V[idx, j])[0, 1]) for j in range(2)]
+        o = {"n": int(len(idx)), "mood_plane_r_v1_v2": r12, "spotify_energy_mean": float(S["e"][idx].mean())}
+        for f, c in clfs.items():
+            y = T[idx, fams.index(f)]; o[f"xfer_{f}"] = float(roc_auc_score(y, c.decision_function(Vr_[idx]))) if 5 <= y.sum() < len(y) - 5 else None
+        return o
+    cg = {k_: score(v_) for k_, v_ in groups.items()}
+    for k_, v_ in groups.items():
+        rs = [score(rng.choice(te, len(v_), replace=False)) for _ in range(20)]
+        cg[f"random_like_{k_}"] = {kk: (np.mean([x[kk] for x in rs if x[kk] is not None], 0).tolist() if rs[0][kk] is not None else None) for kk in rs[0]}
+        eb = np.digitize(S["e"], np.quantile(S["e"][te], np.linspace(0, 1, 11)[1:-1])); em = []
+        for _ in range(20):
+            pick = []
+            for bin_ in np.unique(eb[v_]):
+                need = int((eb[v_] == bin_).sum()); pool = te[eb[te] == bin_]; pick += list(rng.choice(pool, min(need, len(pool)), replace=False))
+            em.append(score(np.array(pick)))
+        cg[f"energy_matched_like_{k_}"] = {kk: (np.mean([x[kk] for x in em if x[kk] is not None], 0).tolist() if em[0][kk] is not None else None) for kk in em[0]}
+    res["congruence"] = cg; print("congruence", json.dumps(cg), flush=True)
     json.dump(res, open(a.out, "w"), indent=1)
 
 
@@ -1060,9 +1171,9 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12", "exp13"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12", "exp13", "exp14"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
-    ap.add_argument("--cat-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
+    ap.add_argument("--cat-acts"); ap.add_argument("--ref-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
     ap.add_argument("--ridges", type=float, nargs="+", default=[1e-3, 1e-2, 1e-1]); ap.add_argument("--seeds", type=int, default=3)
     ap.add_argument("--pairs", nargs="+", default=[])
@@ -1078,4 +1189,4 @@ if __name__ == "__main__":
     ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12, "exp13": exp13}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12, "exp13": exp13, "exp14": exp14}[a.step](a)
