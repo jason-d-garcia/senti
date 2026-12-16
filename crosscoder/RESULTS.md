@@ -1,7 +1,12 @@
 # Crosscoder results: catalogue, Music4All (15k and full 84k), and two follow-ups
 
 Run on BYU ORC, 2026-12-14. Per-run numbers: `results/sweep_*.jsonl`; per-dataset reports, figures and top songs:
-`results/<dataset>_F<size>/`. Full Music4All (84k English songs) is running and will be added.
+`results/<dataset>_F<size>/`. Later sections were run on 2026-12-15/16 (see each section).
+
+> **Read section 10 first.** Controls run on 2026-12-16 after an independent review overturn two headline claims of
+> sections 1 to 9: (a) most of the "shared beyond chance" excess disappears against a song-level shuffled null, and
+> (b) the stacking-level trend in emotion content is explained by training-set size. The sections below are kept as
+> the record of what was run; section 10 and "Overall" give the corrected conclusions.
 
 ## Setup in one paragraph
 Paired activations per clip: MERT-v1-95M layer 6 (mean over a 10 s clip, 5 s hop) and Senti's BERT valence-arousal
@@ -49,7 +54,8 @@ Linear probes on song-mean activations of one class, test songs (Pearson r):
 | Catalogue listening study, arousal (human) | 0.67 | 0.59 | 0.78 | 0.78 |
 
 (The listening-study probes are trained on catalogue scores and tested on the human means for the study songs.
-Catalogue scores come from these same two models, so the catalogue rows are partly circular; the human rows and the
+Catalogue scores come from these same two models, so the catalogue rows are partly circular. The human rows are less so but not clean: the probe is trained on fused
+catalogue labels and about 80% of the 165 study songs are among its training songs, so treat them as optimistic; the
 Spotify rows are not.)
 
 ## 4. What the shared features are: genre and era
@@ -88,7 +94,7 @@ those matched features are less emotional than the rest (median |r| 0.008 vs 0.0
 ## 7. Follow-up A: hierarchical / residual crosscoder
 Idea: if the first crosscoder's shared layer is genre, subtract what it reconstructs from both models and train a
 second crosscoder on the residual to find finer shared structure (related to feature splitting, Matryoshka SAEs and
-stacked/residual SAEs). Result: the first layer's 1,170 shared features (relative norm 0.3 to 0.7, F=4096, λ=0.2)
+stacked/residual SAEs). Result: the first layer's 1,170 features with relative norm 0.3 to 0.7 (808 of them alive; F=4096, λ=0.2)
 explain only 0.6% of lyrics variance and 0.8% of audio variance. Removing them barely changes the data, and the
 second crosscoder finds almost the same picture again: 767 shared vs 102 null, shared-class probes r≈0 for valence and
 energy. So the shared layer is a sparse set of rare, specific features rather than a broad genre subspace, and linear
@@ -107,7 +113,7 @@ indie rock (3,745); F=1024, 40 epochs, each with its own null.
 | indie rock | 236 | 120 | 0.30 / 0.17 / 0.53 / 0.52 | 0.47 / 0.17 / 0.71 / 0.70 |
 
 With genre held fixed the two models still share 2 to 3 times more features than chance, and here the shared features
-do carry some emotion: their probes match or beat the lyrics-only features in every genre (electronic and indie rock
+do carry some emotion: their probes match or beat the lyrics-only features in rock, electronic and indie rock, not in pop (electronic and indie rock
 clearly), though the audio-only features stay best. Top songs of within-genre shared features look like quiet,
 acoustic, low-energy subclusters (Vanessa Carlton, Billie Marten, Everything But the Girl in pop; Simon & Garfunkel,
 an acoustic Deftones, Matt Maltese in rock), with mostly negative correlation to energy. Taking genre out of the
@@ -151,8 +157,9 @@ can be cut out. The models agree on song and artist identity in many directions 
 
 ### 9c. Stacking, version 1: a crosscoder on the crosscoder's codes
 The literal version of "train another crosscoder on the first one". The second crosscoder's two inputs are the first
-crosscoder's own feature activations: the 705 lyrics-specific level-1 features as one source and the 2,328
-audio-specific ones as the other. Shared and mixed features are left out, so nothing is shared by construction. A
+crosscoder's own feature activations: the 705 lyrics-leaning level-1 features (relative norm > 0.7) as one source and
+the 2,328 audio-leaning ones (< 0.3) as the other. Shared features (0.3 to 0.7) are left out, but the mixed bands
+(0.1 to 0.3 and 0.7 to 0.9) are included, so some cross-model overlap is present by construction. A
 level-2 shared feature would be a systematic pairing between features that each model holds privately.
 
 | F | λ | shared, real | shared, null |
@@ -160,8 +167,12 @@ level-2 shared feature would be a systematic pairing between features that each 
 | 1024 | 0.2 | 35 | 26 |
 | 1024 | 0.5 | 97 | 54 |
 | 4096 | 0.2 | 1,408 | 832 |
+| 4096 | 0.1 | 815 | 1,181 |
+| 4096 | 0.5 | 1,310 | 1,222 |
+| 1024 | 0.1 | 1 | 5 |
 
-There is a small excess (1.3 to 1.8x) and no emotion signal in it (shared-class probes ≈0). The private features of
+There is no consistent excess over the null (it ranges from 0.2x to 1.8x across settings, and the null wins at
+λ=0.1), and no emotion signal (shared-class probes ≈0). The private features of
 the two models do not pair up much beyond chance.
 
 ### 9d. Stacking, version 2: hierarchical conditioning on the level-1 code
@@ -176,7 +187,7 @@ varies within it. (Clustering on the shared features alone does not work: 97% of
 | c2 | 41,645 / 11,936 | pop and soul, happiest (mean valence +0.16) | 154 | 49 | 0.20 / 0.27 |
 | c3 | 45,445 / 12,847 | pop, folk, calmest (energy +0.23) | 115 | 39 | 0.17 / 0.28 |
 | c4 | 48,798 / 13,353 | rap and extreme metal, most energetic (+0.66) | 106 | 38 | 0.26 / 0.31 |
-| c5 | 43,680 / 14,056 | pop, rock, electronic | 132 | 49 | 0.25 / 0.25 |
+| c5 | 43,680 / 14,056 | pop, rock, electronic | 132 | 38 | 0.25 / 0.25 |
 
 Inside each data-driven cluster, the second-level shared features beat the null about 3x. Unlike the level-1 shared
 features, they carry real emotion information (probes 0.17 to 0.26 for valence and 0.25 to 0.33 for energy, against
@@ -224,23 +235,105 @@ moves the shared features from identity (level 1) toward style within a group (l
   sub-groups finds shared features that carry more (energy probes up to 0.56, above the lyrics-only features).
   Feeding the level-1 codes into a second crosscoder directly finds little beyond chance.
 
-## Overall
-1. Lyrics BERT and audio MERT share real, sparse features (every data set beats the shuffled null).
-2. Across the whole collection, those features are style and song identity, not mood: genre on the 15k subset, specific
-   songs and artists on the full 84k set.
-3. Emotion lives mostly in model-specific features, the audio side especially.
-4. Holding genre fixed exposes shared features with some arousal content. Peeling off the first layer by subtraction or
-   projection does not.
-5. Hierarchical stacking (cluster on the level-above crosscoder's code, retrain inside each cluster) refines the
-   shared features level by level, from song and artist identity to style within a group to calm vs intense mood.
+## 10. Controls (round 3): what survives
+
+An independent review of sections 1 to 9 raised three problems. All three were tested on 2026-12-16.
+1. Every stacking level also trains on fewer clips.
+2. The clip-level null cannot memorise songs the way the real model can.
+3. The probe was unstable on rare features, and nothing compared the shared class to a random feature set.
+
+Probes here come from `reprobe.py`: float64 ridge, features active in fewer than 20 training songs dropped, held-out
+songs only. Each model is compared with (i) a random subset of its own live features the same size as its shared class
+(mean of 5 draws) and (ii) the shared class of its null. Everything (clustering, nulls, splits, probes) is computed
+inside each cluster or subset. Numbers: `results/round3/reprobe.jsonl`, `results/round3/metrics_round3.jsonl`.
+
+### 10a. Song-level null: most "sharing" is song binding, not cross-model agreement
+The clip-level null gives each clip lyrics from a random other song. That breaks within-song repetition, so the real
+model can memorise "this song's audio goes with this song's lyrics" and the null cannot. The song-level null pairs
+every clip of song A with the lyrics of one fixed partner song B, which keeps the repetition and breaks only the
+semantic pairing.
+
+| Run | shared, real | shared, clip-level null | shared, song-level null | val FVU lyrics/audio, real vs song null |
+|---|---|---|---|---|
+| Level 1, dedup 84k, F4096 | 741 | 123 | **666** | 0.213/0.428 vs 0.211/0.429 |
+| Level 2, cluster c0, F1024 | 127 | 49 | **156** | 0.318/0.463 vs 0.321/0.459 |
+| Level 3, c0.2, F512 | 157 | 53 | **158** | — |
+
+Against the song-level null the excess is about 1.1x at level 1 and gone at levels 2 and 3, and held-out
+reconstruction is the same. Most features the decoder-norm criterion calls "shared" bind song identity across the
+two models, and an arbitrary song-to-song pairing produces them just as well. The 4-7x excess in sections 1, 6 and 9
+measures within-song repetition, not agreement between what BERT and MERT encode. Only a small residue (about 75 of
+741 at level 1) could be genuine cross-model structure.
+
+### 10b. Stacking vs random subsets of the same size
+
+| Training set | clips | shared-class probe, energy | random same-size subset | null's shared class |
+|---|---|---|---|---|
+| Level 1 (dedup, F4096) | 395k | 0.03 | 0.28 | 0.00 |
+| Random subsets (F1024), 2 draws | 40k | 0.42, 0.41 | 0.63, 0.58 | 0.24, 0.20 |
+| Level-2 clusters c0, c2-c5 (F1024) | 38-49k | 0.25 to 0.33 | 0.52 to 0.58 | 0.13 to 0.20 |
+| Random subsets (F512), 2 draws | 15k | 0.65, 0.51 | 0.67, 0.62 | 0.37, 0.15 |
+| Level-3 sub-clusters, two branches (F512) | 5-19k | 0.25 to 0.59 | 0.40 to 0.67 | 0.04 to 0.39 |
+| Random subsets (F512), 2 draws | 6k | 0.44, 0.69 | 0.59, 0.73 | 0.28, 0.48 |
+| Level-4 sub-clusters, two branches (F256) | 4-7k | 0.26 to 0.48 | 0.41 to 0.51 | 0.00 to 0.22 |
+
+Valence shows the same pattern. Unclustered random subsets of the same size reach the same or higher shared-class
+probes than the stacked clusters at every level. The rise from level 1 to levels 2 and 3 is a data-size effect:
+smaller sets give denser, more frequently firing features (median shared-feature firing rate is 0.02% of clips at
+level 1 and 3 to 5% at level 3). Conditioning on the level above adds nothing measurable. The shared class also
+never beats a random subset of the same size, so shared features are not especially emotional at any level. They are
+somewhat more emotional than the null's shared class, but that comparison is size-confounded as well. Level 4 (two
+branches) continues the same pattern.
+
+### 10c. Emotion words, controlled
+Template-embedded words (I feel ___), clustered on each crosscoder's code; ARI against 16 categories.
+
+| Encoder | full code | shared features only |
+|---|---|---|
+| Raw BERT pooler (baseline) | 0.19 | — |
+| Level 1 (dedup, F4096) | 0.13 | 0.05 |
+| Level 2 clusters | 0.19 to 0.24 | 0.07 to 0.24 |
+| Level 3 and 4 sub-clusters | 0.17 to 0.22 | 0.15 to 0.21 |
+| Random subsets 40k / 15k / 6k | 0.20 to 0.21 | 0.10 to 0.21 |
+
+(The null-label 99th percentile is ARI 0.015, so every row is far above chance.) The level-2 code does give visibly
+clean word clusters: an anger cluster (angry, furious, enraged, livid, seething, fuming), a calm one (calm, peaceful,
+serene, tranquil, mellow), a love one, a grief one, and a loneliness one (`results/emotion_words/`). But random subsets
+of the same size do as well, and no crosscoder beats raw BERT by much. The level-1 code is worse than raw BERT
+because its 4,096 features are so sparse on single words. This experiment repeats 10b: what looks like progress with
+depth is the smaller, denser dictionary.
+
+### 10d. Corrections to earlier sections
+- 9c: the inputs include the mixed relative-norm bands, and there is no consistent excess over the null (fixed above).
+- Section 3's human-rating probes overlap the probe's training songs and are optimistic (fixed above).
+- 9e: the meta-SAE probe explanation was wrong; the old probe was unstable. Individual meta-features do carry energy
+  (|r| up to 0.48), but no claim rests on the 512-feature probe.
+- The old "all features" probe values on the 84k-scale runs are unreliable; with the fixed probe "all" is at or above
+  every class (dedup: energy 0.78).
+
+## Overall (corrected after section 10)
+1. Emotion (Spotify valence and energy, human valence and arousal) is carried mostly by model-specific features,
+   above all audio-only MERT features (energy probe 0.75 to 0.79). This holds in every run and every control.
+2. A crosscoder's decoder-norm "shared" class is not evidence of cross-model agreement on its own. Against a
+   song-level null, which keeps within-song repetition, most of the apparent sharing (4-7x over a clip-level null)
+   disappears: 741 vs 666 at level 1, none at levels 2 and 3. Most shared features bind song or artist identity.
+3. The few shared features carry no more emotion information than a random feature subset of the same size.
+4. Hierarchical stacking (cluster on the level-above code, retrain inside each cluster, to level 4 on two branches)
+   gives shared features with more emotion signal at each level. But size-matched random subsets do the same, so
+   the trend comes from dataset size, not conditioning. Within-genre crosscoders (section 8) are open to the same
+   confound.
+5. Removing the shared layer by subtraction or projection does not remove sharing, which is consistent with point 2:
+   sharing is song binding spread across many directions, not a subspace.
+6. Methodological takeaways: crosscoder studies across models of the same items need an item-level null (not just a
+   sample-level one) and size-matched controls for any subsetting or hierarchy, or they will overstate sharing and
+   find spurious refinement.
 
 ## Caveats
 - Music4All pairing is within-song, not time-aligned; the catalogue's is time-aligned but small.
 - One seed per configuration so far; F=4096 on the catalogue is heavily overcomplete for 7k clips.
 - The relative-norm thresholds (0.1 / 0.3 / 0.7 / 0.9) are a convention; the null comparison is what carries weight.
-- Music4All has many duplicate recordings of one song (remasters, live takes, covers). They were not deduplicated,
-  and they drive many of the 84k shared features; deduplicating by title before training is the obvious fix.
+- Sections 6 to 8 use the raw 84k set, which holds many versions of one song; section 9 onward uses the deduplicated set.
 - The 84k and residual sweeps ran 10 epochs; the within-genre ones 40.
 - The "all features" probe on the 84k-scale runs subsamples 20k training songs and is unstable when there are more
   live features than that supports (it sometimes falls below a single class); compare the class probes instead.
-- One seed per configuration; level-3 probes rest on a few hundred test songs each.
+- Level-3 probes rest on a few hundred test songs each.

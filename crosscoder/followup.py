@@ -188,6 +188,19 @@ def codes(a):
     np.savez(a.out, lyrics=Fc[:, L].astype(np.float16), audio=Fc[:, A].astype(np.float16), lyrics_pred=d["lyrics_pred"], meta=d["meta"])
 
 
+def subset(a):
+    """Random song subsets of --acts with about --n-clips clips each (size-matched controls for the stacking levels)."""
+    d = np.load(a.acts); song = d["meta"][:, 0].astype(int); u, cnt = np.unique(song, return_counts=True)
+    out = Path(a.out_dir); out.mkdir(parents=True, exist_ok=True)
+    for n in a.n_clips:
+        for r in range(a.reps):
+            rng = np.random.default_rng(1000 * r + n % 997); o = rng.permutation(len(u))
+            take = set(u[o[: np.searchsorted(np.cumsum(cnt[o]), n) + 1]].tolist())
+            keep = np.array([s_ in take for s_ in song])
+            np.savez(out / f"acts_rand{n // 1000}k_r{r}.npz", **{k: d[k][keep] for k in ["audio", "lyrics", "lyrics_pred", "meta"]})
+            print(f"rand{n // 1000}k_r{r}: {keep.sum()} clips, {len(take)} songs")
+
+
 def meta_sae(a):
     """Meta-SAE (Bussmann et al. 2024): a TopK SAE on the first crosscoder's decoder directions (both models
     concatenated, unit norm), splitting each feature into a few reusable meta-features. Then: which feature classes
@@ -245,7 +258,8 @@ def meta_sae(a):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("step", choices=["residual", "genre", "dedup", "project", "stack", "meta", "codes"])
+    p.add_argument("step", choices=["residual", "genre", "dedup", "project", "stack", "meta", "codes", "subset"])
+    p.add_argument("--n-clips", type=int, nargs="+", default=[40000, 15000, 6000]); p.add_argument("--reps", type=int, default=2)
     p.add_argument("--on", choices=["shared", "all"], default="all")
     p.add_argument("--cos-any", type=float, default=.995); p.add_argument("--cos-title", type=float, default=.9)
     p.add_argument("--k", type=int, nargs="+", default=[6]); p.add_argument("--min-clips", type=int, default=12000)
@@ -257,4 +271,4 @@ if __name__ == "__main__":
     p.add_argument("--top", type=int, default=0, help="use the N most common first genres instead of --genres")
     a = p.parse_args()
     if a.step == "stack": a.k = a.k[0]
-    {"residual": residual, "genre": genre, "dedup": dedup, "project": project, "stack": stack, "meta": meta_sae, "codes": codes}[a.step](a)
+    {"residual": residual, "genre": genre, "dedup": dedup, "project": project, "stack": stack, "meta": meta_sae, "codes": codes, "subset": subset}[a.step](a)

@@ -50,11 +50,27 @@ def shuffle_pairs(song: np.ndarray, split: np.ndarray, rng) -> np.ndarray:
     return idx
 
 
+def shuffle_songs(song: np.ndarray, split: np.ndarray, rng) -> np.ndarray:
+    """Song-level null: every clip of song s takes its lyrics from song s' (a fixed partner in the same split), clip k
+    of s from clip k mod n(s') of s'. Keeps within-song repetition, so the null can memorise songs as well as the
+    real model can; only the cross-model pairing is broken."""
+    idx = np.arange(len(song))
+    clips = {}
+    for i, s_ in enumerate(song): clips.setdefault(s_, []).append(i)
+    for sp in range(3):
+        u = np.unique(song[split == sp]); partner = dict(zip(u, np.roll(rng.permutation(u), 1)))
+        for s_ in u:
+            src, dst = clips[partner[s_]], clips[s_]
+            for k, i in enumerate(dst): idx[i] = src[k % len(src)]
+    return idx
+
+
 def run(kind, F, lam, seed, X, split, song, a, dev):
     torch.manual_seed(seed); rng = np.random.default_rng(seed)
     if kind == "sae_lyrics": srcs = [X["lyrics"]]
     elif kind == "sae_audio": srcs = [X["audio"]]
     elif kind == "cc": srcs = [X["lyrics"], X["audio"]]
+    elif kind == "cc_songshuf": srcs = [X["lyrics"][shuffle_songs(song, split, rng)], X["audio"]]
     else: srcs = [X["lyrics"][shuffle_pairs(song, split, rng)], X["audio"]]
     T = [torch.tensor(s, device=dev) for s in srcs]
     tr, va = np.where(split == 0)[0], np.where(split == 1)[0]
