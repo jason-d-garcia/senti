@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 740,
+  "class": "shared",
+  "rel_norm": 0.6013055443763733,
+  "r_fused_v": -0.03466067804835644,
+  "r_fused_a": -0.09803230220615611,
+  "r_human_v": NaN,
+  "freq": 0.009660028606007261,
+  "top_songs": [
+   "Stella By Starlight - Miles Davis",
+   "They Say It's Wonderful - John Coltrane",
+   "Dedicated to You - John Coltrane",
+   "All the Things You Are - Charlie Parker",
+   "It's All In The Game - Tommy Edwards",
+   "April In Paris - Billie Holiday",
+   "I Love Paris - Vanessa Paradis",
+   "Three Times a Lady - Commodores"
+  ]
+ },
+ {
+  "feature": 63,
+  "class": "shared",
+  "rel_norm": 0.5593587160110474,
+  "r_fused_v": -0.04100602712786417,
+  "r_fused_a": -0.08507334867334104,
+  "r_human_v": NaN,
+  "freq": 0.011728462977225218,
+  "top_songs": [
+   "Colour Green - Sibylle Baier",
+   "William - Sibylle Baier",
+   "The Other Side - Morphine",
+   "January Hymn - The Decemberists",
+   "Age Six Racer - Dashboard Confessional",
+   "Summer Day - Zealyn",
+   "Soldier of Fortune - Opeth",
+   "Empty Chairs - Don McLean"
+  ]
+ },
+ {
+  "feature": 528,
+  "class": "shared",
+  "rel_norm": 0.6048190593719482,
+  "r_fused_v": -0.028601965046474918,
+  "r_fused_a": -0.08205132394962432,
+  "r_human_v": NaN,
+  "freq": 0.01076025965452745,
+  "top_songs": [
+   "For The Good Times - Kris Kristofferson",
+   "Be Here to Love Me - Townes Van Zandt",
+   "When I Look in Your Eyes - Nancy Sinatra",
+   "Angelica - Scott Walker",
+   "Amy - Ryan Adams",
+   "I'll Look Around - Billie Holiday",
+   "Cactus Tree - Joni Mitchell",
+   "Air Dance - Black Sabbath"
+  ]
+ },
+ {
+  "feature": 558,
+  "class": "shared",
+  "rel_norm": 0.44193410873413086,
+  "r_fused_v": 0.07470606452875742,
+  "r_fused_a": 0.06319019844741011,
+  "r_human_v": NaN,
+  "freq": 0.015139179227637804,
+  "top_songs": [
+   "Lady (Hear Me Tonight) - Modjo",
+   "If You... - Radio Mix - Magic Box",
+   "Everytime You Need Me - Fragma",
+   "Be Here - Duke Dumont",
+   "MOONLIGHT - NeonPunch",
+   "If You... - Disco Mix - Magic Box",
+   "Where The Girls Are - Gossip",
+   "You're My Heart, You're My Soul '98 - New Version - Modern Talking"
+  ]
+ },
+ {
+  "feature": 130,
+  "class": "shared",
+  "rel_norm": 0.5126650929450989,
+  "r_fused_v": 0.05036512618110896,
+  "r_fused_a": 0.06765887609548368,
+  "r_human_v": NaN,
+  "freq": 0.012476620090218946,
+  "top_songs": [
+   "The The Empty - Le Tigre",
+   "Kaleidoscope - Delta Heavy",
+   "I Am the City - ABBA",
+   "Walking on Air - Katy Perry",
+   "Close To Me - Deep Sea Arcade",
+   "Pandemonium - Pet Shop Boys",
+   "I Can Feel It - Hey Violet",
+   "Dream You - Stacie Orrico"
+  ]
+ },
+ {
+  "feature": 718,
+  "class": "shared",
+  "rel_norm": 0.4036174714565277,
+  "r_fused_v": -0.03939460790674156,
+  "r_fused_a": -0.058696058541266985,
+  "r_human_v": NaN,
+  "freq": 0.013840906590383981,
+  "top_songs": [
+   "Dream Weaver - Gary Wright",
+   "The Guests - Leonard Cohen",
+   "Time Will Reveal - DeBarge",
+   "The Closer I Get To You - Roberta Flack",
+   "Deja Vu - Dionne Warwick",
+   "The Lady in My Life - Michael Jackson",
+   "No Ordinary Love - Jennifer Love Hewitt",
+   "Lost in Your Eyes - Debbie Gibson"
+  ]
+ },
+ {
+  "feature": 638,
+  "class": "shared",
+  "rel_norm": 0.3803863227367401,
+  "r_fused_v": -0.022853414504032037,
+  "r_fused_a": -0.05647204214236419,
+  "r_human_v": NaN,
+  "freq": 0.010738255033557046,
+  "top_songs": [
+   "Good Lovin Outside - Animal Collective",
+   "Blue Noses - Animal Collective",
+   "Glory Box - Portishead",
+   "Get To Know You Better - Mary J. Blige",
+   "Sink Or Swim - Lewis Watson",
+   "Almaz - Randy Crawford",
+   "Daffy Duck - Animal Collective",
+   "Danny's Song - Loggins & Messina"
+  ]
+ },
+ {
+  "feature": 94,
+  "class": "shared",
+  "rel_norm": 0.4724060893058777,
+  "r_fused_v": -0.026194283424816257,
+  "r_fused_a": -0.053199473865234485,
+  "r_human_v": NaN,
+  "freq": 0.003916822532731874,
+  "top_songs": [
+   "Tenderly - Sarah Vaughan",
+   "The Touch Of Your Lips - Chet Baker",
+   "September Song - Sarah Vaughan",
+   "Polka Dots and Moonbeams - Chet Baker",
+   "I Remember - Mocca",
+   "Caravan - The Mills Brothers",
+   "With You - Prince",
+   "East Of The Sun (West Of The Moon) - Billie Holiday"
+  ]
+ },
+ {
+  "feature": 878,
+  "class": "lyrics_only",
+  "rel_norm": 0.9814647436141968,
+  "r_fused_v": 0.11637182564005426,
+  "r_fused_a": 0.042964564216938304,
+  "r_human_v": NaN,
+  "freq": 0.0697326438552096,
+  "top_songs": [
+   "Black Roses - Barrington Levy",
+   "Deep River Blues - Doc Watson",
+   "Good Golly Miss Molly - Creedence Clearwater Revival",
+   "Spanish Harlem - The Mamas & the Papas",
+   "They're Red Hot - Red Hot Chili Peppers",
+   "The Good Ones - The Kills",
+   "Put Your Dukes Up John - Arctic Monkeys",
+   "Night Fever - Bee Gees"
+  ]
+ },
+ {
+  "feature": 467,
+  "class": "lyrics_only",
+  "rel_norm": 0.9746808409690857,
+  "r_fused_v": -0.04487131032485554,
+  "r_fused_a": -0.11367577124149701,
+  "r_human_v": NaN,
+  "freq": 0.048102101441302676,
+  "top_songs": [
+   "Swallow Song - Vashti Bunyan",
+   "Radiant - S. Carey",
+   "Digsy's Dinner - Oasis",
+   "Boots of Spanish Leather - The Lumineers",
+   "If You Go - Passenger",
+   "Springtime of the Year - Kacy & Clayton",
+   "Wined and Dined - Syd Barrett",
+   "Have Yourself a Merry Little Christmas - Kacey Musgraves"
+  ]
+ },
+ {
+  "feature": 667,
+  "class": "lyrics_only",
+  "rel_norm": 0.9879583120346069,
+  "r_fused_v": -0.07048760955836231,
+  "r_fused_a": -0.10382565580686322,
+  "r_human_v": NaN,
+  "freq": 0.09649026295522059,
+  "top_songs": [
+   "Sleep - Anja Garbarek",
+   "smile from u. - JinSang",
+   "I Had To Say This - The Clientele",
+   "In The Still Of The Night - Ella Fitzgerald",
+   "Downtown Train - Rod Stewart",
+   "Snow - Loreena McKennitt",
+   "Do You Know What I'm Seeing? - Alternate Version - Panic! at the Disco",
+   "Nothing, Not Nearly - Laura Marling"
+  ]
+ },
+ {
+  "feature": 587,
+  "class": "lyrics_only",
+  "rel_norm": 0.9853310585021973,
+  "r_fused_v": -0.09577698789436834,
+  "r_fused_a": -0.058869326125535644,
+  "r_human_v": NaN,
+  "freq": 0.0819232038728133,
+  "top_songs": [
+   "Vamp - Outlander",
+   "Book Of Revelation - The Drums",
+   "If It Be Your Will - Leonard Cohen",
+   "Cloak of Feathers - The Sword",
+   "Rivers of Babylon - Long Version - The Melodians",
+   "Lament - Darkher",
+   "The Lay of Our Love - T\u00fdr",
+   "Sleeping Sun - Nightwish"
+  ]
+ },
+ {
+  "feature": 691,
+  "class": "lyrics_only",
+  "rel_norm": 0.9665833711624146,
+  "r_fused_v": -0.007673330486720197,
+  "r_fused_a": -0.09433770006243654,
+  "r_human_v": NaN,
+  "freq": 0.0366376939157223,
+  "top_songs": [
+   "Misty Roses - Astrud Gilberto",
+   "Pretty When The Wind Blows - God Help the Girl",
+   "A Case of You - Prince",
+   "La Dolarosa - The Communards",
+   "Of Crows And Crowns - Dustin Kensrue",
+   "You Are My Joy - The Reindeer Section",
+   "Velvet - a-ha",
+   "Rose Of My Heart - Johnny Cash"
+  ]
+ },
+ {
+  "feature": 970,
+  "class": "lyrics_only",
+  "rel_norm": 0.985073983669281,
+  "r_fused_v": -0.09193430991136488,
+  "r_fused_a": -0.07154781872098435,
+  "r_human_v": NaN,
+  "freq": 0.08817251622840797,
+  "top_songs": [
+   "The White Season - Still Corners",
+   "China Roses - Enya",
+   "Home (When Shadows Fall) - Sam Cooke",
+   "I Had To Say This - The Clientele",
+   "Touch The Sky - Julie Fowlis",
+   "May It Be - Lisa Kelly",
+   "Lavender Moon - Haroula Rose",
+   "Remember a Day - Pink Floyd"
+  ]
+ },
+ {
+  "feature": 560,
+  "class": "lyrics_only",
+  "rel_norm": 0.9833740592002869,
+  "r_fused_v": 0.0916988799015648,
+  "r_fused_a": 0.07327741664647269,
+  "r_human_v": NaN,
+  "freq": 0.07695015953350204,
+  "top_songs": [
+   "Pasta - AJ Tracey",
+   "Wonderful Wino - Frank Zappa",
+   "Starstruck - Lancey Foux",
+   "Man's Not Hot - Big Shaq",
+   "Let's Dance - 1999 Remastered Version - David Bowie",
+   "Stinky Money - Tiny Meat Gang",
+   "Ganja Smuggling - Eek-a-Mouse",
+   "Intoxicated - Martin Solveig & GTA"
+  ]
+ },
+ {
+  "feature": 741,
+  "class": "lyrics_only",
+  "rel_norm": 0.9733651876449585,
+  "r_fused_v": 0.08867164988806307,
+  "r_fused_a": 0.0007909620611867584,
+  "r_human_v": NaN,
+  "freq": 0.05140279458686324,
+  "top_songs": [
+   "Throw Back The Little Ones - Steely Dan",
+   "Prisstina - Sleater-Kinney",
+   "Spitshine - Smino",
+   "Wrong Side of the Road - Tom Waits",
+   "Thorns - Bonnie McKee",
+   "Hallelujah (club mix) - Happy Mondays",
+   "Radio Cure - Wilco",
+   "Blackpatch - Laura Nyro"
+  ]
+ },
+ {
+  "feature": 25,
+  "class": "audio_only",
+  "rel_norm": 0.01346459612250328,
+  "r_fused_v": -0.12857207371855314,
+  "r_fused_a": -0.23939980582315046,
+  "r_human_v": NaN,
+  "freq": 0.04775002750577621,
+  "top_songs": [
+   "Window - Mountain Man",
+   "Don't Go to Strangers - Joni Mitchell",
+   "You Belong to Me - Patsy Cline",
+   "Teese - Warpaint",
+   "I Adore You - Molly Burch",
+   "Try Your Wings - Blossom Dearie",
+   "My Old Flame - Linda Ronstadt",
+   "Song To The Siren - John Frusciante"
+  ]
+ },
+ {
+  "feature": 27,
+  "class": "audio_only",
+  "rel_norm": 0.014519722200930119,
+  "r_fused_v": -0.10279336128363682,
+  "r_fused_a": -0.2307111828719962,
+  "r_human_v": NaN,
+  "freq": 0.04948839256243811,
+  "top_songs": [
+   "Warm Foothills - alt-J",
+   "I'll Be Your Lover, Too - Van Morrison",
+   "Little Bit of Rain - Karen Dalton",
+   "Love You Better - Oh Land",
+   "Through the Eyes of a Child - Aurora",
+   "Traveler - Hippo Campus",
+   "All for Love - Bryan Adams",
+   "Fare Thee Well (Dink's Song) - Oscar Isaac"
+  ]
+ },
+ {
+  "feature": 569,
+  "class": "audio_only",
+  "rel_norm": 0.022092493250966072,
+  "r_fused_v": -0.07846288984884162,
+  "r_fused_a": -0.22691561209217576,
+  "r_human_v": NaN,
+  "freq": 0.04860820772362196,
+  "top_songs": [
+   "Miss Misery (Early Version) - Elliott Smith",
+   "Hebridean Sun - Vashti Bunyan",
+   "Color Decay - J\u00fan\u00edus Meyvant",
+   "Talk to Me - Zayn",
+   "Over Rainbows and Rainier - Damien Jurado",
+   "This Lullaby - Queens of the Stone Age",
+   "English Rose - The Jam",
+   "A Waltz for a Night - Julie Delpy"
+  ]
+ },
+ {
+  "feature": 479,
+  "class": "audio_only",
+  "rel_norm": 0.016197068616747856,
+  "r_fused_v": -0.08468289856333187,
+  "r_fused_a": -0.22473550562891764,
+  "r_human_v": NaN,
+  "freq": 0.050896688304543955,
+  "top_songs": [
+   "Down This Road - Connie Converse",
+   "Window Over the Bay - Vashti Bunyan",
+   "Come Wander With Me - Jeff Alexander",
+   "Iris's Song for Us - Vashti Bunyan",
+   "Oh Comely - Neutral Milk Hotel",
+   "Hidden - Vashti Bunyan",
+   "For the Roses - Joni Mitchell",
+   "The Northern - Alexisonfire"
+  ]
+ },
+ {
+  "feature": 295,
+  "class": "audio_only",
+  "rel_norm": 0.02113206312060356,
+  "r_fused_v": -0.02098850552297602,
+  "r_fused_a": 0.22350651602835137,
+  "r_human_v": NaN,
+  "freq": 0.041258664319507095,
+  "top_songs": [
+   "She's Quiet - The Home Team",
+   "This Is How We Do - All Time Low",
+   "A Few Peaceful Days - CROOKS UK",
+   "Living in the Shadows - Billy Talent",
+   "Elevated - State Champs",
+   "Catch Fire - Periphery",
+   "40 Over - Seaway",
+   "The Afterglow - Silverstein"
+  ]
+ },
+ {
+  "feature": 721,
+  "class": "audio_only",
+  "rel_norm": 0.03270760551095009,
+  "r_fused_v": -0.0494982018286978,
+  "r_fused_a": -0.21341706233082602,
+  "r_human_v": NaN,
+  "freq": 0.04134668280338871,
+  "top_songs": [
+   "For Heaven's Sake - Billie Holiday",
+   "The Wayward Wind - Patsy Cline",
+   "Sentimental Journey - Doris Day",
+   "Walkin' After Midnight - Patsy Cline",
+   "Violets for Your Furs - Billie Holiday",
+   "A Sailboat in the Moonlight - Billie Holiday",
+   "For All We Know - Billie Holiday",
+   "They All Laughed - Ella Fitzgerald"
+  ]
+ },
+ {
+  "feature": 847,
+  "class": "audio_only",
+  "rel_norm": 0.024422449991106987,
+  "r_fused_v": -0.13285061150732946,
+  "r_fused_a": -0.21157184918707952,
+  "r_human_v": NaN,
+  "freq": 0.03362306084277698,
+  "top_songs": [
+   "Smaointe - Enya",
+   "My Funny Valentine - Ella Fitzgerald",
+   "A Taste of Honey - Barbra Streisand",
+   "I Have Never Loved Someone - My Brightest Diamond",
+   "May It Be - Lisa Kelly",
+   "Russian Lullaby - Ella Fitzgerald",
+   "Bonny Portmore - Loreena McKennitt",
+   "God Bless The Child - Shania Twain"
+  ]
+ },
+ {
+  "feature": 56,
+  "class": "audio_only",
+  "rel_norm": 0.026258619502186775,
+  "r_fused_v": -0.07805182111182524,
+  "r_fused_a": -0.2027427537575774,
+  "r_human_v": NaN,
+  "freq": 0.031752668060292664,
+  "top_songs": [
+   "Let Me in Your Life - Bill Withers",
+   "If I Had You - Etta Jones",
+   "Yesterdays - Billie Holiday",
+   "Ribbon Bow - Karen Dalton",
+   "To Build a Home - The Cinematic Orchestra",
+   "I'll Be Seeing You - Billie Holiday",
+   "First Time Ever I Saw Your Face - Johnny Cash",
+   "All alright - Sigur R\u00f3s"
+  ]
+ }
+]

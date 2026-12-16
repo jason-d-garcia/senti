@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 388,
+  "class": "shared",
+  "rel_norm": 0.3624550700187683,
+  "r_fused_v": -0.023235140684268914,
+  "r_fused_a": -0.10258354400687748,
+  "r_human_v": NaN,
+  "freq": 0.04048140043763676,
+  "top_songs": [
+   "Game Changer - Despite My Deepest Fear",
+   "Archangels Thunderbird - Amon D\u00fc\u00fcl II",
+   "This Is How I Disappear - My Chemical Romance",
+   "Half-Truism - The Offspring",
+   "Parking Lot - Mineral",
+   "Gold Coast - Violent Soho",
+   "Greener With the Scenery - The Used",
+   "With Love And Defiance (Bonus Track) - Draconian"
+  ]
+ },
+ {
+  "feature": 201,
+  "class": "shared",
+  "rel_norm": 0.5770019292831421,
+  "r_fused_v": 0.030167517550784326,
+  "r_fused_a": -0.09320927693382641,
+  "r_human_v": NaN,
+  "freq": 0.0399951373693168,
+  "top_songs": [
+   "Eternal Summer - Celtic Frost",
+   "Exile Amongst the Ruins - Primordial",
+   "Thetawaves - System of a Down",
+   "Stupidity Tries - Elliott Smith",
+   "Back to Cruelty - Marquis De Sade",
+   "Disaster - blink-182",
+   "London Calling - The Clash",
+   "Armor and Sword - Rush"
+  ]
+ },
+ {
+  "feature": 414,
+  "class": "shared",
+  "rel_norm": 0.6010393500328064,
+  "r_fused_v": 0.004481515135815694,
+  "r_fused_a": -0.08909451224860537,
+  "r_human_v": NaN,
+  "freq": 0.024434719183078046,
+  "top_songs": [
+   "Chi - Korn",
+   "Kill You - Korn",
+   "Me Inside - Slipknot",
+   "Vertigo - Deafheaven",
+   "No Way - Korn",
+   "To Crawl Under One's Skin - Neurosis",
+   "Mr. Rogers - Korn",
+   "Only One - Slipknot"
+  ]
+ },
+ {
+  "feature": 82,
+  "class": "shared",
+  "rel_norm": 0.37215977907180786,
+  "r_fused_v": -0.01629425061141517,
+  "r_fused_a": -0.0857996280879602,
+  "r_human_v": NaN,
+  "freq": 0.02723073182591782,
+  "top_songs": [
+   "Nuclear - Mike Oldfield",
+   "The More I See - Metallica",
+   "Crumbling Castle - King Gizzard & The Lizard Wizard",
+   "Downshifter - Heaven Shall Burn",
+   "A Nation On Fire - Machine Head",
+   "Out in the Fields - Gary Moore",
+   "Give up on Joy - Shadow Domain",
+   "I Remain - Paradise Lost"
+  ]
+ },
+ {
+  "feature": 230,
+  "class": "shared",
+  "rel_norm": 0.5984604954719543,
+  "r_fused_v": 0.07970314517927306,
+  "r_fused_a": -0.0043537048305611155,
+  "r_human_v": NaN,
+  "freq": 0.031850230974957455,
+  "top_songs": [
+   "86 - Green Day",
+   "Listen - Collective Soul",
+   "Kill Caustic - AFI",
+   "Deadly Weapons - Eyes Set to Kill",
+   "Could Have Been Me - The Struts",
+   "Mess of Wires - METZ",
+   "Monster - The Automatic",
+   "London Calling - The Clash"
+  ]
+ },
+ {
+  "feature": 296,
+  "class": "shared",
+  "rel_norm": 0.3199048340320587,
+  "r_fused_v": -0.03296420530407298,
+  "r_fused_a": -0.07538814090999744,
+  "r_human_v": NaN,
+  "freq": 0.02978361293459762,
+  "top_songs": [
+   "The Cry of Mankind - My Dying Bride",
+   "Rooms And Shadows - Swallow the Sun",
+   "Summer Shudder - AFI",
+   "Take a Bow - Muse",
+   "Join Me - Him",
+   "Children of Cain - Marilyn Manson",
+   "Join Me In Death - Him",
+   "The Arrow - TesseracT"
+  ]
+ },
+ {
+  "feature": 235,
+  "class": "shared",
+  "rel_norm": 0.481842577457428,
+  "r_fused_v": 0.0024294312024522634,
+  "r_fused_a": -0.07232151450592517,
+  "r_human_v": NaN,
+  "freq": 0.02954048140043764,
+  "top_songs": [
+   "Move On - Korn",
+   "Daddy - Korn",
+   "My Demons - Lacuna Coil",
+   "Oildale [Leave Me Alone] - Korn",
+   "When Will This End - Korn",
+   "A Breath In The Eyes Of Eternity - As I Lay Dying",
+   "Chi - Korn",
+   "I Can Tell You About Pain - Converge"
+  ]
+ },
+ {
+  "feature": 376,
+  "class": "shared",
+  "rel_norm": 0.3933650851249695,
+  "r_fused_v": 0.07214094800323248,
+  "r_fused_a": 0.02087711095086689,
+  "r_human_v": NaN,
+  "freq": 0.02966204716751763,
+  "top_songs": [
+   "Orlando and a Miscarriage - Senses Fail",
+   "Better Late Than Never - eat your heart out",
+   "The Downfall of Us All - A Day to Remember",
+   "When Everything Means Nothing - Fit for a King",
+   "Lonely Girl - Tonight Alive",
+   "Arizona - Hey Monday",
+   "So Far Gone - Abandoned By Bears",
+   "Sympathy - Too Close To Touch"
+  ]
+ },
+ {
+  "feature": 486,
+  "class": "lyrics_only",
+  "rel_norm": 0.9780251383781433,
+  "r_fused_v": 0.10600286914256207,
+  "r_fused_a": -0.015138973508606761,
+  "r_human_v": NaN,
+  "freq": 0.09153902261123267,
+  "top_songs": [
+   "Worse Than This - Zebrahead",
+   "Break Stuff - Limp Bizkit",
+   "Flojo - Issues",
+   "Lay Your Gun Down - In This Moment",
+   "You Better Pray - The Red Jumpsuit Apparatus",
+   "Rust - eat your heart out",
+   "Evil Never Sleeps - Above Only",
+   "Kiss the Ring - My Chemical Romance"
+  ]
+ },
+ {
+  "feature": 89,
+  "class": "lyrics_only",
+  "rel_norm": 0.9821159839630127,
+  "r_fused_v": 0.10457957866049752,
+  "r_fused_a": -0.0035476500090180557,
+  "r_human_v": NaN,
+  "freq": 0.08764891806467298,
+  "top_songs": [
+   "Neverending Line - The Growlers",
+   "Stranger Than Fiction - Bad Religion",
+   "Swan Song - Set It Off",
+   "I Am Hollywood - He Is Legend",
+   "Love, Lust, and Liars - I Prevail",
+   "Left Alone - blink-182",
+   "bedless - Pierce The Veil",
+   "Angel Blue - Green Day"
+  ]
+ },
+ {
+  "feature": 36,
+  "class": "lyrics_only",
+  "rel_norm": 0.9718295931816101,
+  "r_fused_v": -0.10102027054406083,
+  "r_fused_a": -0.01411470533094224,
+  "r_human_v": NaN,
+  "freq": 0.0688062241672745,
+  "top_songs": [
+   "Scorpions & Drought - Deathspell Omega",
+   "I. The Planet - Norma Jean",
+   "Move Me - The Ghost Inside",
+   "Day In Day Out - Architects",
+   "The Rapture - Senses Fail",
+   "House of Wolves - My Chemical Romance",
+   "Famous Last Words - Live in Mexico - My Chemical Romance",
+   "Home - Numenorean"
+  ]
+ },
+ {
+  "feature": 156,
+  "class": "lyrics_only",
+  "rel_norm": 0.9644017815589905,
+  "r_fused_v": 0.09708300564612429,
+  "r_fused_a": -0.019503653817166244,
+  "r_human_v": NaN,
+  "freq": 0.07840991976659373,
+  "top_songs": [
+   "Self Defeated - Like Pacific",
+   "Bleed Me Dry - The Murder of My Sweet",
+   "I Am Nothing Like You - Chunk! No, Captain Chunk!",
+   "Could Have Been Me - The Struts",
+   "The Foyer - DRAB MAJESTY",
+   "Hate Me - Escape the Fate",
+   "Scowl - The Story So Far",
+   "Pelican - Far From Alaska"
+  ]
+ },
+ {
+  "feature": 171,
+  "class": "lyrics_only",
+  "rel_norm": 0.967569887638092,
+  "r_fused_v": 0.09523920573493663,
+  "r_fused_a": 0.05241204781818838,
+  "r_human_v": NaN,
+  "freq": 0.08813518113299294,
+  "top_songs": [
+   "Strength Beyond Strength - Pantera",
+   "Long Shot, Lost Cause - Post Season",
+   "Gold Jacket, Green Jacket... - Senses Fail",
+   "King Of Amarillo - Issues",
+   "No Rules - Booze & Glory",
+   "Jinx - Green Day",
+   "Between Angels And Insects - Papa Roach",
+   "No More Secrets - Papa Roach"
+  ]
+ },
+ {
+  "feature": 442,
+  "class": "lyrics_only",
+  "rel_norm": 0.9817914962768555,
+  "r_fused_v": -0.09008342102958466,
+  "r_fused_a": 0.00865488003329801,
+  "r_human_v": NaN,
+  "freq": 0.09688791636275225,
+  "top_songs": [
+   "Perennial - Jinjer",
+   "Farewell - The Amity Affliction",
+   "Gone Sovereign - Stone Sour",
+   "Runes to My Memory - Amon Amarth",
+   "A Dream That Cannot Be - Amon Amarth",
+   "Famous Last Words - Live in Mexico - My Chemical Romance",
+   "10 Years Today - Bullet for My Valentine",
+   "One Thousand Burning Arrows - Amon Amarth"
+  ]
+ },
+ {
+  "feature": 266,
+  "class": "lyrics_only",
+  "rel_norm": 0.982758104801178,
+  "r_fused_v": 0.08988482871964433,
+  "r_fused_a": 0.02219164015195934,
+  "r_human_v": NaN,
+  "freq": 0.08667639192803307,
+  "top_songs": [
+   "Happy Judgement Day - Neck Deep",
+   "Holiday - Green Day",
+   "Silence is the Enemy - Papa Roach",
+   "Anthem of Our Dying Day - Story of the Year",
+   "Rooftops (A Liberation Broadcast) - Lostprophets",
+   "Criticize - Adelitas Way",
+   "California Dreaming - Hollywood Undead",
+   "Rock Is Dead - Beartooth"
+  ]
+ },
+ {
+  "feature": 297,
+  "class": "lyrics_only",
+  "rel_norm": 0.9817505478858948,
+  "r_fused_v": 0.08323898602534276,
+  "r_fused_a": 0.036572648670377135,
+  "r_human_v": NaN,
+  "freq": 0.08935083880379285,
+  "top_songs": [
+   "Sippin' From the Insanitea - Suicidal Tendencies",
+   "Spit It Out - Slipknot",
+   "Live Fast Die Young - Circle Jerks",
+   "Limerent Death - The Dillinger Escape Plan",
+   "Endless Stairs - Infected Rain",
+   "Bleed - Days of Jupiter",
+   "Amsterdam - Nothing But Thieves",
+   "Bang Bang - Story of the Year"
+  ]
+ },
+ {
+  "feature": 87,
+  "class": "audio_only",
+  "rel_norm": 0.021459408104419708,
+  "r_fused_v": 0.02970907462914565,
+  "r_fused_a": -0.2511665958858749,
+  "r_human_v": NaN,
+  "freq": 0.07780209093119378,
+  "top_songs": [
+   "The Foyer - DRAB MAJESTY",
+   "Nuclear - Mike Oldfield",
+   "Alien Angel - The Faint",
+   "Burn Away - Foo Fighters",
+   "Lesser Gods - Demon Hunter",
+   "The One You Left To Die - The Pineapple Thief",
+   "My Instincts Are the Enemy - American Football",
+   "Burn - Andra Day"
+  ]
+ },
+ {
+  "feature": 219,
+  "class": "audio_only",
+  "rel_norm": 0.010764594189822674,
+  "r_fused_v": 0.06144537440047239,
+  "r_fused_a": -0.21185722759399173,
+  "r_human_v": NaN,
+  "freq": 0.10600534889375152,
+  "top_songs": [
+   "Heart of Novocaine - Halestorm",
+   "Savages - Kerli",
+   "Burn - Andra Day",
+   "Saturate Me - Mandy Moore",
+   "Burning Heart - Survivor",
+   "Arcaedion - Children of Nova",
+   "Back to Cruelty - Marquis De Sade",
+   "Vermicide - The Mars Volta"
+  ]
+ },
+ {
+  "feature": 190,
+  "class": "audio_only",
+  "rel_norm": 0.012006333097815514,
+  "r_fused_v": -0.05923306692836625,
+  "r_fused_a": -0.18421618801287978,
+  "r_human_v": NaN,
+  "freq": 0.0824215900802334,
+  "top_songs": [
+   "Psychotic Break - Jerry Cantrell",
+   "Total Self-Hatred - Totalselfhatred",
+   "You Are the Scars - Harakiri for the Sky",
+   "Vertigo - Deafheaven",
+   "Rooms And Shadows - Swallow the Sun",
+   "Snake Eyes - Frank Carter & The Rattlesnakes",
+   "First To Die - Windhand",
+   "I Never Wanted - As I Lay Dying"
+  ]
+ },
+ {
+  "feature": 319,
+  "class": "audio_only",
+  "rel_norm": 0.01831534318625927,
+  "r_fused_v": 0.06460485874246105,
+  "r_fused_a": -0.16969400626800546,
+  "r_human_v": NaN,
+  "freq": 0.08971553610503283,
+  "top_songs": [
+   "Archangels Thunderbird - Amon D\u00fc\u00fcl II",
+   "Down in Flames - Deadland Ritual",
+   "Pelican - Far From Alaska",
+   "A Hundred Crowns - Emarosa",
+   "Archangel Thunderbird - Ty Segall",
+   "Stay - Iceage",
+   "Black Holes (Solid Ground) - The Blue Stones",
+   "God Is Dead? - Black Sabbath"
+  ]
+ },
+ {
+  "feature": 110,
+  "class": "audio_only",
+  "rel_norm": 0.016880974173545837,
+  "r_fused_v": -0.16837411799142435,
+  "r_fused_a": 0.07790173023825002,
+  "r_human_v": NaN,
+  "freq": 0.0724531971796742,
+  "top_songs": [
+   "Dead Inside - Insect Warfare",
+   "Dusted - Sepultura",
+   "Human Trafficking - Insect Warfare",
+   "Burning Man - Mastodon",
+   "After Glow - Foals",
+   "On My Shield - Converge",
+   "Ketsui - Gridlink",
+   "Drowned In Torment - Bolt Thrower"
+  ]
+ },
+ {
+  "feature": 57,
+  "class": "audio_only",
+  "rel_norm": 0.015339679084718227,
+  "r_fused_v": 0.14988588345284723,
+  "r_fused_a": 0.014997523424629754,
+  "r_human_v": NaN,
+  "freq": 0.09919766593727207,
+  "top_songs": [
+   "Sarcasm - Get Scared",
+   "Kill Me - The Pretty Reckless",
+   "Blinded in Chains - Avenged Sevenfold",
+   "Revolution - Rat Boy",
+   "The Ocean - Tonight Alive",
+   "Calling All Cars - Senses Fail",
+   "Stripped Away - ASHES dIVIDE",
+   "Enemies - Chevelle"
+  ]
+ },
+ {
+  "feature": 194,
+  "class": "audio_only",
+  "rel_norm": 0.011119069531559944,
+  "r_fused_v": -0.07965825180989744,
+  "r_fused_a": -0.14911565715538433,
+  "r_human_v": NaN,
+  "freq": 0.09834670556771213,
+  "top_songs": [
+   "Secrets of the Earth - Ghost Brigade",
+   "A Storm Inside - Ghost Brigade",
+   "Isolation - Altars of Grief",
+   "Architect of New Beginnings - Ghost Brigade",
+   "Drown - Theory of a Deadman",
+   "Everything I Touch Turns to Gold (Then to Coal) - Woods of Ypres",
+   "10,000 Years - High on Fire",
+   "Almost Easy - Avenged Sevenfold"
+  ]
+ },
+ {
+  "feature": 117,
+  "class": "audio_only",
+  "rel_norm": 0.009462500922381878,
+  "r_fused_v": -0.03915963787973437,
+  "r_fused_a": -0.14149463067543677,
+  "r_human_v": NaN,
+  "freq": 0.09640165329443229,
+  "top_songs": [
+   "Lifted - Suicide Silence",
+   "Black Clouds - Papa Roach",
+   "Stay - Iceage",
+   "Fatal - Motionless in White",
+   "Frequency Ass Bandit - Botch",
+   "Thorn Within - Metallica",
+   "Stoke The Fire - Seether",
+   "Subway Apathy - Forgotten Tomb"
+  ]
+ }
+]

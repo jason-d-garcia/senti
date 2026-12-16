@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 3644,
+  "class": "shared",
+  "rel_norm": 0.3257373571395874,
+  "r_fused_v": -0.01628328048057752,
+  "r_fused_a": 0.01760416588641432,
+  "r_human_v": NaN,
+  "freq": 0.00030858888877647033,
+  "top_songs": [
+   "Disposal of the Body - Cannibal Corpse",
+   "Systematic Execution - Malevolent Creation",
+   "Every Bone Broken - Cannibal Corpse",
+   "I Will Kill You - Cannibal Corpse",
+   "Crushing the Despised - Cannibal Corpse",
+   "Gallery of Suicide - Cannibal Corpse",
+   "Monolith - Cannibal Corpse",
+   "Mummified in Barbed Wire - Cannibal Corpse"
+  ]
+ },
+ {
+  "feature": 3492,
+  "class": "shared",
+  "rel_norm": 0.3284652829170227,
+  "r_fused_v": -0.01579192179609858,
+  "r_fused_a": -0.0077895424488109025,
+  "r_human_v": NaN,
+  "freq": 0.0005842953549783988,
+  "top_songs": [
+   "LTE - $uicideboy$",
+   "GLOSS OF BLOOD - $uicideboy$",
+   "APRIL MOURNING - $uicideboy$",
+   "ECLIPSE - $uicideboy$",
+   "IT'S HARD TO WIN WHEN YOU ALWAYS LOSE - $uicideboy$",
+   "I Will One Day Learn to Fly into the Stars - $uicideboy$",
+   "I Will Celebrate for Stepping on Broken Glass and Slipping on Stomach Soaked Floors - $uicideboy$",
+   "FUCK BOY BLOOD BATH - $uicideboy$"
+  ]
+ },
+ {
+  "feature": 2633,
+  "class": "shared",
+  "rel_norm": 0.35977762937545776,
+  "r_fused_v": -0.007042021656324545,
+  "r_fused_a": -0.013682960541445225,
+  "r_human_v": NaN,
+  "freq": 3.5411839695660535e-05,
+  "top_songs": [
+   "A New Machine, Pt. 1 - Pink Floyd",
+   "A New Machine, Pt. 2 - Pink Floyd",
+   "Sacrifice - Lisa Gerrard & Pieter Bourke",
+   "Within You - David Bowie",
+   "On My Way Back Home - Band of Horses",
+   "America - Yes",
+   "When We Stand Together - Nickelback",
+   "Heart Attack - SCARLXRD"
+  ]
+ },
+ {
+  "feature": 3099,
+  "class": "shared",
+  "rel_norm": 0.6030541658401489,
+  "r_fused_v": 0.012588998708087914,
+  "r_fused_a": 0.0059039483965948785,
+  "r_human_v": NaN,
+  "freq": 0.00012647085605593046,
+  "top_songs": [
+   "One More Time - Weki Meki",
+   "Hush - Brown Eyed Girls",
+   "Know Your Name (feat. Dok2) - Jay Park",
+   "Loving U - SISTAR",
+   "Wanna B - Block B",
+   "Tic Tic Toc - T-ARA",
+   "Somebody to love - Bigbang",
+   "Atomic - Brown Eyed Girls"
+  ]
+ },
+ {
+  "feature": 3925,
+  "class": "shared",
+  "rel_norm": 0.3414909839630127,
+  "r_fused_v": -0.008071025901041582,
+  "r_fused_a": -0.012103226861938187,
+  "r_human_v": NaN,
+  "freq": 0.00011888260469257465,
+  "top_songs": [
+   "The Coming of Ettins - Burzum",
+   "The Reckoning of Man - Burzum",
+   "Rag Doll Physics - Diablo Swing Orchestra",
+   "Strangers - Ruby Haunt",
+   "Condemned To Obscurity - Gorguts",
+   "Immortal - For Today",
+   "Someone To Hold - Trey Lorenz",
+   "Man in the Sky - Connie Converse"
+  ]
+ },
+ {
+  "feature": 3398,
+  "class": "shared",
+  "rel_norm": 0.3603455126285553,
+  "r_fused_v": -0.01201083610860963,
+  "r_fused_a": 0.010458444297181983,
+  "r_human_v": NaN,
+  "freq": 0.00010876493620810021,
+  "top_songs": [
+   "Conform - Nails",
+   "Your God - Nails",
+   "Unsilent Death - Nails",
+   "Suffering Soul - Nails",
+   "Scapegoat - Nails",
+   "Scum Will Rise - Nails",
+   "No Servant - Nails",
+   "Firestorm - Earth Crisis"
+  ]
+ },
+ {
+  "feature": 524,
+  "class": "shared",
+  "rel_norm": 0.3867001235485077,
+  "r_fused_v": 0.0029683164870211716,
+  "r_fused_a": -0.011319579893820096,
+  "r_human_v": NaN,
+  "freq": 5.31177595434908e-05,
+  "top_songs": [
+   "You Were Made For Me - Sam Cooke",
+   "Home Of The Blues - Johnny Cash",
+   "Joy - Iron & Wine",
+   "Let It Be Me - The Everly Brothers",
+   "Place From Where I Fell - Elenowen",
+   "Devoted to You - The Everly Brothers",
+   "Runaway - Grace Mitchell",
+   "America - Yes"
+  ]
+ },
+ {
+  "feature": 3908,
+  "class": "shared",
+  "rel_norm": 0.31901904940605164,
+  "r_fused_v": -0.00726400510224044,
+  "r_fused_a": -0.01120196379060331,
+  "r_human_v": NaN,
+  "freq": 1.0117668484474439e-05,
+  "top_songs": [
+   "Druggie - Scott Walker",
+   "Futura Free - Frank Ocean",
+   "Tristan - Dead Can Dance",
+   "To Where You Are - Josh Groban",
+   "Could Well Be In - The Streets",
+   "America - Yes",
+   "When We Stand Together - Nickelback",
+   "Heart Attack - SCARLXRD"
+  ]
+ },
+ {
+  "feature": 1432,
+  "class": "lyrics_only",
+  "rel_norm": 0.9829892516136169,
+  "r_fused_v": -0.11932831372638092,
+  "r_fused_a": 0.19168923661074316,
+  "r_human_v": NaN,
+  "freq": 0.08909871809140302,
+  "top_songs": [
+   "Apnea - Currents",
+   "Bastards of Bodom - Children of Bodom",
+   "Do Your Worst - Zebrahead",
+   "Black Breath - Repulsion",
+   "Serial Killer - Vio-Lence",
+   "She Wolf (Falling to Pieces) [feat. Sia] - David Guetta",
+   "Aesthetics of Hate - Machine Head",
+   "Whistleblower - Veil of Maya"
+  ]
+ },
+ {
+  "feature": 3770,
+  "class": "lyrics_only",
+  "rel_norm": 0.9802545309066772,
+  "r_fused_v": -0.045047679119404896,
+  "r_fused_a": -0.1755623000701465,
+  "r_human_v": NaN,
+  "freq": 0.07370215607515404,
+  "top_songs": [
+   "Vamp - Outlander",
+   "Forever Autumn - Lake of Tears",
+   "The Mummers' Dance - Loreena McKennitt",
+   "Which Will - Nick Drake",
+   "Linger Awhile - Vic Damone",
+   "Circles - Esher Demo - The Beatles",
+   "Ordinary - Day Wave",
+   "Swallow Song - Vashti Bunyan"
+  ]
+ },
+ {
+  "feature": 3782,
+  "class": "lyrics_only",
+  "rel_norm": 0.9784955382347107,
+  "r_fused_v": -0.10927226919117126,
+  "r_fused_a": 0.1556296847612489,
+  "r_human_v": NaN,
+  "freq": 0.08507947428594555,
+  "top_songs": [
+   "Gears Of War - Megadeth",
+   "Elastic - Meshuggah",
+   "Scorponok - Steve Jablonsky",
+   "Putrid Dwelling - Outer Heaven",
+   "Join in the Chant - Nitzer Ebb",
+   "Dopethrone - Electric Wizard",
+   "Tortured Winds - Outer Heaven",
+   "Enemy of Truth - Septicflesh"
+  ]
+ },
+ {
+  "feature": 4053,
+  "class": "lyrics_only",
+  "rel_norm": 0.9854403734207153,
+  "r_fused_v": 0.153563479739844,
+  "r_fused_a": 0.03085584902582962,
+  "r_human_v": NaN,
+  "freq": 0.07625686736748384,
+  "top_songs": [
+   "Dance Sister Dance (Baila Mi Hermana) - Santana",
+   "Atomic Bongos - Lydia Lunch",
+   "Dancing Tonight - Kat DeLuna",
+   "Pretty Rave Girl - Original Mix - S3RL",
+   "Dance (Disco Heat) - Sylvester",
+   "Dancing With The DJ - The Knocks",
+   "Rock with U - Janet Jackson",
+   "Stand Up - Cheryl"
+  ]
+ },
+ {
+  "feature": 1593,
+  "class": "lyrics_only",
+  "rel_norm": 0.9641713500022888,
+  "r_fused_v": 0.15305285702012528,
+  "r_fused_a": 0.05697305299110163,
+  "r_human_v": NaN,
+  "freq": 0.051650697613242,
+  "top_songs": [
+   "Suzy - Caravan Palace",
+   "Rock 'n' Roll Fantasy - Bad Company",
+   "Red Hot Kinda Love - Christina Aguilera",
+   "Dance Music - Bananarama",
+   "Double Vision - Foreigner",
+   "Undress Rehearsal - Timeflies",
+   "Straight Up & Down - Bruno Mars",
+   "High On Your Love - Radio Mix - Sharon Doorson"
+  ]
+ },
+ {
+  "feature": 3365,
+  "class": "lyrics_only",
+  "rel_norm": 0.9782741665840149,
+  "r_fused_v": 0.1487432649452549,
+  "r_fused_a": 0.0472945220728433,
+  "r_human_v": NaN,
+  "freq": 0.08316470552525876,
+  "top_songs": [
+   "I Do Too - Frankie Cosmos",
+   "Wham! Bang! Pow! Let's Rock Out! - Art Brut",
+   "Same Jeans - The View",
+   "Supergirl - Hannah Montana",
+   "Let's Turn It On - Freddie Mercury",
+   "Confidence - Ocean Alley",
+   "Groovy - Pet Shop Boys",
+   "Act Like You Know - Fat Larry's Band"
+  ]
+ },
+ {
+  "feature": 3734,
+  "class": "lyrics_only",
+  "rel_norm": 0.9839766025543213,
+  "r_fused_v": 0.14780281013003735,
+  "r_fused_a": -0.002258817211235396,
+  "r_human_v": NaN,
+  "freq": 0.08732812610662,
+  "top_songs": [
+   "Audacity of Huge - Simian Mobile Disco",
+   "Winjer - Underworld",
+   "(I'm Your) Hoochie Coochie Man - Muddy Waters",
+   "Daddy Yo - Wizkid",
+   "Dimestore Diamond - Gossip",
+   "Show Girl - The Auteurs",
+   "Best Girl - Dope Lemon",
+   "Sometimes I'm Right - Hubert Sumlin"
+  ]
+ },
+ {
+  "feature": 1093,
+  "class": "lyrics_only",
+  "rel_norm": 0.9628654718399048,
+  "r_fused_v": -0.12654291710885415,
+  "r_fused_a": 0.14191906572174187,
+  "r_human_v": NaN,
+  "freq": 0.04399415198761597,
+  "top_songs": [
+   "Savage Intolerance - Nails",
+   "Skull Fracturing Nightmare - Demolition Hammer",
+   "Critical Madness - Autopsy",
+   "Mass Strangulation - Bloodbath",
+   "I Dark Lord - Venom",
+   "Epidemic - Slayer",
+   "Purification By Fire - Cannibal Corpse",
+   "Mental Abortion - Bloodbath"
+  ]
+ },
+ {
+  "feature": 3713,
+  "class": "audio_only",
+  "rel_norm": 0.018038272857666016,
+  "r_fused_v": -0.07309885745568417,
+  "r_fused_a": -0.24290591196770334,
+  "r_human_v": NaN,
+  "freq": 0.05273328814108077,
+  "top_songs": [
+   "My Own Face Inside The Trees - The Clientele",
+   "Congratulations - Paul Simon",
+   "Ramblin\u2019 (Wo)man - Cat Power",
+   "For Heaven's Sake - Billie Holiday",
+   "Roses - Kaiser Chiefs",
+   "Santa Fe - Jeremy Jordan",
+   "Purple People - Tori Amos",
+   "Requiem on Water - Imperial Mammoth"
+  ]
+ },
+ {
+  "feature": 3169,
+  "class": "audio_only",
+  "rel_norm": 0.03552783653140068,
+  "r_fused_v": -0.07832322844629092,
+  "r_fused_a": -0.2103430252525245,
+  "r_human_v": NaN,
+  "freq": 0.018740451450367776,
+  "top_songs": [
+   "I'm Getting Ready - Michael Kiwanuka",
+   "Seaweed Song - Passion Pit",
+   "T-Bone Blues - T-Bone Walker",
+   "Godspeed - Frank Ocean",
+   "You & I - Jeff Buckley",
+   "Historians - Lucy Dacus",
+   "Satisfied Mind - Jeff Buckley",
+   "Clover - Xiu Xiu"
+  ]
+ },
+ {
+  "feature": 1712,
+  "class": "audio_only",
+  "rel_norm": 0.026714414358139038,
+  "r_fused_v": -0.08966812776386059,
+  "r_fused_a": 0.19566072329034012,
+  "r_human_v": NaN,
+  "freq": 0.03365136537936198,
+  "top_songs": [
+   "Executioner's Tax (Swing of the Axe) - Power Trip",
+   "When the World Screams - Dark Tranquillity",
+   "Lech - Slipknot",
+   "If Not Us Then Who - Power Trip",
+   "Here Come the Robots - Stoned Jesus",
+   "Ignition - Trivium",
+   "This World Can't Tear Us Apart - Trivium",
+   "A Modern Way Of Letting Go - Idlewild"
+  ]
+ },
+ {
+  "feature": 1019,
+  "class": "audio_only",
+  "rel_norm": 0.03171173110604286,
+  "r_fused_v": -0.07027239076408541,
+  "r_fused_a": -0.19024185189516918,
+  "r_human_v": NaN,
+  "freq": 0.02511711201270779,
+  "top_songs": [
+   "Picture Of You - HalfNoise",
+   "Weakness - Opeth",
+   "The Legend of the Master-Ring - Summoning",
+   "T - Glasser",
+   "II. The People - Norma Jean",
+   "When The Family Flies In - Julia Jacklin",
+   "Fingertips - Vera Blue",
+   "When We Met - Flatsound"
+  ]
+ },
+ {
+  "feature": 3335,
+  "class": "audio_only",
+  "rel_norm": 0.03420256823301315,
+  "r_fused_v": -0.05530010296181272,
+  "r_fused_a": -0.1749407706795731,
+  "r_human_v": NaN,
+  "freq": 0.0189200400659672,
+  "top_songs": [
+   "In Case - Demi Lovato",
+   "Prelude to a Kiss - Alicia Keys",
+   "Agent Orange - Tori Amos",
+   "Way Up - Jamila Woods",
+   "hope is a dangerous thing for a woman like me to have - but i have it - Lana Del Rey",
+   "Warrior - Demi Lovato",
+   "Hopeless Romantic - Meghan Trainor",
+   "Miss You (Piano) - Gabrielle Aplin"
+  ]
+ },
+ {
+  "feature": 904,
+  "class": "audio_only",
+  "rel_norm": 0.04025759920477867,
+  "r_fused_v": -0.10251808489340275,
+  "r_fused_a": -0.17280904668397695,
+  "r_human_v": NaN,
+  "freq": 0.017435272215870573,
+  "top_songs": [
+   "Smaointe - Enya",
+   "1995 - Island Songs II - \u00d3lafur Arnalds",
+   "Lay Me Down Tonight - Morten Harket",
+   "Spherical Perspective - Voivod",
+   "Event Horizon - Voivod",
+   "The light (her hands were leaves) - Alexi Murdoch",
+   "im so fucking bored - Teen Suicide",
+   "The Way We Used To - Chelsea Wolfe"
+  ]
+ },
+ {
+  "feature": 2513,
+  "class": "audio_only",
+  "rel_norm": 0.04458637908101082,
+  "r_fused_v": -0.050060172545238334,
+  "r_fused_a": -0.17233259820137595,
+  "r_human_v": NaN,
+  "freq": 0.016524682052267876,
+  "top_songs": [
+   "hymn 2 - Teen Suicide",
+   "You Belong to Me - Patsy Cline",
+   "Don't Believe - Vashti Bunyan",
+   "Truth - Janet Jackson",
+   "December - Norah Jones",
+   "Do It the Hard Way - Chet Baker",
+   "Window Over the Bay - Vashti Bunyan",
+   "End Of The Line - Nina Simone"
+  ]
+ },
+ {
+  "feature": 3021,
+  "class": "audio_only",
+  "rel_norm": 0.040604621171951294,
+  "r_fused_v": -0.03932905257970883,
+  "r_fused_a": -0.17137013371509055,
+  "r_human_v": NaN,
+  "freq": 0.01922357012050143,
+  "top_songs": [
+   "Wake Up - Coheed and Cambria",
+   "Dark Bird Is Home - The Tallest Man on Earth",
+   "Like A River - Will Young",
+   "Fields of Our Home - The Tallest Man on Earth",
+   "Against the Grain - City and Colour",
+   "Terrible Angels - CocoRosie",
+   "Elvis Presley Blues - Gillian Welch",
+   "Fault Line - Black Rebel Motorcycle Club"
+  ]
+ }
+]

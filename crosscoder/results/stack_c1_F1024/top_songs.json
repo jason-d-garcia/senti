@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 527,
+  "class": "shared",
+  "rel_norm": 0.41954687237739563,
+  "r_fused_v": 0.010004572151842278,
+  "r_fused_a": -0.046400600550572865,
+  "r_human_v": NaN,
+  "freq": 0.0024281667341157424,
+  "top_songs": [
+   "The Shrew - Beirut",
+   "Don't Take It Too Bad - Townes Van Zandt",
+   "Katie Cruel - Karen Dalton",
+   "All The Tired Horses - Bob Dylan",
+   "To Live Is To Fly - Townes Van Zandt",
+   "St. John the Gambler - Townes Van Zandt",
+   "Big River - Johnny Cash",
+   "Waiting Around To Die - Townes Van Zandt"
+  ]
+ },
+ {
+  "feature": 230,
+  "class": "shared",
+  "rel_norm": 0.5411011576652527,
+  "r_fused_v": 0.03604523244459738,
+  "r_fused_a": 0.02413927699079691,
+  "r_human_v": NaN,
+  "freq": 0.002950897072710104,
+  "top_songs": [
+   "DVNO - Justice",
+   "Take Me To Your Leader - King Geedorah",
+   "Weapon Of Choice - Fatboy Slim",
+   "Do The Bartman - The Simpsons",
+   "ECLIPSE - $uicideboy$",
+   "Dear Justice Letter - Fugazi",
+   "Two Beats Off - Fugazi",
+   "Drugs in My Body - Thieves Like Us"
+  ]
+ },
+ {
+  "feature": 195,
+  "class": "shared",
+  "rel_norm": 0.5051228404045105,
+  "r_fused_v": -0.014627875946960172,
+  "r_fused_a": -0.033422622086627864,
+  "r_human_v": NaN,
+  "freq": 0.010516435091505913,
+  "top_songs": [
+   "Some Say - Darci",
+   "Party All the Time - Danny Brown",
+   "These Days - Mike Stud",
+   "PULL UP - Mick Jenkins",
+   "ON - Daniel Skye",
+   "3 deep - Oliver Francis",
+   "gemini - Oliver Francis",
+   "Seasonal Depression - Chynna"
+  ]
+ },
+ {
+  "feature": 613,
+  "class": "shared",
+  "rel_norm": 0.4729169011116028,
+  "r_fused_v": 0.023495135038834585,
+  "r_fused_a": 0.010131435754680984,
+  "r_human_v": NaN,
+  "freq": 0.001911057151850353,
+  "top_songs": [
+   "Road Rash - Mad Caddies",
+   "The Watcher - Mot\u00f6rhead",
+   "After Midnight - Eric Clapton",
+   "Always Trying to Work It Out - Low",
+   "Forever and a Day - The Offspring",
+   "So It Goes - Nick Lowe",
+   "Autonomy - Buzzcocks",
+   "Ocean Man - Ween"
+  ]
+ },
+ {
+  "feature": 564,
+  "class": "shared",
+  "rel_norm": 0.4696687161922455,
+  "r_fused_v": -0.018531733666224594,
+  "r_fused_a": 0.0009542445791007995,
+  "r_human_v": NaN,
+  "freq": 0.0009555285759251764,
+  "top_songs": [
+   "Dunkelheit - Burzum",
+   "Funeral Fog - Mayhem",
+   "Shame - The Smashing Pumpkins",
+   "In My Last Mourning... - 2012 Remaster - Thy Light",
+   "The Ar - Tiamat",
+   "Stigmata Martyr - Bauhaus",
+   "Hungry Is the Ghost - Marissa Nadler",
+   "Desire - Tuxedomoon"
+  ]
+ },
+ {
+  "feature": 462,
+  "class": "shared",
+  "rel_norm": 0.6284619569778442,
+  "r_fused_v": 0.0174896679772362,
+  "r_fused_a": 0.0039186129105747555,
+  "r_human_v": NaN,
+  "freq": 0.0008150096677008858,
+  "top_songs": [
+   "Percolator - Stereolab",
+   "School Day (Ring Ring Goes The Bell) - Chuck Berry",
+   "School Days - Chuck Berry",
+   "Wind It Up - The Prodigy",
+   "Carry On - The Cranberries",
+   "Some Miles - Colour",
+   "Robson Girl - Mac DeMarco",
+   "Clear - Cybotron"
+  ]
+ },
+ {
+  "feature": 961,
+  "class": "shared",
+  "rel_norm": 0.5595468282699585,
+  "r_fused_v": -0.012356254687025496,
+  "r_fused_a": -0.002714188243193225,
+  "r_human_v": NaN,
+  "freq": 0.0005845586582130492,
+  "top_songs": [
+   "Into The Well - Mree",
+   "No Frame - Underoath",
+   "Milk & Black Spiders - Foals",
+   "A Thousand Miles - Vanessa Carlton",
+   "Burn My Pain - Stream of Passion",
+   "The Last Unicorn - Trobar de Morte",
+   "Feel You - Julia Holter",
+   "Freedom - Richie Havens"
+  ]
+ },
+ {
+  "feature": 861,
+  "class": "shared",
+  "rel_norm": 0.49316784739494324,
+  "r_fused_v": -0.007522803174107767,
+  "r_fused_a": -0.011602141937162939,
+  "r_human_v": NaN,
+  "freq": 0.0006295247088448222,
+  "top_songs": [
+   "Love Won't Be Leaving - Anna Calvi",
+   "Bells Bleed & Bloom - EF",
+   "Blessa - Toro y Moi",
+   "Listening Wind - Talking Heads",
+   "Mein - Deftones",
+   "Turtle Island - Beach House",
+   "250 Miles - Radio Moscow",
+   "The Meaning of Life - The Offspring"
+  ]
+ },
+ {
+  "feature": 727,
+  "class": "lyrics_only",
+  "rel_norm": 0.980436384677887,
+  "r_fused_v": -0.04184920024284872,
+  "r_fused_a": -0.1296073341538765,
+  "r_human_v": NaN,
+  "freq": 0.07065290705517334,
+  "top_songs": [
+   "When She Loved Me - Sarah McLachlan",
+   "One Day In Your Life - Michael Jackson",
+   "Some Day One Day - Queen",
+   "I'll Be Around - Frank Sinatra",
+   "All Over the World - Katie Melua",
+   "Little Bit of Rain - Karen Dalton",
+   "When You're Gone - Paloma Faith",
+   "Make It Real - The Jets"
+  ]
+ },
+ {
+  "feature": 712,
+  "class": "lyrics_only",
+  "rel_norm": 0.9851288199424744,
+  "r_fused_v": 0.11425091463414339,
+  "r_fused_a": 0.02389792360516629,
+  "r_human_v": NaN,
+  "freq": 0.09481653851342237,
+  "top_songs": [
+   "The American - Simple Minds",
+   "New York - MAMAMOO",
+   "Route 66 - Natalie Cole",
+   "Lucid Dreams - Franz Ferdinand",
+   "OMW - GOT7",
+   "Interlude (That's Love) - Chance the Rapper",
+   "Hello Today - Black Honey",
+   "FYI (Know Now) - Lil Yachty"
+  ]
+ },
+ {
+  "feature": 72,
+  "class": "lyrics_only",
+  "rel_norm": 0.9803352952003479,
+  "r_fused_v": -0.03148446013078901,
+  "r_fused_a": -0.11240534471692339,
+  "r_human_v": NaN,
+  "freq": 0.0873409325958901,
+  "top_songs": [
+   "Country Rain - Slowdive",
+   "My Heart Belongs to Me - Barbra Streisand",
+   "Still I'm Sad - Rainbow",
+   "Without Her - Harry Nilsson",
+   "Georgia on My Mind - Willie Nelson",
+   "Fish & Bird - Tom Waits",
+   "Lotus Blossom - Michael Franks",
+   "Calypso - Suzanne Vega"
+  ]
+ },
+ {
+  "feature": 417,
+  "class": "lyrics_only",
+  "rel_norm": 0.9753550291061401,
+  "r_fused_v": -0.08111976563211529,
+  "r_fused_a": -0.10174284282417875,
+  "r_human_v": NaN,
+  "freq": 0.06224425558703179,
+  "top_songs": [
+   "Beyond and Before - Yes",
+   "Gone Too Soon - Michael Jackson",
+   "What Happened to You? - Deftones",
+   "The Moon Asked the Crow - CocoRosie",
+   "Please Won't Please - Helado Negro",
+   "The Penalty - Beirut",
+   "Tangerine - Led Zeppelin",
+   "Stanley Park - Aoife O'Donovan"
+  ]
+ },
+ {
+  "feature": 624,
+  "class": "lyrics_only",
+  "rel_norm": 0.9790936708450317,
+  "r_fused_v": -0.07769881320654992,
+  "r_fused_a": -0.09850436229518605,
+  "r_human_v": NaN,
+  "freq": 0.0573092315301947,
+  "top_songs": [
+   "Wicked Messenger - Patti Smith",
+   "The Wicked Messenger - Bob Dylan",
+   "Tuonela - Amorphis",
+   "Main Title - James Horner",
+   "Blacksmith - Loreena McKennitt",
+   "Sous La Dague - Rome",
+   "The Falling Age - Julia Holter",
+   "The Hammer Song - Nick Cave & The Bad Seeds"
+  ]
+ },
+ {
+  "feature": 731,
+  "class": "lyrics_only",
+  "rel_norm": 0.973319947719574,
+  "r_fused_v": 0.09736844358213938,
+  "r_fused_a": 0.014607536381081957,
+  "r_human_v": NaN,
+  "freq": 0.05403233059040424,
+  "top_songs": [
+   "Beer Drinkers & Hell Raisers - ZZ Top",
+   "Sundown - Jack Harlow",
+   "I Love This Bar - Toby Keith",
+   "Slow Ride - Beastie Boys",
+   "Night Songs - Cinderella",
+   "Automatic Fantastic - Brant Bjork",
+   "Good Vibes - Chris Janson",
+   "The Clique - lil skies"
+  ]
+ },
+ {
+  "feature": 950,
+  "class": "lyrics_only",
+  "rel_norm": 0.9834238290786743,
+  "r_fused_v": 0.09474112720923786,
+  "r_fused_a": 0.03662978516816498,
+  "r_human_v": NaN,
+  "freq": 0.09279306623499257,
+  "top_songs": [
+   "Fever - Vybz Kartel",
+   "Intro - alt-J",
+   "No Flex - Tiny Meat Gang",
+   "Adults Swim - SKI MASK THE SLUMP GOD",
+   "Big Truck - Coal Chamber",
+   "Swallow Your Pride - Rhys",
+   "Sweet Leaf - Black Sabbath",
+   "Oh No - Jessy Lanza"
+  ]
+ },
+ {
+  "feature": 956,
+  "class": "lyrics_only",
+  "rel_norm": 0.9820277690887451,
+  "r_fused_v": -0.09468552492519851,
+  "r_fused_a": 0.03966302658199496,
+  "r_human_v": NaN,
+  "freq": 0.07114191285579388,
+  "top_songs": [
+   "Nostalgia - Gorguts",
+   "It Goes Away - Actors",
+   "Guided Through a Starless Night - Downfall of Gaia",
+   "Quietus - Epica",
+   "Leech - Katatonia",
+   "Harmony Korine - Steven Wilson",
+   "Worlds Collide - Sylvaine",
+   "Subject to the Ladder - Broadcast"
+  ]
+ },
+ {
+  "feature": 113,
+  "class": "audio_only",
+  "rel_norm": 0.032524242997169495,
+  "r_fused_v": -0.11313931605733284,
+  "r_fused_a": -0.23241483509901206,
+  "r_human_v": NaN,
+  "freq": 0.0316167543504654,
+  "top_songs": [
+   "Where? - Mount Eerie",
+   "Magneto - Nick Cave & The Bad Seeds",
+   "The Final Cut - Pink Floyd",
+   "I See a Darkness - Bonnie 'Prince' Billy",
+   "The Bed - Lou Reed",
+   "Red Balloons - Katie Melua",
+   "Dream Of You And I - Jeff Buckley",
+   "Blake Says - Amanda Palmer"
+  ]
+ },
+ {
+  "feature": 983,
+  "class": "audio_only",
+  "rel_norm": 0.023602087050676346,
+  "r_fused_v": -0.08896595542198997,
+  "r_fused_a": -0.20986236869588049,
+  "r_human_v": NaN,
+  "freq": 0.04584288861909259,
+  "top_songs": [
+   "Joke or a Lie - Sharon Van Etten",
+   "17 - Youth Lagoon",
+   "I Just Don't Think I'll Ever Get Over You - Colin Hay",
+   "Ampersand - Amanda Palmer",
+   "Stay - Pink Floyd",
+   "Somedays - Regina Spektor",
+   "Waltz for Richard - First Aid Kit",
+   "Corpses - Saint Sister"
+  ]
+ },
+ {
+  "feature": 42,
+  "class": "audio_only",
+  "rel_norm": 0.02349916845560074,
+  "r_fused_v": -0.06250861535234965,
+  "r_fused_a": -0.20933569885523814,
+  "r_human_v": NaN,
+  "freq": 0.03972750573317146,
+  "top_songs": [
+   "Mrs. Jesus - Tori Amos",
+   "Me and a Gun - Tori Amos",
+   "Let Me Down Slowly - Acoustic - Beth",
+   "Wampum Prayer - Tori Amos",
+   "Never Grow Up - Taylor Swift",
+   "Wonderful World - James Morrison",
+   "Roots - Billie Marten",
+   "Don't Believe - Vashti Bunyan"
+  ]
+ },
+ {
+  "feature": 295,
+  "class": "audio_only",
+  "rel_norm": 0.023077603429555893,
+  "r_fused_v": -0.010703977678578646,
+  "r_fused_a": 0.20250355735732994,
+  "r_human_v": NaN,
+  "freq": 0.03968816043886866,
+  "top_songs": [
+   "Overstepping - Belmont",
+   "Beyond Repair - We Were Sharks",
+   "Calendar Days - Knuckle Puck",
+   "Demons - Our Last Night",
+   "Someday - Too Close To Touch",
+   "Deadlocked - Youth Fountain",
+   "The Year I Almost Stopped To Believe - All The Postcards",
+   "Moody - Youth Fountain"
+  ]
+ },
+ {
+  "feature": 569,
+  "class": "audio_only",
+  "rel_norm": 0.024046506732702255,
+  "r_fused_v": -0.067354690452664,
+  "r_fused_a": -0.2013164115762692,
+  "r_human_v": NaN,
+  "freq": 0.03541638562885022,
+  "top_songs": [
+   "You Take My Breath Away - Sarah Brightman",
+   "I Do Not Want What I Haven't Got - Sin\u00e9ad O'Connor",
+   "Scorpionfish - Beatenberg",
+   "November 18th - Drake",
+   "Baby It's You - Carpenters",
+   "just friends - Keshi",
+   "The Wind That Shakes the Barley - Dead Can Dance",
+   "Blue Faces - Archive"
+  ]
+ },
+ {
+  "feature": 898,
+  "class": "audio_only",
+  "rel_norm": 0.01824195683002472,
+  "r_fused_v": -0.04734424443145905,
+  "r_fused_a": -0.19643355340810215,
+  "r_human_v": NaN,
+  "freq": 0.025012365663923737,
+  "top_songs": [
+   "The Descent Of Long Satan and Babylon - Current 93",
+   "City Talks - Syd Matters",
+   "Hope - Old Sea Brigade",
+   "Open Book - Jos\u00e9 Gonz\u00e1lez",
+   "Nouel - Laura Marling",
+   "Man in a Shed - Nick Drake",
+   "Drown - Marika Hackman",
+   "Oliver Dalston Browning - Keaton Henson"
+  ]
+ },
+ {
+  "feature": 913,
+  "class": "audio_only",
+  "rel_norm": 0.028887275606393814,
+  "r_fused_v": -0.05074788166399206,
+  "r_fused_a": -0.19636077961728435,
+  "r_human_v": NaN,
+  "freq": 0.03338729259409146,
+  "top_songs": [
+   "Quicksand - 2015 Remastered Version - David Bowie",
+   "Blackbird Song - Lee DeWyze",
+   "Strictly Confidential - Roxy Music",
+   "Everybody Hurts - MTV Unplugged Live Version - The Corrs",
+   "All I Want - StoneFox",
+   "But You Know I Love You - Dolly Parton",
+   "Say Something - A Great Big World",
+   "Oh Girl - Paul Young"
+  ]
+ },
+ {
+  "feature": 106,
+  "class": "audio_only",
+  "rel_norm": 0.03084178827702999,
+  "r_fused_v": -0.05943436441173572,
+  "r_fused_a": -0.19342723128377817,
+  "r_human_v": NaN,
+  "freq": 0.030262152075183235,
+  "top_songs": [
+   "Bird On A Wire - Johnny Cash",
+   "In My Life - Johnny Cash",
+   "Before My Time - Johnny Cash",
+   "Boy Child - Scott Walker",
+   "Saving All My Love for You - Tom Waits",
+   "Lost in the Harbour - Tom Waits",
+   "Nineteen - Bay Faction",
+   "Foreign Affair - Tom Waits"
+  ]
+ }
+]

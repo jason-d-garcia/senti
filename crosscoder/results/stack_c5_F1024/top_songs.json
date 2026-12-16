@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 847,
+  "class": "shared",
+  "rel_norm": 0.3648005723953247,
+  "r_fused_v": -0.03167558166195245,
+  "r_fused_a": -0.07226647281074257,
+  "r_human_v": NaN,
+  "freq": 0.005746336996336997,
+  "top_songs": [
+   "Song for My Father - Brett Anderson",
+   "One By One - Connie Converse",
+   "Honeybee - Connie Converse",
+   "In Gardens' Muteness - Julia Holter",
+   "The Thrill Is Gone - Chet Baker",
+   "Very Funny - The Magnetic Fields",
+   "Love O' Love - Nina Simone",
+   "Simple Man - Graham Nash"
+  ]
+ },
+ {
+  "feature": 109,
+  "class": "shared",
+  "rel_norm": 0.5360746383666992,
+  "r_fused_v": -0.024602212433975253,
+  "r_fused_a": -0.06374752785144512,
+  "r_human_v": NaN,
+  "freq": 0.004899267399267399,
+  "top_songs": [
+   "The Masquerade Is Over - Nancy Wilson",
+   "The Thrill Is Gone - Chet Baker",
+   "A Beautiful Friendship - Susannah McCorkle",
+   "My Foolish Heart - Live - Bill Evans Trio",
+   "Misty - Stan Getz",
+   "It Felt So Real - Copeland",
+   "Debris - Bright Light Bright Light",
+   "Body And Soul - Billie Holiday"
+  ]
+ },
+ {
+  "feature": 167,
+  "class": "shared",
+  "rel_norm": 0.594163179397583,
+  "r_fused_v": 0.06290862033082253,
+  "r_fused_a": 0.001713072357827818,
+  "r_human_v": NaN,
+  "freq": 0.010462454212454212,
+  "top_songs": [
+   "I Get By - Stealers Wheel",
+   "Cut Me Off - Madeline Kenney",
+   "Bird of Prey - Uriah Heep",
+   "Uncle Remus - Frank Zappa",
+   "Are You My Woman? (Tell Me So) - The Chi-Lites",
+   "Riddle House - The Birthday Party",
+   "Breakfast In Bed - Dusty Springfield",
+   "La Grange - 2005 Remaster - ZZ Top"
+  ]
+ },
+ {
+  "feature": 221,
+  "class": "shared",
+  "rel_norm": 0.5339263081550598,
+  "r_fused_v": 0.022965075901620235,
+  "r_fused_a": -0.057979981058771876,
+  "r_human_v": NaN,
+  "freq": 0.011584249084249085,
+  "top_songs": [
+   "What More Can I Say - Nina Simone",
+   "Baby, I'm For Real - The Originals",
+   "Get It While You Can - Janis Joplin",
+   "I Love You More Than Words Can Say - Otis Redding",
+   "Ain't No Way - Aretha Franklin",
+   "Respect - Otis Redding",
+   "Be My Baby - The Ronettes",
+   "What Would the Community Think - Cat Power"
+  ]
+ },
+ {
+  "feature": 374,
+  "class": "shared",
+  "rel_norm": 0.5290704965591431,
+  "r_fused_v": 0.05729102317089062,
+  "r_fused_a": -0.00433802718650032,
+  "r_human_v": NaN,
+  "freq": 0.007783882783882784,
+  "top_songs": [
+   "Intro - Martina Topley-Bird",
+   "Barney Theme Song - Barney",
+   "Jackie Blue - The Ozark Mountain Daredevils",
+   "Redbone - triple j Like A Version - Northeast Party House",
+   "Good Listener - Don Broco",
+   "The Choice Is Yours - Black Sheep",
+   "Hey Hey (Radio Edit) - Dennis Ferrer",
+   "Skin I'm In - Sly & The Family Stone"
+  ]
+ },
+ {
+  "feature": 566,
+  "class": "shared",
+  "rel_norm": 0.5082197189331055,
+  "r_fused_v": 0.05699538690036747,
+  "r_fused_a": 0.012935252910711901,
+  "r_human_v": NaN,
+  "freq": 0.008882783882783882,
+  "top_songs": [
+   "Breakdown - Grace Jones",
+   "Fade Out - Still Corners",
+   "Peg - Steely Dan",
+   "Slide - Slave",
+   "Everything Goes (Wow) - Broods",
+   "Don't Lose Your Head - Queen",
+   "Try It Out - Gino Soccio",
+   "The Key, The Secret - Urban Cookie Collective"
+  ]
+ },
+ {
+  "feature": 914,
+  "class": "shared",
+  "rel_norm": 0.6752343773841858,
+  "r_fused_v": -0.02280557513058169,
+  "r_fused_a": -0.05660898586362599,
+  "r_human_v": NaN,
+  "freq": 0.010897435897435897,
+  "top_songs": [
+   "In Repair - Acoustic - John Mayer",
+   "Song For Guy - Elton John",
+   "He Ain't Heavy He's My Brother - The Hollies",
+   "Child Is Father of the Man - Brian Wilson",
+   "Time of the Preacher - Willie Nelson",
+   "Morning Light - Anna Calvi",
+   "Family Man - Fleetwood Mac",
+   "He is Wise - The Obsessives"
+  ]
+ },
+ {
+  "feature": 460,
+  "class": "shared",
+  "rel_norm": 0.4252901077270508,
+  "r_fused_v": 0.053531493058427665,
+  "r_fused_a": 0.017599406476828457,
+  "r_human_v": NaN,
+  "freq": 0.008127289377289378,
+  "top_songs": [
+   "Supercalifragilisticexpialidocious - Julie Andrews",
+   "Water No Get Enemy - Fela Kuti",
+   "Open Sesame - Leila K.",
+   "Hobo Chang Ba - Captain Beefheart & His Magic Band",
+   "Peking O - Can",
+   "Lady - Fela Kuti",
+   "Coconut - Remastered - Harry Nilsson",
+   "Omen III - Magic Affair"
+  ]
+ },
+ {
+  "feature": 715,
+  "class": "lyrics_only",
+  "rel_norm": 0.98143070936203,
+  "r_fused_v": 0.10165433285716438,
+  "r_fused_a": 0.07748019379632086,
+  "r_human_v": NaN,
+  "freq": 0.06387362637362637,
+  "top_songs": [
+   "Destiny - Tenacious D",
+   "Use Your Fist and Not Your Mouth - Marilyn Manson",
+   "Knock Me Down - Red Hot Chili Peppers",
+   "Meant to Be - Marmozets",
+   "Bigger Than Prince - Hot Since 82 Remix - Green Velvet",
+   "Bounce - Iggy Azalea",
+   "Intro - The Notorious B.I.G.",
+   "She's So High - Blur"
+  ]
+ },
+ {
+  "feature": 386,
+  "class": "lyrics_only",
+  "rel_norm": 0.9752653241157532,
+  "r_fused_v": 0.09927896555319346,
+  "r_fused_a": 0.01602639096704998,
+  "r_human_v": NaN,
+  "freq": 0.04734432234432234,
+  "top_songs": [
+   "Funky Town - Pseudo Echo",
+   "I Get Money - 50 Cent",
+   "She Knows - Ne-Yo",
+   "Regular - Stefflon Don",
+   "Work To Do - Average White Band",
+   "Dip - Tyga",
+   "Never Gonna Give You Up - Barry White",
+   "Chemistry - Arcade Fire"
+  ]
+ },
+ {
+  "feature": 304,
+  "class": "lyrics_only",
+  "rel_norm": 0.973436713218689,
+  "r_fused_v": 0.09603946492253622,
+  "r_fused_a": 0.04455545875204199,
+  "r_human_v": NaN,
+  "freq": 0.036996336996337,
+  "top_songs": [
+   "Wheels of Steel - Saxon",
+   "Start Me Up - Remastered - The Rolling Stones",
+   "The Groove Line - Heatwave",
+   "Move Me On Down The Line - ZZ Top",
+   "Make It - Aerosmith",
+   "Hit Me Hard - Noisuf-X",
+   "All Fired Up - Pat Benatar",
+   "World Looking In - Morcheeba"
+  ]
+ },
+ {
+  "feature": 371,
+  "class": "lyrics_only",
+  "rel_norm": 0.985857367515564,
+  "r_fused_v": 0.09450325993849298,
+  "r_fused_a": 0.02796313275945393,
+  "r_human_v": NaN,
+  "freq": 0.07960164835164835,
+  "top_songs": [
+   "yayaya - T-ARA",
+   "We All Stand Together - Paul McCartney",
+   "Exhale (Shoop Shoop) - Whitney Houston",
+   "Ooga Boo (From Home: Adventures with Tip & Oh) - Cher",
+   "Drifter in the Dark - Ween",
+   "In the Summertime - Mungo Jerry",
+   "Daisy - Blue Hawaii",
+   "Fly Like an Eagle - Steve Miller Band"
+  ]
+ },
+ {
+  "feature": 630,
+  "class": "lyrics_only",
+  "rel_norm": 0.9905819892883301,
+  "r_fused_v": 0.09227675780919282,
+  "r_fused_a": 0.04069380334813943,
+  "r_human_v": NaN,
+  "freq": 0.11403388278388278,
+  "top_songs": [
+   "Knockin' On Heaven's Door - Eric Clapton",
+   "Cowboy Movie - David Crosby",
+   "Old Town - The Corrs",
+   "Goin' Against Your Mind - Built to Spill",
+   "Your Time Is Gonna Come - Led Zeppelin",
+   "Authority Song - John Mellencamp",
+   "Garbageman - The Cramps",
+   "Mess Around - Ray Charles"
+  ]
+ },
+ {
+  "feature": 412,
+  "class": "lyrics_only",
+  "rel_norm": 0.9833024740219116,
+  "r_fused_v": -0.09204198333351928,
+  "r_fused_a": -0.0356803207063874,
+  "r_human_v": NaN,
+  "freq": 0.07316849816849817,
+  "top_songs": [
+   "Farewell - Boris",
+   "Good Goodbye - ONE OK ROCK",
+   "I Saw Red - Owel",
+   "Eclipse - Heretoir",
+   "Float On - Mark Kozelek",
+   "Forever Time - Black Flag",
+   "End It Now - Obituary",
+   "Pull Back the Bolt - Minimal Man"
+  ]
+ },
+ {
+  "feature": 572,
+  "class": "lyrics_only",
+  "rel_norm": 0.9771854877471924,
+  "r_fused_v": -0.09142592606538823,
+  "r_fused_a": -0.04904499979872174,
+  "r_human_v": NaN,
+  "freq": 0.039537545787545786,
+  "top_songs": [
+   "Vianna - Eluveitie",
+   "Nocturne - Secret Garden",
+   "Palace of Frost - Katatonia",
+   "Lonestar - Norah Jones",
+   "Echoplay - Sad Lovers and Giants",
+   "Whisper - Still Corners",
+   "The Nameless - Eluveitie",
+   "10:37 - Beach House"
+  ]
+ },
+ {
+  "feature": 467,
+  "class": "lyrics_only",
+  "rel_norm": 0.9800234436988831,
+  "r_fused_v": -0.06479069794136175,
+  "r_fused_a": -0.08835272664683234,
+  "r_human_v": NaN,
+  "freq": 0.04393315018315018,
+  "top_songs": [
+   "April Come She Will - Simon & Garfunkel",
+   "Intruder - Moderat",
+   "Br\u00f2n - Saor",
+   "Snow - Loreena McKennitt",
+   "Towards the Sun - Alexi Murdoch",
+   "The Smoke - Amorphis",
+   "Child - The Maccabees",
+   "Jethro - Thundercat"
+  ]
+ },
+ {
+  "feature": 276,
+  "class": "audio_only",
+  "rel_norm": 0.018124237656593323,
+  "r_fused_v": -0.11262123490383463,
+  "r_fused_a": -0.22368300316060966,
+  "r_human_v": NaN,
+  "freq": 0.04496336996336996,
+  "top_songs": [
+   "Clover - Xiu Xiu",
+   "Boys & Girls - Alabama Shakes",
+   "Castle Street - Lewis Watson",
+   "Lights off - Charlie Cunningham",
+   "Oh Sarah - Sturgill Simpson",
+   "Heart Full of Wine - Angus & Julia Stone",
+   "Hold Your Breath - Ruelle",
+   "Kiss Off - Violent Femmes"
+  ]
+ },
+ {
+  "feature": 295,
+  "class": "audio_only",
+  "rel_norm": 0.012738586403429508,
+  "r_fused_v": -0.03281011523143303,
+  "r_fused_a": 0.2216241829365855,
+  "r_human_v": NaN,
+  "freq": 0.05350274725274725,
+  "top_songs": [
+   "The Redeemed - Memphis May Fire",
+   "Regret - Drowning Pool",
+   "All New Materials - Periphery",
+   "Wasted Age - We Came As Romans",
+   "Crawl Your Way Out - Dangerkids",
+   "Colder Quicker - Real Friends",
+   "Buried A Lie - Senses Fail",
+   "If You Can't Hang - Sleeping With Sirens"
+  ]
+ },
+ {
+  "feature": 967,
+  "class": "audio_only",
+  "rel_norm": 0.016346445307135582,
+  "r_fused_v": -0.12276907581907637,
+  "r_fused_a": -0.21151374606701373,
+  "r_human_v": NaN,
+  "freq": 0.050343406593406595,
+  "top_songs": [
+   "Hotel Room - Calum Scott",
+   "Shine - Birdy",
+   "I Don't Want to Be the One - Anastacia",
+   "Cry. - Mariah Carey",
+   "People Help the People - Birdy",
+   "Love Me or Leave Me - Little Mix",
+   "Elizabeth Taylor - Clare Maguire",
+   "Just Be - Paloma Faith"
+  ]
+ },
+ {
+  "feature": 287,
+  "class": "audio_only",
+  "rel_norm": 0.021461693570017815,
+  "r_fused_v": -0.07455728998896548,
+  "r_fused_a": -0.21048986481910803,
+  "r_human_v": NaN,
+  "freq": 0.035073260073260074,
+  "top_songs": [
+   "Jesus Loves Me - Film Version - Whitney Houston",
+   "I'm a Steady Rollin' Man - Robert Johnson",
+   "Purple Rain - Piano & A Microphone 1983 Version - Prince",
+   "Strange Fruit - Billie Holiday",
+   "Volare - Dean Martin",
+   "Adrift - Jack Johnson",
+   "Rollin' Stone - Muddy Waters",
+   "I'm Getting Ready - Michael Kiwanuka"
+  ]
+ },
+ {
+  "feature": 233,
+  "class": "audio_only",
+  "rel_norm": 0.016769543290138245,
+  "r_fused_v": -0.11279974541915863,
+  "r_fused_a": -0.20895109417749413,
+  "r_human_v": NaN,
+  "freq": 0.0320054945054945,
+  "top_songs": [
+   "Please Don't Say You Love Me - The RAK Sessions - Gabrielle Aplin",
+   "The Way I Feel Inside - Taron Egerton",
+   "Don't Let the Kids Win - Julia Jacklin",
+   "Anarchist - Unplugged - Yungblud",
+   "Last Words of a Shooting Star - Mitski",
+   "And I'm here - Kim Kyunghee",
+   "She's 22 - Norah Jones",
+   "Girl - Jim Sturgess"
+  ]
+ },
+ {
+  "feature": 160,
+  "class": "audio_only",
+  "rel_norm": 0.016655748710036278,
+  "r_fused_v": -0.07654428238555874,
+  "r_fused_a": -0.20280573314306688,
+  "r_human_v": NaN,
+  "freq": 0.041826923076923074,
+  "top_songs": [
+   "Still Light - The Knife",
+   "Bright Blue - Daniela Andrade",
+   "Smoke & Mirrors - Agnes Obel",
+   "Rings Grow - Florist",
+   "By Your Side - Ane Brun",
+   "Interlude - Frankie Cosmos",
+   "I Knew This Would Be Love - Imaginary Future",
+   "Not Going Anywhere - Keren Ann"
+  ]
+ },
+ {
+  "feature": 898,
+  "class": "audio_only",
+  "rel_norm": 0.029386060312390327,
+  "r_fused_v": -0.04353472061318108,
+  "r_fused_a": -0.20058300232864654,
+  "r_human_v": NaN,
+  "freq": 0.034844322344322345,
+  "top_songs": [
+   "Linger - Freedom Fry",
+   "City Talks - Syd Matters",
+   "Never Meant - Owen",
+   "Razor - Foo Fighters",
+   "The Tourist - Message To Bears",
+   "To Know Him Is to Love Him - Amy Winehouse",
+   "Not Going Anywhere - Keren Ann",
+   "Bushel Hyde - Jessica Pratt"
+  ]
+ },
+ {
+  "feature": 106,
+  "class": "audio_only",
+  "rel_norm": 0.031230974942445755,
+  "r_fused_v": -0.06160123491816826,
+  "r_fused_a": -0.20033853409312105,
+  "r_human_v": NaN,
+  "freq": 0.02779304029304029,
+  "top_songs": [
+   "Drinking Again - Frank Sinatra",
+   "But Beautiful - Gregory Porter",
+   "I've Got My Love To Keep Me Warm - Billie Holiday",
+   "Mood Indigo - Frank Sinatra",
+   "Bein' Green - Frank Sinatra",
+   "You Do Something To Me - Ella Fitzgerald",
+   "Do It the Hard Way - Chet Baker",
+   "Key Largo - Sarah Vaughan"
+  ]
+ }
+]

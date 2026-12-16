@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 592,
+  "class": "shared",
+  "rel_norm": 0.32475972175598145,
+  "r_fused_v": -0.022727166953580513,
+  "r_fused_a": 0.01903377253655304,
+  "r_human_v": NaN,
+  "freq": 0.0002124710381739632,
+  "top_songs": [
+   "Ferocious Bombardment - Wormrot",
+   "Overpowered Violence - Wormrot",
+   "Evolved Into Nothing - Wormrot",
+   "Principle of Puppet Warfare - Wormrot",
+   "Waste of Time - Wormrot",
+   "Semiconscious Godsize Dumbass - Wormrot",
+   "Plunged Into Illusions - Wormrot",
+   "Compulsive Disposition - Wormrot"
+  ]
+ },
+ {
+  "feature": 2361,
+  "class": "shared",
+  "rel_norm": 0.345504492521286,
+  "r_fused_v": -0.01195353757755719,
+  "r_fused_a": -0.01888913446408614,
+  "r_human_v": NaN,
+  "freq": 0.000265588797717454,
+  "top_songs": [
+   "Another Day - This Mortal Coil",
+   "Another World - Antony and the Johnsons",
+   "Follow the Sign - Helloween",
+   "Armenia City in the Sky - The Who",
+   "Heather Angel - Sonic Youth",
+   "River of Tears - Alessia Cara",
+   "N.I.T.A. - Young Marble Giants",
+   "Tears in the Typing Pool - Broadcast"
+  ]
+ },
+ {
+  "feature": 1979,
+  "class": "shared",
+  "rel_norm": 0.3235902488231659,
+  "r_fused_v": -0.012724513737141452,
+  "r_fused_a": -0.017655378149874557,
+  "r_human_v": NaN,
+  "freq": 0.00020488278681060737,
+  "top_songs": [
+   "Amazing Grace - Judy Collins",
+   "Abbey - Mitski",
+   "Virgo Self-Esteem Broadcast - The Flaming Lips",
+   "Chaitius - Julia Holter",
+   "Still Hurting - Sherie Ren\u00e9 Scott",
+   "Wanderer - Cat Power",
+   "The Prophet's Song - Queen",
+   "Build a Castle (Reinterpretation) - Hammock"
+  ]
+ },
+ {
+  "feature": 622,
+  "class": "shared",
+  "rel_norm": 0.3342887759208679,
+  "r_fused_v": -0.0167737626036344,
+  "r_fused_a": 0.013328012095868832,
+  "r_human_v": NaN,
+  "freq": 0.0001391179416615235,
+  "top_songs": [
+   "The Pagan Winter - Darkthrone",
+   "Crossing the Triangle of Flames - Darkthrone",
+   "Kathaarian Life Code - Darkthrone",
+   "In The Shadow Of The Horns - Studio - Darkthrone",
+   "Unholy Black Metal - Studio - Darkthrone",
+   "Natassja in Eternal Sleep - Darkthrone",
+   "Paragon Belial - Darkthrone",
+   "I Awoke To A Night Of Pain And Carnage - Judas Iscariot"
+  ]
+ },
+ {
+  "feature": 2215,
+  "class": "shared",
+  "rel_norm": 0.4200212061405182,
+  "r_fused_v": -0.009959562304861095,
+  "r_fused_a": 0.016498552284027263,
+  "r_human_v": NaN,
+  "freq": 0.0007714722219411759,
+  "top_songs": [
+   "Let's Do This Now - Korn",
+   "When Will This End - Korn",
+   "I'm Done - Korn",
+   "Bottled Up Inside - Korn",
+   "One More Time - Korn",
+   "Here to Stay - Korn",
+   "Alive - Korn",
+   "Need To - Korn"
+  ]
+ },
+ {
+  "feature": 290,
+  "class": "shared",
+  "rel_norm": 0.35784706473350525,
+  "r_fused_v": -0.003529311411467152,
+  "r_fused_a": -0.014870524826394876,
+  "r_human_v": NaN,
+  "freq": 0.00014923561014599797,
+  "top_songs": [
+   "Jealous - Bakermat Remix - Labrinth",
+   "Never Knock - Kevin Garrett",
+   "Brackett, WI - Bon Iver",
+   "Secret World - Peter Gabriel",
+   "Control - Kevin Garrett",
+   "Your Dog - Advance Base",
+   "That Feel - Tom Waits",
+   "Burma-Shave - Tom Waits"
+  ]
+ },
+ {
+  "feature": 136,
+  "class": "shared",
+  "rel_norm": 0.3169366717338562,
+  "r_fused_v": -0.01476634231426927,
+  "r_fused_a": 0.01430068812600259,
+  "r_human_v": NaN,
+  "freq": 0.00018970628408389572,
+  "top_songs": [
+   "Shedding My Human Skin - Cannibal Corpse",
+   "Firestorm Vengeance - Cannibal Corpse",
+   "Remaimed - Cannibal Corpse",
+   "Red Before Black - Cannibal Corpse",
+   "Code of the Slashers - Cannibal Corpse",
+   "Only One Will Die - Cannibal Corpse",
+   "Heads Shoveled Off - Cannibal Corpse",
+   "In the Midst of Ruin - Cannibal Corpse"
+  ]
+ },
+ {
+  "feature": 1788,
+  "class": "shared",
+  "rel_norm": 0.6987960934638977,
+  "r_fused_v": 0.0031877791085437343,
+  "r_fused_a": 0.014764371835539521,
+  "r_human_v": NaN,
+  "freq": 0.0009333549176927669,
+  "top_songs": [
+   "Hang Fire - The Rolling Stones",
+   "Trash the Rental - Sohodolls",
+   "Back Against the Wall - Circle Jerks",
+   "Dissident Aggressor - Judas Priest",
+   "'Tis a Pity She Was a Whore - David Bowie",
+   "The Sound of Violence - Parkway Drive",
+   "Don't Stop - Nothing More",
+   "Demolition Man - Flotsam and Jetsam"
+  ]
+ },
+ {
+  "feature": 1863,
+  "class": "lyrics_only",
+  "rel_norm": 0.9528173208236694,
+  "r_fused_v": -0.11014550056967469,
+  "r_fused_a": 0.11187359691261413,
+  "r_human_v": NaN,
+  "freq": 0.02850400153788561,
+  "top_songs": [
+   "Vengeance Striketh - Hate Eternal",
+   "Demigod - Behemoth",
+   "Requiem - Avenged Sevenfold",
+   "Metamorphosis - Funeral Mist",
+   "Unholy Blasphemies - Morbid Angel",
+   "Cast Down the Heretic - Nile",
+   "Unhallowed - Dissection",
+   "Nail Them To The Cross - Dark Funeral"
+  ]
+ },
+ {
+  "feature": 380,
+  "class": "lyrics_only",
+  "rel_norm": 0.9601544737815857,
+  "r_fused_v": 0.1077644036983531,
+  "r_fused_a": 0.02526107352675945,
+  "r_human_v": NaN,
+  "freq": 0.029371591610429293,
+  "top_songs": [
+   "I Love LA - Emblem3",
+   "Cruise Control - Kylie Minogue",
+   "In the Sun - Blondie",
+   "Cruise - Florida Georgia Line",
+   "Mint Car - The Cure",
+   "Dizzy Miss Lizzy - The Beatles",
+   "On Fire - Van Halen",
+   "La La La - LMFAO"
+  ]
+ },
+ {
+  "feature": 2500,
+  "class": "lyrics_only",
+  "rel_norm": 0.9483457207679749,
+  "r_fused_v": -0.08437143663325676,
+  "r_fused_a": 0.10603458016332402,
+  "r_human_v": NaN,
+  "freq": 0.026199702540546557,
+  "top_songs": [
+   "Have You Passed Through This Night? - Explosions in the Sky",
+   "Betrayer - Kreator",
+   "Shadow of Eternal Sin - Thy Art Is Murder",
+   "Sweet Revenge - Krypteria",
+   "Prince of Darkness - Megadeth",
+   "Ground - Celtic Frost",
+   "Poison Apple - Dark Sarah",
+   "F for You - Disclosure"
+  ]
+ },
+ {
+  "feature": 1901,
+  "class": "lyrics_only",
+  "rel_norm": 0.9418023824691772,
+  "r_fused_v": -0.03258492278976503,
+  "r_fused_a": -0.10117549994121422,
+  "r_human_v": NaN,
+  "freq": 0.013785323310096421,
+  "top_songs": [
+   "Air Dance - Black Sabbath",
+   "The Neighbour - The Clientele",
+   "Stardust - Nat King Cole",
+   "Russian Lullaby - Ella Fitzgerald",
+   "Carrighfergus - Loreena McKennitt",
+   "Isfahan - Duke Ellington",
+   "Blue Velvet - Lana Del Rey",
+   "How High the Moon - Chet Baker"
+  ]
+ },
+ {
+  "feature": 1421,
+  "class": "lyrics_only",
+  "rel_norm": 0.9342828989028931,
+  "r_fused_v": -0.0837839491659236,
+  "r_fused_a": 0.09713975311246285,
+  "r_human_v": NaN,
+  "freq": 0.0159707397027429,
+  "top_songs": [
+   "Savage Intolerance - Nails",
+   "Epidemic - Slayer",
+   "Evil Dead - Death",
+   "Violence Is Forever - Nails",
+   "Psywar - Mayhem",
+   "Overpowered Violence - Wormrot",
+   "Bloodicide - Bloodbath",
+   "Dead Shall Rise - Terrorizer"
+  ]
+ },
+ {
+  "feature": 837,
+  "class": "lyrics_only",
+  "rel_norm": 0.9539304375648499,
+  "r_fused_v": -0.05533934655348089,
+  "r_fused_a": 0.09711730199393365,
+  "r_human_v": NaN,
+  "freq": 0.032060362010178374,
+  "top_songs": [
+   "Out From Under - Incubus",
+   "MK Ultra - Muse",
+   "It Makes No Difference Who We Are - Celldweller",
+   "Wasted - Fail Emotions",
+   "Lost It To Trying - Paper Towns Mix - Son Lux",
+   "Book of Nature - Visions of Atlantis",
+   "Battery - Machine Head",
+   "Among the Living - Anthrax"
+  ]
+ },
+ {
+  "feature": 1009,
+  "class": "lyrics_only",
+  "rel_norm": 0.9407558441162109,
+  "r_fused_v": -0.06136120712438158,
+  "r_fused_a": 0.08750391629323409,
+  "r_human_v": NaN,
+  "freq": 0.01680797676983316,
+  "top_songs": [
+   "Spirit Crusher - Death",
+   "Night Terror - Mr.Kitty",
+   "The Howling - Within Temptation",
+   "Bleed for the Devil - Morbid Angel",
+   "The Way Of Vikings - Amon Amarth",
+   "Live for the Kill - Amon Amarth",
+   "Strike of the Beast - Exodus",
+   "Through My Veins - Ancient Bards"
+  ]
+ },
+ {
+  "feature": 1422,
+  "class": "lyrics_only",
+  "rel_norm": 0.94413161277771,
+  "r_fused_v": -0.03434396763347599,
+  "r_fused_a": -0.08440187635884996,
+  "r_human_v": NaN,
+  "freq": 0.014468265932798445,
+  "top_songs": [
+   "2. Kind - Dillon",
+   "Prayer - Hayley Westenra",
+   "Vamp - Outlander",
+   "Come Softly - Grouper",
+   "Have Yourself a Merry Little Christmas - Kacey Musgraves",
+   "Be Still - The Fray",
+   "A Distant Flame Before the Sun - Summoning",
+   "Linger Awhile - Vic Damone"
+  ]
+ },
+ {
+  "feature": 338,
+  "class": "audio_only",
+  "rel_norm": 0.04289005324244499,
+  "r_fused_v": -0.07212779920239155,
+  "r_fused_a": -0.21434488328643886,
+  "r_human_v": NaN,
+  "freq": 0.02224622358023817,
+  "top_songs": [
+   "I'm Getting Ready - Michael Kiwanuka",
+   "Ball Jointed Doll (Harry) - Nicole Dollanganger",
+   "You Will Become - Glen Hansard",
+   "Bright Blue Eyes - Nina Nesbitt",
+   "Clover - Xiu Xiu",
+   "The Wolves (Act I and II) - Bon Iver",
+   "Corpses - Saint Sister",
+   "Seaweed Song - Passion Pit"
+  ]
+ },
+ {
+  "feature": 3713,
+  "class": "audio_only",
+  "rel_norm": 0.023211093619465828,
+  "r_fused_v": -0.04855119921666599,
+  "r_fused_a": -0.2119171008706063,
+  "r_human_v": NaN,
+  "freq": 0.05336817183848154,
+  "top_songs": [
+   "Ramblin\u2019 (Wo)man - Cat Power",
+   "My Own Face Inside The Trees - The Clientele",
+   "Purple People - Tori Amos",
+   "The Old Man's Back Again (Dedicated To The Neo-Stalinist Regime) - Scott Walker",
+   "It's Easy to Remember - Billie Holiday",
+   "Requiem on Water - Imperial Mammoth",
+   "For Heaven's Sake - Billie Holiday",
+   "The Hammer Song - Nick Cave & The Bad Seeds"
+  ]
+ },
+ {
+  "feature": 3335,
+  "class": "audio_only",
+  "rel_norm": 0.050040971487760544,
+  "r_fused_v": -0.09495821889052312,
+  "r_fused_a": -0.20183996583954752,
+  "r_human_v": NaN,
+  "freq": 0.018631686514159678,
+  "top_songs": [
+   "Mary Jane - Tori Amos",
+   "Parasol - Tori Amos",
+   "Last Words of a Shooting Star - Mitski",
+   "Take It All - Adele",
+   "The Beacon - A Fine Frenzy",
+   "Looking In - Mariah Carey",
+   "What's Inside - Sara Bareilles",
+   "Liquid Smooth - Mitski"
+  ]
+ },
+ {
+  "feature": 2182,
+  "class": "audio_only",
+  "rel_norm": 0.05000193417072296,
+  "r_fused_v": -0.06876990206994107,
+  "r_fused_a": -0.1780850003979396,
+  "r_human_v": NaN,
+  "freq": 0.02213492922690895,
+  "top_songs": [
+   "Secret Music - The Pastels",
+   "Edo Method - The Bilinda Butchers",
+   "Butterfly Mornings - Hope Sandoval & The Warm Inventions",
+   "Possibility - Lykke Li",
+   "The Guitar Man - Bread",
+   "The Power of Orange Knickers - Tori Amos",
+   "Rejoice - Julien Baker",
+   "The End of the World - Julie London"
+  ]
+ },
+ {
+  "feature": 892,
+  "class": "audio_only",
+  "rel_norm": 0.07265579700469971,
+  "r_fused_v": -0.09988649247260692,
+  "r_fused_a": -0.1685759790909444,
+  "r_human_v": NaN,
+  "freq": 0.01708115381891397,
+  "top_songs": [
+   "What I Wanted To Hold - Florist",
+   "Once - Glen Hansard",
+   "Hello Stranger - Julia Holter",
+   "Skellig - Loreena McKennitt",
+   "February - Tomberlin",
+   "Bye Bye Blackbird - Nicole Atkins",
+   "Lying Together - FKJ",
+   "I Get A Kick Out Of You - Michael Bubl\u00e9"
+  ]
+ },
+ {
+  "feature": 3955,
+  "class": "audio_only",
+  "rel_norm": 0.0502915158867836,
+  "r_fused_v": -0.04400276390371245,
+  "r_fused_a": -0.1673668750526072,
+  "r_human_v": NaN,
+  "freq": 0.02079433815271609,
+  "top_songs": [
+   "Everybody's Talkin' - Weyes Blood",
+   "Distrust - Ailbhe Reddy",
+   "These Waters - Ben Howard",
+   "Nervous Bride - Songs: Ohia",
+   "Grow Till Tall - J\u00f3nsi",
+   "Slow Life (with Victoria Legrand) - Grizzly Bear",
+   "Can't Wait Until Tomorrow - Angel Olsen",
+   "Wildfire - Seafret"
+  ]
+ },
+ {
+  "feature": 940,
+  "class": "audio_only",
+  "rel_norm": 0.06196064502000809,
+  "r_fused_v": -0.038949451468932736,
+  "r_fused_a": -0.16661093694216003,
+  "r_human_v": NaN,
+  "freq": 0.011880672217894109,
+  "top_songs": [
+   "Sharp Scratch - The Slow Show",
+   "Surprise Ice - Kings of Convenience",
+   "Beautiful Girl - William Fitzsimmons",
+   "Lua - Bright Eyes",
+   "Linger - Freedom Fry",
+   "Cigarette - Marika Hackman",
+   "Bird Flew By - Nick Drake",
+   "Warm (When the Sun Has Died) - Jeff Tweedy"
+  ]
+ },
+ {
+  "feature": 2053,
+  "class": "audio_only",
+  "rel_norm": 0.0483376607298851,
+  "r_fused_v": -0.04618604334321682,
+  "r_fused_a": -0.16393161361977723,
+  "r_human_v": NaN,
+  "freq": 0.018667098353855337,
+  "top_songs": [
+   "You Take My Breath Away - Sarah Brightman",
+   "Baby It's You - Carpenters",
+   "Turn Me On - Nina Simone",
+   "Monotov's Private Opera - Third Eye Blind",
+   "Wampum Prayer - Tori Amos",
+   "Throw Me Now Your Arms - Damien Jurado",
+   "Better Together - Us The Duo",
+   "just friends - Keshi"
+  ]
+ }
+]

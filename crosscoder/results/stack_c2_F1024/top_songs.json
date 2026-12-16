@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 421,
+  "class": "shared",
+  "rel_norm": 0.44614699482917786,
+  "r_fused_v": -0.0403407861702269,
+  "r_fused_a": -0.07576373956456885,
+  "r_human_v": NaN,
+  "freq": 0.00907671989434506,
+  "top_songs": [
+   "I Like The Way This Is Going - Eels",
+   "Sweet Marie - The walters",
+   "Everything's Not Lost - Coldplay",
+   "Gardenia - Mandy Moore",
+   "Say My Name - Tove Styrke",
+   "Everyday - Buddy Holly",
+   "Captivated - IV Of Spades",
+   "Superwoman - Stevie Wonder"
+  ]
+ },
+ {
+  "feature": 525,
+  "class": "shared",
+  "rel_norm": 0.5507690906524658,
+  "r_fused_v": -0.06896477917137006,
+  "r_fused_a": -0.07546988655468813,
+  "r_human_v": NaN,
+  "freq": 0.009773082002641374,
+  "top_songs": [
+   "Emmylou - Vance Joy",
+   "The Final Sacrifice - Swans",
+   "Delicious - Linda Perhacs",
+   "Eyes - Ambar Lucid",
+   "Clean (feat. Jamie Lidell) - Big Data",
+   "Strange Darling - Miya Folick",
+   "Vampire Again - Marlon Williams",
+   "Only A Girl - Gia"
+  ]
+ },
+ {
+  "feature": 864,
+  "class": "shared",
+  "rel_norm": 0.5487136244773865,
+  "r_fused_v": 0.004542182665834319,
+  "r_fused_a": -0.06420160416181478,
+  "r_human_v": NaN,
+  "freq": 0.011550006003121623,
+  "top_songs": [
+   "Our First Time - Bruno Mars",
+   "Lost Without U - Robin Thicke",
+   "Why Must We Wait Until Tonight - Tina Turner",
+   "Say Yes - Floetry",
+   "Like This - Brandy",
+   "Touch Me When We're Dancing - Carpenters",
+   "Darlin' - Backstreet Boys",
+   "Take Me In Your Arms And Love Me - Gladys Knight & The Pips"
+  ]
+ },
+ {
+  "feature": 112,
+  "class": "shared",
+  "rel_norm": 0.5028713345527649,
+  "r_fused_v": 0.0014609823755807729,
+  "r_fused_a": -0.05650703547724287,
+  "r_human_v": NaN,
+  "freq": 0.006075159082723016,
+  "top_songs": [
+   "Rhyme - Television",
+   "Maybe So, Maybe No - Mayer Hawthorne",
+   "Angel - Jack Johnson",
+   "Love and Happiness - Al Green",
+   "I Wanna Be Where You Are - Marvin Gaye",
+   "Friend Crush - Friends",
+   "Boogie Shoes - KC and The Sunshine Band",
+   "Satisfied 'N' Tickled Too - Taj Mahal"
+  ]
+ },
+ {
+  "feature": 151,
+  "class": "shared",
+  "rel_norm": 0.3124828338623047,
+  "r_fused_v": -0.02634098766132925,
+  "r_fused_a": -0.05587313502897731,
+  "r_human_v": NaN,
+  "freq": 0.007780045623724336,
+  "top_songs": [
+   "Feel Like Makin' Love - Roberta Flack",
+   "Stop Your Crying - Spiritualized",
+   "Shiny Stockings - Count Basie",
+   "Sweet Darlin' - She & Him",
+   "Around - Whirr",
+   "Girl (Why You Wanna Make Me Blue) - The Temptations",
+   "Trouble - Live - Lindsey Buckingham",
+   "Electric Blue - Arcade Fire"
+  ]
+ },
+ {
+  "feature": 478,
+  "class": "shared",
+  "rel_norm": 0.32622194290161133,
+  "r_fused_v": -0.007001741357699709,
+  "r_fused_a": 0.05473451451642286,
+  "r_human_v": NaN,
+  "freq": 0.009725057029655421,
+  "top_songs": [
+   "Goth Babe - Surf Curse",
+   "Call Come Running - Taking Back Sunday",
+   "True Believer - Hoobastank",
+   "Addicted - River Becomes Ocean",
+   "Don't Leave Me This Way - The Communards",
+   "The Sharpest Lives - My Chemical Romance",
+   "Guys Eyes - Animal Collective",
+   "Whatever Happened to My Rock 'n' Roll (Punk Song) - Black Rebel Motorcycle Club"
+  ]
+ },
+ {
+  "feature": 296,
+  "class": "shared",
+  "rel_norm": 0.45941436290740967,
+  "r_fused_v": 0.0226907704237096,
+  "r_fused_a": 0.053589769004648596,
+  "r_human_v": NaN,
+  "freq": 0.01051746908392364,
+  "top_songs": [
+   "Tongue Tied and Tipsy Too - Reel Big Fish",
+   "No Tomorrow - Orson",
+   "Life Sucks... Let's Dance! - Reel Big Fish",
+   "Shake it down - ONE OK ROCK",
+   "Eating Food in the Shower - Ninja Sex Party",
+   "Incredibad - The Lonely Island",
+   "Young London - Angels & Airwaves",
+   "Pool Party - The Aquabats"
+  ]
+ },
+ {
+  "feature": 777,
+  "class": "shared",
+  "rel_norm": 0.4598808288574219,
+  "r_fused_v": -0.045007047685185854,
+  "r_fused_a": -0.05078542940554217,
+  "r_human_v": NaN,
+  "freq": 0.003241685676551807,
+  "top_songs": [
+   "Dreams - Kelsey Lu",
+   "So High - Ghost Loft",
+   "Got a Lotta Love - The Cactus Blossoms",
+   "SOMETHING ABOUT HIM - BROCKHAMPTON",
+   "Good For Me - Above & Beyond",
+   "Beautiful - Him",
+   "Terrified - Childish Gambino",
+   "Main Titles - Danny Elfman"
+  ]
+ },
+ {
+  "feature": 193,
+  "class": "lyrics_only",
+  "rel_norm": 0.9725512862205505,
+  "r_fused_v": 0.06145769587942255,
+  "r_fused_a": 0.09449169667219531,
+  "r_human_v": NaN,
+  "freq": 0.04348661303878017,
+  "top_songs": [
+   "Going Out With A Bang - Scorpions",
+   "Step Up - The Cheetah Girls",
+   "Move on Baby - Cappella",
+   "Let's Go - Calvin Harris",
+   "Let's Get High - Lenny Kravitz",
+   "We Got the Beat - The Go-Go's",
+   "Let's Work - Prince",
+   "Are You Ready - Hannah Montana"
+  ]
+ },
+ {
+  "feature": 73,
+  "class": "lyrics_only",
+  "rel_norm": 0.986059844493866,
+  "r_fused_v": 0.09015432094205499,
+  "r_fused_a": 0.06799102900824164,
+  "r_human_v": NaN,
+  "freq": 0.072085484451915,
+  "top_songs": [
+   "Click Click Boom - Saliva",
+   "Red Alert - Basement Jaxx",
+   "Sing Hallelujah! - Dr. Alban",
+   "The Hustle - Van McCoy",
+   "Shouting in the Evening - Pet Shop Boys",
+   "Shout (Glee Cast Version) - Glee Cast",
+   "Twist and Shout - The Beatles",
+   "Turn Up the Music - Chris Brown"
+  ]
+ },
+ {
+  "feature": 984,
+  "class": "lyrics_only",
+  "rel_norm": 0.9778301119804382,
+  "r_fused_v": -0.029755898188961197,
+  "r_fused_a": -0.08949233595625572,
+  "r_human_v": NaN,
+  "freq": 0.05983911634049706,
+  "top_songs": [
+   "I Love You Because - Elvis Presley",
+   "You Are Free - Jimmy Eat World",
+   "Won't Fall In Love Today - Suicidal Tendencies",
+   "I Believe You - Carpenters",
+   "Back to Your Heart - Backstreet Boys",
+   "Birthday Party - AJR",
+   "Love Me Better - James Blunt",
+   "Yes I Will - Backstreet Boys"
+  ]
+ },
+ {
+  "feature": 882,
+  "class": "lyrics_only",
+  "rel_norm": 0.9848957061767578,
+  "r_fused_v": -0.028924199636542375,
+  "r_fused_a": -0.08260727145507907,
+  "r_human_v": NaN,
+  "freq": 0.09902749429703446,
+  "top_songs": [
+   "Better with You - Kris Allen",
+   "Won't Fall In Love Today - Suicidal Tendencies",
+   "I'm Getting Used To You - Selena",
+   "Lucky - Jason Mraz",
+   "The Other Side - Betty Who",
+   "Way Of The World - Tina Turner",
+   "Up - Olly Murs",
+   "Last Request - Paolo Nutini"
+  ]
+ },
+ {
+  "feature": 224,
+  "class": "lyrics_only",
+  "rel_norm": 0.9870513677597046,
+  "r_fused_v": 0.08147781217559369,
+  "r_fused_a": 0.058648393912785576,
+  "r_human_v": NaN,
+  "freq": 0.08706927602353223,
+  "top_songs": [
+   "U Got 2 Let the Music - Cappella",
+   "Louie Louie - Otis Redding",
+   "The Night I Fell In Love - Pet Shop Boys",
+   "Sun Is Up - Inna",
+   "Daddy, He Got a Tesla - Vulfpeck",
+   "Crocodile Rock - Elton John",
+   "Everybody - Madonna",
+   "Dance Me If You Can - The Cheetah Girls"
+  ]
+ },
+ {
+  "feature": 663,
+  "class": "lyrics_only",
+  "rel_norm": 0.9711836576461792,
+  "r_fused_v": 0.03594141513628284,
+  "r_fused_a": 0.07565586417751954,
+  "r_human_v": NaN,
+  "freq": 0.03866010325369192,
+  "top_songs": [
+   "Dance Tonight - Paul McCartney",
+   "Free - Cat Power",
+   "Make it Better - 2018 Mix - The Knocks",
+   "Just Dance - MIXNINE",
+   "Crush - Sleigh Bells",
+   "Aphrodite - Kylie Minogue",
+   "Bounce (feat. Kelis) - Calvin Harris",
+   "Party Hard - Andrew W.K."
+  ]
+ },
+ {
+  "feature": 722,
+  "class": "lyrics_only",
+  "rel_norm": 0.9663462042808533,
+  "r_fused_v": 0.017533446471869683,
+  "r_fused_a": 0.07564191633697845,
+  "r_human_v": NaN,
+  "freq": 0.033017168927842476,
+  "top_songs": [
+   "Don't Know Nothing - Maroon 5",
+   "Can't Get Enough - Basenji",
+   "New England Palm Trees - Wind Walkers",
+   "Get Higher - Bonus Track - Palaye Royale",
+   "Monster - Lady Gaga",
+   "This Scene Is Dead - We Are Scientists",
+   "No Good - Kaleo",
+   "Around My Head - Cage the Elephant"
+  ]
+ },
+ {
+  "feature": 400,
+  "class": "lyrics_only",
+  "rel_norm": 0.9813303351402283,
+  "r_fused_v": 0.07490056543934696,
+  "r_fused_a": 0.05820074459271718,
+  "r_human_v": NaN,
+  "freq": 0.06178412774642814,
+  "top_songs": [
+   "Funky Big Band - Janet Jackson",
+   "Sound of the Underground - Girls Aloud",
+   "Funky Drummer - James Brown",
+   "Raised on Country - Chris Young",
+   "Blues Power - Eric Clapton",
+   "big electronic beat - SSQ",
+   "The Groover - T. Rex",
+   "I Can't Stand It - Twenty 4 Seven"
+  ]
+ },
+ {
+  "feature": 233,
+  "class": "audio_only",
+  "rel_norm": 0.029454302042722702,
+  "r_fused_v": -0.09858040040612935,
+  "r_fused_a": -0.21697055036323656,
+  "r_human_v": NaN,
+  "freq": 0.03700324168567655,
+  "top_songs": [
+   "Agent Orange - Tori Amos",
+   "Save Me from Myself - Christina Aguilera",
+   "Way Down - Tori Amos",
+   "Boys Like You - Anna Clendening",
+   "Waking up Slow - Piano Version - Gabrielle Aplin",
+   "Ready For You - Years & Years",
+   "I Like Giants - Kimya Dawson",
+   "Hopeless Romantic - Meghan Trainor"
+  ]
+ },
+ {
+  "feature": 242,
+  "class": "audio_only",
+  "rel_norm": 0.02453051321208477,
+  "r_fused_v": -0.11624631435600455,
+  "r_fused_a": -0.1956470641496994,
+  "r_human_v": NaN,
+  "freq": 0.04012486492976348,
+  "top_songs": [
+   "Brandy Alexander - Feist",
+   "The Lady in My Life - Michael Jackson",
+   "Get Me - Everything But the Girl",
+   "Tequila Makes Her Clothes Fall Off - Joe Nichols",
+   "lost - Maxwell",
+   "Valentine - Kina Grannis",
+   "Music To My Eyes - Lady Gaga, Bradley Cooper",
+   "City Music - Kevin Morby"
+  ]
+ },
+ {
+  "feature": 138,
+  "class": "audio_only",
+  "rel_norm": 0.015065246261656284,
+  "r_fused_v": -0.054552462364505276,
+  "r_fused_a": -0.19470992560023836,
+  "r_human_v": NaN,
+  "freq": 0.06003121623244087,
+  "top_songs": [
+   "Party Like Your Heart Hurts - Rubblebucket",
+   "No Anthems - Sleater-Kinney",
+   "Petrol Bliss - Choker",
+   "foreign - gianni & kyle",
+   "I'll Be Good - Ren\u00e9 & Angela",
+   "Work Out - Chance the Rapper",
+   "Take Your Time - Al Green",
+   "Take Good Care of My Heart - Whitney Houston"
+  ]
+ },
+ {
+  "feature": 74,
+  "class": "audio_only",
+  "rel_norm": 0.017604492604732513,
+  "r_fused_v": -0.16673017679750854,
+  "r_fused_a": -0.1926113642508571,
+  "r_human_v": NaN,
+  "freq": 0.052251170608716535,
+  "top_songs": [
+   "Calling You - Holly Cole",
+   "The Way - Jill Scott",
+   "Perfect - Selena Gomez",
+   "Last Night - Connan Mockasin",
+   "Curious - Amerie",
+   "School Nights - Chappell Roan",
+   "White Roses - Charli XCX",
+   "I'm Sprung - T-Pain"
+  ]
+ },
+ {
+  "feature": 658,
+  "class": "audio_only",
+  "rel_norm": 0.014547141268849373,
+  "r_fused_v": -0.19069853554238084,
+  "r_fused_a": -0.0910915728937015,
+  "r_human_v": NaN,
+  "freq": 0.055060631528394764,
+  "top_songs": [
+   "Bitch I'm Madonna - Madonna",
+   "I'm A Nasty Hoe - Ugly God",
+   "Scary Love - The Neighbourhood",
+   "2 Flights - MADEINTYO",
+   "HATE THE REAL ME - Future",
+   "JIRACHI - ITSOKTOCRY",
+   "No Hands (feat. Roscoe Dash and Wale) - Waka Flocka Flame",
+   "Groupies - Future"
+  ]
+ },
+ {
+  "feature": 607,
+  "class": "audio_only",
+  "rel_norm": 0.022334402427077293,
+  "r_fused_v": -0.08935231713719793,
+  "r_fused_a": -0.18923179709041948,
+  "r_human_v": NaN,
+  "freq": 0.04403890022811862,
+  "top_songs": [
+   "I Like The Way This Is Going - Eels",
+   "That Way - Shakira",
+   "Strange Darling - Miya Folick",
+   "Agent Orange - Tori Amos",
+   "Poker Face - Glee Cast",
+   "Me and Bobby McGee - Janis Joplin",
+   "Boris - Boy",
+   "Way Down - Tori Amos"
+  ]
+ },
+ {
+  "feature": 576,
+  "class": "audio_only",
+  "rel_norm": 0.028414184227585793,
+  "r_fused_v": -0.08670631422755909,
+  "r_fused_a": -0.18361135653058916,
+  "r_human_v": NaN,
+  "freq": 0.027326209629007083,
+  "top_songs": [
+   "You and Whose Army? - Radiohead",
+   "I Don't Want to Set the World on Fire - The Ink Spots",
+   "beau - Eevee",
+   "These Arms of Mine - Otis Redding",
+   "I'm Easy - Keith Carradine",
+   "When I Need You - Leo Sayer",
+   "You Make Me Feel Brand New - Simply Red",
+   "Life Is Wonderful - Jason Mraz"
+  ]
+ },
+ {
+  "feature": 847,
+  "class": "audio_only",
+  "rel_norm": 0.01575344242155552,
+  "r_fused_v": -0.18196955971630305,
+  "r_fused_a": -0.16957565096008737,
+  "r_human_v": NaN,
+  "freq": 0.03870812822667787,
+  "top_songs": [
+   "Vaka - Sigur R\u00f3s",
+   "What Are You Doing New Year's Eve - Azealia Banks",
+   "Young And Beautiful - DH Orchestral Version - Lana Del Rey",
+   "Girls Just Wanna Have Dub - Chromatics",
+   "It's Cool - The Presets",
+   "In Love With Another Man - Jazmine Sullivan",
+   "Just a Little Bit of Your Heart - Ariana Grande",
+   "Ampersand - Amanda Palmer"
+  ]
+ }
+]

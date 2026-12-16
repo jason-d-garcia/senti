@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 1949,
+  "class": "shared",
+  "rel_norm": 0.6730003356933594,
+  "r_fused_v": -0.005943114103213827,
+  "r_fused_a": -0.030166759073443662,
+  "r_human_v": NaN,
+  "freq": 0.0009105901636026994,
+  "top_songs": [
+   "On The Evening Train - Johnny Cash",
+   "smile from u. - JinSang",
+   "Winter Kills - Yazoo",
+   "Hang Down Your Head - Tom Waits",
+   "Rest - Michael Kiwanuka",
+   "Cats and Dogs - The Head and the Heart",
+   "Blue Christmas - The Lumineers",
+   "The Sadman - Slowdive"
+  ]
+ },
+ {
+  "feature": 803,
+  "class": "shared",
+  "rel_norm": 0.5052173733711243,
+  "r_fused_v": -0.000727646246495646,
+  "r_fused_a": -0.018762143293787954,
+  "r_human_v": NaN,
+  "freq": 0.0013330028228295072,
+  "top_songs": [
+   "Der weinende Hadnur - Burzum",
+   "Flirtin' With Disaster - Molly Hatchet",
+   "All Directions - Son Lux",
+   "Let Your Conscience Be Your Guide - Sonny Boy Williamson II",
+   "VENOMOUS SPIDER'S WEB - the GazettE",
+   "Bankrupt! - Phoenix",
+   "Favourite Shirts (Boy Meets Girl) - Haircut 100",
+   "No Way - Toni Braxton"
+  ]
+ },
+ {
+  "feature": 3117,
+  "class": "shared",
+  "rel_norm": 0.6673790812492371,
+  "r_fused_v": -0.004523541722549073,
+  "r_fused_a": -0.01801994667094977,
+  "r_human_v": NaN,
+  "freq": 0.0007765310561834131,
+  "top_songs": [
+   "Ezio's Family - Jesper Kyd",
+   "True Blue - Dirty Beaches",
+   "Be True - Commix",
+   "Amarantine - Enya",
+   "Soldier Boy - The Shirelles",
+   "Through Windows - Wild Nothing",
+   "Until It's Time for You to Go - Cher",
+   "Starlight - Sophie Ellis-Bextor"
+  ]
+ },
+ {
+  "feature": 44,
+  "class": "shared",
+  "rel_norm": 0.6723127365112305,
+  "r_fused_v": -0.016799902221552067,
+  "r_fused_a": 0.01646011478235749,
+  "r_human_v": NaN,
+  "freq": 0.0008777077410281575,
+  "top_songs": [
+   "Beer Beer - Korpiklaani",
+   "Raised by the Sword - Ensiferum",
+   "Bartzabel - Behemoth",
+   "My Little Phoenix - Tarja",
+   "The Calling - Destr\u00f6yer 666",
+   "Jump in the Fire - Metallica",
+   "Ellipse - Oh Hiroshima",
+   "Beggar's Dance - Jinjer"
+  ]
+ },
+ {
+  "feature": 3965,
+  "class": "shared",
+  "rel_norm": 0.49899885058403015,
+  "r_fused_v": -0.0033441131456868286,
+  "r_fused_a": -0.016100613573087393,
+  "r_human_v": NaN,
+  "freq": 0.0017579448991774335,
+  "top_songs": [
+   "Bankrupt! - Phoenix",
+   "MX - Deftones",
+   "Isis - Bob Dylan",
+   "Mirror Reaper - Bell Witch",
+   "Elastic - Meshuggah",
+   "Aileron - Boris",
+   "Test - Little Dragon",
+   "Futura Free - Frank Ocean"
+  ]
+ },
+ {
+  "feature": 3683,
+  "class": "shared",
+  "rel_norm": 0.5934525728225708,
+  "r_fused_v": -0.013466825866529801,
+  "r_fused_a": -0.014686531040494591,
+  "r_human_v": NaN,
+  "freq": 0.00038194198528891004,
+  "top_songs": [
+   "There's Never a Forever Thing - a-ha",
+   "Say You, Say Me - Lionel Richie",
+   "Bless the Beasts and Children - Carpenters",
+   "Another Chance (Don Diablo Edit) - Big Pineapple",
+   "Smile - Janelle Mon\u00e1e",
+   "Inner Monologue - Panda Bear",
+   "Mirror Reaper - Bell Witch",
+   "Forever - Roy Harper"
+  ]
+ },
+ {
+  "feature": 203,
+  "class": "shared",
+  "rel_norm": 0.5121511220932007,
+  "r_fused_v": -0.010917876370433035,
+  "r_fused_a": -0.014382903055424784,
+  "r_human_v": NaN,
+  "freq": 0.0004552950818013497,
+  "top_songs": [
+   "Elastic - Meshuggah",
+   "Lonely at the Top - Holly Herndon",
+   "Bankrupt! - Phoenix",
+   "We Forgotten Who We Are - Crippled Black Phoenix",
+   "Eyesdown - Bonobo",
+   "Opening Mail For My Grandmother - The Hotelier",
+   "How to Make Love Stay - Empire! Empire! (I Was a Lonely Estate)",
+   "Bad Magic - Weyes Blood"
+  ]
+ },
+ {
+  "feature": 946,
+  "class": "shared",
+  "rel_norm": 0.4405398368835449,
+  "r_fused_v": -0.013901181020581157,
+  "r_fused_a": -0.007918907587345227,
+  "r_human_v": NaN,
+  "freq": 0.0016137681232736728,
+  "top_songs": [
+   "Elastic - Meshuggah",
+   "The Globalist - Muse",
+   "MX - Deftones",
+   "Beer Beer - Korpiklaani",
+   "Professional Widow - Armand's Star Trunk Funk Mix - Tori Amos",
+   "Futura Free - Frank Ocean",
+   "Mirror Reaper - Bell Witch",
+   "409 in Your Coffeemaker - Green Day"
+  ]
+ },
+ {
+  "feature": 3369,
+  "class": "lyrics_only",
+  "rel_norm": 0.9758537411689758,
+  "r_fused_v": -0.07799423347265212,
+  "r_fused_a": 0.13797693288989982,
+  "r_human_v": NaN,
+  "freq": 0.03866214069629795,
+  "top_songs": [
+   "Bastards of Bodom - Children of Bodom",
+   "Sweet Revenge - Mot\u00f6rhead",
+   "Payback - Monticelli",
+   "Reapers - Muse",
+   "Do Your Worst - Zebrahead",
+   "Always Dead - Beartooth",
+   "Apnea - Currents",
+   "Natural Born Killer - Emmure"
+  ]
+ },
+ {
+  "feature": 3689,
+  "class": "lyrics_only",
+  "rel_norm": 0.9645061492919922,
+  "r_fused_v": -0.024893099266332385,
+  "r_fused_a": -0.1150130689928625,
+  "r_human_v": NaN,
+  "freq": 0.029242591337252245,
+  "top_songs": [
+   "Forever Autumn - Lake of Tears",
+   "Circles - Esher Demo - The Beatles",
+   "Ordinary - Day Wave",
+   "Swallow Song - Vashti Bunyan",
+   "Days Go By - High Contrast",
+   "The Mummers' Dance - Loreena McKennitt",
+   "Juke - Little Walter",
+   "Intruder - Moderat"
+  ]
+ },
+ {
+  "feature": 42,
+  "class": "lyrics_only",
+  "rel_norm": 0.9597868323326111,
+  "r_fused_v": 0.10661414736008025,
+  "r_fused_a": 0.04152645245838952,
+  "r_human_v": NaN,
+  "freq": 0.021818752086769123,
+  "top_songs": [
+   "Suzy - Caravan Palace",
+   "Rock 'n' Roll Fantasy - Bad Company",
+   "Music: Response - The Chemical Brothers",
+   "I Love LA - Emblem3",
+   "Headlight Disco - The Click Five",
+   "Dance Music - Bananarama",
+   "Music to Watch Girls By - Andy Williams",
+   "Bite Our Style (Interlude) - Missy Elliott"
+  ]
+ },
+ {
+  "feature": 637,
+  "class": "lyrics_only",
+  "rel_norm": 0.9677480459213257,
+  "r_fused_v": -0.09683768263134063,
+  "r_fused_a": 0.10550685556097841,
+  "r_human_v": NaN,
+  "freq": 0.022119752724182238,
+  "top_songs": [
+   "Palace of Lepers - At the Gates",
+   "Mass Strangulation - Bloodbath",
+   "Critical Madness - Autopsy",
+   "Skull Fracturing Nightmare - Demolition Hammer",
+   "Mental Abortion - Bloodbath",
+   "Empress Rising - Monolord",
+   "Murder Your Memory - Title Fight",
+   "Burning Hand - Iceage"
+  ]
+ },
+ {
+  "feature": 2097,
+  "class": "lyrics_only",
+  "rel_norm": 0.963257908821106,
+  "r_fused_v": -0.08702232733830735,
+  "r_fused_a": 0.103788275199638,
+  "r_human_v": NaN,
+  "freq": 0.01889727531187713,
+  "top_songs": [
+   "I Dark Lord - Venom",
+   "Terror Tactics - Cavalera Conspiracy",
+   "Overpowered Violence - Wormrot",
+   "Savage Intolerance - Nails",
+   "Bloodicide - Bloodbath",
+   "Putrid Dwelling - Outer Heaven",
+   "Bloodspire - Outer Heaven",
+   "What Lies Beneath - Outer Heaven"
+  ]
+ },
+ {
+  "feature": 3801,
+  "class": "lyrics_only",
+  "rel_norm": 0.9727375507354736,
+  "r_fused_v": -0.05156147440308093,
+  "r_fused_a": 0.09512678154090926,
+  "r_human_v": NaN,
+  "freq": 0.032343656727743655,
+  "top_songs": [
+   "Elastic - Meshuggah",
+   "Tier 1 - Global Exploration - Kardashev",
+   "Dielectric - Fear Factory",
+   "Vinum Sabbathi - Electric Wizard",
+   "Black Mirror Society - Phuture Noize",
+   "Anti-Flesh Nimbus - Funeral Mist",
+   "Elusive Reverence - Beyond Creation",
+   "Incomplete - The Anix"
+  ]
+ },
+ {
+  "feature": 1550,
+  "class": "lyrics_only",
+  "rel_norm": 0.9707506895065308,
+  "r_fused_v": 0.0921258861828432,
+  "r_fused_a": 0.015952719410013857,
+  "r_human_v": NaN,
+  "freq": 0.02126228032012303,
+  "top_songs": [
+   "Good Rockin' Tonight - Elvis Presley",
+   "Everybody Sings - Cassadee Pope",
+   "Beer in the Headlights - Luke Bryan",
+   "Raise Your Hands To Rock - M\u00f6tley Cr\u00fce",
+   "Jumpin' with Symphony Sid - Joe Jackson",
+   "Rock Forever - Judas Priest",
+   "Sir Rockaby - Frank Black",
+   "Somebody Else's Life - The Saturdays"
+  ]
+ },
+ {
+  "feature": 3736,
+  "class": "lyrics_only",
+  "rel_norm": 0.9752669930458069,
+  "r_fused_v": 0.09153190449883977,
+  "r_fused_a": 0.009091817572062746,
+  "r_human_v": NaN,
+  "freq": 0.024436698807126886,
+  "top_songs": [
+   "Come On! - The Hives",
+   "Yeah Right - Dinosaur Jr.",
+   "Lost - Kris Allen",
+   "CMYK - James Blake",
+   "Foxy Lady - The Cure",
+   "Down - Stone Temple Pilots",
+   "Son Of Suzy Creamcheese - Frank Zappa",
+   "Finding Out True Love Is Blind - Louis XIV"
+  ]
+ },
+ {
+  "feature": 1390,
+  "class": "audio_only",
+  "rel_norm": 0.010985764674842358,
+  "r_fused_v": -0.06143467199909673,
+  "r_fused_a": -0.19229788186972424,
+  "r_human_v": NaN,
+  "freq": 0.030039357730404604,
+  "top_songs": [
+   "My Own Face Inside The Trees - The Clientele",
+   "Congratulations - Paul Simon",
+   "Roses - Kaiser Chiefs",
+   "Ramblin\u2019 (Wo)man - Cat Power",
+   "For Heaven's Sake - Billie Holiday",
+   "You Can Be Happy - IAMX",
+   "So Close - Jon McLaughlin",
+   "It's Easy to Remember - Billie Holiday"
+  ]
+ },
+ {
+  "feature": 400,
+  "class": "audio_only",
+  "rel_norm": 0.020526230335235596,
+  "r_fused_v": -0.0662413398513649,
+  "r_fused_a": -0.17262104634944136,
+  "r_human_v": NaN,
+  "freq": 0.010977670305654766,
+  "top_songs": [
+   "I'm Getting Ready - Michael Kiwanuka",
+   "Seaweed Song - Passion Pit",
+   "T-Bone Blues - T-Bone Walker",
+   "Godspeed - Frank Ocean",
+   "Historians - Lucy Dacus",
+   "You & I - Jeff Buckley",
+   "Satisfied Mind - Jeff Buckley",
+   "Raining in Darling - Bonnie 'Prince' Billy"
+  ]
+ },
+ {
+  "feature": 2523,
+  "class": "audio_only",
+  "rel_norm": 0.010097973048686981,
+  "r_fused_v": -0.07327292639295509,
+  "r_fused_a": 0.1567665697837209,
+  "r_human_v": NaN,
+  "freq": 0.01802968523933345,
+  "top_songs": [
+   "When the World Screams - Dark Tranquillity",
+   "Executioner's Tax (Swing of the Axe) - Power Trip",
+   "Lech - Slipknot",
+   "Here Come the Robots - Stoned Jesus",
+   "If Not Us Then Who - Power Trip",
+   "A Modern Way Of Letting Go - Idlewild",
+   "Ignition - Trivium",
+   "Terrorize - Cavalera Conspiracy"
+  ]
+ },
+ {
+  "feature": 1638,
+  "class": "audio_only",
+  "rel_norm": 0.020398035645484924,
+  "r_fused_v": -0.06021078037272019,
+  "r_fused_a": -0.14806850693681095,
+  "r_human_v": NaN,
+  "freq": 0.012745732873316673,
+  "top_songs": [
+   "Picture Of You - HalfNoise",
+   "Weakness - Opeth",
+   "The Legend of the Master-Ring - Summoning",
+   "T - Glasser",
+   "When The Family Flies In - Julia Jacklin",
+   "Fingertips - Vera Blue",
+   "When We Met - Flatsound",
+   "Ruby Through the Looking Glass - Tori Amos"
+  ]
+ },
+ {
+  "feature": 3792,
+  "class": "audio_only",
+  "rel_norm": 0.018300393596291542,
+  "r_fused_v": -0.08624324970073874,
+  "r_fused_a": -0.1441918786776778,
+  "r_human_v": NaN,
+  "freq": 0.010363021945222943,
+  "top_songs": [
+   "Smaointe - Enya",
+   "1995 - Island Songs II - \u00d3lafur Arnalds",
+   "Lay Me Down Tonight - Morten Harket",
+   "Skyscraper - Marissa Nadler",
+   "The Way We Used To - Chelsea Wolfe",
+   "im so fucking bored - Teen Suicide",
+   "The light (her hands were leaves) - Alexi Murdoch",
+   "Don't Smoke in Bed - Nina Simone"
+  ]
+ },
+ {
+  "feature": 550,
+  "class": "audio_only",
+  "rel_norm": 0.023015839979052544,
+  "r_fused_v": -0.04208117813579532,
+  "r_fused_a": -0.14279833834913794,
+  "r_human_v": NaN,
+  "freq": 0.00894907777451764,
+  "top_songs": [
+   "hymn 2 - Teen Suicide",
+   "You Belong to Me - Patsy Cline",
+   "Don't Believe - Vashti Bunyan",
+   "Truth - Janet Jackson",
+   "December - Norah Jones",
+   "Do It the Hard Way - Chet Baker",
+   "End Of The Line - Nina Simone",
+   "Your Love Is An Island - Talos"
+  ]
+ },
+ {
+  "feature": 821,
+  "class": "audio_only",
+  "rel_norm": 0.016590746119618416,
+  "r_fused_v": -0.04548241486827716,
+  "r_fused_a": -0.14195646442307294,
+  "r_human_v": NaN,
+  "freq": 0.010618493074455922,
+  "top_songs": [
+   "In Case - Demi Lovato",
+   "Prelude to a Kiss - Alicia Keys",
+   "Agent Orange - Tori Amos",
+   "Way Up - Jamila Woods",
+   "hope is a dangerous thing for a woman like me to have - but i have it - Lana Del Rey",
+   "Warrior - Demi Lovato",
+   "Hopeless Romantic - Meghan Trainor",
+   "Cherry Wine - Jasmine Thompson"
+  ]
+ },
+ {
+  "feature": 238,
+  "class": "audio_only",
+  "rel_norm": 0.01620151847600937,
+  "r_fused_v": -0.06266199297475998,
+  "r_fused_a": -0.138515705659361,
+  "r_human_v": NaN,
+  "freq": 0.006634661108694113,
+  "top_songs": [
+   "On the Nickel - Tom Waits",
+   "Marie - Randy Newman",
+   "Ocean Gypsy - Renaissance",
+   "Fly Me to the Moon - Julie London",
+   "Old Soul, Young Heart - Said the Whale",
+   "All alright - Sigur R\u00f3s",
+   "The Palace - Father John Misty",
+   "International Lover - Piano & A Microphone 1983 Version - Prince"
+  ]
+ }
+]

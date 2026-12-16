@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 372,
+  "class": "shared",
+  "rel_norm": 0.4077287018299103,
+  "r_fused_v": -0.07482853955546576,
+  "r_fused_a": -0.2144321884006582,
+  "r_human_v": NaN,
+  "freq": 0.04904306220095694,
+  "top_songs": [
+   "Shiver - Lucy Rose",
+   "After It All - Cat Power",
+   "Think of Rain - Margo Guryan",
+   "Blank Tapes - Steven Wilson",
+   "Waiting - Norah Jones",
+   "that way again - Mazzy Star",
+   "Empty Shell - Cat Power",
+   "Dust - Broods"
+  ]
+ },
+ {
+  "feature": 342,
+  "class": "shared",
+  "rel_norm": 0.3571415841579437,
+  "r_fused_v": -0.031388198684890845,
+  "r_fused_a": -0.18295345394528295,
+  "r_human_v": NaN,
+  "freq": 0.04445773524720893,
+  "top_songs": [
+   "Solitude - Billie Holiday",
+   "As Tears Go By - Nancy Sinatra",
+   "When Your Lover Has Gone - Billie Holiday",
+   "Alone Together - Chet Baker",
+   "Jackie - Placebo",
+   "Holiday - Julie Byrne",
+   "My Lover's Gone - Dido",
+   "Ravens - Mount Eerie"
+  ]
+ },
+ {
+  "feature": 170,
+  "class": "shared",
+  "rel_norm": 0.5692053437232971,
+  "r_fused_v": -0.08147318838736255,
+  "r_fused_a": -0.17643710238796767,
+  "r_human_v": NaN,
+  "freq": 0.04804625199362041,
+  "top_songs": [
+   "Before We Stopped To Think - Yo La Tengo",
+   "Cryin' Like a Baby - Jackson C. Frank",
+   "Flint (For the Unemployed and Underpaid) - Sufjan Stevens",
+   "Deep Down I'm American Werewolf - Crywank",
+   "Death Dream - Frightened Rabbit",
+   "All Dead, All Dead - Queen",
+   "Eversleeping - Xandria",
+   "Crazy - Willie Nelson"
+  ]
+ },
+ {
+  "feature": 336,
+  "class": "shared",
+  "rel_norm": 0.6922996044158936,
+  "r_fused_v": -0.011612325125836724,
+  "r_fused_a": -0.1742910938787597,
+  "r_human_v": NaN,
+  "freq": 0.06000797448165869,
+  "top_songs": [
+   "I Want to Be Alone (Dialogue) - 2001 Remaster - Jackson C. Frank",
+   "Love Letters in the Sand - Pat Boone",
+   "I Speak Because I Can - Laura Marling",
+   "San Diego Serenade - Tom Waits",
+   "By the Time I Get to Phoenix - Isaac Hayes",
+   "No Regrets - The Walker Brothers",
+   "All Our Lives - Andrew McMahon in the Wilderness",
+   "Just to See You Smile - Tim McGraw"
+  ]
+ },
+ {
+  "feature": 400,
+  "class": "shared",
+  "rel_norm": 0.5230230689048767,
+  "r_fused_v": -0.08094475128333144,
+  "r_fused_a": -0.16994017421247323,
+  "r_human_v": NaN,
+  "freq": 0.0386762360446571,
+  "top_songs": [
+   "Waiting for a Friend - The Pretty Reckless",
+   "Blackest Bile - Giles Corey",
+   "better alone - Lykke Li",
+   "Blank Tapes - Steven Wilson",
+   "Shiver - Lucy Rose",
+   "Lost - Soap&Skin",
+   "Empty Shell - Cat Power",
+   "Bedroom Melody - No Vacation"
+  ]
+ },
+ {
+  "feature": 54,
+  "class": "shared",
+  "rel_norm": 0.3790198564529419,
+  "r_fused_v": -0.01495733705108056,
+  "r_fused_a": -0.16814642162824933,
+  "r_human_v": NaN,
+  "freq": 0.05203349282296651,
+  "top_songs": [
+   "No Angel - Birdy",
+   "Beside You - Van Morrison",
+   "I Never Wanted to Go - Willamette Stone",
+   "Against the Wind - Bob Seger",
+   "Ran Away - Hollow Coves",
+   "Crazy - Willie Nelson",
+   "Yourfault - Parcels",
+   "Brick - Ben Folds Five"
+  ]
+ },
+ {
+  "feature": 265,
+  "class": "shared",
+  "rel_norm": 0.4612947404384613,
+  "r_fused_v": -0.05226136721643653,
+  "r_fused_a": 0.16630517278632695,
+  "r_human_v": NaN,
+  "freq": 0.04665071770334928,
+  "top_songs": [
+   "Cold Room - Fit for a King",
+   "Waste Away - Blood Youth",
+   "The Day You Died - Arch Enemy",
+   "I Suffer Well - Papa Roach",
+   "Down and Out - Adept",
+   "Filtered Truth - In Flames",
+   "Robert Rios - The Chariot",
+   "Beneath the Skin - Memphis May Fire"
+  ]
+ },
+ {
+  "feature": 360,
+  "class": "shared",
+  "rel_norm": 0.3476243317127228,
+  "r_fused_v": -0.020999329881962136,
+  "r_fused_a": 0.16459462651440904,
+  "r_human_v": NaN,
+  "freq": 0.07037480063795853,
+  "top_songs": [
+   "Dying Chant - Insomnium",
+   "Alive - Escape the Fate",
+   "Stricken - Disturbed",
+   "Feels Like Forever - Of Mice & Men",
+   "Cheap Shots & Setbacks - As It Is",
+   "Broken As Me - Papa Roach",
+   "Empty The Same - Like Moths to Flames",
+   "Save Our Last Goodbye - Disturbed"
+  ]
+ },
+ {
+  "feature": 9,
+  "class": "lyrics_only",
+  "rel_norm": 0.979636013507843,
+  "r_fused_v": -0.012384309603673815,
+  "r_fused_a": -0.16226864696022109,
+  "r_human_v": NaN,
+  "freq": 0.10207336523125997,
+  "top_songs": [
+   "Hallucinations - Tim Buckley",
+   "My Lover's Gone - Dido",
+   "No Return - Boogarins",
+   "Long Gone - Syd Barrett",
+   "Harmonica - Anna von Hausswolff",
+   "Are You Gone? - Cranes",
+   "She's Gone - Tindersticks",
+   "Each Coming Night - Iron & Wine"
+  ]
+ },
+ {
+  "feature": 11,
+  "class": "lyrics_only",
+  "rel_norm": 0.9842312335968018,
+  "r_fused_v": -0.07960730466753137,
+  "r_fused_a": 0.16082630128147332,
+  "r_human_v": NaN,
+  "freq": 0.15769537480063797,
+  "top_songs": [
+   "Die for You - Black Veil Brides",
+   "Black Halo - Lord of the Lost",
+   "The Reckoning - Halestorm",
+   "Eternally Yours - Motionless in White",
+   "Red and Dying Evening - Alesana",
+   "Upon The Shores - Trivium",
+   "Martyr - Depeche Mode",
+   "Solitude - Candlemass"
+  ]
+ },
+ {
+  "feature": 57,
+  "class": "lyrics_only",
+  "rel_norm": 0.9677996039390564,
+  "r_fused_v": 0.055394294281591934,
+  "r_fused_a": 0.16062149207393325,
+  "r_human_v": NaN,
+  "freq": 0.10147527910685805,
+  "top_songs": [
+   "Good God - Korn",
+   "Mr. Rogers - Korn",
+   "A.N.I.C. - Sum 41",
+   "Liquor & Love Lost - Bring Me the Horizon",
+   "Suffer - Stone Sour",
+   "100 Ways to Hate - Five Finger Death Punch",
+   "Killing Yourself to Live - Black Sabbath",
+   "Broken Hearts Are For Assholes - Frank Zappa"
+  ]
+ },
+ {
+  "feature": 501,
+  "class": "lyrics_only",
+  "rel_norm": 0.9744522571563721,
+  "r_fused_v": -0.06476495219749544,
+  "r_fused_a": 0.13899949537208683,
+  "r_human_v": NaN,
+  "freq": 0.14393939393939395,
+  "top_songs": [
+   "Murder Cries - Snow Ghosts",
+   "Whisper - The Dear Hunter",
+   "Everything I've Known - Korn",
+   "Where were you - Sirusho",
+   "Electricity - Delain",
+   "Killing Loneliness - Him",
+   "Blood Tears - Blind Guardian",
+   "Endless Sacrifice - Dream Theater"
+  ]
+ },
+ {
+  "feature": 176,
+  "class": "lyrics_only",
+  "rel_norm": 0.9841924905776978,
+  "r_fused_v": 0.021509422805690136,
+  "r_fused_a": 0.13386846151988877,
+  "r_human_v": NaN,
+  "freq": 0.14354066985645933,
+  "top_songs": [
+   "Blaze Of Glory - Bon Jovi",
+   "Shots Fired - Breathe Carolina",
+   "Paranoid - Jonas Brothers",
+   "City - Hollywood Undead",
+   "Going Down in Flames - 3 Doors Down",
+   "Hurricane - Bob Dylan",
+   "One Strike - All Saints",
+   "Shadows - The Getaway Plan"
+  ]
+ },
+ {
+  "feature": 41,
+  "class": "lyrics_only",
+  "rel_norm": 0.9784653186798096,
+  "r_fused_v": -0.0047139924091465285,
+  "r_fused_a": 0.13109778579335815,
+  "r_human_v": NaN,
+  "freq": 0.13058213716108452,
+  "top_songs": [
+   "Animal - Aurora",
+   "Mudshovel - Staind",
+   "The Madness - Art Of Anarchy",
+   "Paranoid - Jonas Brothers",
+   "Fade - Balance and Composure",
+   "On the Inside - Soft Kill",
+   "Monster - Crashing Atlas",
+   "Black Clouds - Papa Roach"
+  ]
+ },
+ {
+  "feature": 66,
+  "class": "lyrics_only",
+  "rel_norm": 0.9844274520874023,
+  "r_fused_v": 0.012857886110210553,
+  "r_fused_a": 0.13008764771293352,
+  "r_human_v": NaN,
+  "freq": 0.1289872408293461,
+  "top_songs": [
+   "You're Gonna Kill That Girl - Ramones",
+   "Addicted to Pain - Alter Bridge",
+   "Why Do You Want Him? - Green Day",
+   "Commit A Crime - The Rolling Stones",
+   "Shots Fired - Breathe Carolina",
+   "Jar of Hearts - Glee Cast",
+   "Bistro - Stella Donnelly",
+   "Going Down in Flames - 3 Doors Down"
+  ]
+ },
+ {
+  "feature": 16,
+  "class": "lyrics_only",
+  "rel_norm": 0.9826807975769043,
+  "r_fused_v": -0.014377336240782374,
+  "r_fused_a": -0.11619507845176784,
+  "r_human_v": NaN,
+  "freq": 0.13915470494417864,
+  "top_songs": [
+   "The Gal From Joe's - Nina Simone",
+   "Here With Me - Michelle Branch",
+   "Good Die Young - Adelitas Way",
+   "Ghost of Days Gone By - Alter Bridge",
+   "No Return - Boogarins",
+   "Book Of Revelation - The Drums",
+   "Sharleena - Frank Zappa",
+   "Fire & Rain - Cher"
+  ]
+ },
+ {
+  "feature": 116,
+  "class": "audio_only",
+  "rel_norm": 0.0199748445302248,
+  "r_fused_v": -0.09892472078463593,
+  "r_fused_a": -0.35159783748506684,
+  "r_human_v": NaN,
+  "freq": 0.10406698564593302,
+  "top_songs": [
+   "Solitude - Billie Holiday",
+   "everything is going to hell - Teen Suicide",
+   "Something - Julien Baker",
+   "Cold - Nick Hakim",
+   "Sunday Mornin' Comin' Down - Kris Kristofferson",
+   "Cryin' Like a Baby - Jackson C. Frank",
+   "Shiver - Lucy Rose",
+   "You Mean the World to Me - FREYA RIDINGS"
+  ]
+ },
+ {
+  "feature": 503,
+  "class": "audio_only",
+  "rel_norm": 0.018748998641967773,
+  "r_fused_v": -0.08231400931992966,
+  "r_fused_a": -0.3393319684324637,
+  "r_human_v": NaN,
+  "freq": 0.11981658692185009,
+  "top_songs": [
+   "Down In The Willow Garden - The Chieftains",
+   "Think of Rain - Margo Guryan",
+   "Hallucinations - Tim Buckley",
+   "Once I Loved - Astrud Gilberto",
+   "For The Sake of The Song - Townes Van Zandt",
+   "Mr. Lonely - Bobby Vinton",
+   "Ophelia's Crown - Autumn Tears",
+   "Smooth Jazz - Sorority Noise"
+  ]
+ },
+ {
+  "feature": 375,
+  "class": "audio_only",
+  "rel_norm": 0.014562149532139301,
+  "r_fused_v": -0.14328432368342578,
+  "r_fused_a": -0.30737846075815073,
+  "r_human_v": NaN,
+  "freq": 0.13536682615629983,
+  "top_songs": [
+   "One Last Cry - Brian McKnight",
+   "When I'm Gone - Phil Ochs",
+   "(No One Knows Me) Like The Piano - Sampha",
+   "You Know What I Mean - Phil Collins",
+   "I Am Only One - We Are the Fallen",
+   "Break Me Out - Mindflow",
+   "Gone - Bebe Rexha",
+   "Don't Watch Me Cry - Jorja Smith"
+  ]
+ },
+ {
+  "feature": 87,
+  "class": "audio_only",
+  "rel_norm": 0.01331943366676569,
+  "r_fused_v": -0.1042995862089288,
+  "r_fused_a": -0.28991462212816344,
+  "r_human_v": NaN,
+  "freq": 0.12240829346092504,
+  "top_songs": [
+   "Sad Eyes - Bat for Lashes",
+   "Near - Bilmuri",
+   "I Put Your Records On - The Pierces",
+   "Lost - Soap&Skin",
+   "Mer Girl - Madonna",
+   "I Speak Because I Can - Laura Marling",
+   "June on the West Coast - Bright Eyes",
+   "Kaitlin - Angelo De Augustine"
+  ]
+ },
+ {
+  "feature": 279,
+  "class": "audio_only",
+  "rel_norm": 0.01642427407205105,
+  "r_fused_v": -0.025983947487163622,
+  "r_fused_a": -0.28051152754384934,
+  "r_human_v": NaN,
+  "freq": 0.13476874003189793,
+  "top_songs": [
+   "Silhouette - Grace Carter",
+   "Needle of Death - Bert Jansch",
+   "I Kill Giants - The Naked and Famous",
+   "Cold - Nick Hakim",
+   "Sick In The Head - The Lumineers",
+   "Three Cigarettes in an Ashtray - Patsy Cline",
+   "Sugartooth - Brandi Carlile",
+   "A Lion's Heart - The Tallest Man on Earth"
+  ]
+ },
+ {
+  "feature": 218,
+  "class": "audio_only",
+  "rel_norm": 0.019690940156579018,
+  "r_fused_v": -0.09786268692476016,
+  "r_fused_a": -0.27908270956362846,
+  "r_human_v": NaN,
+  "freq": 0.11562998405103668,
+  "top_songs": [
+   "Another Lonely Day - Ben Harper",
+   "I Never Wanted to Go - Willamette Stone",
+   "Will o the Wisp - Opeth",
+   "My Heart Is Buried In Venice - Ricky Montgomery",
+   "Sunday Mornin' Comin' Down - Kris Kristofferson",
+   "Cryin' Like a Baby - Jackson C. Frank",
+   "Solitude - Billie Holiday",
+   "Valentine's Day - Linkin Park"
+  ]
+ },
+ {
+  "feature": 460,
+  "class": "audio_only",
+  "rel_norm": 0.01838044635951519,
+  "r_fused_v": -0.11226440286418904,
+  "r_fused_a": -0.2780923953617304,
+  "r_human_v": NaN,
+  "freq": 0.09669059011164274,
+  "top_songs": [
+   "Fickle Heart - Ira Wolf",
+   "Gollum's Song - Emil\u00edana Torrini",
+   "No Love - Little Dragon",
+   "Sad Eyes - Bat for Lashes",
+   "Ophelia's Crown - Autumn Tears",
+   "The Enigma Of Life - Sirenia",
+   "Blank Tapes - Steven Wilson",
+   "Until Silence - Tarja"
+  ]
+ },
+ {
+  "feature": 354,
+  "class": "audio_only",
+  "rel_norm": 0.014870605431497097,
+  "r_fused_v": -0.07739818471495911,
+  "r_fused_a": -0.2667288433944055,
+  "r_human_v": NaN,
+  "freq": 0.11263955342902711,
+  "top_songs": [
+   "Kaitlin - Angelo De Augustine",
+   "Holiday - Julie Byrne",
+   "Another Lonely Day - Ben Harper",
+   "Each Coming Night - Iron & Wine",
+   "Deep Down I'm American Werewolf - Crywank",
+   "An Occasional Dream - David Bowie",
+   "Bones - Peter Bjorn and John",
+   "I Could Be Dreaming - Belle and Sebastian"
+  ]
+ }
+]

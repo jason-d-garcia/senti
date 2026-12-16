@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 810,
+  "class": "shared",
+  "rel_norm": 0.4694370627403259,
+  "r_fused_v": -0.005662332129855421,
+  "r_fused_a": 0.017415508086094742,
+  "r_human_v": NaN,
+  "freq": 0.0006146483604318221,
+  "top_songs": [
+   "40:1 - Sabaton",
+   "Panzerkampf - Sabaton",
+   "Aces in Exile - Sabaton",
+   "Ghost Division - Sabaton",
+   "Panzer Battalion - Sabaton",
+   "Soldier of 3 Armies - Sabaton",
+   "Firestorm - Sabaton",
+   "Light in the Black - Sabaton"
+  ]
+ },
+ {
+  "feature": 2909,
+  "class": "shared",
+  "rel_norm": 0.4142891764640808,
+  "r_fused_v": 0.004995138926650693,
+  "r_fused_a": -0.017139046869279185,
+  "r_human_v": NaN,
+  "freq": 7.84119307546769e-05,
+  "top_songs": [
+   "Rainbow River - Vashti Bunyan",
+   "Trawlerman's Song - Vashti Bunyan",
+   "Window Over the Bay - Vashti Bunyan",
+   "Timothy Grub - Vashti Bunyan",
+   "Glow Worms - Vashti Bunyan",
+   "Swallow Song - Vashti Bunyan",
+   "Hebridean Sun - Vashti Bunyan",
+   "Devil's Waitin' - Black Rebel Motorcycle Club"
+  ]
+ },
+ {
+  "feature": 642,
+  "class": "shared",
+  "rel_norm": 0.5154430866241455,
+  "r_fused_v": -0.016999861606131483,
+  "r_fused_a": 0.01478464453757718,
+  "r_human_v": NaN,
+  "freq": 0.00030353005453423313,
+  "top_songs": [
+   "Last of All Winters - Wolfheart",
+   "Chasm - Wolfheart",
+   "Aeon of Cold - Wolfheart",
+   "Resistance - Wolfheart",
+   "The Hunt - Wolfheart",
+   "Abyss - Wolfheart",
+   "The Saw - Wolfheart",
+   "Gale of Winter - Wolfheart"
+  ]
+ },
+ {
+  "feature": 3074,
+  "class": "shared",
+  "rel_norm": 0.3631895184516907,
+  "r_fused_v": -0.0010085909689393983,
+  "r_fused_a": -0.01643195538172136,
+  "r_human_v": NaN,
+  "freq": 0.00015429444438823516,
+  "top_songs": [
+   "Jealous - Bakermat Remix - Labrinth",
+   "Another World - Antony and the Johnsons",
+   "If I Could Be Where You Are - Enya",
+   "Sad Eyes - Bat for Lashes",
+   "Safe With Me - Soap&Skin",
+   "Panama - HVOB",
+   "Tea Rooms - Gazelle Twin",
+   "Blue Faces - Archive"
+  ]
+ },
+ {
+  "feature": 644,
+  "class": "shared",
+  "rel_norm": 0.31418633460998535,
+  "r_fused_v": -0.0038149087767718015,
+  "r_fused_a": -0.014307430466710565,
+  "r_human_v": NaN,
+  "freq": 8.600018211803272e-05,
+  "top_songs": [
+   "These Memories - Hollow Coves",
+   "Winter Song - Sara Bareilles",
+   "Prologue - Kate Bush",
+   "The Bells - From Indian Lakes",
+   "Cig - Baby FuzZ",
+   "Not Allowed - Copeland",
+   "Chimacum Rain - Linda Perhacs",
+   "Can't Help Myself - Now, Now"
+  ]
+ },
+ {
+  "feature": 3578,
+  "class": "shared",
+  "rel_norm": 0.30033114552497864,
+  "r_fused_v": -0.013905051119336428,
+  "r_fused_a": -0.0017591626088636122,
+  "r_human_v": NaN,
+  "freq": 0.00019982395256837014,
+  "top_songs": [
+   "Grace - Within Temptation",
+   "Voodoo Dust - Urfaust",
+   "Rest Stop - Kero Kero Bonito",
+   "Don't Belong - Paradise Lost",
+   "Turtle Island - Beach House",
+   "Finding It So Hard - Archive",
+   "Thinking Of A Place - The War on Drugs",
+   "Another's Arms - Coldplay"
+  ]
+ },
+ {
+  "feature": 1284,
+  "class": "shared",
+  "rel_norm": 0.31148383021354675,
+  "r_fused_v": -0.013423125463429154,
+  "r_fused_a": 0.010263910532464636,
+  "r_human_v": NaN,
+  "freq": 0.00029847122029199593,
+  "top_songs": [
+   "Cockroaches - Voivod",
+   "Too Scared to Scream - Voivod",
+   "Order of the Blackguards - Voivod",
+   "Experiment - Voivod",
+   "Forgotten in Space - Voivod",
+   "Cosmic Drama - Voivod",
+   "War Pigs - Faith No More",
+   "Burnt Offerings - Testament"
+  ]
+ },
+ {
+  "feature": 3650,
+  "class": "shared",
+  "rel_norm": 0.31974828243255615,
+  "r_fused_v": -0.004029617700437003,
+  "r_fused_a": -0.013320821052577538,
+  "r_human_v": NaN,
+  "freq": 9.611785060250716e-05,
+  "top_songs": [
+   "Riverdeadbank - Current 93",
+   "Low - Inna",
+   "Roll Plymouth Rock - Brian Wilson",
+   "Run Dry - Caspian",
+   "Graveyard - The Devil Makes Three",
+   "Michel - Anouk",
+   "The Land's Revenge - Tuatha de Danann",
+   "Amnesia - The Vines"
+  ]
+ },
+ {
+  "feature": 2405,
+  "class": "lyrics_only",
+  "rel_norm": 0.9546820521354675,
+  "r_fused_v": -0.047466453448707174,
+  "r_fused_a": -0.12488165535862059,
+  "r_human_v": NaN,
+  "freq": 0.02681182148385726,
+  "top_songs": [
+   "The White Season - Still Corners",
+   "A Distant Flame Before the Sun - Summoning",
+   "Winter Lady - Leonard Cohen",
+   "Caravan - The Mills Brothers",
+   "Heavy Stones - Chad VanGaalen",
+   "Nightingale - Norah Jones",
+   "Ragged Wood - Fleet Foxes",
+   "Which Will - Nick Drake"
+  ]
+ },
+ {
+  "feature": 3458,
+  "class": "lyrics_only",
+  "rel_norm": 0.9641361832618713,
+  "r_fused_v": -0.11045672193189193,
+  "r_fused_a": 0.11804987849639494,
+  "r_human_v": NaN,
+  "freq": 0.04540050790695792,
+  "top_songs": [
+   "Slowly We Rot - Obituary",
+   "Body Bag - Obituary",
+   "Arise Infernal Existence - Rose Funeral",
+   "Broken, Beat & Scarred - Metallica",
+   "Cryoshock - Mechina",
+   "Disease - Fit for a King",
+   "Revocation Of Humankind - Blood Red Throne",
+   "Primordial Sound - The Contortionist"
+  ]
+ },
+ {
+  "feature": 3613,
+  "class": "lyrics_only",
+  "rel_norm": 0.9626227617263794,
+  "r_fused_v": -0.07970495164596911,
+  "r_fused_a": 0.11352501804865718,
+  "r_human_v": NaN,
+  "freq": 0.031673361190647224,
+  "top_songs": [
+   "Asura's Realm - Venom Prison",
+   "Never Forget, Never Repeat - Nervosa",
+   "Secret Face - Death",
+   "Primitive Ways - Death",
+   "Vinum Sabbathi - Electric Wizard",
+   "Brood Of Hatred - Suffocation",
+   "Condemned - As I Lay Dying",
+   "Wrath of God - Crystal Castles"
+  ]
+ },
+ {
+  "feature": 1639,
+  "class": "lyrics_only",
+  "rel_norm": 0.9680724740028381,
+  "r_fused_v": -0.05886384174206285,
+  "r_fused_a": 0.11160083088959069,
+  "r_human_v": NaN,
+  "freq": 0.038467375577971814,
+  "top_songs": [
+   "Suffocate - Daybreak Embrace",
+   "La Mantra Mori - Ghost",
+   "What We Hate - Screeching Weasel",
+   "Abysmal Urn - Thee Oh Sees",
+   "Worship the Digital Age - Whitechapel",
+   "Wastes of Time - Elvis Depressedly",
+   "Beyond Our Suffering - As I Lay Dying",
+   "Shallow Play - The New Division"
+  ]
+ },
+ {
+  "feature": 1647,
+  "class": "lyrics_only",
+  "rel_norm": 0.9457929134368896,
+  "r_fused_v": -0.09790478182252095,
+  "r_fused_a": 0.1099324699673417,
+  "r_human_v": NaN,
+  "freq": 0.02168216356222872,
+  "top_songs": [
+   "Savage Intolerance - Nails",
+   "I Dark Lord - Venom",
+   "Putrid Dwelling - Outer Heaven",
+   "Silent Scream - Slayer",
+   "Evil Dead - Death",
+   "Nostrum - Meshuggah",
+   "Bloodicide - Bloodbath",
+   "Conflagration - Sodom"
+  ]
+ },
+ {
+  "feature": 380,
+  "class": "lyrics_only",
+  "rel_norm": 0.9577124714851379,
+  "r_fused_v": 0.10874401227884867,
+  "r_fused_a": 0.024612423219735786,
+  "r_human_v": NaN,
+  "freq": 0.020986573853921102,
+  "top_songs": [
+   "Come Baby Come - K7",
+   "Rock This Country! - Shania Twain",
+   "Dizzy Miss Lizzy - The Beatles",
+   "Straight Up & Down - Bruno Mars",
+   "Twist and Shout - The Beatles",
+   "Baby Workout - Jackie Wilson",
+   "High School Confidential - Jerry Lee Lewis",
+   "Instinct Blues - The White Stripes"
+  ]
+ },
+ {
+  "feature": 1966,
+  "class": "lyrics_only",
+  "rel_norm": 0.9690757393836975,
+  "r_fused_v": -0.10846511398593098,
+  "r_fused_a": 0.08969535506950979,
+  "r_human_v": NaN,
+  "freq": 0.048536985137144995,
+  "top_songs": [
+   "Under Reason - The Agnes Circle",
+   "To Walk Alone - Kylesa",
+   "Secular Haze - Ghost",
+   "Frontier of Perception - Cytotoxin",
+   "Innocence Faded - Dream Theater",
+   "Wolves - Marduk",
+   "ManUNkind - Metallica",
+   "Polarity - Decrepit Birth"
+  ]
+ },
+ {
+  "feature": 1847,
+  "class": "lyrics_only",
+  "rel_norm": 0.9665086269378662,
+  "r_fused_v": -0.06784041455572266,
+  "r_fused_a": 0.10821868457465061,
+  "r_human_v": NaN,
+  "freq": 0.03543966328399284,
+  "top_songs": [
+   "Any Means Necessary - HammerFall",
+   "Professional Killer - KMFDM",
+   "My Kind of Soldier - Guided by Voices",
+   "Berzerker - After the Burial",
+   "Prophet of Hatred - Bolt Thrower",
+   "Honor - Atreyu",
+   "Come Closer - Boy Harsher",
+   "Fight - All Good Things"
+  ]
+ },
+ {
+  "feature": 940,
+  "class": "audio_only",
+  "rel_norm": 0.03708963841199875,
+  "r_fused_v": -0.07406668312834185,
+  "r_fused_a": -0.23205919999388244,
+  "r_human_v": NaN,
+  "freq": 0.02647035017250625,
+  "top_songs": [
+   "Chemicals - Gregory Alan Isakov",
+   "Jesus Loves Me - Film Version - Whitney Houston",
+   "You Will Become - Glen Hansard",
+   "Follow You Down to the Red Oak Tree - James Vincent McMorrow",
+   "My Man - Barbra Streisand",
+   "Purple Rain - Piano & A Microphone 1983 Version - Prince",
+   "Oxford Town - Bob Dylan",
+   "When Johnny Comes Marching Home - Goldmund"
+  ]
+ },
+ {
+  "feature": 3713,
+  "class": "audio_only",
+  "rel_norm": 0.02716238610446453,
+  "r_fused_v": -0.07144723300309061,
+  "r_fused_a": -0.20830767396897218,
+  "r_human_v": NaN,
+  "freq": 0.04019496747169582,
+  "top_songs": [
+   "Ramblin\u2019 (Wo)man - Cat Power",
+   "My Own Face Inside The Trees - The Clientele",
+   "Elvis - Annie Eve",
+   "Purple People - Tori Amos",
+   "Plain Gold Ring - Nina Simone",
+   "Roses - Kaiser Chiefs",
+   "We Are the Dead - Ulver",
+   "You Can Be Happy - IAMX"
+  ]
+ },
+ {
+  "feature": 1665,
+  "class": "audio_only",
+  "rel_norm": 0.04705105349421501,
+  "r_fused_v": -0.07038356990286933,
+  "r_fused_a": -0.2037756452700629,
+  "r_human_v": NaN,
+  "freq": 0.028094235964264396,
+  "top_songs": [
+   "Not Alone - Sara Bareilles",
+   "Heart Can't Lie - RIRI",
+   "Cannonball - Brandi Carlile",
+   "hope is a dangerous thing for a woman like me to have - but i have it - Lana Del Rey",
+   "I'm Not That Girl - Idina Menzel",
+   "Thank You - Ashanti",
+   "Dear Sister - The Pretty Reckless",
+   "Tomorrow - Brandy"
+  ]
+ },
+ {
+  "feature": 3113,
+  "class": "audio_only",
+  "rel_norm": 0.05787663161754608,
+  "r_fused_v": -0.053342226125135596,
+  "r_fused_a": -0.18653252153031408,
+  "r_human_v": NaN,
+  "freq": 0.015232149903376267,
+  "top_songs": [
+   "Miss Misery (Early Version) - Elliott Smith",
+   "Crow - Mount Eerie",
+   "Moon, I Already Know - Mount Eerie",
+   "Between the Bars - Elliott Smith",
+   "Drown - Marika Hackman",
+   "In My Time of Need - Ryan Adams",
+   "Crow, Pt. 2 - Mount Eerie",
+   "See Me - Mount Eerie"
+  ]
+ },
+ {
+  "feature": 932,
+  "class": "audio_only",
+  "rel_norm": 0.03802081197500229,
+  "r_fused_v": -0.09230153385506083,
+  "r_fused_a": -0.1796753652956873,
+  "r_human_v": NaN,
+  "freq": 0.033261835142709716,
+  "top_songs": [
+   "Come Wander With Me - Jeff Alexander",
+   "Dream - Priscilla Ahn",
+   "Flying Dutchman - Tori Amos",
+   "Daylight's End - League of Legends",
+   "Somewhere - O3OHN",
+   "Event Horizon - Voivod",
+   "Alcatraz - Oliver Riot",
+   "What Are You Doing New Year's Eve - Azealia Banks"
+  ]
+ },
+ {
+  "feature": 1351,
+  "class": "audio_only",
+  "rel_norm": 0.04842100292444229,
+  "r_fused_v": -0.09156292472190197,
+  "r_fused_a": -0.17282302825592083,
+  "r_human_v": NaN,
+  "freq": 0.018598804091585135,
+  "top_songs": [
+   "Everybody Hurts - Karen Souza",
+   "Come Pick Me Up - Ryan Adams",
+   "Genesis - Daniela Andrade",
+   "Red Balloons - Katie Melua",
+   "Cold Was The Ground - The Limi\u00f1anas",
+   "Draw Your Swords - Angus & Julia Stone",
+   "Something American - Jade Bird",
+   "Koh-I-Noor - Mr Twin Sister"
+  ]
+ },
+ {
+  "feature": 189,
+  "class": "audio_only",
+  "rel_norm": 0.07006307691335678,
+  "r_fused_v": -0.06338184942999221,
+  "r_fused_a": -0.16750574320676556,
+  "r_human_v": NaN,
+  "freq": 0.017096330321640683,
+  "top_songs": [
+   "I Just Don't Know What To Do With Myself - Nicky Holland",
+   "Old And Wise - The Alan Parsons Project",
+   "I BELIEVE YOU - Dorothy Moore",
+   "I Let the Music Speak - ABBA",
+   "Ain't No Way - Aretha Franklin",
+   "All The King's Horses - Aretha Franklin",
+   "Live for the One I Love - C\u00e9line Dion",
+   "If We Hold On Together - Diana Ross"
+  ]
+ },
+ {
+  "feature": 3335,
+  "class": "audio_only",
+  "rel_norm": 0.05489513650536537,
+  "r_fused_v": -0.07447719271588986,
+  "r_fused_a": -0.16602044497109214,
+  "r_human_v": NaN,
+  "freq": 0.013158027864059006,
+  "top_songs": [
+   "Agent Orange - Tori Amos",
+   "Toast - Tori Amos",
+   "Messy - Stripped - Kiiara",
+   "She's 22 - Norah Jones",
+   "Biting On A Rose - Mother Mother",
+   "Things I Say When You Sleep - Nina Nesbitt",
+   "Boys Like You - Anna Clendening",
+   "Goodbye - Avril Lavigne"
+  ]
+ }
+]

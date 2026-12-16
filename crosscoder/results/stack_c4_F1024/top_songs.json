@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 835,
+  "class": "shared",
+  "rel_norm": 0.6741795539855957,
+  "r_fused_v": 0.06066968775701463,
+  "r_fused_a": -0.16840839435467586,
+  "r_human_v": NaN,
+  "freq": 0.02373048075740809,
+  "top_songs": [
+   "Never Waste a Girl's Time - frumhere",
+   "PULL UP - Mick Jenkins",
+   "College Boy - Bladee",
+   "Huey - Earl Sweatshirt",
+   "Foreplay - Jalen Santoy",
+   "ASTROTHUNDER - Travis Scott",
+   "Brothers - lil tjay",
+   "Wu - Nafla"
+  ]
+ },
+ {
+  "feature": 903,
+  "class": "shared",
+  "rel_norm": 0.5265880227088928,
+  "r_fused_v": 0.03946804956655787,
+  "r_fused_a": -0.14201363853923213,
+  "r_human_v": NaN,
+  "freq": 0.01666051887372433,
+  "top_songs": [
+   "Do That - Young Nudy",
+   "That's on Me - Yella Beezy",
+   "Mob Ties - Drake",
+   "Kyrie - Sheck Wes",
+   "Blue Strips - lil skies",
+   "Ski Mask - smokepurpp",
+   "Big bucks - smokepurpp",
+   "Mansion - lil skies"
+  ]
+ },
+ {
+  "feature": 79,
+  "class": "shared",
+  "rel_norm": 0.33834102749824524,
+  "r_fused_v": -0.0122327573166536,
+  "r_fused_a": -0.07923018657504025,
+  "r_human_v": NaN,
+  "freq": 0.012459527029796302,
+  "top_songs": [
+   "I Will Celebrate for Stepping on Broken Glass and Slipping on Stomach Soaked Floors - $uicideboy$",
+   "My Scars Are Like Evidence Being Mailed to the Judge - $uicideboy$",
+   "Rotten And Paralyzed In A Tropical Paradise - $uicideboy$",
+   "FUCK BOY BLOOD BATH - $uicideboy$",
+   "BLACK BEARD - $uicideboy$",
+   "TONY HAWK PRO SKATER 4 - $uicideboy$",
+   "Magazine - $uicideboy$",
+   "AITE, BET. - $uicideboy$"
+  ]
+ },
+ {
+  "feature": 353,
+  "class": "shared",
+  "rel_norm": 0.646811306476593,
+  "r_fused_v": -0.07857428521431409,
+  "r_fused_a": 0.04688106498198078,
+  "r_human_v": NaN,
+  "freq": 0.00901676298208943,
+  "top_songs": [
+   "De Profundis - Watain",
+   "Bound Sphinx - Full of Hell",
+   "To Wander the Night's Eternal Path - Sargeist",
+   "Veneration Of The Lunar Orb - Sulphur Aeon",
+   "Phosphene - Deathspell Omega",
+   "The Black... - Marduk",
+   "Thou Shalt Not Speak His Name (The Scythe Of Cosmic Chaos) - Sulphur Aeon",
+   "Sinister Sea Sabbath - Sulphur Aeon"
+  ]
+ },
+ {
+  "feature": 158,
+  "class": "shared",
+  "rel_norm": 0.5826684236526489,
+  "r_fused_v": -0.07180316205773302,
+  "r_fused_a": 0.030269192709846158,
+  "r_human_v": NaN,
+  "freq": 0.008483954260420508,
+  "top_songs": [
+   "The Dreaming Eye - Akhlys",
+   "In Nomine Domini - Funeral Mist",
+   "A Throne Below - Watain",
+   "Perdition's Light - Funeral Mist",
+   "Iridium - Dark Tranquillity",
+   "Burnt Year - Altar of Plagues",
+   "Havohej Pantocrator - Behemoth",
+   "Have You Beheld The Fevers? - Deathspell Omega"
+  ]
+ },
+ {
+  "feature": 580,
+  "class": "shared",
+  "rel_norm": 0.6773368120193481,
+  "r_fused_v": 0.0006147801903917985,
+  "r_fused_a": -0.06873446854255279,
+  "r_human_v": NaN,
+  "freq": 0.012254600598385179,
+  "top_songs": [
+   "ALL MY LIFE I'VE WANTED A CHEVY - $uicideboy$",
+   "Axis - Ghostemane",
+   "THE CRESCENT MOON AND THE RISING SUN - $uicideboy$",
+   "TAKE A SHOT - BEXEY",
+   "I ENDED UP DRIVING THE CAMARO OFF THE CAUSEWAY BRIDGE - $uicideboy$",
+   "LTE - $uicideboy$",
+   "Friday the 13th - $uicideboy$",
+   "Crucify Me Wearing Tommy - $uicideboy$"
+  ]
+ },
+ {
+  "feature": 624,
+  "class": "shared",
+  "rel_norm": 0.48540860414505005,
+  "r_fused_v": 0.0051669896837716,
+  "r_fused_a": -0.0651367054796066,
+  "r_human_v": NaN,
+  "freq": 0.0018238452395589982,
+  "top_songs": [
+   "Hogwarts' March - Patrick Doyle",
+   "Heroes of the Lost Valley - Rhapsody",
+   "Vessels - Julien Baker",
+   "Don't Deal With The Devil (Instrumental) - Kristofer Maddigan",
+   "Vampyre Erotica - Inkubus Sukkubus",
+   "Who Are You? - Black Sabbath",
+   "Der Tod Wuotans - Burzum",
+   "Water Is Not Enough - Neurosis"
+  ]
+ },
+ {
+  "feature": 100,
+  "class": "shared",
+  "rel_norm": 0.490949809551239,
+  "r_fused_v": -0.05996233880295118,
+  "r_fused_a": 0.03406326987222423,
+  "r_human_v": NaN,
+  "freq": 0.007643755891634903,
+  "top_songs": [
+   "Years of Silent Sorrow - Immortal",
+   "Dominions of Satyricon - Satyricon",
+   "The King of the Shadowthrone - Satyricon",
+   "Moonrise Fields of Sorrow - Immortal",
+   "Withstand the Fall of Time - Immortal",
+   "Tragedies Blows at Horizon - Immortal",
+   "Control - Paradise Lost",
+   "Warriors Trial - Amorphis"
+  ]
+ },
+ {
+  "feature": 630,
+  "class": "lyrics_only",
+  "rel_norm": 0.9784241318702698,
+  "r_fused_v": 0.12995119516866963,
+  "r_fused_a": -0.2393445651048677,
+  "r_human_v": NaN,
+  "freq": 0.10547563424730522,
+  "top_songs": [
+   "Ya Man Ain't Me - Chris Brown",
+   "Laughin' To The Bank - Chief Keef",
+   "Letterman - Wiz Khalifa",
+   "Fantastic Voyage - Coolio",
+   "Feel the Love - Kids See Ghosts",
+   "BANK - BROCKHAMPTON",
+   "Streets Shed Tears - Ice Cube",
+   "Requiem - UnoTheActivist"
+  ]
+ },
+ {
+  "feature": 712,
+  "class": "lyrics_only",
+  "rel_norm": 0.961513102054596,
+  "r_fused_v": 0.12908422462366584,
+  "r_fused_a": -0.18854746688404844,
+  "r_human_v": NaN,
+  "freq": 0.057563834583384564,
+  "top_songs": [
+   "Money - Of Mice & Men",
+   "Kung Fu - YBN Cordae",
+   "Say It To My Face - Thutmose",
+   "Free Lunch - Isaiah Rashad",
+   "2 On - Tinashe",
+   "Ima Read - Azealia Banks",
+   "It's A Shame - Kool G Rap",
+   "Where Them $ @ - Dreezy"
+  ]
+ },
+ {
+  "feature": 731,
+  "class": "lyrics_only",
+  "rel_norm": 0.9617670178413391,
+  "r_fused_v": 0.1110366162542087,
+  "r_fused_a": -0.18430998962754583,
+  "r_human_v": NaN,
+  "freq": 0.05606787163408337,
+  "top_songs": [
+   "Life Ain't Easy - Mac Miller",
+   "Ballin' - Chief Keef",
+   "Plan B - AJ Tracey",
+   "Goat - Noah North",
+   "Savannah Smiles - shakewell",
+   "Money - Leikeli47",
+   "2am - Slightly Stoopid",
+   "Could Of Been Different - Kodak Black"
+  ]
+ },
+ {
+  "feature": 511,
+  "class": "lyrics_only",
+  "rel_norm": 0.9271441102027893,
+  "r_fused_v": 0.06861783817213282,
+  "r_fused_a": -0.17055939893425956,
+  "r_human_v": NaN,
+  "freq": 0.03897700725439567,
+  "top_songs": [
+   "Down For My Niggaz - C-Murder",
+   "Rap Niggas - Nipsey Hussle",
+   "Dreams and Nightmares - Meek Mill",
+   "PERCY INTERLUDE - Mick Jenkins",
+   "Stranger - 070 Shake",
+   "Billy - 6ix9ine",
+   "Rules - bbymutha",
+   "Alexys - Freddie Gibbs"
+  ]
+ },
+ {
+  "feature": 861,
+  "class": "lyrics_only",
+  "rel_norm": 0.9788654446601868,
+  "r_fused_v": 0.13287958901465613,
+  "r_fused_a": -0.1638839191180128,
+  "r_human_v": NaN,
+  "freq": 0.08090495512111152,
+  "top_songs": [
+   "Take from Me - Bad Meets Evil",
+   "Come Out And Play (Keep \u2018Em Separated) - The Offspring",
+   "Letterman - Wiz Khalifa",
+   "2am - Slightly Stoopid",
+   "BANK - BROCKHAMPTON",
+   "Ya Man Ain't Me - Chris Brown",
+   "Cold Summers - Earl Sweatshirt",
+   "Hey Joe (Where You Gonna Go) - The Byrds"
+  ]
+ },
+ {
+  "feature": 987,
+  "class": "lyrics_only",
+  "rel_norm": 0.9621976017951965,
+  "r_fused_v": 0.08923106787557213,
+  "r_fused_a": -0.14486861213023028,
+  "r_human_v": NaN,
+  "freq": 0.05592442313209558,
+  "top_songs": [
+   "White Bronco - Action Bronson",
+   "NONSENSE - Comethazine",
+   "Get Back - Ludacris",
+   "Oh Na Na - Cypress Hill",
+   "Foot Fungus - SKI MASK THE SLUMP GOD",
+   "Rojo - Rico Nasty",
+   "The Kiss (Skit) - Eminem",
+   "ttktv - Injury Reserve"
+  ]
+ },
+ {
+  "feature": 586,
+  "class": "lyrics_only",
+  "rel_norm": 0.9372291564941406,
+  "r_fused_v": 0.08306510106320088,
+  "r_fused_a": -0.13101465346274274,
+  "r_human_v": NaN,
+  "freq": 0.03502192712816099,
+  "top_songs": [
+   "Lowlife - Theory of a Deadman",
+   "Cr\u00e8me Br\u00fbl\u00e9e - Shea Coule\u00e9",
+   "Hot Pockets - CupcakKe",
+   "B - Todrick Hall",
+   "The Bitch Is Back - Miley Cyrus",
+   "Ice Out My Bones - SMRTDEATH",
+   "Cakewalk - Awkwafina",
+   "I'm Tryna Fuck - Ugly God"
+  ]
+ },
+ {
+  "feature": 932,
+  "class": "lyrics_only",
+  "rel_norm": 0.9813851118087769,
+  "r_fused_v": 0.0708424585148316,
+  "r_fused_a": -0.12209220794665729,
+  "r_human_v": NaN,
+  "freq": 0.05926472396409689,
+  "top_songs": [
+   "Once Upon a Time in the West - Dire Straits",
+   "t n biscuits - slowthai",
+   "Man of the Year - ScHoolboy Q",
+   "Jump the Gun - Halestorm",
+   "Tipping the Lion - Melvins",
+   "Blood Type - Cautious Clay",
+   "Other Shit - Playboi Carti",
+   "Party Here - Octavian"
+  ]
+ },
+ {
+  "feature": 113,
+  "class": "audio_only",
+  "rel_norm": 0.02246169000864029,
+  "r_fused_v": 0.039009616100200054,
+  "r_fused_a": -0.2867535409415852,
+  "r_human_v": NaN,
+  "freq": 0.042071396368703634,
+  "top_songs": [
+   "Summertime - Asaiah Ziv",
+   "Never Waste a Girl's Time - frumhere",
+   "Best Me - Sylvan LaCue",
+   "Nasty One - Lil' Kim",
+   "Get It - Kristian Kostov",
+   "we ain't - gianni & kyle",
+   "Blood Type - Cautious Clay",
+   "Tell My Haters - lil skies"
+  ]
+ },
+ {
+  "feature": 233,
+  "class": "audio_only",
+  "rel_norm": 0.02663564123213291,
+  "r_fused_v": -0.02589562487926606,
+  "r_fused_a": -0.25214102317416226,
+  "r_human_v": NaN,
+  "freq": 0.03211197180212304,
+  "top_songs": [
+   "Wave - Beck",
+   "The Point Of No Return - Andrew Lloyd Webber",
+   "Borderline With My Atoms - Nai Palm",
+   "Safeguard to Paradise - Epica",
+   "Exhumed - Zola Jesus",
+   "Fallible Creatures - Acoustic - Scott Quinn",
+   "Vessels - Julien Baker",
+   "Warrior - Demi Lovato"
+  ]
+ },
+ {
+  "feature": 658,
+  "class": "audio_only",
+  "rel_norm": 0.04000473767518997,
+  "r_fused_v": -0.05190307956851629,
+  "r_fused_a": -0.2508768961239337,
+  "r_human_v": NaN,
+  "freq": 0.048915939177835155,
+  "top_songs": [
+   "Never Stop - Future",
+   "Pew Pew - Yung Gleesh",
+   "Blood on My Hands Again - Cypress Hill",
+   "I Serve the Base - Future",
+   "Drug Addicts - Lil Pump",
+   "15 (Intro) - Bhad Bhabie",
+   "Pass the Knife - Cypress Hill",
+   "Mask Off - Future"
+  ]
+ },
+ {
+  "feature": 550,
+  "class": "audio_only",
+  "rel_norm": 0.055313702672719955,
+  "r_fused_v": 0.11557689047794897,
+  "r_fused_a": -0.24992966649022122,
+  "r_human_v": NaN,
+  "freq": 0.05174392393130866,
+  "top_songs": [
+   "BUT I STILL RESPECT WOMEN - smokepurpp",
+   "IFYB - Tiny Meat Gang",
+   "DEADPOOL - Famous Dex",
+   "Armed and Dangerous - Juice WRLD",
+   "Brothers - lil tjay",
+   "Fast - Juice WRLD",
+   "That's on Me - Yella Beezy",
+   "ONMYGRANNYKIDS - Comethazine"
+  ]
+ },
+ {
+  "feature": 276,
+  "class": "audio_only",
+  "rel_norm": 0.01926524192094803,
+  "r_fused_v": -0.0030998916505730915,
+  "r_fused_a": -0.22573229919696394,
+  "r_human_v": NaN,
+  "freq": 0.04403869011025042,
+  "top_songs": [
+   "On These Endless Fields - Haggard",
+   "I. Dogma - Mick Gordon",
+   "Killing Time - Nicolas Jaar",
+   "Punishment Initiation - Death in June",
+   "Beat the Drum Slowly - Timber Timbre",
+   "Not Naming Any Names - The Pineapple Thief",
+   "R.E.D. - A Tribe Called Red",
+   "Fighting for a Lost Cause - Antimatter"
+  ]
+ },
+ {
+  "feature": 949,
+  "class": "audio_only",
+  "rel_norm": 0.09323914349079132,
+  "r_fused_v": -0.022815179174924,
+  "r_fused_a": -0.20762486285136528,
+  "r_human_v": NaN,
+  "freq": 0.025410877494979302,
+  "top_songs": [
+   "WATCH ME - Night Lovell",
+   "BAD KID - Night Lovell",
+   "Right Through You - Yung Bans",
+   "WHOEVER U ARE - Night Lovell",
+   "WHERE'S MY MONEY - Night Lovell",
+   "I Got Whatever - Valee",
+   "Out - Yung Bans",
+   "Switch Locations - WARHOL.SS"
+  ]
+ },
+ {
+  "feature": 620,
+  "class": "audio_only",
+  "rel_norm": 0.04587898775935173,
+  "r_fused_v": 0.10295565803709814,
+  "r_fused_a": -0.2071711016451321,
+  "r_human_v": NaN,
+  "freq": 0.045985491208656096,
+  "top_songs": [
+   "Odium Caecum - Necrophobic",
+   "Young Black Male - 2Pac",
+   "Plan B - AJ Tracey",
+   "Amphetamine - Smino",
+   "The Culling - Everlast",
+   "Teach Me How To Dougie - Cali Swag District",
+   "Freestyle 4 - Kanye West",
+   "For Real - Lil Uzi Vert"
+  ]
+ },
+ {
+  "feature": 509,
+  "class": "audio_only",
+  "rel_norm": 0.036218300461769104,
+  "r_fused_v": 0.00930911959870501,
+  "r_fused_a": -0.20581662793458896,
+  "r_human_v": NaN,
+  "freq": 0.025902700930366,
+  "top_songs": [
+   "OOGABOOGA - Ghostemane",
+   "Gabapentin Getaway - $uicideboy$",
+   "Run, Lucifer - Adna",
+   "Cold Blooded - ZHU",
+   "Loft Music - The Weeknd",
+   "Eye 2 Eye - Yung Bans",
+   "Mongrel - Gazelle Twin",
+   "Hallowed Ft. Emily Raymond - lund"
+  ]
+ }
+]

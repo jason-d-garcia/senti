@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 116,
+  "class": "shared",
+  "rel_norm": 0.3390730619430542,
+  "r_fused_v": -0.05060542462956164,
+  "r_fused_a": -0.14839317292526313,
+  "r_human_v": NaN,
+  "freq": 0.022024565861922914,
+  "top_songs": [
+   "Danny - Nicole Dollanganger",
+   "Sanctuary - Camel",
+   "Lush Life - John Coltrane",
+   "When Your Lover Has Gone - Billie Holiday",
+   "Blood of an American - Bobby Wright",
+   "I Don't Believe in the Sun - The Magnetic Fields",
+   "Alone Together - Chet Baker",
+   "hymn 2 - Teen Suicide"
+  ]
+ },
+ {
+  "feature": 503,
+  "class": "shared",
+  "rel_norm": 0.4435342252254486,
+  "r_fused_v": -0.056284039763647924,
+  "r_fused_a": -0.13210265863239,
+  "r_human_v": NaN,
+  "freq": 0.031819144430326136,
+  "top_songs": [
+   "The Day I Lost My Voice (The Suitcase Song) - Copeland",
+   "Hatfield 1980 - Everything But the Girl",
+   "Man in the Long Black Coat - Bob Dylan",
+   "alOnE, pArT 3 - XXXTentacion",
+   "Hollow Bedroom - Waxahatchee",
+   "Danny - Nicole Dollanganger",
+   "Get Back in Line - The Kinks",
+   "Pretty Face - S\u00f3ley"
+  ]
+ },
+ {
+  "feature": 385,
+  "class": "shared",
+  "rel_norm": 0.5445463061332703,
+  "r_fused_v": -0.023166928519040647,
+  "r_fused_a": -0.127181705778709,
+  "r_human_v": NaN,
+  "freq": 0.031872088098263446,
+  "top_songs": [
+   "I'm Leaving You Because I Don't Love You - Jens Lekman",
+   "Down By The River - Milky Chance",
+   "Rain - Uriah Heep",
+   "Over and Over - Morcheeba",
+   "Deeply - Screaming Females",
+   "Sip - Palmistry",
+   "Comforting Sounds - Birdy",
+   "Have You? - Coma Cinema"
+  ]
+ },
+ {
+  "feature": 196,
+  "class": "shared",
+  "rel_norm": 0.34750351309776306,
+  "r_fused_v": 0.04340017686921586,
+  "r_fused_a": -0.12445884325836339,
+  "r_human_v": NaN,
+  "freq": 0.029013130029648455,
+  "top_songs": [
+   "Speed of the Sound of Loneliness - The Lemonheads",
+   "He Was My Brother - Simon & Garfunkel",
+   "A Child's Claim to Fame - Buffalo Springfield",
+   "Pitseleh - Elliott Smith",
+   "I've Just Seen A Face - Remastered - The Beatles",
+   "Fuerteventura - Russian Red",
+   "Tear Stained Letter - Johnny Cash",
+   "In Time - Mark Collie"
+  ]
+ },
+ {
+  "feature": 330,
+  "class": "shared",
+  "rel_norm": 0.665665328502655,
+  "r_fused_v": -0.11214345056836167,
+  "r_fused_a": 0.04201212360291446,
+  "r_human_v": NaN,
+  "freq": 0.035207539178314276,
+  "top_songs": [
+   "Wrath Upon Ourselves - As I Lay Dying",
+   "Demoniality - Arch Enemy",
+   "At Sixes And Sevens - Sirenia",
+   "The Somberlain - Dissection",
+   "Mourners - Empyrium",
+   "Aurorae - Triptykon",
+   "Disengagement - Insomnium",
+   "Malice Through the Looking Glass - Cradle of Filth"
+  ]
+ },
+ {
+  "feature": 211,
+  "class": "shared",
+  "rel_norm": 0.3447810709476471,
+  "r_fused_v": 0.028054379813181304,
+  "r_fused_a": -0.10377918015634646,
+  "r_human_v": NaN,
+  "freq": 0.030495552731893267,
+  "top_songs": [
+   "Tekno Love Song - CocoRosie",
+   "Blue Moon - Billie Holiday",
+   "When Your Lover Has Gone - Billie Holiday",
+   "Blues Deluxe - Joe Bonamassa",
+   "Only Kid On The Block - Cherry Glazerr",
+   "I'll Dry My Tears - Etta James",
+   "Another Number - The Cribs",
+   "The Valley - Betty Who"
+  ]
+ },
+ {
+  "feature": 343,
+  "class": "shared",
+  "rel_norm": 0.43742695450782776,
+  "r_fused_v": 0.03788397857231185,
+  "r_fused_a": 0.10291718766190107,
+  "r_human_v": NaN,
+  "freq": 0.02488352393053791,
+  "top_songs": [
+   "Kepone Factory - Dead Kennedys",
+   "At Your Funeral - Saves the Day",
+   "Religious Vomit - Dead Kennedys",
+   "Festival Song - Good Charlotte",
+   "Broken Face - Pixies",
+   "All Black - Good Charlotte",
+   "Lifestyles of the Rich & Famous - Good Charlotte",
+   "The Choreographer - Lower Definition"
+  ]
+ },
+ {
+  "feature": 90,
+  "class": "shared",
+  "rel_norm": 0.5730518698692322,
+  "r_fused_v": -0.06573521646711077,
+  "r_fused_a": -0.09478137447526393,
+  "r_human_v": NaN,
+  "freq": 0.03690173655230834,
+  "top_songs": [
+   "Too Many Birds - Bill Callahan",
+   "Blackened Waters - Black Label Society",
+   "Goodnight Saigon - Billy Joel",
+   "I Don't Believe in the Sun - The Magnetic Fields",
+   "Cult of Decay - Ghost Brigade",
+   "Saw You Drown - Katatonia",
+   "Forevermore - Xandria",
+   "Ephemeral - October Tide"
+  ]
+ },
+ {
+  "feature": 163,
+  "class": "lyrics_only",
+  "rel_norm": 0.9826865196228027,
+  "r_fused_v": 0.12284986020439641,
+  "r_fused_a": -0.020843596310224515,
+  "r_human_v": NaN,
+  "freq": 0.10789919525624735,
+  "top_songs": [
+   "Come Get Her - Rae Sremmurd",
+   "Conduit for Sale! - Pavement",
+   "Dear Mama - 2Pac",
+   "Them Changes - Buddy Miles",
+   "Wot - Captain Sensible",
+   "Stoned - Smash Mouth",
+   "Whose Bed Have Your Boots Been Under? - Shania Twain",
+   "Poop Ship Destroyer - Ween"
+  ]
+ },
+ {
+  "feature": 3,
+  "class": "lyrics_only",
+  "rel_norm": 0.982162356376648,
+  "r_fused_v": -0.0112557467423752,
+  "r_fused_a": -0.10923324040699005,
+  "r_human_v": NaN,
+  "freq": 0.09519271495129182,
+  "top_songs": [
+   "The Master's Call - Marty Robbins",
+   "Lady in Black - Uriah Heep",
+   "Mary of the Wild Moor - Johnny Cash",
+   "Streets Of Laredo - Johnny Cash",
+   "INRI - Psyclon Nine",
+   "Song of Joy - Nick Cave & The Bad Seeds",
+   "Curse Of The Witches - Strawberry Alarm Clock",
+   "Shout To The Top - The Style Council"
+  ]
+ },
+ {
+  "feature": 63,
+  "class": "lyrics_only",
+  "rel_norm": 0.986358642578125,
+  "r_fused_v": 0.011867513383641655,
+  "r_fused_a": -0.10617118377478922,
+  "r_human_v": NaN,
+  "freq": 0.10636382888606523,
+  "top_songs": [
+   "Love Me, Leave Me - Kat DeLuna",
+   "Could This Be - Emika",
+   "1965 - Zella Day",
+   "Temperamental - Everything But the Girl",
+   "I Always Wanted to Leave - The Plot in You",
+   "Now You Tell Me - Jordin Sparks",
+   "Even Though - Norah Jones",
+   "Where Is Your Heart - Kelly Clarkson"
+  ]
+ },
+ {
+  "feature": 337,
+  "class": "lyrics_only",
+  "rel_norm": 0.9739927053451538,
+  "r_fused_v": 0.03302896030638884,
+  "r_fused_a": -0.10570179684276688,
+  "r_human_v": NaN,
+  "freq": 0.08084498094027955,
+  "top_songs": [
+   "Delilah - Tom Jones",
+   "I Put Your Records On - The Pierces",
+   "You Don't Miss Your Water - Otis Redding",
+   "Fool For Your Loving - Whitesnake",
+   "Last Train To Satansville - Swervedriver",
+   "Nine Below Zero - Buddy Guy",
+   "Crying On The Bathroom Floor - Muna",
+   "Lucille - Kenny Rogers"
+  ]
+ },
+ {
+  "feature": 21,
+  "class": "lyrics_only",
+  "rel_norm": 0.9782546758651733,
+  "r_fused_v": -0.0567662573034323,
+  "r_fused_a": -0.10050139246191692,
+  "r_human_v": NaN,
+  "freq": 0.08555696738670054,
+  "top_songs": [
+   "Cemetry Gates - The Smiths",
+   "The Blue Mists of Night - Empyrium",
+   "I Fought In A War - Belle & Sebastian",
+   "Billions Of Eyes - Lady Lamb",
+   "Until the Dark - The Sins of Thy Beloved",
+   "Sleeping Satellite - Tasmin Archer",
+   "Empty Chairs At Empty Tables - Eddie Redmayne",
+   "Top of the World - Dixie Chicks"
+  ]
+ },
+ {
+  "feature": 355,
+  "class": "lyrics_only",
+  "rel_norm": 0.9810971617698669,
+  "r_fused_v": -0.09878399394573811,
+  "r_fused_a": -0.025215817819217445,
+  "r_human_v": NaN,
+  "freq": 0.08460398136382889,
+  "top_songs": [
+   "Bridges - Warning",
+   "Harbour - Paradise Lost",
+   "Always - Bent",
+   "Cyanide Sun - Him",
+   "Monument - The Agnes Circle",
+   "The Funeral Party - The Cure",
+   "Shine (acoustic) - Muse",
+   "Reason Or Rhyme - Bryan Ferry"
+  ]
+ },
+ {
+  "feature": 38,
+  "class": "lyrics_only",
+  "rel_norm": 0.9768528938293457,
+  "r_fused_v": 0.09246670153914825,
+  "r_fused_a": 0.03097532230590708,
+  "r_human_v": NaN,
+  "freq": 0.08089792460821686,
+  "top_songs": [
+   "Non-Alignment Pact - Pere Ubu",
+   "Heart On - Celldweller",
+   "Wake Up Mr. West - Kanye West",
+   "Mamma Mia - A*Teens",
+   "Ghosts - Michael Jackson",
+   "Like A Fool - Keira Knightley",
+   "PT 2 - Mom Jeans.",
+   "My Dad's Gone Crazy - Eminem"
+  ]
+ },
+ {
+  "feature": 54,
+  "class": "lyrics_only",
+  "rel_norm": 0.9752486348152161,
+  "r_fused_v": 0.0327828010176614,
+  "r_fused_a": -0.09207071845311247,
+  "r_human_v": NaN,
+  "freq": 0.08629817873782296,
+  "top_songs": [
+   "I've Given You All - The Wonder Years",
+   "Some Days Are Better Than Others - U2",
+   "For Robin - The World Is a Beautiful Place & I Am No Longer Afraid to Die",
+   "The Upper Peninsula - Sufjan Stevens",
+   "Home On The Range - Cass McCombs",
+   "1995 - The Radio Dept.",
+   "From Here on Out - The Killers",
+   "Black Nite Crash - Ride"
+  ]
+ },
+ {
+  "feature": 218,
+  "class": "audio_only",
+  "rel_norm": 0.018709411844611168,
+  "r_fused_v": -0.10798270950063496,
+  "r_fused_a": -0.30679864234005616,
+  "r_human_v": NaN,
+  "freq": 0.08666878441338416,
+  "top_songs": [
+   "Tuesday PM - Richard Hawley",
+   "Be Here Now - Gustavo Bertoni",
+   "Emily - Billie Marten",
+   "Wait For It - Hot Mulligan",
+   "Speed of the Sound of Loneliness - The Lemonheads",
+   "Take This Longing - Leonard Cohen",
+   "Life Under Siege - Death in June",
+   "Prince Of Peace - Hillsong United"
+  ]
+ },
+ {
+  "feature": 406,
+  "class": "audio_only",
+  "rel_norm": 0.016040395945310593,
+  "r_fused_v": -0.07418756926814742,
+  "r_fused_a": -0.289606712741546,
+  "r_human_v": NaN,
+  "freq": 0.08412748835239306,
+  "top_songs": [
+   "When Your Lover Has Gone - Billie Holiday",
+   "Alone Together - Chet Baker",
+   "No Love Dying - Gregory Porter",
+   "Populace in Two - From First to Last",
+   "Untitled - Matt Corby",
+   "Come Pick Me Up - Ryan Adams",
+   "Coxcomb Red - Songs: Ohia",
+   "Measurements - James Blake"
+  ]
+ },
+ {
+  "feature": 375,
+  "class": "audio_only",
+  "rel_norm": 0.011833508498966694,
+  "r_fused_v": -0.11396234072182604,
+  "r_fused_a": -0.2766553972212161,
+  "r_human_v": NaN,
+  "freq": 0.10080474375264718,
+  "top_songs": [
+   "I Know - Sharon Van Etten",
+   "People Help the People - Birdy",
+   "The Third Temptation of Paris - Alesana",
+   "Silhouette - Grace Carter",
+   "Homeless - Marina Kaye",
+   "The Story Never Ends - Lauv",
+   "Munny Right - Jon Bellion",
+   "The Village - Wrabel"
+  ]
+ },
+ {
+  "feature": 30,
+  "class": "audio_only",
+  "rel_norm": 0.017471160739660263,
+  "r_fused_v": -0.09754487967552174,
+  "r_fused_a": -0.2715964133952384,
+  "r_human_v": NaN,
+  "freq": 0.08539813638288861,
+  "top_songs": [
+   "Her Sinking Sun - Coma Cinema",
+   "Lonely - Tom Waits",
+   "The Wolf That Lives in Lindsey - Joni Mitchell",
+   "Love Leaves Its Abusers - Songs: Ohia",
+   "Patience - George Michael",
+   "Empty Chairs At Empty Tables - Eddie Redmayne",
+   "Anne - John Frusciante",
+   "Well Worn Hand - Editors"
+  ]
+ },
+ {
+  "feature": 388,
+  "class": "audio_only",
+  "rel_norm": 0.01218383852392435,
+  "r_fused_v": -0.13863494872644552,
+  "r_fused_a": -0.2691773331851363,
+  "r_human_v": NaN,
+  "freq": 0.09911054637865312,
+  "top_songs": [
+   "Daylight's End - League of Legends",
+   "Roses Blue - Joni Mitchell",
+   "How Can I Keep From Singing? - Enya",
+   "1995 - The Radio Dept.",
+   "Love's on Its Way - Corinne Bailey Rae",
+   "Iron Moon - Chelsea Wolfe",
+   "Undrowned - Everything Everything",
+   "Sanctuary - Camel"
+  ]
+ },
+ {
+  "feature": 279,
+  "class": "audio_only",
+  "rel_norm": 0.015124076046049595,
+  "r_fused_v": -0.030756131360750984,
+  "r_fused_a": -0.25817105028070897,
+  "r_human_v": NaN,
+  "freq": 0.09492799661160525,
+  "top_songs": [
+   "Staring at the Stars - Passenger",
+   "I Will Follow You Into The Dark - Death Cab for Cutie",
+   "Fields of Our Home - The Tallest Man on Earth",
+   "Into the Sun - The White Buffalo",
+   "Call It Karma - Silverstein",
+   "Blind You - Didirri",
+   "Ballad in Plain D - Bob Dylan",
+   "This Modern Love - Bloc Party"
+  ]
+ },
+ {
+  "feature": 394,
+  "class": "audio_only",
+  "rel_norm": 0.01823679357767105,
+  "r_fused_v": -0.0583810658640421,
+  "r_fused_a": -0.25027537777624714,
+  "r_human_v": NaN,
+  "freq": 0.07512706480304955,
+  "top_songs": [
+   "Blood of an American - Bobby Wright",
+   "Lucille - Kenny Rogers",
+   "Marilyn Monroe - Sevdaliza",
+   "Stone Wings - Swallow the Sun",
+   "Hands Of Time - Groove Armada",
+   "Don't Take Your Guns to Town - Johnny Cash",
+   "Somebody New - Blossom Dearie",
+   "Bang, Bang (My Baby Shot Me Down) - Nancy Sinatra"
+  ]
+ },
+ {
+  "feature": 358,
+  "class": "audio_only",
+  "rel_norm": 0.013286173343658447,
+  "r_fused_v": -0.11662263231697108,
+  "r_fused_a": -0.23933912383907088,
+  "r_human_v": NaN,
+  "freq": 0.09371029224904702,
+  "top_songs": [
+   "First Song for B - Devendra Banhart",
+   "When the Tigers Broke Free - Pink Floyd",
+   "Hurt - Nine Inch Nails",
+   "Wishful Beginnings - David Bowie",
+   "Paranoid Eyes - Pink Floyd",
+   "The Phoenix - Judee Sill",
+   "18 Years - Twin Shadow",
+   "Honest - Thousand Foot Krutch"
+  ]
+ }
+]

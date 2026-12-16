@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 1536,
+  "class": "shared",
+  "rel_norm": 0.662058413028717,
+  "r_fused_v": -0.008930975811729136,
+  "r_fused_a": -0.02188694697910747,
+  "r_human_v": NaN,
+  "freq": 0.000278235883323047,
+  "top_songs": [
+   "Satisfied Mind - Jeff Buckley",
+   "Why Don't You Try - Leonard Cohen",
+   "I Was Never Young - of Montreal",
+   "A Long Way from Home - The Kinks",
+   "Chimerical - Lebanon Hanover",
+   "I Have Been Told That My Skin Is Exceptionally Smooth - Mount Eerie",
+   "sever - iamamiwhoami",
+   "Make You Feel My Love (Live) - Adele"
+  ]
+ },
+ {
+  "feature": 4088,
+  "class": "shared",
+  "rel_norm": 0.30918869376182556,
+  "r_fused_v": 0.0029273128253608184,
+  "r_fused_a": -0.02115238104513008,
+  "r_human_v": NaN,
+  "freq": 0.0001340591074192863,
+  "top_songs": [
+   "Traveling Riverside Blues - Robert Johnson",
+   "Cross Road Blues - Robert Johnson",
+   "I Believe I'll Dust My Broom - Robert Johnson",
+   "32-20 Blues - Robert Johnson",
+   "Last Fair Deal Gone Down - Robert Johnson",
+   "Kind Hearted Woman Blues - Robert Johnson",
+   "Ramblin' On My Mind - Robert Johnson",
+   "Me and the Devil Blues - Robert Johnson"
+  ]
+ },
+ {
+  "feature": 84,
+  "class": "shared",
+  "rel_norm": 0.3441829979419708,
+  "r_fused_v": -0.013485350214613624,
+  "r_fused_a": -0.020929634615864702,
+  "r_human_v": NaN,
+  "freq": 0.00012647085605593046,
+  "top_songs": [
+   "Journey Of The Angels - Enya",
+   "So I Could Find My Way - Enya",
+   "On Your Shore - Enya",
+   "Angeles - Enya",
+   "The Spirit of Christmas Past - Enya",
+   "Stars And Midnight Blue - Enya",
+   "Marble Halls - Enya",
+   "How Can I Keep From Singing? - Enya"
+  ]
+ },
+ {
+  "feature": 3782,
+  "class": "shared",
+  "rel_norm": 0.6421707272529602,
+  "r_fused_v": -0.014526322212176269,
+  "r_fused_a": 0.020592890590767444,
+  "r_human_v": NaN,
+  "freq": 0.0011761789613201534,
+  "top_songs": [
+   "Braded into Palsy - Infester",
+   "Remnants Of Withered Decay - Malevolent Creation",
+   "Bodily Corrupted - Gorguts",
+   "Unholy Gravebirth - Infant Annihilator",
+   "Broken Blades - Cult Leader",
+   "Synthetically Revived - Suffocation",
+   "Haemotological Allergy - Gorguts",
+   "Breeding the Spawn - Suffocation"
+  ]
+ },
+ {
+  "feature": 810,
+  "class": "shared",
+  "rel_norm": 0.46051687002182007,
+  "r_fused_v": -0.006853994852206909,
+  "r_fused_a": 0.018962059492779453,
+  "r_human_v": NaN,
+  "freq": 0.0007992958102734806,
+  "top_songs": [
+   "Midway - Live - Sabaton",
+   "Panzerkampf - Sabaton",
+   "Uprising - Sabaton",
+   "Ghost Division - Sabaton",
+   "Panzer Battalion - Sabaton",
+   "Screaming Eagles - Sabaton",
+   "Talvisota - Sabaton",
+   "Sons of Riddermark - Battlelore"
+  ]
+ },
+ {
+  "feature": 3399,
+  "class": "shared",
+  "rel_norm": 0.3108433783054352,
+  "r_fused_v": -0.0024555083040945897,
+  "r_fused_a": -0.016281484235741935,
+  "r_human_v": NaN,
+  "freq": 0.00010117668484474437,
+  "top_songs": [
+   "Lover, Come Back to Me - Billie Holiday",
+   "I'll Be Seeing You - Billie Holiday",
+   "I Must Have That Man - Billie Holiday",
+   "Fine And Mellow - Billie Holiday",
+   "No Good Man - Billie Holiday",
+   "Mural Jr. - Lupe Fiasco",
+   "Wade In The Water - Eva Cassidy",
+   "Come Here Woman - Tim Buckley"
+  ]
+ },
+ {
+  "feature": 651,
+  "class": "shared",
+  "rel_norm": 0.32119160890579224,
+  "r_fused_v": -0.015925381442266594,
+  "r_fused_a": 0.012818838805556364,
+  "r_human_v": NaN,
+  "freq": 0.00019729453544725155,
+  "top_songs": [
+   "Decrystallizing Reason - Emperor",
+   "Nonus Aequilibrium - Emperor",
+   "June 44 - Marduk",
+   "Equestrian Bloodlust - Marduk",
+   "Dying Spirits - Tsjuder",
+   "Narva - Marduk",
+   "Curse You All Men - Emperor",
+   "Tiger I - Marduk"
+  ]
+ },
+ {
+  "feature": 467,
+  "class": "shared",
+  "rel_norm": 0.45474889874458313,
+  "r_fused_v": -0.014257131394003001,
+  "r_fused_a": 0.010786500876610955,
+  "r_human_v": NaN,
+  "freq": 0.0001871768669627771,
+  "top_songs": [
+   "De Profundis - Watain",
+   "Holocaust Dawn - Watain",
+   "Satan's Hunger - Watain",
+   "Outlaw - Watain",
+   "Cries of Help - Discharge",
+   "Darkness has Returned - Archgoat",
+   "Grinning Mouths - Isis",
+   "Messiah of Pigs - Archgoat"
+  ]
+ },
+ {
+  "feature": 1218,
+  "class": "lyrics_only",
+  "rel_norm": 0.9803364276885986,
+  "r_fused_v": 0.16082769256039758,
+  "r_fused_a": 0.04020062097004366,
+  "r_human_v": NaN,
+  "freq": 0.09355555105881401,
+  "top_songs": [
+   "Rick James Style - The Lemonheads",
+   "Dance Sister Dance (Baila Mi Hermana) - Santana",
+   "Major Leagues - Pavement",
+   "Dragon Attack - Queen",
+   "Angel City - Mot\u00f6rhead",
+   "Horse Tears - Goldfrapp",
+   "I Feel Like Dancin' - All Time Low",
+   "Come On Over To My Place - The Drifters"
+  ]
+ },
+ {
+  "feature": 1145,
+  "class": "lyrics_only",
+  "rel_norm": 0.9653908014297485,
+  "r_fused_v": -0.1472220563529582,
+  "r_fused_a": 0.15620261216764728,
+  "r_human_v": NaN,
+  "freq": 0.05986371500551413,
+  "top_songs": [
+   "Sacred Damnation - Watain",
+   "The Pagan Winter - Darkthrone",
+   "Lie of Survival - Pallbearer",
+   "Twilight Breath of Satan - Sargeist",
+   "Mask of the Red Death - Samael",
+   "Nocturnal - The Black Dahlia Murder",
+   "The Seventh Aeon - Obscura",
+   "Soul Abduction Ceremony - Xasthur"
+  ]
+ },
+ {
+  "feature": 1781,
+  "class": "lyrics_only",
+  "rel_norm": 0.9858033061027527,
+  "r_fused_v": 0.15557559531181933,
+  "r_fused_a": -0.004324546005773933,
+  "r_human_v": NaN,
+  "freq": 0.1338845776379291,
+  "top_songs": [
+   "Get Lucky - New Young Pony Club",
+   "King Of The Dancehall - Beenie Man",
+   "Rue Morgue - The Boys",
+   "Teach Me Tiger - April Stevens",
+   "LEG OVER - Mr Eazi",
+   "Quick and to the Pointless - Queens of the Stone Age",
+   "Mister Magic - Grover Washington, Jr.",
+   "My Friend Goo - Sonic Youth"
+  ]
+ },
+ {
+  "feature": 3592,
+  "class": "lyrics_only",
+  "rel_norm": 0.9800102114677429,
+  "r_fused_v": 0.15004714296955962,
+  "r_fused_a": 0.03892229656648423,
+  "r_human_v": NaN,
+  "freq": 0.04998381173042484,
+  "top_songs": [
+   "We Make It Bounce - Dillon Francis",
+   "Rockin' Again - Saxon",
+   "Baby Workout - Jackie Wilson",
+   "Sun Is Up - Inna",
+   "Two-Lane Blacktop - Rob Zombie",
+   "Rockin' All Over the World - Status Quo",
+   "Now! - Scorpions",
+   "Come Baby Come - K7"
+  ]
+ },
+ {
+  "feature": 1593,
+  "class": "lyrics_only",
+  "rel_norm": 0.978193998336792,
+  "r_fused_v": 0.14308191773819945,
+  "r_fused_a": 0.011939577000480603,
+  "r_human_v": NaN,
+  "freq": 0.0625094853142042,
+  "top_songs": [
+   "Gotta Get Me Some - Nickelback",
+   "'Til You're Mine - Alexandra Savior",
+   "You're Pretty Good Looking (For a Girl) - The White Stripes",
+   "Lady - Lenny Kravitz",
+   "Shy Boy - Jordin Sparks",
+   "Slice Of Your Pie - M\u00f6tley Cr\u00fce",
+   "Fresh Eyes - Andy Grammer",
+   "Domino - The Cramps"
+  ]
+ },
+ {
+  "feature": 3498,
+  "class": "lyrics_only",
+  "rel_norm": 0.9640362858772278,
+  "r_fused_v": -0.11775657094089283,
+  "r_fused_a": 0.14127885719274885,
+  "r_human_v": NaN,
+  "freq": 0.04246638404646033,
+  "top_songs": [
+   "Savage Intolerance - Nails",
+   "Epidemic - Slayer",
+   "Bloodicide - Bloodbath",
+   "I Dark Lord - Venom",
+   "The Spine Splitter - Cannibal Corpse",
+   "Critical Madness - Autopsy",
+   "Nostrum - Meshuggah",
+   "TerrorVision - Aborted"
+  ]
+ },
+ {
+  "feature": 256,
+  "class": "lyrics_only",
+  "rel_norm": 0.9775702357292175,
+  "r_fused_v": 0.13612194038447517,
+  "r_fused_a": 0.028173325663182282,
+  "r_human_v": NaN,
+  "freq": 0.05467588049009986,
+  "top_songs": [
+   "Daddy Yo - Wizkid",
+   "Beautiful, Dirty, Rich - Lady Gaga",
+   "Stargazer - Mother Love Bone",
+   "(I Know) A Girl Called Jonny - Rowland S. Howard",
+   "Dancing Queen - Girls' Generation",
+   "Hot Freaks - Guided by Voices",
+   "Bite Our Style (Interlude) - Missy Elliott",
+   "Devil In Me - Thiago Pethit"
+  ]
+ },
+ {
+  "feature": 2148,
+  "class": "lyrics_only",
+  "rel_norm": 0.9803444743156433,
+  "r_fused_v": -0.04757860978143047,
+  "r_fused_a": -0.13366619050393536,
+  "r_human_v": NaN,
+  "freq": 0.0919519006040248,
+  "top_songs": [
+   "Some Day One Day - Queen",
+   "If You Go Away - Scott Walker",
+   "Not That You'd Even Notice - Keaton Henson",
+   "When I Go - Emancipator",
+   "Walking Back Home - Vira Talisa",
+   "Make It Real - The Jets",
+   "I Remember When I Loved Her - The Zombies",
+   "Trouble Blues - Sam Cooke"
+  ]
+ },
+ {
+  "feature": 3713,
+  "class": "audio_only",
+  "rel_norm": 0.024272223934531212,
+  "r_fused_v": -0.07702281002847991,
+  "r_fused_a": -0.25186765864612654,
+  "r_human_v": NaN,
+  "freq": 0.04852180863441828,
+  "top_songs": [
+   "My Own Face Inside The Trees - The Clientele",
+   "Ramblin\u2019 (Wo)man - Cat Power",
+   "Santa Fe - Jeremy Jordan",
+   "Requiem on Water - Imperial Mammoth",
+   "Roses - Kaiser Chiefs",
+   "It's Easy to Remember - Billie Holiday",
+   "Congratulations - Paul Simon",
+   "Plain Gold Ring - Nina Simone"
+  ]
+ },
+ {
+  "feature": 3039,
+  "class": "audio_only",
+  "rel_norm": 0.0318572111427784,
+  "r_fused_v": -0.07986932877376292,
+  "r_fused_a": -0.25133065393163745,
+  "r_human_v": NaN,
+  "freq": 0.027219057640357355,
+  "top_songs": [
+   "I'm Getting Ready - Michael Kiwanuka",
+   "You Will Become - Glen Hansard",
+   "Chemicals - Gregory Alan Isakov",
+   "Ball Jointed Doll (Harry) - Nicole Dollanganger",
+   "Clover - Xiu Xiu",
+   "Jesus Loves Me - Film Version - Whitney Houston",
+   "Oh Sarah - Sturgill Simpson",
+   "Adrift - Jack Johnson"
+  ]
+ },
+ {
+  "feature": 3335,
+  "class": "audio_only",
+  "rel_norm": 0.04177268221974373,
+  "r_fused_v": -0.06251097898771207,
+  "r_fused_a": -0.1948008826366577,
+  "r_human_v": NaN,
+  "freq": 0.020468043344091788,
+  "top_songs": [
+   "Boys Like You - Anna Clendening",
+   "Messy - Stripped - Kiiara",
+   "Agent Orange - Tori Amos",
+   "Beautiful Thing - Grace VanderWaal",
+   "Biting On A Rose - Mother Mother",
+   "Nothing Changes - Ana\u00efs Mitchell",
+   "Things I Say When You Sleep - Nina Nesbitt",
+   "Anarchist - Unplugged - Yungblud"
+  ]
+ },
+ {
+  "feature": 3687,
+  "class": "audio_only",
+  "rel_norm": 0.05772091820836067,
+  "r_fused_v": -0.07907367909229017,
+  "r_fused_a": -0.1894545007260634,
+  "r_human_v": NaN,
+  "freq": 0.014245677226140008,
+  "top_songs": [
+   "If - Red Hot Chili Peppers",
+   "Man in the Sky - Connie Converse",
+   "Vessels - Julien Baker",
+   "Down In The Willow Garden - The Chieftains",
+   "Flesh And Bone - Keaton Henson",
+   "Tomorrow Will Be Kinder - from The Hunger Games Soundtrack - The Secret Sisters",
+   "Only One - The Paper Kites",
+   "Honeybee - Connie Converse"
+  ]
+ },
+ {
+  "feature": 3867,
+  "class": "audio_only",
+  "rel_norm": 0.023262199014425278,
+  "r_fused_v": -0.09362433935689182,
+  "r_fused_a": -0.18916635133546642,
+  "r_human_v": NaN,
+  "freq": 0.04346550380930218,
+  "top_songs": [
+   "Genesis - Daniela Andrade",
+   "Preach - Maverick Sabre",
+   "To The Morning - A.A. Bondy",
+   "Haven - Nell",
+   "You And Me - Damon Albarn",
+   "Blowin' Free - Wishbone Ash",
+   "Music To My Eyes - Lady Gaga, Bradley Cooper",
+   "Wound Wrapped In Song - Jungst\u00f6tter"
+  ]
+ },
+ {
+  "feature": 3199,
+  "class": "audio_only",
+  "rel_norm": 0.04683899134397507,
+  "r_fused_v": -0.040679611325085664,
+  "r_fused_a": -0.187013048049798,
+  "r_human_v": NaN,
+  "freq": 0.019855924400781082,
+  "top_songs": [
+   "Recording 15 - Shannon Lay",
+   "Hope - Old Sea Brigade",
+   "Bushel Hyde - Jessica Pratt",
+   "I Know How To Speak - Manchester Orchestra",
+   "Not Going Anywhere - Keren Ann",
+   "Sleepy Little Town - The White Buffalo",
+   "Have You? - Coma Cinema",
+   "Going To be Wonderful - Tom Rosenthal"
+  ]
+ },
+ {
+  "feature": 2192,
+  "class": "audio_only",
+  "rel_norm": 0.039213672280311584,
+  "r_fused_v": -0.06939805664156469,
+  "r_fused_a": -0.18603429685804967,
+  "r_human_v": NaN,
+  "freq": 0.020566690611815413,
+  "top_songs": [
+   "Window Over the Bay - Vashti Bunyan",
+   "Liar and the Lighter - Gabrielle Aplin",
+   "Now at Last - Feist",
+   "Mind's Eye - Bedouine",
+   "California - Lisa Mitchell",
+   "Heartbeats - Amy Diamond",
+   "Smoking Section - piano version - St. Vincent",
+   "Glow Worms - Vashti Bunyan"
+  ]
+ },
+ {
+  "feature": 605,
+  "class": "audio_only",
+  "rel_norm": 0.02880004607141018,
+  "r_fused_v": -0.05874938407942751,
+  "r_fused_a": -0.18212717088275265,
+  "r_human_v": NaN,
+  "freq": 0.027813470663820228,
+  "top_songs": [
+   "Takes So Much - Waxahatchee",
+   "All I See - Tina Dico",
+   "See You When You're 40 - Dido",
+   "Nude - Radiohead",
+   "Fingertips - Vera Blue",
+   "Down Is the New Up - Radiohead",
+   "wake up - Chelsea Cutler",
+   "Landmines - St. Vincent"
+  ]
+ }
+]

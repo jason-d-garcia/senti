@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 70,
+  "class": "shared",
+  "rel_norm": 0.3380270004272461,
+  "r_fused_v": -0.018747994216053752,
+  "r_fused_a": -0.154560213890977,
+  "r_human_v": NaN,
+  "freq": 0.052805855698849775,
+  "top_songs": [
+   "thankful - meltycanon",
+   "Modern Soul - James Blake",
+   "What's Done is Done - Jack White",
+   "Broken - Jack Johnson",
+   "Here Comes the Feeling - Until the Ribbon Breaks",
+   "Hard Time Killin' Floor Blues - Skip James",
+   "Shelter - Ray LaMontagne",
+   "The Spiderbite Song - The Flaming Lips"
+  ]
+ },
+ {
+  "feature": 187,
+  "class": "shared",
+  "rel_norm": 0.604413628578186,
+  "r_fused_v": -0.03911586507549941,
+  "r_fused_a": -0.15046778531485627,
+  "r_human_v": NaN,
+  "freq": 0.04444057162774486,
+  "top_songs": [
+   "All I've Ever Wanted - Mariah Carey",
+   "Missing You - Brandy",
+   "Heartbreaker - Dolly Parton",
+   "I'll Find A Way - Blu Cantrell",
+   "Heart of Stone - Europe",
+   "Giving Up Ground - Chelsea Cutler",
+   "S.O.S - ABBA",
+   "Love Takes Time - Mariah Carey"
+  ]
+ },
+ {
+  "feature": 504,
+  "class": "shared",
+  "rel_norm": 0.31953203678131104,
+  "r_fused_v": 0.020861642655244785,
+  "r_fused_a": -0.12647484117603905,
+  "r_human_v": NaN,
+  "freq": 0.05420006971070059,
+  "top_songs": [
+   "The Bells - Pedro the Lion",
+   "Broken - Jack Johnson",
+   "Part of the Process - Morcheeba",
+   "Black Swan - Thom Yorke",
+   "Gotta Be A Reason - Alec Benjamin",
+   "Flower - Moby",
+   "Johnny Too Bad - The Slickers",
+   "King Park - La Dispute"
+  ]
+ },
+ {
+  "feature": 451,
+  "class": "shared",
+  "rel_norm": 0.41311120986938477,
+  "r_fused_v": -0.0017135698232358214,
+  "r_fused_a": -0.12209715113036314,
+  "r_human_v": NaN,
+  "freq": 0.04078075984663646,
+  "top_songs": [
+   "Pothole - Modern Baseball",
+   "I Think You Were in My Profile Picture Once - Modern Baseball",
+   "Running Gun - Marty Robbins",
+   "American Tune - Paul Simon",
+   "Ease My Mind - ben platt",
+   "I Can't Seem to Tell - The Menzingers",
+   "Trying to Reach You - Mojave 3",
+   "Haunt - Demo - Bastille"
+  ]
+ },
+ {
+  "feature": 227,
+  "class": "shared",
+  "rel_norm": 0.3451758623123169,
+  "r_fused_v": -0.008300610535229291,
+  "r_fused_a": -0.11997468030810336,
+  "r_human_v": NaN,
+  "freq": 0.04147786685256187,
+  "top_songs": [
+   "Lost & Found - Lianne La Havas",
+   "Love Takes Time - Mariah Carey",
+   "Take Him Back - Monica",
+   "I Run Away - Britney Spears",
+   "Breakdown - Mariah Carey",
+   "Walk Away - Christina Aguilera",
+   "Bruised But Not Broken - Joss Stone",
+   "Higher - Lily Allen"
+  ]
+ },
+ {
+  "feature": 13,
+  "class": "shared",
+  "rel_norm": 0.5312702655792236,
+  "r_fused_v": -0.04482859650905606,
+  "r_fused_a": 0.11078999127491364,
+  "r_human_v": NaN,
+  "freq": 0.028755663994423145,
+  "top_songs": [
+   "Dear Youth (Day 52) - The Ghost Inside",
+   "Exposure - Northlane",
+   "Nocturne: Lost Faith - Invent, Animate",
+   "Slipping Away - The Ghost Inside",
+   "Tracing Back Roots - We Came As Romans",
+   "Southbound - Wage War",
+   "Desperate Times - Killswitch Engage",
+   "Strange Comfort - The Color Morale"
+  ]
+ },
+ {
+  "feature": 154,
+  "class": "shared",
+  "rel_norm": 0.42515191435813904,
+  "r_fused_v": 0.030779889870364747,
+  "r_fused_a": 0.11012468046462408,
+  "r_human_v": NaN,
+  "freq": 0.053154409201812476,
+  "top_songs": [
+   "I Just Wanna Run - The Downtown Fiction",
+   "Away - Of Mice & Men",
+   "The Worst of Them - Issues",
+   "Fallen Leaves - Billy Talent",
+   "My Life as a Pigeon - The Wonder Years",
+   "Innocence - Halestorm",
+   "Cutthroat - blessthefall",
+   "Sound of the Sun - Silverstein"
+  ]
+ },
+ {
+  "feature": 152,
+  "class": "shared",
+  "rel_norm": 0.5683308243751526,
+  "r_fused_v": 0.026446395340170934,
+  "r_fused_a": -0.10910293941813186,
+  "r_human_v": NaN,
+  "freq": 0.04095503659811781,
+  "top_songs": [
+   "Shoulder to Shoulder - Rebecca Ferguson",
+   "These Eyes - Remastered - The Guess Who",
+   "Confusion - Electric Light Orchestra",
+   "Sandy - John Travolta",
+   "We All Fall Down - Aerosmith",
+   "Tears Don't Care Who Cries Them - k.d. lang",
+   "Everybody Hurts Sometimes - Pixie Lott",
+   "Foundations - Kate Nash"
+  ]
+ },
+ {
+  "feature": 63,
+  "class": "lyrics_only",
+  "rel_norm": 0.9766411781311035,
+  "r_fused_v": 0.052162259340197206,
+  "r_fused_a": -0.11992511449640753,
+  "r_human_v": NaN,
+  "freq": 0.09445799930289299,
+  "top_songs": [
+   "Runaway - Del Shannon",
+   "The House That Built Me - Miranda Lambert",
+   "Lyin' Eyes - Eagles",
+   "Errors Of My Way - Wishbone Ash",
+   "S.O.S - ABBA",
+   "Friends - Led Zeppelin",
+   "Travelin' Soldier - Dixie Chicks",
+   "Bless the Broken Road - Rascal Flatts"
+  ]
+ },
+ {
+  "feature": 399,
+  "class": "lyrics_only",
+  "rel_norm": 0.9435182213783264,
+  "r_fused_v": 0.10773709133447204,
+  "r_fused_a": -0.03273277555124104,
+  "r_human_v": NaN,
+  "freq": 0.08487277797141861,
+  "top_songs": [
+   "Hard Time Killin' Floor Blues - Skip James",
+   "Hear My Train A Comin' (Acoustic) - Jimi Hendrix",
+   "Get Over It - Eagles",
+   "Born To Lose - Black Label Society",
+   "Rainy Day - America",
+   "The Loser in the End - Queen",
+   "Hands Of Time - Margo Price",
+   "Somebody to Love - Queen"
+  ]
+ },
+ {
+  "feature": 9,
+  "class": "lyrics_only",
+  "rel_norm": 0.9765130877494812,
+  "r_fused_v": -0.04235119008266053,
+  "r_fused_a": -0.09753334180767181,
+  "r_human_v": NaN,
+  "freq": 0.10352039037992332,
+  "top_songs": [
+   "These Four Walls - Miley Cyrus",
+   "Tides - The xx",
+   "One - The Birthday Massacre",
+   "SOS - SEKAI NO OWARI",
+   "Walk on By - Aretha Franklin",
+   "Our Darkness - Richard Hawley",
+   "Bless the Broken Road - Rascal Flatts",
+   "Churchyard - Aurora"
+  ]
+ },
+ {
+  "feature": 198,
+  "class": "lyrics_only",
+  "rel_norm": 0.9858989715576172,
+  "r_fused_v": -0.04055548868578586,
+  "r_fused_a": 0.09569763514450685,
+  "r_human_v": NaN,
+  "freq": 0.12303938654583478,
+  "top_songs": [
+   "Crawling Back to You - Backstreet Boys",
+   "This City Is Far From Here - Aiden",
+   "Figure It Out - VersaEmerge",
+   "Outta My System - Tribe Society",
+   "Crawl Back In - Dead By Sunrise",
+   "Comatose - Skillet",
+   "Strangers - William Control",
+   "Blackened Waves - Helevorn"
+  ]
+ },
+ {
+  "feature": 41,
+  "class": "lyrics_only",
+  "rel_norm": 0.982503354549408,
+  "r_fused_v": -0.010500038726053632,
+  "r_fused_a": 0.09252480964752263,
+  "r_human_v": NaN,
+  "freq": 0.1504008365284071,
+  "top_songs": [
+   "Die Trying - Art of Dying",
+   "Love Is Not Enough - Nine Inch Nails",
+   "Overthinking - Hands Like Houses",
+   "The Maze - Lacuna Coil",
+   "I'll Get My Just Deserve - Touch\u00e9 Amor\u00e9",
+   "Dying Inside - Saint Vitus",
+   "Don't Need You - Bullet for My Valentine",
+   "6 Gun Quota - Seether"
+  ]
+ },
+ {
+  "feature": 238,
+  "class": "lyrics_only",
+  "rel_norm": 0.9668651819229126,
+  "r_fused_v": 0.09076749113088618,
+  "r_fused_a": -0.019824532229287792,
+  "r_human_v": NaN,
+  "freq": 0.09951202509585222,
+  "top_songs": [
+   "Heart Full of Scars - Rebecca Black",
+   "Business - Teyana Taylor",
+   "I'm Crying - The Animals",
+   "lUcOzAdE - Zayn",
+   "Bounce Right Back - Jaira Burns",
+   "Everybody Knows - Kimbra",
+   "Delayed Devotion - Duffy",
+   "Bones - Paris"
+  ]
+ },
+ {
+  "feature": 216,
+  "class": "lyrics_only",
+  "rel_norm": 0.9839274883270264,
+  "r_fused_v": 0.024767769797768773,
+  "r_fused_a": -0.08850915573747194,
+  "r_human_v": NaN,
+  "freq": 0.10996863018473335,
+  "top_songs": [
+   "Yours & Mine - Lucy Dacus",
+   "Silent Partner - La Roux",
+   "What Are You Gonna Do - Creedence Clearwater Revival",
+   "Breathe Again - Toni Braxton",
+   "Nobody's Wife - Anouk",
+   "Sorry - Jonas Brothers",
+   "The Crying Game - Boy George",
+   "Travelin' Soldier - Dixie Chicks"
+  ]
+ },
+ {
+  "feature": 108,
+  "class": "lyrics_only",
+  "rel_norm": 0.9684095978736877,
+  "r_fused_v": 0.01741763938520106,
+  "r_fused_a": -0.08686010227985956,
+  "r_human_v": NaN,
+  "freq": 0.08853258975252701,
+  "top_songs": [
+   "Churchyard - Aurora",
+   "Yours & Mine - Lucy Dacus",
+   "Liar and the Lighter - Gabrielle Aplin",
+   "On the Road Again - Canned Heat",
+   "Leave Me Alone - New Order",
+   "All the Things She Said - t.A.T.u.",
+   "I Know It - Madonna",
+   "The Hammer Song - Nick Cave & The Bad Seeds"
+  ]
+ },
+ {
+  "feature": 165,
+  "class": "audio_only",
+  "rel_norm": 0.014817669056355953,
+  "r_fused_v": -0.12189406272629212,
+  "r_fused_a": -0.3745462010577501,
+  "r_human_v": NaN,
+  "freq": 0.10003485535029627,
+  "top_songs": [
+   "American Tune - Paul Simon",
+   "Blue Sky Collapse - Adhitia Sofyan",
+   "Flesh And Bone - Keaton Henson",
+   "Blackberry Stone - Laura Marling",
+   "Hard Time Killin' Floor Blues - Skip James",
+   "Something To Believe In - Aqualung",
+   "The House That Built Me - Miranda Lambert",
+   "Break Down The Walls (Warm Up Jam) - Ian Brown"
+  ]
+ },
+ {
+  "feature": 132,
+  "class": "audio_only",
+  "rel_norm": 0.012126673944294453,
+  "r_fused_v": -0.15801663409346914,
+  "r_fused_a": -0.2968243831296879,
+  "r_human_v": NaN,
+  "freq": 0.13855001742767514,
+  "top_songs": [
+   "Get Low - James Vincent McMorrow",
+   "Retrograde - James Blake",
+   "Lonesome - Shaed",
+   "Midnight Decisions - Sia",
+   "Shelter - Ray LaMontagne",
+   "Shadows - Bilal Hassani",
+   "Wolves - Kanye West",
+   "Missing You - The Saturdays"
+  ]
+ },
+ {
+  "feature": 300,
+  "class": "audio_only",
+  "rel_norm": 0.016970476135611534,
+  "r_fused_v": -0.04371003873852388,
+  "r_fused_a": 0.28202761198332027,
+  "r_human_v": NaN,
+  "freq": 0.1237364935517602,
+  "top_songs": [
+   "Never Enough - Wage War",
+   "Don't Need You - Bullet for My Valentine",
+   "Tear It Down - Burn Halo",
+   "Become The Storm - Dee Snider",
+   "Castaway - 5 Seconds of Summer",
+   "Elephant - While She Sleeps",
+   "Pittsburgh - The Amity Affliction",
+   "The Heart And The Shape - 36 Crazyfists"
+  ]
+ },
+ {
+  "feature": 393,
+  "class": "audio_only",
+  "rel_norm": 0.010167825035750866,
+  "r_fused_v": -0.011705387809639445,
+  "r_fused_a": 0.2800516037303156,
+  "r_human_v": NaN,
+  "freq": 0.13279888462879053,
+  "top_songs": [
+   "Overthinking - Between You & Me",
+   "House of Cards - Madina Lake",
+   "If I Leave - A Day to Remember",
+   "Rise of the Runaways - Crown the Empire",
+   "Walk on Water or Drown - Mayday Parade",
+   "Skeptics And True Believers - The Academy Is...",
+   "Watered Down - The Used",
+   "How Can We Go On - Story of the Year"
+  ]
+ },
+ {
+  "feature": 353,
+  "class": "audio_only",
+  "rel_norm": 0.02042567916214466,
+  "r_fused_v": -0.121986401377896,
+  "r_fused_a": -0.2700417875002622,
+  "r_human_v": NaN,
+  "freq": 0.11850819100731963,
+  "top_songs": [
+   "A Noise Severe - The Gathering",
+   "Tainted Love - Hannah Peel",
+   "Shut Me Down - Rowland S. Howard",
+   "Eclipse - Robyn",
+   "I of the Storm - Of Monsters and Men",
+   "She Used to be Mine - Sara Bareilles",
+   "Time - Rotterdam - Vuur",
+   "Scars - James Bay"
+  ]
+ },
+ {
+  "feature": 460,
+  "class": "audio_only",
+  "rel_norm": 0.017654262483119965,
+  "r_fused_v": 0.0057801953301135,
+  "r_fused_a": -0.26888588227081595,
+  "r_human_v": NaN,
+  "freq": 0.12094806552805856,
+  "top_songs": [
+   "Mice - Billie Marten",
+   "Heartaches - Patsy Cline",
+   "Fingertips - Vera Blue",
+   "I'm OK - Christina Aguilera",
+   "Remind Me to Forget - Kygo",
+   "Delayed Devotion - Duffy",
+   "He Won't Go - Adele",
+   "Midnight in Harlem - Tedeschi Trucks Band"
+  ]
+ },
+ {
+  "feature": 292,
+  "class": "audio_only",
+  "rel_norm": 0.01568027399480343,
+  "r_fused_v": -0.06520706788177742,
+  "r_fused_a": 0.25755772520475156,
+  "r_human_v": NaN,
+  "freq": 0.1294876263506448,
+  "top_songs": [
+   "Southbound - Wage War",
+   "Tracing Back Roots - We Came As Romans",
+   "This Could Be Heartbreak - The Amity Affliction",
+   "Deep Inside - Korn",
+   "Stronger - Dead by April",
+   "Collide - Skillet",
+   "The Awakening - Onlap",
+   "Exposure - Northlane"
+  ]
+ },
+ {
+  "feature": 217,
+  "class": "audio_only",
+  "rel_norm": 0.018022162839770317,
+  "r_fused_v": -0.04403315418384766,
+  "r_fused_a": -0.2556176660841285,
+  "r_human_v": NaN,
+  "freq": 0.11885674451028233,
+  "top_songs": [
+   "I'm OK - Christina Aguilera",
+   "Sami - Darren Criss",
+   "You've Passed - Neutral Milk Hotel",
+   "The Bells - Pedro the Lion",
+   "In Our Small Way - Michael Jackson",
+   "Here - Sasha Sloan",
+   "American Tune - Paul Simon",
+   "One - Ed Sheeran"
+  ]
+ }
+]

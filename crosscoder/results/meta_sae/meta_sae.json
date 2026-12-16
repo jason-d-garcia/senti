@@ -1,0 +1,321 @@
+{
+ "n_level1_alive": 3793,
+ "meta_features": 512,
+ "topk": 4,
+ "fvu": 0.3967263400554657,
+ "probes": {
+  "meta": {
+   "valence": 0.07721915501980497,
+   "energy": 0.12533563979800208,
+   "median_abs_r": 0.06899001216317534
+  },
+  "meta_null": {
+   "valence": 0.5414458174048514,
+   "energy": 0.6786262673691785,
+   "median_abs_r": 0.05452416330364928
+  }
+ },
+ "top_meta_features": [
+  {
+   "meta": 395,
+   "n_members": 101,
+   "class_mix": {
+    "shared": 5,
+    "lyrics_only": 0,
+    "audio_only": 82,
+    "mixed": 14
+   },
+   "r_valence": -0.13527987760068977,
+   "r_energy": -0.47948267914554343,
+   "top_songs": [
+    "Dear Friends - Queen",
+    "The Power of Orange Knickers - Tori Amos",
+    "Pretty Things - Big Thief",
+    "Atari - Nai Palm",
+    "Sweet Step - Julia Jacklin",
+    "From the Mouth of Gabriel - Sufjan Stevens"
+   ]
+  },
+  {
+   "meta": 203,
+   "n_members": 70,
+   "class_mix": {
+    "shared": 4,
+    "lyrics_only": 0,
+    "audio_only": 47,
+    "mixed": 19
+   },
+   "r_valence": -0.180896457305824,
+   "r_energy": -0.4120253701314941,
+   "top_songs": [
+    "Window Over the Bay - Vashti Bunyan",
+    "Angeles - Enya",
+    "Iris's Song for Us - Vashti Bunyan",
+    "Turn Out the Lights - Julien Baker",
+    "Trawlerman's Song - Vashti Bunyan",
+    "Nothing in My Heart - Marissa Nadler"
+   ]
+  },
+  {
+   "meta": 61,
+   "n_members": 47,
+   "class_mix": {
+    "shared": 2,
+    "lyrics_only": 0,
+    "audio_only": 34,
+    "mixed": 11
+   },
+   "r_valence": -0.17022737847028493,
+   "r_energy": -0.3892232562915704,
+   "top_songs": [
+    "Cementality - King Krule",
+    "Modern Soul - James Blake",
+    "Gone Are The Days - Honne",
+    "I Know You Care - Ellie Goulding",
+    "Intro - The Obsessives",
+    "Man Is the Baby - Antony and the Johnsons"
+   ]
+  },
+  {
+   "meta": 507,
+   "n_members": 67,
+   "class_mix": {
+    "shared": 3,
+    "lyrics_only": 0,
+    "audio_only": 49,
+    "mixed": 15
+   },
+   "r_valence": -0.13980454078377952,
+   "r_energy": -0.3640876534776202,
+   "top_songs": [
+    "Lullaby For You - Aurora",
+    "God Break Down the Door - Nine Inch Nails",
+    "A Marvelous Persona - Nicole Dollanganger",
+    "Things Left Unsaid - Pink Floyd",
+    "Come Wander With Me - Jeff Alexander",
+    "Only With You - Bonus Track - Angel Olsen"
+   ]
+  },
+  {
+   "meta": 371,
+   "n_members": 48,
+   "class_mix": {
+    "shared": 2,
+    "lyrics_only": 0,
+    "audio_only": 41,
+    "mixed": 5
+   },
+   "r_valence": -0.1522259457800722,
+   "r_energy": 0.3400824222189995,
+   "top_songs": [
+    "Boleskine House - Triptykon",
+    "Bartzabel - Behemoth",
+    "Defeatist - Hatebreed",
+    "Inside the Fire - Disturbed",
+    "The Way of All Flesh - Gojira",
+    "The Evil Kin - Kalmah"
+   ]
+  },
+  {
+   "meta": 427,
+   "n_members": 61,
+   "class_mix": {
+    "shared": 5,
+    "lyrics_only": 0,
+    "audio_only": 45,
+    "mixed": 11
+   },
+   "r_valence": -0.1331338821568077,
+   "r_energy": 0.33561219956448357,
+   "top_songs": [
+    "Anodized - Fear Factory",
+    "Second Star On The Right - Strangers To Wolves",
+    "Eye of Chaos - Once Human",
+    "Flock Of Flesh - Once Human",
+    "Dead and gone - Trivium",
+    "Operation Ground And Pound - DragonForce"
+   ]
+  },
+  {
+   "meta": 299,
+   "n_members": 52,
+   "class_mix": {
+    "shared": 3,
+    "lyrics_only": 0,
+    "audio_only": 37,
+    "mixed": 12
+   },
+   "r_valence": -0.14816475014547548,
+   "r_energy": -0.33296711730310213,
+   "top_songs": [
+    "Bloodstreamruns - Nature and Organisation",
+    "Velvet Ring - Big Thief",
+    "Why Not Me - Within Temptation",
+    "True Love Caf\u00e9 - Nicole Dollanganger",
+    "Puppets - Atmosphere",
+    "I Hate That You're Happy - Tiny Little Houses"
+   ]
+  },
+  {
+   "meta": 284,
+   "n_members": 71,
+   "class_mix": {
+    "shared": 2,
+    "lyrics_only": 0,
+    "audio_only": 67,
+    "mixed": 2
+   },
+   "r_valence": 0.003672274817395743,
+   "r_energy": 0.3281035169283364,
+   "top_songs": [
+    "Calling All Cars - Senses Fail",
+    "Lifeline - Thousand Foot Krutch",
+    "Faces - Scary Kids Scaring Kids",
+    "Metalingus - Alter Bridge",
+    "Burn After Writing - The Menzingers",
+    "Fight Inside - Red"
+   ]
+  },
+  {
+   "meta": 252,
+   "n_members": 44,
+   "class_mix": {
+    "shared": 6,
+    "lyrics_only": 0,
+    "audio_only": 34,
+    "mixed": 4
+   },
+   "r_valence": -0.0318518655390761,
+   "r_energy": -0.3123750105131959,
+   "top_songs": [
+    "Hello Skinny - The Residents",
+    "Promenade - U2",
+    "Me and Mrs. Jones - Michael Bubl\u00e9",
+    "The Song Remembers When - Trisha Yearwood",
+    "One Flight Down - Norah Jones",
+    "Let's Put It All Together - The Stylistics"
+   ]
+  },
+  {
+   "meta": 364,
+   "n_members": 56,
+   "class_mix": {
+    "shared": 8,
+    "lyrics_only": 0,
+    "audio_only": 34,
+    "mixed": 14
+   },
+   "r_valence": -0.07295116496907861,
+   "r_energy": -0.31051999448460027,
+   "top_songs": [
+    "Like Knives - City and Colour",
+    "I'll Take Care of You - Dixie Chicks",
+    "Stonehands - Balance and Composure",
+    "After The Last Midtown Show - The Academy Is...",
+    "All the Pretty Little Horsies - Current 93",
+    "All the Pretty Little Horses - Current 93"
+   ]
+  },
+  {
+   "meta": 50,
+   "n_members": 65,
+   "class_mix": {
+    "shared": 6,
+    "lyrics_only": 0,
+    "audio_only": 54,
+    "mixed": 5
+   },
+   "r_valence": 0.0864537231477469,
+   "r_energy": 0.3051204631669523,
+   "top_songs": [
+    "Fingernails on a Chalkboard - Unwound",
+    "It Iz What It Iz - M.I.A.",
+    "Strangers - Little Boots",
+    "Dark and Long (Dark Train) - Underworld",
+    "Estranged (A Timeless Spell) - After Forever",
+    "What You Waiting For - Gwen Stefani"
+   ]
+  },
+  {
+   "meta": 247,
+   "n_members": 54,
+   "class_mix": {
+    "shared": 7,
+    "lyrics_only": 0,
+    "audio_only": 31,
+    "mixed": 16
+   },
+   "r_valence": -0.14904017489200075,
+   "r_energy": 0.30132870712544174,
+   "top_songs": [
+    "Ashtray Monument - Jawbreaker",
+    "The World Keeps Turning - Napalm Death",
+    "Save Your Generation - Jawbreaker",
+    "Boxcar - Jawbreaker",
+    "Torn Into Enthrallment - Suffocation",
+    "Jinx Removing - Jawbreaker"
+   ]
+  },
+  {
+   "meta": 216,
+   "n_members": 45,
+   "class_mix": {
+    "shared": 4,
+    "lyrics_only": 0,
+    "audio_only": 32,
+    "mixed": 9
+   },
+   "r_valence": -0.17406227679433003,
+   "r_energy": -0.29840131983638,
+   "top_songs": [
+    "Three Peaches - Neutral Milk Hotel",
+    "Sign of the Cross - Iron Maiden",
+    "Come Softly - Grouper",
+    "Be Here Now - Gustavo Bertoni",
+    "Emeralds - Julie Byrne",
+    "Lone - Chelsea Wolfe"
+   ]
+  },
+  {
+   "meta": 350,
+   "n_members": 56,
+   "class_mix": {
+    "shared": 8,
+    "lyrics_only": 0,
+    "audio_only": 42,
+    "mixed": 6
+   },
+   "r_valence": -0.0617710695972158,
+   "r_energy": -0.2930668918783768,
+   "top_songs": [
+    "Demo Without Me - Mac DeMarco",
+    "Gumboots - Paul Simon",
+    "Courtyard - Bobbie Gentry",
+    "Flowers - Galaxie 500",
+    "The Legend of the Master-Ring - Summoning",
+    "Set the Controls for the Heart of the Sun - Pink Floyd"
+   ]
+  },
+  {
+   "meta": 138,
+   "n_members": 62,
+   "class_mix": {
+    "shared": 1,
+    "lyrics_only": 0,
+    "audio_only": 55,
+    "mixed": 6
+   },
+   "r_valence": -0.11304263323497127,
+   "r_energy": -0.2927882184403229,
+   "top_songs": [
+    "You're In Love With a Psycho - Kasabian",
+    "Jesus Wept - Sia",
+    "NUMB - XXXTentacion",
+    "Dreaming Out Loud - OneRepublic",
+    "For the Best - Gregory and the Hawk",
+    "Your Call - Secondhand Serenade"
+   ]
+  }
+ ],
+ "frac_meta_features_mostly_shared": 0.171875
+}

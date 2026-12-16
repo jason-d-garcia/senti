@@ -1,0 +1,458 @@
+[
+ {
+  "feature": 68,
+  "class": "shared",
+  "rel_norm": 0.35019418597221375,
+  "r_fused_v": -0.05415266053717116,
+  "r_fused_a": -0.14111987810157045,
+  "r_human_v": NaN,
+  "freq": 0.011883384387873666,
+  "top_songs": [
+   "When the Tigers Broke Free - Pink Floyd",
+   "Spicks and Specks - Bee Gees",
+   "Gollum's Song - Emil\u00edana Torrini",
+   "London - Greyson Chance",
+   "Like A Tattoo - Sade",
+   "Lonely - Tom Waits",
+   "How Can I Keep From Singing? - Enya",
+   "Burnin Love - Dido"
+  ]
+ },
+ {
+  "feature": 332,
+  "class": "shared",
+  "rel_norm": 0.3615335524082184,
+  "r_fused_v": -0.029138535996039588,
+  "r_fused_a": -0.09806184135985561,
+  "r_human_v": NaN,
+  "freq": 0.006443435090313722,
+  "top_songs": [
+   "Cold - Nick Hakim",
+   "Sad Eyes - Bat for Lashes",
+   "Outside the Glass - The Black Heart Procession",
+   "When I Take Out The Garbage At Night - Mount Eerie",
+   "thankful - meltycanon",
+   "hymn 2 - Teen Suicide",
+   "Put That Away And Talk To Me - James Blake",
+   "Just The Other Side Of Nowhere - Kris Kristofferson"
+  ]
+ },
+ {
+  "feature": 333,
+  "class": "shared",
+  "rel_norm": 0.6832590103149414,
+  "r_fused_v": 0.08363369268499803,
+  "r_fused_a": -0.046957524786798065,
+  "r_human_v": NaN,
+  "freq": 0.013943171015105102,
+  "top_songs": [
+   "Mama Tried - Merle Haggard",
+   "Brand - New - Life - Young Marble Giants",
+   "I Can't Stand Up For Falling Down - Elvis Costello & The Attractions",
+   "I Fought the Law - The Bobby Fuller Four",
+   "Patches - Clarence Carter",
+   "Love Child - The Supremes",
+   "Anger Never Dies - Hooverphonic",
+   "Hands Of Time - Margo Price"
+  ]
+ },
+ {
+  "feature": 77,
+  "class": "shared",
+  "rel_norm": 0.4924372434616089,
+  "r_fused_v": -0.02167673630718771,
+  "r_fused_a": -0.08157598650569234,
+  "r_human_v": NaN,
+  "freq": 0.005281504172388297,
+  "top_songs": [
+   "She's Gone - Tindersticks",
+   "Cryin' Like a Baby - Jackson C. Frank",
+   "A Night In - Tindersticks",
+   "Walkin' Blues - Eric Clapton",
+   "Holocaust - Big Star",
+   "Try As I Might - The Pineapple Thief",
+   "Demon Host - Timber Timbre",
+   "Better Days - Pete Murray"
+  ]
+ },
+ {
+  "feature": 206,
+  "class": "shared",
+  "rel_norm": 0.5001513361930847,
+  "r_fused_v": -0.024922573177965333,
+  "r_fused_a": 0.07872761693761246,
+  "r_human_v": NaN,
+  "freq": 0.018696524770254568,
+  "top_songs": [
+   "Claudette - Algiers",
+   "Nightmare on Elm Street - Misfits",
+   "Lawbreaker - Mustasch",
+   "Breaking the Chain - Sum 41",
+   "Kiss of Death - Dokken",
+   "Over and Over - Skywave",
+   "Nightmare (Coming Back to You) - Testament",
+   "Face Everything and Rise - Papa Roach"
+  ]
+ },
+ {
+  "feature": 224,
+  "class": "shared",
+  "rel_norm": 0.6716673374176025,
+  "r_fused_v": 0.06741007072983328,
+  "r_fused_a": -0.0014886541957773553,
+  "r_human_v": NaN,
+  "freq": 0.012464349846836378,
+  "top_songs": [
+   "Immigrant Punk - Gogol Bordello",
+   "Flashbulb Eyes - Arcade Fire",
+   "Surviving the Times - Nas",
+   "Machine Gun (F**k The NRA) - Yungblud",
+   "POV - Fever 333",
+   "JoHn Muir - ScHoolboy Q",
+   "Armagideon Time - The Clash",
+   "House Party - 3OH!3"
+  ]
+ },
+ {
+  "feature": 764,
+  "class": "shared",
+  "rel_norm": 0.5213080048561096,
+  "r_fused_v": 0.003078350965156265,
+  "r_fused_a": -0.06619186760862358,
+  "r_human_v": NaN,
+  "freq": 0.01035174817788106,
+  "top_songs": [
+   "A (Demo) Heart Like Hers - Mac DeMarco",
+   "Love Leaves Its Abusers - Songs: Ohia",
+   "If You Can't Love This All Goes Away - Flo Morrissey",
+   "Trouble Sleeping - The Perishers",
+   "On the Road Again - Canned Heat",
+   "Since I Fell for You - Original Mix - Nina Simone",
+   "The Way You Want It - Keane",
+   "Lovefool - The Cardigans"
+  ]
+ },
+ {
+  "feature": 20,
+  "class": "shared",
+  "rel_norm": 0.426225870847702,
+  "r_fused_v": 0.0661201460566937,
+  "r_fused_a": 0.0009324332293392171,
+  "r_human_v": NaN,
+  "freq": 0.010589415865638534,
+  "top_songs": [
+   "I Fought the Law - The Bobby Fuller Four",
+   "You Broke My Heart - The Vibrators",
+   "Clint - Sad Lovers and Giants",
+   "Dead Set On Destruction - H\u00fcsker D\u00fc",
+   "In the City - The Jam",
+   "Lonesome Loser - Remastered - Little River Band",
+   "Pictures - Ewert and the Two Dragons",
+   "Staying Out For The Summer - Dodgy"
+  ]
+ },
+ {
+  "feature": 522,
+  "class": "lyrics_only",
+  "rel_norm": 0.9837183356285095,
+  "r_fused_v": 0.0029146804801690215,
+  "r_fused_a": -0.15274683492878774,
+  "r_human_v": NaN,
+  "freq": 0.06852751663673814,
+  "top_songs": [
+   "Me and My Shadow - Julie London",
+   "Shadows Of Her Mind - Kris Kristofferson",
+   "I Cast a Lonesome Shadow - Martin L. Gore",
+   "Sunday Mornin' Comin' Down - Kris Kristofferson",
+   "So Lonely - Jorja Smith",
+   "Lonely Eyes - The Front Bottoms",
+   "Alone Again - Dokken",
+   "Dissonance - Hammock"
+  ]
+ },
+ {
+  "feature": 723,
+  "class": "lyrics_only",
+  "rel_norm": 0.9898579120635986,
+  "r_fused_v": -0.04063735812540244,
+  "r_fused_a": 0.12324625101719337,
+  "r_human_v": NaN,
+  "freq": 0.08756733917819795,
+  "top_songs": [
+   "Morte Et Dabo - Asking Alexandria",
+   "You Never Know - Beartooth",
+   "Yuk Foo - Wolf Alice",
+   "Exile - Slayer",
+   "Malice - Bad Omens",
+   "You Used To Say (Holy Fuck) - The Front Bottoms",
+   "Repentless - Slayer",
+   "We Were Just Kids - Emmure"
+  ]
+ },
+ {
+  "feature": 160,
+  "class": "lyrics_only",
+  "rel_norm": 0.9763425588607788,
+  "r_fused_v": -0.0304460748658733,
+  "r_fused_a": -0.11630128951098331,
+  "r_human_v": NaN,
+  "freq": 0.056248019435935354,
+  "top_songs": [
+   "With You - Smoke City",
+   "Hand of God - Emma Ruth Rundle",
+   "Maybe Tomorrow - Goldenhorse",
+   "I Want My Tears Back - Nightwish",
+   "Pictures - Ewert and the Two Dragons",
+   "My Only One - Boy & Bear",
+   "The Engine Driver - The Decemberists",
+   "Emily - Billie Marten"
+  ]
+ },
+ {
+  "feature": 653,
+  "class": "lyrics_only",
+  "rel_norm": 0.989069938659668,
+  "r_fused_v": -0.012196507377511715,
+  "r_fused_a": -0.11480844868734678,
+  "r_human_v": NaN,
+  "freq": 0.09741734445970213,
+  "top_songs": [
+   "By Tomorrow - Black Tambourine",
+   "In Loving Memory - Alter Bridge",
+   "A Chain of Flowers - The Cure",
+   "Before We Stopped To Think - Yo La Tengo",
+   "Alive Alone - The Chemical Brothers",
+   "Slowly One - The Maccabees",
+   "Never Dreamed You'd Leave In Summer - Joan Baez",
+   "Here With Me - Michelle Branch"
+  ]
+ },
+ {
+  "feature": 527,
+  "class": "lyrics_only",
+  "rel_norm": 0.9785834550857544,
+  "r_fused_v": 0.01850610318481026,
+  "r_fused_a": -0.11228609447808494,
+  "r_human_v": NaN,
+  "freq": 0.04584345621633041,
+  "top_songs": [
+   "Bedroom Melody - No Vacation",
+   "Fuerteventura - Russian Red",
+   "Photograph Of Mary - Trey Lorenz",
+   "I Just Don't Think I'll Ever Get Over You - Colin Hay",
+   "Jealous - Bakermat Remix - Labrinth",
+   "Cold Morning Light - Todd Rundgren",
+   "Express Yourself - Labrinth",
+   "Lucille - Kenny Rogers"
+  ]
+ },
+ {
+  "feature": 867,
+  "class": "lyrics_only",
+  "rel_norm": 0.9871776103973389,
+  "r_fused_v": -0.02908508996873437,
+  "r_fused_a": -0.10583770049431933,
+  "r_human_v": NaN,
+  "freq": 0.08756733917819795,
+  "top_songs": [
+   "Reflection - BRENNAN SAVAGE",
+   "Gone - Asking Alexandria",
+   "My Lovely Man - Red Hot Chili Peppers",
+   "An Epitaph - Old Gray",
+   "Kaitlin - Angelo De Augustine",
+   "Before We Stopped To Think - Yo La Tengo",
+   "Meet You There - Simple Plan",
+   "She's Gone - Steelheart"
+  ]
+ },
+ {
+  "feature": 16,
+  "class": "lyrics_only",
+  "rel_norm": 0.9495987892150879,
+  "r_fused_v": 0.01848250049420421,
+  "r_fused_a": -0.1053642979030672,
+  "r_human_v": NaN,
+  "freq": 0.03794760747860991,
+  "top_songs": [
+   "He Was A Friend Of Mine - Willie Nelson",
+   "I Wouldn't Treat a Dog (The Way You Treated Me) - Cher",
+   "The Gal From Joe's - Nina Simone",
+   "Wasted Days - Cloud Nothings",
+   "Mind To Be Had - Blonde Redhead",
+   "Reflection - BRENNAN SAVAGE",
+   "Every Time - Boogie Belgique",
+   "The Valley Road - Bruce Hornsby"
+  ]
+ },
+ {
+  "feature": 986,
+  "class": "lyrics_only",
+  "rel_norm": 0.984042227268219,
+  "r_fused_v": 0.009185186900392014,
+  "r_fused_a": -0.10288906668957248,
+  "r_human_v": NaN,
+  "freq": 0.06327241998521178,
+  "top_songs": [
+   "On A Clear Day - The Beautiful Girls",
+   "Sweet Dreams - Angel Olsen",
+   "Don't Make a Sound - Azure Ray",
+   "I'll Still Be There - Brandi Carlile",
+   "Heart of Stone - Europe",
+   "Echoes - Washed Out",
+   "Someday You Will Be Loved - Death Cab for Cutie",
+   "Not Enough Love in the World - Cher"
+  ]
+ },
+ {
+  "feature": 898,
+  "class": "audio_only",
+  "rel_norm": 0.016732973977923393,
+  "r_fused_v": -0.050239555228228115,
+  "r_fused_a": -0.27001094877925746,
+  "r_human_v": NaN,
+  "freq": 0.03303580859828879,
+  "top_songs": [
+   "Cryin' Like a Baby - Jackson C. Frank",
+   "Have You? - Coma Cinema",
+   "Homesick - Kings of Convenience",
+   "Day After Tomorrow - Tom Waits",
+   "Sunday Mornin' Comin' Down - Kris Kristofferson",
+   "The Phoenix - Judee Sill",
+   "Be Here Now - Gustavo Bertoni",
+   "Roman Candle - Elliott Smith"
+  ]
+ },
+ {
+  "feature": 1001,
+  "class": "audio_only",
+  "rel_norm": 0.013536514714360237,
+  "r_fused_v": -0.05144574777821979,
+  "r_fused_a": -0.2622537468970048,
+  "r_human_v": NaN,
+  "freq": 0.05751558043730855,
+  "top_songs": [
+   "Behind the Wall - Tracy Chapman",
+   "Benediction - Current 93",
+   "Losing your Memory - Ryan Star",
+   "The Village - Wrabel",
+   "I Know - Sharon Van Etten",
+   "The Story Never Ends - Lauv",
+   "When I'm Gone - Phil Ochs",
+   "Jackie - Placebo"
+  ]
+ },
+ {
+  "feature": 233,
+  "class": "audio_only",
+  "rel_norm": 0.018526209518313408,
+  "r_fused_v": -0.08108905849744615,
+  "r_fused_a": -0.26195277910632986,
+  "r_human_v": NaN,
+  "freq": 0.03910953839653533,
+  "top_songs": [
+   "Sad Eyes - Bat for Lashes",
+   "Perfectly out of Key - The Maine",
+   "Gollum's Song - Emil\u00edana Torrini",
+   "Take Me Away - Gabrielle Aplin",
+   "I Know - Sharon Van Etten",
+   "Almost Lover - A Fine Frenzy",
+   "Patience - George Michael",
+   "Battlefield - SVRCINA"
+  ]
+ },
+ {
+  "feature": 14,
+  "class": "audio_only",
+  "rel_norm": 0.020897917449474335,
+  "r_fused_v": -0.0862832621984881,
+  "r_fused_a": -0.24656683909701022,
+  "r_human_v": NaN,
+  "freq": 0.038977500792225624,
+  "top_songs": [
+   "Shirin - Jens Lekman",
+   "People Help the People - Birdy",
+   "I Would Never Have Guessed - Sade",
+   "Truth Is a Beautiful Thing - London Grammar",
+   "Silent Storm - Carl Espen",
+   "So Lonely - Jorja Smith",
+   "Modern Soul - James Blake",
+   "That Guy - Tori Amos"
+  ]
+ },
+ {
+  "feature": 244,
+  "class": "audio_only",
+  "rel_norm": 0.02056240849196911,
+  "r_fused_v": -0.07662499979591415,
+  "r_fused_a": -0.23690616510838236,
+  "r_human_v": NaN,
+  "freq": 0.04359881694306539,
+  "top_songs": [
+   "I'm Not Yours - Angus & Julia Stone",
+   "Come Pick Me Up - Ryan Adams",
+   "The Reason Why - Rachael Yamagata",
+   "Ashes and Wine - A Fine Frenzy",
+   "Throw It All Away - Brandi Carlile",
+   "Ghost Town - Passenger",
+   "Strung Out Again - Elliott Smith",
+   "Breaking The Silence - Loreena McKennitt"
+  ]
+ },
+ {
+  "feature": 847,
+  "class": "audio_only",
+  "rel_norm": 0.040822792798280716,
+  "r_fused_v": -0.08607663501572638,
+  "r_fused_a": -0.22247438005320272,
+  "r_human_v": NaN,
+  "freq": 0.036521601352065065,
+  "top_songs": [
+   "Harmonica - Anna von Hausswolff",
+   "Man in the Long Black Coat - Bob Dylan",
+   "Three Cigarettes in an Ashtray - Patsy Cline",
+   "Rain - Uriah Heep",
+   "Love Leaves Its Abusers - Songs: Ohia",
+   "Dead Inside - Mudvayne",
+   "The Hand You Deal - Fenne Lily",
+   "Ghost - August Eve"
+  ]
+ },
+ {
+  "feature": 530,
+  "class": "audio_only",
+  "rel_norm": 0.01556828897446394,
+  "r_fused_v": -0.06103250586728325,
+  "r_fused_a": -0.22101773995389526,
+  "r_human_v": NaN,
+  "freq": 0.042172810816520544,
+  "top_songs": [
+   "Love's on Its Way - Corinne Bailey Rae",
+   "Poem Daddy - Neneh Cherry",
+   "Paralyzed - KWAYE",
+   "On the Nickel - Tom Waits",
+   "Measurements - James Blake",
+   "Spike Driver Blues - Mississippi John Hurt",
+   "Kaitlin - Angelo De Augustine",
+   "Strings - MS MR"
+  ]
+ },
+ {
+  "feature": 887,
+  "class": "audio_only",
+  "rel_norm": 0.01985849067568779,
+  "r_fused_v": -0.10057402228754075,
+  "r_fused_a": -0.22071920868784956,
+  "r_human_v": NaN,
+  "freq": 0.03868701806274427,
+  "top_songs": [
+   "Lost - Soap&Skin",
+   "Holiday - Julie Byrne",
+   "Earth - Mount Eerie",
+   "Hollow Bedroom - Waxahatchee",
+   "You're Damaged - Waxahatchee",
+   "War On Peace - The Jesus and Mary Chain",
+   "Machete - Amanda Palmer",
+   "Who cares if you exist - Peacock Affect"
+  ]
+ }
+]
