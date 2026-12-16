@@ -342,8 +342,19 @@ def exp7(a):
     (atom matching across two seeds); (v) random song groups of each genre's size (centroid R2 baseline)."""
     S = load_songs(a.acts, a.songs, seed=a.split_seed); W, b = bert_readout(a.bert)
     tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
-    wl, wa = Whiten(S["L"][tr], a.k), Whiten(S["A"][tr], a.k); X, Y = wl(S["L"]), wa(S["A"])
-    Wx, Wy = cca_fit(X[tr], Y[tr], 1e-3); d = a.dshared
+    if a.moodpair_space:   # genre regressed out, CCA fit only on mood-matched pairs of different songs (as exp4)
+        vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]; OH = onehot(S["genre"], vocab)
+        Lr, Ar = residualize(S["L"][tr], OH[tr], S["L"], OH), residualize(S["A"][tr], OH[tr], S["A"], OH)
+        wl, wa = Whiten(Lr[tr], a.k), Whiten(Ar[tr], a.k); X, Y = wl(Lr), wa(Ar)
+        full = np.array(["|".join(sorted(t.strip() for t in g.split(","))) for g in S["genres_all"]])
+        fv = {g: i for i, g in enumerate(np.unique(full))}; GF = np.array([fv[g] for g in full])
+        bv0 = S["L"] @ W[0] + b[0]; ba0 = S["L"] @ W[1] + b[1]
+        q1, q2 = np.quantile(bv0[tr], [.2, .4, .6, .8]), np.quantile(ba0[tr], [.2, .4, .6, .8])
+        ptr = partners(tr, GF * 25 + np.digitize(bv0, q1) * 5 + np.digitize(ba0, q2), S["art"], np.random.default_rng(0)); ok = ptr >= 0
+        Wx, Wy = cca_fit(X[ptr[ok]], Y[tr][ok], 0.1); d = a.dshared
+    else:
+        wl, wa = Whiten(S["L"][tr], a.k), Whiten(S["A"][tr], a.k); X, Y = wl(S["L"]), wa(S["A"])
+        Wx, Wy = cca_fit(X[tr], Y[tr], 1e-3); d = a.dshared
     spaces = {"shared_cca": (X @ Wx[:, :d] + Y @ Wy[:, :d]) / 2,
               "lyrics_pca": X[:, :d], "audio_pca": Y[:, :d]}
     bv = S["L"] @ W[0] + b[0]; ba = S["L"] @ W[1] + b[1]
@@ -733,6 +744,7 @@ if __name__ == "__main__":
     ap.add_argument("--settings", nargs="+", default=["raw", "genre_removed"])
     ap.add_argument("--dshared", type=int, default=32); ap.add_argument("--sae-f", type=int, nargs="+", default=[32, 64])
     ap.add_argument("--topk", type=int, default=3); ap.add_argument("--draws", type=int, default=10)
+    ap.add_argument("--moodpair-space", action="store_true")
     ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()

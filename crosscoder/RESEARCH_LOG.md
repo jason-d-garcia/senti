@@ -316,6 +316,18 @@ illustrative example: punk = "angry" + "guitar")? Code: `round4.py exp7`. Data: 
   stable and reusable. The parts are finer stylistic clusters, though, not affect + instrumentation. With genre left
   in the space, style dominates the SAE's budget, the same lesson as the crosscoders.
 
+**Round 7b: the same SAE on the genre-removed mood-pair space** (16 dims, the exp-4 CCA). Data:
+`results/round4/exp7b_moodpair_sae.json`.
+- Genre centroids decompose no better than with random atoms (R2 with 3 atoms: 0.62 vs 0.54 to 0.58). That is
+  expected once genre has been regressed out.
+- Emotion atoms are still weak. The median |r| of used atoms with BERT arousal is 0.05. A few atoms lean emotional:
+  - atom 14 (synthpop, new wave): BERT arousal -0.35, Spotify energy -0.30
+  - atom 6 (alternative rock, post-hardcore, punk): BERT valence -0.26
+  - atom 10 (metal, rap): BERT arousal 0.28
+- **Verdict:** even in the identity-free, genre-removed shared space, a sparse dictionary slices the arousal axis into
+  stylistic pieces instead of naming it. The shared arousal signal is best described as one dense linear direction.
+  This is consistent with rounds 3 to 5.
+
 ### 2026-12-16 (morning): round 9, graph Fourier transform of the codes (Jason's Fourier idea, at one instant)
 Code: `round4.py exp9`. Data: `results/round4/exp9_graph_fourier.json`.
 - *Graph:* nodes are the 2,875 live features of the artist-split F4096 crosscoder. Edges link each feature to its
@@ -353,7 +365,7 @@ Code: `round4.py exp9`. Data: `results/round4/exp9_graph_fourier.json`.
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.
 2. ~~SAE inside the shared space~~ (round 7: genres compose from stable shared atoms, but the atoms are sub-scenes).
-   Untested variant: the same SAE on the *genre-removed* mood-pair space, which might give emotion atoms. About 20 min.
+   The genre-removed variant was run as round 7b: no clean emotion atoms.
 3. ~~Time-aligned catalogue clips~~ (done in round 6: no within-song tracking in 25 s excerpts).
 4. **Other MERT layers.** Test whether the shared arousal axis is strongest at a different layer. This needs
    re-extraction, about 3 h of GPU time.

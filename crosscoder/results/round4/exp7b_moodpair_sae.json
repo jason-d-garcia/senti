@@ -1,0 +1,8648 @@
+{
+ "d_shared": 16,
+ "genres": [
+  "pop",
+  "rock",
+  "indie rock",
+  "electronic",
+  "folk",
+  "soul",
+  "rap",
+  "alternative rock",
+  "classic rock",
+  "singer-songwriter",
+  "indie pop",
+  "post-hardcore",
+  "punk",
+  "pop punk",
+  "progressive rock",
+  "post-punk",
+  "hard rock",
+  "country",
+  "metalcore",
+  "new wave",
+  "synthpop",
+  "metal",
+  "experimental",
+  "thrash metal",
+  "shoegaze",
+  "dream pop",
+  "death metal",
+  "progressive metal",
+  "jazz",
+  "hip hop"
+ ],
+ "shared_cca_F32": {
+  "mean_r2_1_2_3": {
+   "sae": [
+    0.297,
+    0.487,
+    0.615
+   ],
+   "random_atoms": [
+    0.278,
+    0.431,
+    0.538
+   ],
+   "random_groups": [
+    0.271,
+    0.448,
+    0.575
+   ]
+  },
+  "n_live": 32,
+  "seed_stability_median_cos": 0.8167729038715805,
+  "atoms_used_by_2plus_genres": 24,
+  "n_atoms_used": 31,
+  "median_abs_r_bert_arousal_used_atoms": 0.05273465470388513,
+  "genres": {
+   "pop": {
+    "n_test": 1114,
+    "atoms": [
+     26,
+     16,
+     14
+    ],
+    "r2_1_2_3": [
+     0.522,
+     0.64,
+     0.72
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.244,
+     0.421,
+     0.533
+    ]
+   },
+   "rock": {
+    "n_test": 720,
+    "atoms": [
+     4,
+     10,
+     6
+    ],
+    "r2_1_2_3": [
+     0.229,
+     0.441,
+     0.638
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.176,
+     0.279,
+     0.445
+    ]
+   },
+   "indie rock": {
+    "n_test": 246,
+    "atoms": [
+     4,
+     21,
+     19
+    ],
+    "r2_1_2_3": [
+     0.27,
+     0.452,
+     0.565
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.424,
+     0.654,
+     0.721
+    ]
+   },
+   "electronic": {
+    "n_test": 478,
+    "atoms": [
+     10,
+     0,
+     26
+    ],
+    "r2_1_2_3": [
+     0.273,
+     0.507,
+     0.632
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.391,
+     0.507,
+     0.558
+    ]
+   },
+   "folk": {
+    "n_test": 301,
+    "atoms": [
+     30,
+     25,
+     9
+    ],
+    "r2_1_2_3": [
+     0.188,
+     0.322,
+     0.443
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.237,
+     0.529,
+     0.651
+    ]
+   },
+   "soul": {
+    "n_test": 377,
+    "atoms": [
+     4,
+     2,
+     13
+    ],
+    "r2_1_2_3": [
+     0.172,
+     0.325,
+     0.469
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.305,
+     0.524,
+     0.648
+    ]
+   },
+   "rap": {
+    "n_test": 202,
+    "atoms": [
+     0,
+     18,
+     31
+    ],
+    "r2_1_2_3": [
+     0.292,
+     0.604,
+     0.764
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.235,
+     0.456,
+     0.517
+    ]
+   },
+   "alternative rock": {
+    "n_test": 130,
+    "atoms": [
+     6,
+     28,
+     1
+    ],
+    "r2_1_2_3": [
+     0.45,
+     0.627,
+     0.799
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.202,
+     0.356,
+     0.581
+    ]
+   },
+   "classic rock": {
+    "n_test": 183,
+    "atoms": [
+     27,
+     4,
+     1
+    ],
+    "r2_1_2_3": [
+     0.283,
+     0.494,
+     0.593
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.221,
+     0.382,
+     0.506
+    ]
+   },
+   "singer-songwriter": {
+    "n_test": 164,
+    "atoms": [
+     17,
+     23,
+     3
+    ],
+    "r2_1_2_3": [
+     0.308,
+     0.523,
+     0.655
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.458,
+     0.582,
+     0.719
+    ]
+   },
+   "indie pop": {
+    "n_test": 171,
+    "atoms": [
+     24,
+     29,
+     25
+    ],
+    "r2_1_2_3": [
+     0.333,
+     0.495,
+     0.622
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.173,
+     0.266,
+     0.363
+    ]
+   },
+   "post-hardcore": {
+    "n_test": 177,
+    "atoms": [
+     6,
+     28,
+     3
+    ],
+    "r2_1_2_3": [
+     0.595,
+     0.808,
+     0.88
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.101,
+     0.192,
+     0.33
+    ]
+   },
+   "punk": {
+    "n_test": 103,
+    "atoms": [
+     8,
+     12,
+     6
+    ],
+    "r2_1_2_3": [
+     0.316,
+     0.493,
+     0.645
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.246,
+     0.486,
+     0.556
+    ]
+   },
+   "pop punk": {
+    "n_test": 85,
+    "atoms": [
+     1,
+     0,
+     28
+    ],
+    "r2_1_2_3": [
+     0.365,
+     0.647,
+     0.719
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.269,
+     0.341,
+     0.414
+    ]
+   },
+   "progressive rock": {
+    "n_test": 180,
+    "atoms": [
+     31,
+     22,
+     8
+    ],
+    "r2_1_2_3": [
+     0.288,
+     0.474,
+     0.703
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.203,
+     0.252,
+     0.321
+    ]
+   },
+   "post-punk": {
+    "n_test": 116,
+    "atoms": [
+     0,
+     12,
+     6
+    ],
+    "r2_1_2_3": [
+     0.233,
+     0.426,
+     0.534
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.145,
+     0.394,
+     0.581
+    ]
+   },
+   "hard rock": {
+    "n_test": 192,
+    "atoms": [
+     1,
+     16,
+     9
+    ],
+    "r2_1_2_3": [
+     0.251,
+     0.427,
+     0.606
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.488,
+     0.635,
+     0.687
+    ]
+   },
+   "country": {
+    "n_test": 207,
+    "atoms": [
+     9,
+     5,
+     25
+    ],
+    "r2_1_2_3": [
+     0.283,
+     0.455,
+     0.591
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.298,
+     0.421,
+     0.539
+    ]
+   },
+   "metalcore": {
+    "n_test": 48,
+    "atoms": [
+     8,
+     11,
+     27
+    ],
+    "r2_1_2_3": [
+     0.307,
+     0.436,
+     0.557
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.415,
+     0.524,
+     0.651
+    ]
+   },
+   "new wave": {
+    "n_test": 132,
+    "atoms": [
+     14,
+     2,
+     24
+    ],
+    "r2_1_2_3": [
+     0.326,
+     0.467,
+     0.566
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.529,
+     0.614,
+     0.632
+    ]
+   },
+   "synthpop": {
+    "n_test": 106,
+    "atoms": [
+     14,
+     13,
+     19
+    ],
+    "r2_1_2_3": [
+     0.304,
+     0.439,
+     0.538
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.2,
+     0.354,
+     0.476
+    ]
+   },
+   "metal": {
+    "n_test": 90,
+    "atoms": [
+     10,
+     17,
+     6
+    ],
+    "r2_1_2_3": [
+     0.31,
+     0.479,
+     0.586
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.189,
+     0.265,
+     0.342
+    ]
+   },
+   "experimental": {
+    "n_test": 123,
+    "atoms": [
+     31,
+     7,
+     12
+    ],
+    "r2_1_2_3": [
+     0.25,
+     0.481,
+     0.642
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.553,
+     0.697,
+     0.795
+    ]
+   },
+   "shoegaze": {
+    "n_test": 61,
+    "atoms": [
+     10,
+     28,
+     0
+    ],
+    "r2_1_2_3": [
+     0.162,
+     0.24,
+     0.323
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.184,
+     0.303,
+     0.495
+    ]
+   },
+   "dream pop": {
+    "n_test": 36,
+    "atoms": [
+     2,
+     12,
+     31
+    ],
+    "r2_1_2_3": [
+     0.17,
+     0.258,
+     0.344
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.237,
+     0.523,
+     0.708
+    ]
+   },
+   "death metal": {
+    "n_test": 33,
+    "atoms": [
+     12,
+     0,
+     7
+    ],
+    "r2_1_2_3": [
+     0.203,
+     0.399,
+     0.566
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.227,
+     0.414,
+     0.463
+    ]
+   },
+   "progressive metal": {
+    "n_test": 105,
+    "atoms": [
+     19,
+     20,
+     5
+    ],
+    "r2_1_2_3": [
+     0.325,
+     0.601,
+     0.758
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.092,
+     0.179,
+     0.227
+    ]
+   },
+   "jazz": {
+    "n_test": 65,
+    "atoms": [
+     9,
+     5,
+     31
+    ],
+    "r2_1_2_3": [
+     0.363,
+     0.691,
+     0.76
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.414,
+     0.481,
+     0.51
+    ]
+   },
+   "hip hop": {
+    "n_test": 54,
+    "atoms": [
+     31,
+     18,
+     12
+    ],
+    "r2_1_2_3": [
+     0.251,
+     0.458,
+     0.61
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.219,
+     0.454,
+     0.636
+    ]
+   }
+  },
+  "atoms": {
+   "6": {
+    "used_by_n_genres": 6,
+    "firing": 0.11619762351469669,
+    "r_bert_valence": -0.259180109340038,
+    "r_bert_arousal": 0.04593580626814401,
+    "r_spotify_valence": -0.08225774464226773,
+    "r_spotify_energy": 0.19594218843285208,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      2.6
+     ],
+     [
+      "post-hardcore",
+      2.5
+     ],
+     [
+      "punk",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.9583562547078192
+   },
+   "0": {
+    "used_by_n_genres": 6,
+    "firing": 0.07954971857410882,
+    "r_bert_valence": 0.01651683627619557,
+    "r_bert_arousal": 0.029671362109519123,
+    "r_spotify_valence": 0.013780605523002558,
+    "r_spotify_energy": 0.020780122766896787,
+    "enriched_genres": [
+     [
+      "pop punk",
+      2.4
+     ],
+     [
+      "dream pop",
+      1.7
+     ],
+     [
+      "post-punk",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6483015882499336
+   },
+   "31": {
+    "used_by_n_genres": 6,
+    "firing": 0.06729205753595997,
+    "r_bert_valence": 0.007103578265426944,
+    "r_bert_arousal": -0.051135043262373475,
+    "r_spotify_valence": -0.06484416596077859,
+    "r_spotify_energy": 0.001738736098390391,
+    "enriched_genres": [
+     [
+      "hip hop",
+      4.1
+     ],
+     [
+      "rap",
+      4.0
+     ],
+     [
+      "experimental",
+      2.1
+     ]
+    ],
+    "seed_match_cos": 0.9547139369403541
+   },
+   "12": {
+    "used_by_n_genres": 6,
+    "firing": 0.099812382739212,
+    "r_bert_valence": -2.4034092757842754e-06,
+    "r_bert_arousal": 0.0001864329002874675,
+    "r_spotify_valence": 0.01965822328266077,
+    "r_spotify_energy": -0.013793991657396792,
+    "enriched_genres": [
+     [
+      "shoegaze",
+      2.1
+     ],
+     [
+      "post-punk",
+      1.9
+     ],
+     [
+      "experimental",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.5761523853490783
+   },
+   "4": {
+    "used_by_n_genres": 4,
+    "firing": 0.07191994996873045,
+    "r_bert_valence": 0.017654704348798195,
+    "r_bert_arousal": 0.10082525203753938,
+    "r_spotify_valence": 0.08099056433125988,
+    "r_spotify_energy": 0.05708546651587927,
+    "enriched_genres": [
+     [
+      "classic rock",
+      2.2
+     ],
+     [
+      "rock",
+      1.6
+     ],
+     [
+      "shoegaze",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.93896626386477
+   },
+   "10": {
+    "used_by_n_genres": 4,
+    "firing": 0.12745465916197624,
+    "r_bert_valence": -0.1867377391333552,
+    "r_bert_arousal": 0.28004880015649436,
+    "r_spotify_valence": 0.02127483404875379,
+    "r_spotify_energy": 0.16480678216132907,
+    "enriched_genres": [
+     [
+      "metal",
+      2.7
+     ],
+     [
+      "rap",
+      2.5
+     ],
+     [
+      "metalcore",
+      2.3
+     ]
+    ],
+    "seed_match_cos": 0.9813593495112654
+   },
+   "9": {
+    "used_by_n_genres": 4,
+    "firing": 0.06566604127579738,
+    "r_bert_valence": -0.01239697172514041,
+    "r_bert_arousal": -0.01577758318683919,
+    "r_spotify_valence": -0.029479316229734622,
+    "r_spotify_energy": 0.009289102579986505,
+    "enriched_genres": [
+     [
+      "jazz",
+      3.5
+     ],
+     [
+      "country",
+      2.2
+     ],
+     [
+      "soul",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.8163925324487357
+   },
+   "28": {
+    "used_by_n_genres": 4,
+    "firing": 0.07442151344590368,
+    "r_bert_valence": 0.08644465775243032,
+    "r_bert_arousal": 0.048976845833712014,
+    "r_spotify_valence": 0.01584561437634595,
+    "r_spotify_energy": 0.03402793029029259,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.5
+     ],
+     [
+      "pop punk",
+      1.7
+     ],
+     [
+      "alternative rock",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.9891752147421503
+   },
+   "1": {
+    "used_by_n_genres": 4,
+    "firing": 0.09480925578486554,
+    "r_bert_valence": -0.013362172957162112,
+    "r_bert_arousal": 0.030062548251967407,
+    "r_spotify_valence": 0.00032618927765165373,
+    "r_spotify_energy": 0.05137001718644132,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      2.0
+     ],
+     [
+      "pop punk",
+      1.7
+     ],
+     [
+      "shoegaze",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.9828055369988593
+   },
+   "14": {
+    "used_by_n_genres": 3,
+    "firing": 0.11719824890556597,
+    "r_bert_valence": 0.13336158665814501,
+    "r_bert_arousal": -0.3489029508235304,
+    "r_spotify_valence": -0.11902465381621048,
+    "r_spotify_energy": -0.30188927144689515,
+    "enriched_genres": [
+     [
+      "synthpop",
+      1.7
+     ],
+     [
+      "new wave",
+      1.7
+     ],
+     [
+      "progressive rock",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.9858162895395137
+   },
+   "19": {
+    "used_by_n_genres": 3,
+    "firing": 0.10318949343339587,
+    "r_bert_valence": -0.11183598864324898,
+    "r_bert_arousal": -0.1371089247056176,
+    "r_spotify_valence": -0.18134250138241886,
+    "r_spotify_energy": -0.04008613279669723,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.6
+     ],
+     [
+      "death metal",
+      2.1
+     ],
+     [
+      "punk",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7621300400766655
+   },
+   "25": {
+    "used_by_n_genres": 3,
+    "firing": 0.10519074421513445,
+    "r_bert_valence": 0.05630113130464957,
+    "r_bert_arousal": -0.00832021024535622,
+    "r_spotify_valence": -0.0025965639716151317,
+    "r_spotify_energy": 0.024639218902110484,
+    "enriched_genres": [
+     [
+      "indie pop",
+      1.9
+     ],
+     [
+      "country",
+      1.7
+     ],
+     [
+      "punk",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.6079212018634311
+   },
+   "2": {
+    "used_by_n_genres": 3,
+    "firing": 0.10706691682301439,
+    "r_bert_valence": -0.015380656741349008,
+    "r_bert_arousal": -0.07593959798219053,
+    "r_spotify_valence": -0.008742501051379725,
+    "r_spotify_energy": -0.05291922870808317,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.6
+     ],
+     [
+      "post-punk",
+      2.0
+     ],
+     [
+      "new wave",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6572073682287389
+   },
+   "8": {
+    "used_by_n_genres": 3,
+    "firing": 0.042401500938086305,
+    "r_bert_valence": -0.10228287368985513,
+    "r_bert_arousal": -0.07070622460724578,
+    "r_spotify_valence": -0.0455041991767052,
+    "r_spotify_energy": 0.009889501202244836,
+    "enriched_genres": [
+     [
+      "metalcore",
+      7.4
+     ],
+     [
+      "death metal",
+      5.0
+     ],
+     [
+      "metal",
+      4.5
+     ]
+    ],
+    "seed_match_cos": 0.9654734185369566
+   },
+   "5": {
+    "used_by_n_genres": 3,
+    "firing": 0.11857410881801125,
+    "r_bert_valence": -0.096523075931039,
+    "r_bert_arousal": -0.21161548694017637,
+    "r_spotify_valence": -0.08709556224349232,
+    "r_spotify_energy": -0.15919593180007233,
+    "enriched_genres": [
+     [
+      "jazz",
+      3.5
+     ],
+     [
+      "country",
+      1.9
+     ],
+     [
+      "progressive metal",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.6910971320440122
+   },
+   "26": {
+    "used_by_n_genres": 2,
+    "firing": 0.11282051282051282,
+    "r_bert_valence": 0.26807277171280125,
+    "r_bert_arousal": 0.09291746626466214,
+    "r_spotify_valence": 0.24278574421925095,
+    "r_spotify_energy": -0.07115966633087627,
+    "enriched_genres": [
+     [
+      "soul",
+      1.7
+     ],
+     [
+      "pop",
+      1.6
+     ],
+     [
+      "classic rock",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.9540416561892157
+   },
+   "16": {
+    "used_by_n_genres": 2,
+    "firing": 0.10594121325828643,
+    "r_bert_valence": 0.04515581431922889,
+    "r_bert_arousal": 0.004649821581809987,
+    "r_spotify_valence": -0.025419471196938624,
+    "r_spotify_energy": -0.01327541678700791,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.4
+     ],
+     [
+      "indie rock",
+      1.4
+     ],
+     [
+      "hip hop",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.6168723253510089
+   },
+   "13": {
+    "used_by_n_genres": 2,
+    "firing": 0.10106316447779863,
+    "r_bert_valence": 0.039164204719190014,
+    "r_bert_arousal": 0.01247518659657277,
+    "r_spotify_valence": -0.021239728669232485,
+    "r_spotify_energy": -0.0584199584527327,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.5
+     ],
+     [
+      "jazz",
+      1.7
+     ],
+     [
+      "metalcore",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6595566016451049
+   },
+   "18": {
+    "used_by_n_genres": 2,
+    "firing": 0.12220137585991245,
+    "r_bert_valence": 0.4196558761096357,
+    "r_bert_arousal": 0.4355539094824918,
+    "r_spotify_valence": 0.245523289563277,
+    "r_spotify_energy": 0.1040464407121076,
+    "enriched_genres": [
+     [
+      "rap",
+      1.9
+     ],
+     [
+      "hip hop",
+      1.8
+     ],
+     [
+      "pop",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.9921480222546242
+   },
+   "27": {
+    "used_by_n_genres": 2,
+    "firing": 0.09443402126328955,
+    "r_bert_valence": 0.04955411584410815,
+    "r_bert_arousal": 0.1425954640543301,
+    "r_spotify_valence": 0.05793926034011952,
+    "r_spotify_energy": -0.018614275129502155,
+    "enriched_genres": [
+     [
+      "classic rock",
+      2.1
+     ],
+     [
+      "thrash metal",
+      2.0
+     ],
+     [
+      "soul",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.9482789302301606
+   },
+   "17": {
+    "used_by_n_genres": 2,
+    "firing": 0.10531582238899312,
+    "r_bert_valence": -0.16705362138203397,
+    "r_bert_arousal": -0.0337130784348462,
+    "r_spotify_valence": -0.09916291934204063,
+    "r_spotify_energy": 0.01226558157987712,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.3
+     ],
+     [
+      "singer-songwriter",
+      1.9
+     ],
+     [
+      "metal",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.9785654397734241
+   },
+   "3": {
+    "used_by_n_genres": 2,
+    "firing": 0.10919324577861163,
+    "r_bert_valence": 0.03428793178858181,
+    "r_bert_arousal": 0.006436195342071044,
+    "r_spotify_valence": 0.03696651539839476,
+    "r_spotify_energy": -0.019123549225037326,
+    "enriched_genres": [
+     [
+      "jazz",
+      1.5
+     ],
+     [
+      "punk",
+      1.5
+     ],
+     [
+      "classic rock",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.6374137885668345
+   },
+   "24": {
+    "used_by_n_genres": 2,
+    "firing": 0.0348968105065666,
+    "r_bert_valence": 0.004182677150210866,
+    "r_bert_arousal": -0.08277535932480116,
+    "r_spotify_valence": -0.04234495315805982,
+    "r_spotify_energy": -0.059079405612999625,
+    "enriched_genres": [
+     [
+      "death metal",
+      2.6
+     ],
+     [
+      "pop punk",
+      2.0
+     ],
+     [
+      "thrash metal",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.8095086416837581
+   },
+   "7": {
+    "used_by_n_genres": 2,
+    "firing": 0.09243277048155096,
+    "r_bert_valence": -0.2145794589151823,
+    "r_bert_arousal": 0.14581125188817826,
+    "r_spotify_valence": -0.19911675134972995,
+    "r_spotify_energy": 0.23498094352908022,
+    "enriched_genres": [
+     [
+      "death metal",
+      4.6
+     ],
+     [
+      "metal",
+      2.8
+     ],
+     [
+      "thrash metal",
+      2.7
+     ]
+    ],
+    "seed_match_cos": 0.989853127079898
+   },
+   "21": {
+    "used_by_n_genres": 1,
+    "firing": 0.09568480300187618,
+    "r_bert_valence": 0.006552922359281601,
+    "r_bert_arousal": -0.05273465470388513,
+    "r_spotify_valence": -0.042006815522159735,
+    "r_spotify_energy": -0.06656204087842113,
+    "enriched_genres": [
+     [
+      "progressive rock",
+      1.7
+     ],
+     [
+      "post-punk",
+      1.6
+     ],
+     [
+      "soul",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.620599467016394
+   },
+   "30": {
+    "used_by_n_genres": 1,
+    "firing": 0.11432145090681677,
+    "r_bert_valence": 0.006131624388841313,
+    "r_bert_arousal": -0.08304111312303164,
+    "r_spotify_valence": -0.010333789549029979,
+    "r_spotify_energy": -0.028687504604605736,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.2
+     ],
+     [
+      "jazz",
+      1.9
+     ],
+     [
+      "folk",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.5568274125285154
+   },
+   "23": {
+    "used_by_n_genres": 1,
+    "firing": 0.09568480300187618,
+    "r_bert_valence": 0.033911551628148504,
+    "r_bert_arousal": -0.01336126871240248,
+    "r_spotify_valence": 0.03640390870135655,
+    "r_spotify_energy": -0.07537374672612332,
+    "enriched_genres": [
+     [
+      "singer-songwriter",
+      1.8
+     ],
+     [
+      "post-punk",
+      1.4
+     ],
+     [
+      "classic rock",
+      1.3
+     ]
+    ],
+    "seed_match_cos": 0.6273227215758274
+   },
+   "29": {
+    "used_by_n_genres": 1,
+    "firing": 0.061163227016885556,
+    "r_bert_valence": -0.020084105901201358,
+    "r_bert_arousal": -0.014081003798628434,
+    "r_spotify_valence": 0.025445313801912627,
+    "r_spotify_energy": -0.04634845482013705,
+    "enriched_genres": [
+     [
+      "synthpop",
+      1.9
+     ],
+     [
+      "indie pop",
+      1.5
+     ],
+     [
+      "jazz",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.882055373416299
+   },
+   "22": {
+    "used_by_n_genres": 1,
+    "firing": 0.09906191369606004,
+    "r_bert_valence": 0.03704035698114333,
+    "r_bert_arousal": 0.0479460633375498,
+    "r_spotify_valence": 0.07321945405915521,
+    "r_spotify_energy": 0.039793555261463234,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      1.9
+     ],
+     [
+      "hip hop",
+      1.7
+     ],
+     [
+      "metal",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.8171532752944253
+   },
+   "11": {
+    "used_by_n_genres": 1,
+    "firing": 0.09856160100062539,
+    "r_bert_valence": 0.09588797520337286,
+    "r_bert_arousal": -0.11043977567766998,
+    "r_spotify_valence": 0.01622584947224903,
+    "r_spotify_energy": -0.04715544959391943,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.5
+     ],
+     [
+      "pop",
+      1.5
+     ],
+     [
+      "country",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.9292160841570578
+   },
+   "20": {
+    "used_by_n_genres": 1,
+    "firing": 0.06091307066916823,
+    "r_bert_valence": 0.046152003543300464,
+    "r_bert_arousal": -0.07158449353361632,
+    "r_spotify_valence": -0.06361061570807118,
+    "r_spotify_energy": -0.08904502305281269,
+    "enriched_genres": [
+     [
+      "pop punk",
+      1.7
+     ],
+     [
+      "progressive metal",
+      1.7
+     ],
+     [
+      "indie pop",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7646466728592322
+   }
+  }
+ },
+ "shared_cca_F64": {
+  "mean_r2_1_2_3": {
+   "sae": [
+    0.356,
+    0.58,
+    0.721
+   ],
+   "random_atoms": [
+    0.306,
+    0.495,
+    0.635
+   ],
+   "random_groups": [
+    0.348,
+    0.548,
+    0.696
+   ]
+  },
+  "n_live": 64,
+  "seed_stability_median_cos": 0.6898673052464206,
+  "atoms_used_by_2plus_genres": 29,
+  "n_atoms_used": 49,
+  "median_abs_r_bert_arousal_used_atoms": 0.055131698112546035,
+  "genres": {
+   "pop": {
+    "n_test": 1114,
+    "atoms": [
+     41,
+     59,
+     26
+    ],
+    "r2_1_2_3": [
+     0.269,
+     0.474,
+     0.645
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.244,
+     0.421,
+     0.564
+    ]
+   },
+   "rock": {
+    "n_test": 720,
+    "atoms": [
+     4,
+     58,
+     63
+    ],
+    "r2_1_2_3": [
+     0.383,
+     0.537,
+     0.63
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.293,
+     0.465,
+     0.65
+    ]
+   },
+   "indie rock": {
+    "n_test": 246,
+    "atoms": [
+     36,
+     20,
+     9
+    ],
+    "r2_1_2_3": [
+     0.36,
+     0.607,
+     0.761
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.424,
+     0.654,
+     0.763
+    ]
+   },
+   "electronic": {
+    "n_test": 478,
+    "atoms": [
+     10,
+     47,
+     35
+    ],
+    "r2_1_2_3": [
+     0.228,
+     0.476,
+     0.687
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.391,
+     0.52,
+     0.613
+    ]
+   },
+   "folk": {
+    "n_test": 301,
+    "atoms": [
+     19,
+     40,
+     39
+    ],
+    "r2_1_2_3": [
+     0.321,
+     0.623,
+     0.72
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.271,
+     0.436,
+     0.582
+    ]
+   },
+   "soul": {
+    "n_test": 377,
+    "atoms": [
+     28,
+     13,
+     23
+    ],
+    "r2_1_2_3": [
+     0.26,
+     0.498,
+     0.716
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.305,
+     0.524,
+     0.648
+    ]
+   },
+   "rap": {
+    "n_test": 202,
+    "atoms": [
+     50,
+     43,
+     0
+    ],
+    "r2_1_2_3": [
+     0.404,
+     0.565,
+     0.663
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.235,
+     0.458,
+     0.553
+    ]
+   },
+   "alternative rock": {
+    "n_test": 130,
+    "atoms": [
+     46,
+     56,
+     19
+    ],
+    "r2_1_2_3": [
+     0.421,
+     0.63,
+     0.736
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.202,
+     0.356,
+     0.581
+    ]
+   },
+   "classic rock": {
+    "n_test": 183,
+    "atoms": [
+     22,
+     58,
+     57
+    ],
+    "r2_1_2_3": [
+     0.385,
+     0.612,
+     0.766
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.251,
+     0.42,
+     0.542
+    ]
+   },
+   "singer-songwriter": {
+    "n_test": 164,
+    "atoms": [
+     25,
+     54,
+     23
+    ],
+    "r2_1_2_3": [
+     0.424,
+     0.609,
+     0.733
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.458,
+     0.609,
+     0.764
+    ]
+   },
+   "indie pop": {
+    "n_test": 171,
+    "atoms": [
+     20,
+     61,
+     5
+    ],
+    "r2_1_2_3": [
+     0.393,
+     0.624,
+     0.811
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.173,
+     0.369,
+     0.508
+    ]
+   },
+   "post-hardcore": {
+    "n_test": 177,
+    "atoms": [
+     51,
+     27,
+     6
+    ],
+    "r2_1_2_3": [
+     0.395,
+     0.73,
+     0.858
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.101,
+     0.192,
+     0.33
+    ]
+   },
+   "punk": {
+    "n_test": 103,
+    "atoms": [
+     17,
+     51,
+     63
+    ],
+    "r2_1_2_3": [
+     0.33,
+     0.535,
+     0.681
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.246,
+     0.486,
+     0.578
+    ]
+   },
+   "pop punk": {
+    "n_test": 85,
+    "atoms": [
+     18,
+     1,
+     37
+    ],
+    "r2_1_2_3": [
+     0.301,
+     0.498,
+     0.675
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.269,
+     0.523,
+     0.58
+    ]
+   },
+   "progressive rock": {
+    "n_test": 180,
+    "atoms": [
+     52,
+     17,
+     28
+    ],
+    "r2_1_2_3": [
+     0.285,
+     0.502,
+     0.66
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.203,
+     0.418,
+     0.555
+    ]
+   },
+   "post-punk": {
+    "n_test": 116,
+    "atoms": [
+     0,
+     51,
+     14
+    ],
+    "r2_1_2_3": [
+     0.25,
+     0.535,
+     0.656
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.377,
+     0.519,
+     0.647
+    ]
+   },
+   "hard rock": {
+    "n_test": 192,
+    "atoms": [
+     42,
+     24,
+     18
+    ],
+    "r2_1_2_3": [
+     0.326,
+     0.501,
+     0.651
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.488,
+     0.635,
+     0.79
+    ]
+   },
+   "country": {
+    "n_test": 207,
+    "atoms": [
+     44,
+     15,
+     39
+    ],
+    "r2_1_2_3": [
+     0.358,
+     0.645,
+     0.768
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.298,
+     0.473,
+     0.547
+    ]
+   },
+   "metalcore": {
+    "n_test": 48,
+    "atoms": [
+     13,
+     61,
+     21
+    ],
+    "r2_1_2_3": [
+     0.329,
+     0.488,
+     0.61
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.415,
+     0.524,
+     0.651
+    ]
+   },
+   "new wave": {
+    "n_test": 132,
+    "atoms": [
+     53,
+     0,
+     27
+    ],
+    "r2_1_2_3": [
+     0.618,
+     0.82,
+     0.908
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.529,
+     0.67,
+     0.804
+    ]
+   },
+   "synthpop": {
+    "n_test": 106,
+    "atoms": [
+     59,
+     41,
+     0
+    ],
+    "r2_1_2_3": [
+     0.363,
+     0.632,
+     0.71
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.229,
+     0.428,
+     0.646
+    ]
+   },
+   "metal": {
+    "n_test": 90,
+    "atoms": [
+     10,
+     5,
+     52
+    ],
+    "r2_1_2_3": [
+     0.423,
+     0.553,
+     0.696
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.225,
+     0.454,
+     0.798
+    ]
+   },
+   "experimental": {
+    "n_test": 123,
+    "atoms": [
+     1,
+     7,
+     14
+    ],
+    "r2_1_2_3": [
+     0.364,
+     0.585,
+     0.767
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.553,
+     0.697,
+     0.795
+    ]
+   },
+   "shoegaze": {
+    "n_test": 61,
+    "atoms": [
+     56,
+     13,
+     25
+    ],
+    "r2_1_2_3": [
+     0.299,
+     0.614,
+     0.805
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.215,
+     0.44,
+     0.592
+    ]
+   },
+   "dream pop": {
+    "n_test": 36,
+    "atoms": [
+     12,
+     2,
+     17
+    ],
+    "r2_1_2_3": [
+     0.239,
+     0.45,
+     0.606
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.237,
+     0.523,
+     0.708
+    ]
+   },
+   "death metal": {
+    "n_test": 33,
+    "atoms": [
+     11,
+     0,
+     7
+    ],
+    "r2_1_2_3": [
+     0.436,
+     0.672,
+     0.787
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.227,
+     0.414,
+     0.538
+    ]
+   },
+   "progressive metal": {
+    "n_test": 105,
+    "atoms": [
+     33,
+     57,
+     36
+    ],
+    "r2_1_2_3": [
+     0.388,
+     0.614,
+     0.724
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.266,
+     0.496,
+     0.628
+    ]
+   },
+   "jazz": {
+    "n_test": 65,
+    "atoms": [
+     44,
+     57,
+     42
+    ],
+    "r2_1_2_3": [
+     0.464,
+     0.642,
+     0.764
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.414,
+     0.708,
+     0.763
+    ]
+   },
+   "hip hop": {
+    "n_test": 54,
+    "atoms": [
+     18,
+     14,
+     2
+    ],
+    "r2_1_2_3": [
+     0.311,
+     0.548,
+     0.702
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.325,
+     0.53,
+     0.696
+    ]
+   }
+  },
+  "atoms": {
+   "0": {
+    "used_by_n_genres": 5,
+    "firing": 0.03389618511569731,
+    "r_bert_valence": 0.023539805314363428,
+    "r_bert_arousal": -0.056839855989879944,
+    "r_spotify_valence": -0.008298825863307989,
+    "r_spotify_energy": -0.07045452173958033,
+    "enriched_genres": [
+     [
+      "rap",
+      2.0
+     ],
+     [
+      "new wave",
+      2.0
+     ],
+     [
+      "thrash metal",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.779454592832421
+   },
+   "13": {
+    "used_by_n_genres": 3,
+    "firing": 0.05340838023764853,
+    "r_bert_valence": -0.01647299343276131,
+    "r_bert_arousal": 0.03759675249083156,
+    "r_spotify_valence": -0.05470952545971549,
+    "r_spotify_energy": 0.002067780937636901,
+    "enriched_genres": [
+     [
+      "metalcore",
+      2.0
+     ],
+     [
+      "shoegaze",
+      1.8
+     ],
+     [
+      "country",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7064736623312123
+   },
+   "57": {
+    "used_by_n_genres": 3,
+    "firing": 0.04940587867417136,
+    "r_bert_valence": -0.03849871717322596,
+    "r_bert_arousal": -0.14912443252363716,
+    "r_spotify_valence": -0.06552809778123213,
+    "r_spotify_energy": -0.12003837734937763,
+    "enriched_genres": [
+     [
+      "jazz",
+      4.7
+     ],
+     [
+      "progressive metal",
+      1.9
+     ],
+     [
+      "singer-songwriter",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.5500621733538258
+   },
+   "51": {
+    "used_by_n_genres": 3,
+    "firing": 0.08767979987492183,
+    "r_bert_valence": -0.2633015035667327,
+    "r_bert_arousal": 0.023228332792363714,
+    "r_spotify_valence": -0.10180515709852932,
+    "r_spotify_energy": 0.15211263364027489,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      2.4
+     ],
+     [
+      "post-hardcore",
+      2.3
+     ],
+     [
+      "punk",
+      2.1
+     ]
+    ],
+    "seed_match_cos": 0.8477819943921447
+   },
+   "17": {
+    "used_by_n_genres": 3,
+    "firing": 0.04777986241400876,
+    "r_bert_valence": -0.10199211865785797,
+    "r_bert_arousal": -0.11745651239834563,
+    "r_spotify_valence": -0.06532901415796345,
+    "r_spotify_energy": -0.02458054003097398,
+    "enriched_genres": [
+     [
+      "metalcore",
+      5.7
+     ],
+     [
+      "progressive metal",
+      4.6
+     ],
+     [
+      "metal",
+      4.0
+     ]
+    ],
+    "seed_match_cos": 0.9658021928056154
+   },
+   "18": {
+    "used_by_n_genres": 3,
+    "firing": 0.05240775484677924,
+    "r_bert_valence": 0.014439512045182507,
+    "r_bert_arousal": 0.009865024969741691,
+    "r_spotify_valence": -0.022615648909338343,
+    "r_spotify_energy": 0.040679898384283285,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.1
+     ],
+     [
+      "post-hardcore",
+      1.9
+     ],
+     [
+      "hard rock",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.6430712274679726
+   },
+   "14": {
+    "used_by_n_genres": 3,
+    "firing": 0.05590994371482176,
+    "r_bert_valence": 0.03759388959148211,
+    "r_bert_arousal": -0.010099322049675008,
+    "r_spotify_valence": 0.022973381490969225,
+    "r_spotify_energy": -0.03106473839846509,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.3
+     ],
+     [
+      "dream pop",
+      2.0
+     ],
+     [
+      "experimental",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6263539514356219
+   },
+   "41": {
+    "used_by_n_genres": 2,
+    "firing": 0.06228893058161351,
+    "r_bert_valence": 0.10381399732796978,
+    "r_bert_arousal": -0.2622874655306368,
+    "r_spotify_valence": -0.07869866872252917,
+    "r_spotify_energy": -0.2030702250564288,
+    "enriched_genres": [
+     [
+      "pop",
+      2.2
+     ],
+     [
+      "country",
+      1.5
+     ],
+     [
+      "shoegaze",
+      1.3
+     ]
+    ],
+    "seed_match_cos": 0.8361396909252992
+   },
+   "59": {
+    "used_by_n_genres": 2,
+    "firing": 0.0401500938086304,
+    "r_bert_valence": 0.09635607608547035,
+    "r_bert_arousal": -0.006961245921856602,
+    "r_spotify_valence": 0.0054007145898880525,
+    "r_spotify_energy": -0.02738737454669287,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      3.1
+     ],
+     [
+      "pop punk",
+      2.3
+     ],
+     [
+      "experimental",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.7527996722444587
+   },
+   "58": {
+    "used_by_n_genres": 2,
+    "firing": 0.03952470293933709,
+    "r_bert_valence": 0.030103387581687013,
+    "r_bert_arousal": 0.15333995486569377,
+    "r_spotify_valence": 0.05989445625568898,
+    "r_spotify_energy": 0.017701885920087573,
+    "enriched_genres": [
+     [
+      "soul",
+      2.1
+     ],
+     [
+      "pop",
+      1.9
+     ],
+     [
+      "rap",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.8613050676189244
+   },
+   "63": {
+    "used_by_n_genres": 2,
+    "firing": 0.05490931832395247,
+    "r_bert_valence": 0.008624532241028026,
+    "r_bert_arousal": 0.055131698112546035,
+    "r_spotify_valence": 0.05279735961505123,
+    "r_spotify_energy": 0.011762729628829183,
+    "enriched_genres": [
+     [
+      "punk",
+      2.3
+     ],
+     [
+      "hip hop",
+      2.0
+     ],
+     [
+      "classic rock",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.7852543701493859
+   },
+   "36": {
+    "used_by_n_genres": 2,
+    "firing": 0.05490931832395247,
+    "r_bert_valence": -0.13386117648992377,
+    "r_bert_arousal": -0.0669411423904942,
+    "r_spotify_valence": -0.18463277597931288,
+    "r_spotify_energy": 0.009492526782053812,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.9
+     ],
+     [
+      "death metal",
+      2.8
+     ],
+     [
+      "progressive rock",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.9286384964886021
+   },
+   "20": {
+    "used_by_n_genres": 2,
+    "firing": 0.03151969981238274,
+    "r_bert_valence": -0.012103271138356547,
+    "r_bert_arousal": -0.03211163661386813,
+    "r_spotify_valence": 0.007335585464878562,
+    "r_spotify_energy": -0.008914820684548555,
+    "enriched_genres": [
+     [
+      "indie pop",
+      2.8
+     ],
+     [
+      "thrash metal",
+      2.0
+     ],
+     [
+      "metalcore",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.6711033477188517
+   },
+   "10": {
+    "used_by_n_genres": 2,
+    "firing": 0.07091932457786117,
+    "r_bert_valence": -0.18488780794020224,
+    "r_bert_arousal": 0.21728903255079743,
+    "r_spotify_valence": -0.004491825833244895,
+    "r_spotify_energy": 0.1463949317498015,
+    "enriched_genres": [
+     [
+      "metal",
+      4.1
+     ],
+     [
+      "rap",
+      2.9
+     ],
+     [
+      "thrash metal",
+      2.6
+     ]
+    ],
+    "seed_match_cos": 0.9243324423283861
+   },
+   "19": {
+    "used_by_n_genres": 2,
+    "firing": 0.033270794246404,
+    "r_bert_valence": -0.001112667032933803,
+    "r_bert_arousal": -0.08625912538658624,
+    "r_spotify_valence": -0.027758026717056225,
+    "r_spotify_energy": -0.03575766331640774,
+    "enriched_genres": [
+     [
+      "folk",
+      2.2
+     ],
+     [
+      "synthpop",
+      2.0
+     ],
+     [
+      "indie rock",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6836991432465381
+   },
+   "39": {
+    "used_by_n_genres": 2,
+    "firing": 0.04777986241400876,
+    "r_bert_valence": 0.02930080146700282,
+    "r_bert_arousal": -0.039134958323219095,
+    "r_spotify_valence": -0.03207723789935938,
+    "r_spotify_energy": -0.008307940040806665,
+    "enriched_genres": [
+     [
+      "country",
+      3.4
+     ],
+     [
+      "indie pop",
+      1.5
+     ],
+     [
+      "rap",
+      1.3
+     ]
+    ],
+    "seed_match_cos": 0.6059027127958097
+   },
+   "28": {
+    "used_by_n_genres": 2,
+    "firing": 0.0283927454659162,
+    "r_bert_valence": 0.0019210585865091201,
+    "r_bert_arousal": 0.019138834887986962,
+    "r_spotify_valence": 0.008184800040452208,
+    "r_spotify_energy": -0.029549155500162527,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.6
+     ],
+     [
+      "classic rock",
+      2.3
+     ],
+     [
+      "indie rock",
+      2.1
+     ]
+    ],
+    "seed_match_cos": 0.5486525155845421
+   },
+   "23": {
+    "used_by_n_genres": 2,
+    "firing": 0.0616635397123202,
+    "r_bert_valence": 0.20058342068220492,
+    "r_bert_arousal": 0.0908884849466574,
+    "r_spotify_valence": 0.22714555906436337,
+    "r_spotify_energy": -0.0703405229557707,
+    "enriched_genres": [
+     [
+      "soul",
+      2.1
+     ],
+     [
+      "indie pop",
+      1.4
+     ],
+     [
+      "dream pop",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.9459786485833482
+   },
+   "56": {
+    "used_by_n_genres": 2,
+    "firing": 0.04365228267667292,
+    "r_bert_valence": -0.07788983232858974,
+    "r_bert_arousal": 0.06737098725916563,
+    "r_spotify_valence": 0.005559467972560553,
+    "r_spotify_energy": 0.08648749224381232,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      3.2
+     ],
+     [
+      "dream pop",
+      2.5
+     ],
+     [
+      "pop punk",
+      2.2
+     ]
+    ],
+    "seed_match_cos": 0.7061619363909611
+   },
+   "25": {
+    "used_by_n_genres": 2,
+    "firing": 0.05265791119449656,
+    "r_bert_valence": -0.06316457060570328,
+    "r_bert_arousal": -0.022391966410989693,
+    "r_spotify_valence": -0.017320162705715434,
+    "r_spotify_energy": 0.009747788848114626,
+    "enriched_genres": [
+     [
+      "dream pop",
+      3.2
+     ],
+     [
+      "singer-songwriter",
+      2.2
+     ],
+     [
+      "shoegaze",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.6072536670422413
+   },
+   "61": {
+    "used_by_n_genres": 2,
+    "firing": 0.02689180737961226,
+    "r_bert_valence": -0.02270364257923598,
+    "r_bert_arousal": -0.1161014294586542,
+    "r_spotify_valence": -0.04732605578905193,
+    "r_spotify_energy": -0.07896608694185857,
+    "enriched_genres": [
+     [
+      "jazz",
+      4.0
+     ],
+     [
+      "indie pop",
+      2.0
+     ],
+     [
+      "progressive rock",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.603229593227759
+   },
+   "5": {
+    "used_by_n_genres": 2,
+    "firing": 0.04527829893683552,
+    "r_bert_valence": -0.05407854797779798,
+    "r_bert_arousal": -0.0839173938717193,
+    "r_spotify_valence": -0.08223833574982495,
+    "r_spotify_energy": -0.07814403843417154,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      4.1
+     ],
+     [
+      "jazz",
+      2.7
+     ],
+     [
+      "progressive metal",
+      2.3
+     ]
+    ],
+    "seed_match_cos": 0.6507101393689366
+   },
+   "27": {
+    "used_by_n_genres": 2,
+    "firing": 0.043777360850531584,
+    "r_bert_valence": 0.08875331423103837,
+    "r_bert_arousal": 0.03756811926971403,
+    "r_spotify_valence": 0.017366979283681454,
+    "r_spotify_energy": 0.0251505543160553,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      4.3
+     ],
+     [
+      "electronic",
+      1.4
+     ],
+     [
+      "pop punk",
+      1.3
+     ]
+    ],
+    "seed_match_cos": 0.9942090566101845
+   },
+   "1": {
+    "used_by_n_genres": 2,
+    "firing": 0.05190744215134459,
+    "r_bert_valence": -0.02984961446244326,
+    "r_bert_arousal": -0.0454960311966481,
+    "r_spotify_valence": -0.09511128949329783,
+    "r_spotify_energy": 0.04101116657692248,
+    "enriched_genres": [
+     [
+      "pop punk",
+      2.9
+     ],
+     [
+      "thrash metal",
+      2.4
+     ],
+     [
+      "death metal",
+      2.3
+     ]
+    ],
+    "seed_match_cos": 0.8429860190770156
+   },
+   "52": {
+    "used_by_n_genres": 2,
+    "firing": 0.05853658536585366,
+    "r_bert_valence": 0.09566213419887236,
+    "r_bert_arousal": -0.01914517420228195,
+    "r_spotify_valence": 0.03772587131321054,
+    "r_spotify_energy": -0.0083819103565749,
+    "enriched_genres": [
+     [
+      "progressive rock",
+      2.3
+     ],
+     [
+      "experimental",
+      1.8
+     ],
+     [
+      "hip hop",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6508870200441227
+   },
+   "42": {
+    "used_by_n_genres": 2,
+    "firing": 0.039399624765478425,
+    "r_bert_valence": 0.033340276578682417,
+    "r_bert_arousal": 0.0534376299532208,
+    "r_spotify_valence": 0.018495439975217947,
+    "r_spotify_energy": -0.00407328076207353,
+    "enriched_genres": [
+     [
+      "classic rock",
+      2.5
+     ],
+     [
+      "hip hop",
+      2.4
+     ],
+     [
+      "jazz",
+      2.3
+     ]
+    ],
+    "seed_match_cos": 0.5986084602593986
+   },
+   "44": {
+    "used_by_n_genres": 2,
+    "firing": 0.04465290806754221,
+    "r_bert_valence": -0.007455356591644749,
+    "r_bert_arousal": -0.053765099456838696,
+    "r_spotify_valence": -0.016090659495486048,
+    "r_spotify_energy": -0.008892272706056803,
+    "enriched_genres": [
+     [
+      "jazz",
+      4.5
+     ],
+     [
+      "country",
+      2.8
+     ],
+     [
+      "dream pop",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.6685130712925329
+   },
+   "7": {
+    "used_by_n_genres": 2,
+    "firing": 0.08905565978736711,
+    "r_bert_valence": -0.21468718372672102,
+    "r_bert_arousal": 0.15820754328221115,
+    "r_spotify_valence": -0.19219513461802942,
+    "r_spotify_energy": 0.2386993492370299,
+    "enriched_genres": [
+     [
+      "death metal",
+      4.4
+     ],
+     [
+      "metal",
+      3.0
+     ],
+     [
+      "thrash metal",
+      2.8
+     ]
+    ],
+    "seed_match_cos": 0.9919929480797137
+   },
+   "2": {
+    "used_by_n_genres": 2,
+    "firing": 0.04527829893683552,
+    "r_bert_valence": -0.015645417128707602,
+    "r_bert_arousal": -0.003696117818283915,
+    "r_spotify_valence": 0.0039025927109790646,
+    "r_spotify_energy": 0.011180143831147713,
+    "enriched_genres": [
+     [
+      "dream pop",
+      5.5
+     ],
+     [
+      "hip hop",
+      2.5
+     ],
+     [
+      "shoegaze",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.6207042592566338
+   },
+   "26": {
+    "used_by_n_genres": 1,
+    "firing": 0.045403377110694185,
+    "r_bert_valence": -0.008017436922065267,
+    "r_bert_arousal": 0.0932530886273426,
+    "r_spotify_valence": 0.05270108860611668,
+    "r_spotify_energy": 0.06461293145333197,
+    "enriched_genres": [
+     [
+      "punk",
+      1.9
+     ],
+     [
+      "shoegaze",
+      1.8
+     ],
+     [
+      "post-punk",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6319537067791994
+   },
+   "4": {
+    "used_by_n_genres": 1,
+    "firing": 0.04803001876172608,
+    "r_bert_valence": -0.02802948698378599,
+    "r_bert_arousal": 0.012329126072019535,
+    "r_spotify_valence": 0.04721187338629928,
+    "r_spotify_energy": 0.04554471734366156,
+    "enriched_genres": [
+     [
+      "rock",
+      1.7
+     ],
+     [
+      "post-punk",
+      1.4
+     ],
+     [
+      "hard rock",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.7085305036193265
+   },
+   "9": {
+    "used_by_n_genres": 1,
+    "firing": 0.047029393370856785,
+    "r_bert_valence": -0.02529132443098821,
+    "r_bert_arousal": 0.05647650231271475,
+    "r_spotify_valence": 0.011510687225799072,
+    "r_spotify_energy": 0.036614205409886524,
+    "enriched_genres": [
+     [
+      "indie rock",
+      2.6
+     ],
+     [
+      "post-punk",
+      2.6
+     ],
+     [
+      "pop punk",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.657653088938839
+   },
+   "47": {
+    "used_by_n_genres": 1,
+    "firing": 0.03014383989993746,
+    "r_bert_valence": 0.04120281391705003,
+    "r_bert_arousal": -0.07452719260742502,
+    "r_spotify_valence": -0.024257472865626004,
+    "r_spotify_energy": -0.010536721232900458,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      3.5
+     ],
+     [
+      "thrash metal",
+      2.1
+     ],
+     [
+      "new wave",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.6900941974935477
+   },
+   "35": {
+    "used_by_n_genres": 1,
+    "firing": 0.04652908067542214,
+    "r_bert_valence": 0.18566363820162202,
+    "r_bert_arousal": 0.06508809069526482,
+    "r_spotify_valence": 0.10300444138375806,
+    "r_spotify_energy": -0.007007533388458706,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.4
+     ],
+     [
+      "pop",
+      1.9
+     ],
+     [
+      "soul",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.7118289546138143
+   },
+   "40": {
+    "used_by_n_genres": 1,
+    "firing": 0.05178236397748593,
+    "r_bert_valence": 0.011517586812600055,
+    "r_bert_arousal": 0.03876910048042088,
+    "r_spotify_valence": 0.022513812562476698,
+    "r_spotify_energy": 0.04790565264305089,
+    "enriched_genres": [
+     [
+      "shoegaze",
+      2.2
+     ],
+     [
+      "new wave",
+      2.0
+     ],
+     [
+      "folk",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.7947349832295469
+   },
+   "50": {
+    "used_by_n_genres": 1,
+    "firing": 0.04602876797998749,
+    "r_bert_valence": 0.055953180017795645,
+    "r_bert_arousal": 0.00846964793517267,
+    "r_spotify_valence": -0.0033705726296591283,
+    "r_spotify_energy": -0.03029026087607116,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.4
+     ],
+     [
+      "dream pop",
+      2.4
+     ],
+     [
+      "rap",
+      2.4
+     ]
+    ],
+    "seed_match_cos": 0.6565493769328882
+   },
+   "43": {
+    "used_by_n_genres": 1,
+    "firing": 0.10419011882426517,
+    "r_bert_valence": 0.3920309851690568,
+    "r_bert_arousal": 0.4322197839989434,
+    "r_spotify_valence": 0.22169165913164948,
+    "r_spotify_energy": 0.0929783665358164,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.5
+     ],
+     [
+      "rap",
+      1.8
+     ],
+     [
+      "pop",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.9749981623637722
+   },
+   "46": {
+    "used_by_n_genres": 1,
+    "firing": 0.05178236397748593,
+    "r_bert_valence": -0.11132158296489846,
+    "r_bert_arousal": 0.02728366831212205,
+    "r_spotify_valence": -0.02176201074752,
+    "r_spotify_energy": 0.07038648075303902,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      3.4
+     ],
+     [
+      "post-hardcore",
+      1.7
+     ],
+     [
+      "rock",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.7283315445787929
+   },
+   "22": {
+    "used_by_n_genres": 1,
+    "firing": 0.05703564727954972,
+    "r_bert_valence": 0.008435718350564114,
+    "r_bert_arousal": 0.041658007101693324,
+    "r_spotify_valence": 0.05752446151723849,
+    "r_spotify_energy": 0.018110781491276918,
+    "enriched_genres": [
+     [
+      "classic rock",
+      2.4
+     ],
+     [
+      "shoegaze",
+      1.7
+     ],
+     [
+      "progressive metal",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.5860575328137905
+   },
+   "54": {
+    "used_by_n_genres": 1,
+    "firing": 0.0391494684177611,
+    "r_bert_valence": -0.09767932816036708,
+    "r_bert_arousal": 0.025540331516538797,
+    "r_spotify_valence": -0.06496938376644758,
+    "r_spotify_energy": 0.06971151341756152,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      3.2
+     ],
+     [
+      "death metal",
+      3.1
+     ],
+     [
+      "post-punk",
+      2.9
+     ]
+    ],
+    "seed_match_cos": 0.78689196035494
+   },
+   "6": {
+    "used_by_n_genres": 1,
+    "firing": 0.0541588492808005,
+    "r_bert_valence": -0.03184801363725852,
+    "r_bert_arousal": 0.1280991688195746,
+    "r_spotify_valence": 0.07180849374923329,
+    "r_spotify_energy": 0.09062002504060755,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      1.7
+     ],
+     [
+      "death metal",
+      1.7
+     ],
+     [
+      "experimental",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6733923318461421
+   },
+   "37": {
+    "used_by_n_genres": 1,
+    "firing": 0.04040025015634772,
+    "r_bert_valence": -0.012577188908773997,
+    "r_bert_arousal": -0.02523858462609626,
+    "r_spotify_valence": 0.0017047487579544124,
+    "r_spotify_energy": -0.02444059288297716,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      4.6
+     ],
+     [
+      "metalcore",
+      2.6
+     ],
+     [
+      "progressive metal",
+      2.4
+     ]
+    ],
+    "seed_match_cos": 0.7957597842205482
+   },
+   "24": {
+    "used_by_n_genres": 1,
+    "firing": 0.041901188242651655,
+    "r_bert_valence": -0.040742277413717484,
+    "r_bert_arousal": 0.10043962376626027,
+    "r_spotify_valence": 0.03144564949442143,
+    "r_spotify_energy": 0.07047764548963704,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      3.0
+     ],
+     [
+      "post-hardcore",
+      2.8
+     ],
+     [
+      "dream pop",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.7394677881034033
+   },
+   "15": {
+    "used_by_n_genres": 1,
+    "firing": 0.042401500938086305,
+    "r_bert_valence": 0.013570066516014593,
+    "r_bert_arousal": -0.08924679343921936,
+    "r_spotify_valence": -0.03567947486760235,
+    "r_spotify_energy": -0.0409408735146897,
+    "enriched_genres": [
+     [
+      "post-punk",
+      2.8
+     ],
+     [
+      "hip hop",
+      2.2
+     ],
+     [
+      "death metal",
+      2.1
+     ]
+    ],
+    "seed_match_cos": 0.6725249438656182
+   },
+   "21": {
+    "used_by_n_genres": 1,
+    "firing": 0.05128205128205128,
+    "r_bert_valence": 0.05479927534551413,
+    "r_bert_arousal": -0.010787353309381542,
+    "r_spotify_valence": -0.007910568396878082,
+    "r_spotify_energy": -0.08219725915214737,
+    "enriched_genres": [
+     [
+      "metalcore",
+      2.0
+     ],
+     [
+      "soul",
+      1.6
+     ],
+     [
+      "new wave",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.8424973721957048
+   },
+   "53": {
+    "used_by_n_genres": 1,
+    "firing": 0.03602251407129456,
+    "r_bert_valence": 0.01954277968065692,
+    "r_bert_arousal": -0.1127826876939867,
+    "r_spotify_valence": -0.06665707961923599,
+    "r_spotify_energy": -0.14337957570654783,
+    "enriched_genres": [
+     [
+      "new wave",
+      3.2
+     ],
+     [
+      "rap",
+      2.3
+     ],
+     [
+      "synthpop",
+      2.1
+     ]
+    ],
+    "seed_match_cos": 0.6618087879621094
+   },
+   "12": {
+    "used_by_n_genres": 1,
+    "firing": 0.037773608505315824,
+    "r_bert_valence": 0.02768093645815496,
+    "r_bert_arousal": 0.022043808277598727,
+    "r_spotify_valence": 0.05955678097757905,
+    "r_spotify_energy": 0.0014904121220868567,
+    "enriched_genres": [
+     [
+      "dream pop",
+      3.7
+     ],
+     [
+      "experimental",
+      1.9
+     ],
+     [
+      "jazz",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7340046460333016
+   },
+   "11": {
+    "used_by_n_genres": 1,
+    "firing": 0.04052532833020638,
+    "r_bert_valence": -0.0006835836441123998,
+    "r_bert_arousal": -0.09664084548357069,
+    "r_spotify_valence": -0.022924470315633293,
+    "r_spotify_energy": -0.036834029740592376,
+    "enriched_genres": [
+     [
+      "new wave",
+      2.4
+     ],
+     [
+      "dream pop",
+      2.1
+     ],
+     [
+      "shoegaze",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.580533774984701
+   },
+   "33": {
+    "used_by_n_genres": 1,
+    "firing": 0.02864290181363352,
+    "r_bert_valence": 0.003998267722587314,
+    "r_bert_arousal": -0.1095906803816091,
+    "r_spotify_valence": -0.07785197095022815,
+    "r_spotify_energy": -0.05480471519276327,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.7
+     ],
+     [
+      "metalcore",
+      2.2
+     ],
+     [
+      "folk",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.5966866264724302
+   }
+  }
+ },
+ "lyrics_pca_F32": {
+  "mean_r2_1_2_3": {
+   "sae": [
+    0.29,
+    0.441,
+    0.533
+   ],
+   "random_atoms": [
+    0.252,
+    0.427,
+    0.526
+   ],
+   "random_groups": [
+    0.297,
+    0.438,
+    0.544
+   ]
+  },
+  "n_live": 32,
+  "seed_stability_median_cos": 0.7221261032195718,
+  "atoms_used_by_2plus_genres": 22,
+  "n_atoms_used": 30,
+  "median_abs_r_bert_arousal_used_atoms": 0.08246191921829049,
+  "genres": {
+   "pop": {
+    "n_test": 1114,
+    "atoms": [
+     18,
+     12,
+     17
+    ],
+    "r2_1_2_3": [
+     0.387,
+     0.455,
+     0.526
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.335,
+     0.608,
+     0.693
+    ]
+   },
+   "rock": {
+    "n_test": 720,
+    "atoms": [
+     26,
+     28,
+     9
+    ],
+    "r2_1_2_3": [
+     0.403,
+     0.577,
+     0.661
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.385,
+     0.563,
+     0.624
+    ]
+   },
+   "indie rock": {
+    "n_test": 246,
+    "atoms": [
+     31,
+     30,
+     27
+    ],
+    "r2_1_2_3": [
+     0.355,
+     0.611,
+     0.73
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.282,
+     0.503,
+     0.582
+    ]
+   },
+   "electronic": {
+    "n_test": 478,
+    "atoms": [
+     28,
+     7,
+     8
+    ],
+    "r2_1_2_3": [
+     0.29,
+     0.653,
+     0.766
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.247,
+     0.463,
+     0.597
+    ]
+   },
+   "folk": {
+    "n_test": 301,
+    "atoms": [
+     2,
+     4,
+     17
+    ],
+    "r2_1_2_3": [
+     0.35,
+     0.469,
+     0.545
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.31,
+     0.394,
+     0.466
+    ]
+   },
+   "soul": {
+    "n_test": 377,
+    "atoms": [
+     3,
+     8,
+     9
+    ],
+    "r2_1_2_3": [
+     0.267,
+     0.362,
+     0.42
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.455,
+     0.686,
+     0.756
+    ]
+   },
+   "rap": {
+    "n_test": 202,
+    "atoms": [
+     9,
+     10,
+     23
+    ],
+    "r2_1_2_3": [
+     0.319,
+     0.462,
+     0.567
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.184,
+     0.311,
+     0.499
+    ]
+   },
+   "alternative rock": {
+    "n_test": 130,
+    "atoms": [
+     28,
+     11,
+     26
+    ],
+    "r2_1_2_3": [
+     0.314,
+     0.427,
+     0.499
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.082,
+     0.161,
+     0.247
+    ]
+   },
+   "classic rock": {
+    "n_test": 183,
+    "atoms": [
+     20,
+     14,
+     2
+    ],
+    "r2_1_2_3": [
+     0.182,
+     0.245,
+     0.296
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.17,
+     0.277,
+     0.312
+    ]
+   },
+   "singer-songwriter": {
+    "n_test": 164,
+    "atoms": [
+     26,
+     12,
+     22
+    ],
+    "r2_1_2_3": [
+     0.26,
+     0.411,
+     0.531
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.378,
+     0.561,
+     0.669
+    ]
+   },
+   "indie pop": {
+    "n_test": 171,
+    "atoms": [
+     22,
+     30,
+     25
+    ],
+    "r2_1_2_3": [
+     0.185,
+     0.321,
+     0.408
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.317,
+     0.453,
+     0.51
+    ]
+   },
+   "post-hardcore": {
+    "n_test": 177,
+    "atoms": [
+     31,
+     19,
+     1
+    ],
+    "r2_1_2_3": [
+     0.252,
+     0.442,
+     0.598
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.185,
+     0.257,
+     0.354
+    ]
+   },
+   "punk": {
+    "n_test": 103,
+    "atoms": [
+     0,
+     12,
+     26
+    ],
+    "r2_1_2_3": [
+     0.134,
+     0.297,
+     0.432
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.261,
+     0.426,
+     0.553
+    ]
+   },
+   "pop punk": {
+    "n_test": 85,
+    "atoms": [
+     9,
+     11,
+     2
+    ],
+    "r2_1_2_3": [
+     0.351,
+     0.602,
+     0.733
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.275,
+     0.43,
+     0.579
+    ]
+   },
+   "progressive rock": {
+    "n_test": 180,
+    "atoms": [
+     12,
+     22,
+     21
+    ],
+    "r2_1_2_3": [
+     0.223,
+     0.417,
+     0.563
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.279,
+     0.569,
+     0.646
+    ]
+   },
+   "post-punk": {
+    "n_test": 116,
+    "atoms": [
+     19,
+     26,
+     21
+    ],
+    "r2_1_2_3": [
+     0.365,
+     0.477,
+     0.538
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.174,
+     0.401,
+     0.582
+    ]
+   },
+   "hard rock": {
+    "n_test": 192,
+    "atoms": [
+     11,
+     8,
+     2
+    ],
+    "r2_1_2_3": [
+     0.351,
+     0.574,
+     0.698
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.219,
+     0.377,
+     0.483
+    ]
+   },
+   "country": {
+    "n_test": 207,
+    "atoms": [
+     15,
+     2,
+     4
+    ],
+    "r2_1_2_3": [
+     0.272,
+     0.515,
+     0.595
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.107,
+     0.18,
+     0.227
+    ]
+   },
+   "metalcore": {
+    "n_test": 48,
+    "atoms": [
+     22,
+     29,
+     15
+    ],
+    "r2_1_2_3": [
+     0.407,
+     0.668,
+     0.766
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.259,
+     0.442,
+     0.556
+    ]
+   },
+   "new wave": {
+    "n_test": 132,
+    "atoms": [
+     19,
+     29,
+     10
+    ],
+    "r2_1_2_3": [
+     0.318,
+     0.428,
+     0.481
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.208,
+     0.384,
+     0.51
+    ]
+   },
+   "synthpop": {
+    "n_test": 106,
+    "atoms": [
+     23,
+     13,
+     28
+    ],
+    "r2_1_2_3": [
+     0.131,
+     0.184,
+     0.247
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.229,
+     0.495,
+     0.669
+    ]
+   },
+   "metal": {
+    "n_test": 90,
+    "atoms": [
+     31,
+     15,
+     4
+    ],
+    "r2_1_2_3": [
+     0.261,
+     0.399,
+     0.479
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.284,
+     0.327,
+     0.392
+    ]
+   },
+   "experimental": {
+    "n_test": 123,
+    "atoms": [
+     5,
+     15,
+     12
+    ],
+    "r2_1_2_3": [
+     0.272,
+     0.396,
+     0.468
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.241,
+     0.405,
+     0.461
+    ]
+   },
+   "shoegaze": {
+    "n_test": 61,
+    "atoms": [
+     20,
+     9,
+     2
+    ],
+    "r2_1_2_3": [
+     0.36,
+     0.419,
+     0.446
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.179,
+     0.397,
+     0.495
+    ]
+   },
+   "dream pop": {
+    "n_test": 36,
+    "atoms": [
+     14,
+     22,
+     11
+    ],
+    "r2_1_2_3": [
+     0.133,
+     0.238,
+     0.376
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.274,
+     0.447,
+     0.54
+    ]
+   },
+   "death metal": {
+    "n_test": 33,
+    "atoms": [
+     19,
+     15,
+     0
+    ],
+    "r2_1_2_3": [
+     0.489,
+     0.582,
+     0.654
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.23,
+     0.357,
+     0.491
+    ]
+   },
+   "progressive metal": {
+    "n_test": 105,
+    "atoms": [
+     20,
+     29,
+     0
+    ],
+    "r2_1_2_3": [
+     0.357,
+     0.431,
+     0.484
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.286,
+     0.56,
+     0.661
+    ]
+   },
+   "jazz": {
+    "n_test": 65,
+    "atoms": [
+     3,
+     30,
+     15
+    ],
+    "r2_1_2_3": [
+     0.272,
+     0.431,
+     0.548
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.239,
+     0.586,
+     0.691
+    ]
+   },
+   "hip hop": {
+    "n_test": 54,
+    "atoms": [
+     6,
+     15,
+     11
+    ],
+    "r2_1_2_3": [
+     0.158,
+     0.285,
+     0.382
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.234,
+     0.358,
+     0.413
+    ]
+   }
+  },
+  "atoms": {
+   "15": {
+    "used_by_n_genres": 7,
+    "firing": 0.10419011882426517,
+    "r_bert_valence": -0.066890523548893,
+    "r_bert_arousal": 0.0174723120189743,
+    "r_spotify_valence": -0.044312741990992124,
+    "r_spotify_energy": 0.02363971389613005,
+    "enriched_genres": [
+     [
+      "death metal",
+      3.8
+     ],
+     [
+      "thrash metal",
+      3.0
+     ],
+     [
+      "metal",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.6917232892336326
+   },
+   "2": {
+    "used_by_n_genres": 6,
+    "firing": 0.10231394621638525,
+    "r_bert_valence": 0.18299472120066376,
+    "r_bert_arousal": -0.10823162100872713,
+    "r_spotify_valence": -0.016226835741529912,
+    "r_spotify_energy": -0.04431554770233112,
+    "enriched_genres": [
+     [
+      "death metal",
+      1.8
+     ],
+     [
+      "folk",
+      1.6
+     ],
+     [
+      "classic rock",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.6645526992380466
+   },
+   "12": {
+    "used_by_n_genres": 5,
+    "firing": 0.0734208880550344,
+    "r_bert_valence": 0.047040869313206266,
+    "r_bert_arousal": -0.016134617972931167,
+    "r_spotify_valence": -0.030499678397139345,
+    "r_spotify_energy": -0.03648515842943152,
+    "enriched_genres": [
+     [
+      "dream pop",
+      1.9
+     ],
+     [
+      "pop punk",
+      1.8
+     ],
+     [
+      "experimental",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.9527649225326927
+   },
+   "26": {
+    "used_by_n_genres": 5,
+    "firing": 0.10544090056285178,
+    "r_bert_valence": -0.24862777748940032,
+    "r_bert_arousal": 0.22691175313387033,
+    "r_spotify_valence": -0.014372064717996005,
+    "r_spotify_energy": 0.12144180461279855,
+    "enriched_genres": [
+     [
+      "metal",
+      2.1
+     ],
+     [
+      "experimental",
+      1.9
+     ],
+     [
+      "death metal",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.7096860145604535
+   },
+   "9": {
+    "used_by_n_genres": 5,
+    "firing": 0.06804252657911194,
+    "r_bert_valence": 0.1073671482965146,
+    "r_bert_arousal": 0.11198645568123602,
+    "r_spotify_valence": 0.0835276550428641,
+    "r_spotify_energy": 0.029747391133626993,
+    "enriched_genres": [
+     [
+      "rap",
+      2.8
+     ],
+     [
+      "classic rock",
+      1.6
+     ],
+     [
+      "shoegaze",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.6023816857474364
+   },
+   "11": {
+    "used_by_n_genres": 5,
+    "firing": 0.07967479674796749,
+    "r_bert_valence": -0.009089915929012779,
+    "r_bert_arousal": -0.036283343568702935,
+    "r_spotify_valence": -0.011621141112135691,
+    "r_spotify_energy": -0.03053358595040528,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.4
+     ],
+     [
+      "hard rock",
+      1.9
+     ],
+     [
+      "hip hop",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7107824741252402
+   },
+   "22": {
+    "used_by_n_genres": 5,
+    "firing": 0.07529706066291432,
+    "r_bert_valence": 0.11679686863745561,
+    "r_bert_arousal": 0.06832413673188595,
+    "r_spotify_valence": 0.055169578759691223,
+    "r_spotify_energy": -0.01861080457756966,
+    "enriched_genres": [
+     [
+      "progressive rock",
+      1.7
+     ],
+     [
+      "metalcore",
+      1.7
+     ],
+     [
+      "progressive metal",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.6858599346450563
+   },
+   "28": {
+    "used_by_n_genres": 4,
+    "firing": 0.05428392745465916,
+    "r_bert_valence": -0.09209974928609375,
+    "r_bert_arousal": 0.07292754977778836,
+    "r_spotify_valence": -0.03946182946296257,
+    "r_spotify_energy": 0.04199764567273817,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      2.6
+     ],
+     [
+      "thrash metal",
+      2.3
+     ],
+     [
+      "new wave",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.5725191057655257
+   },
+   "19": {
+    "used_by_n_genres": 4,
+    "firing": 0.11269543464665416,
+    "r_bert_valence": -0.06594040043802639,
+    "r_bert_arousal": -0.08085725831763409,
+    "r_spotify_valence": -0.055859720449970576,
+    "r_spotify_energy": -0.01938135398744298,
+    "enriched_genres": [
+     [
+      "death metal",
+      3.5
+     ],
+     [
+      "post-punk",
+      2.1
+     ],
+     [
+      "new wave",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.9115074919624813
+   },
+   "31": {
+    "used_by_n_genres": 3,
+    "firing": 0.07454659161976235,
+    "r_bert_valence": 0.07908334307347814,
+    "r_bert_arousal": 0.0900979971314663,
+    "r_spotify_valence": 0.05105247315021626,
+    "r_spotify_energy": 0.013609999793825166,
+    "enriched_genres": [
+     [
+      "post-hardcore",
+      2.0
+     ],
+     [
+      "thrash metal",
+      1.7
+     ],
+     [
+      "indie rock",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6557391185671988
+   },
+   "30": {
+    "used_by_n_genres": 3,
+    "firing": 0.09893683552220138,
+    "r_bert_valence": 0.061202179256007495,
+    "r_bert_arousal": -0.28463899451226427,
+    "r_spotify_valence": -0.03230955815955951,
+    "r_spotify_energy": -0.10060999480556158,
+    "enriched_genres": [
+     [
+      "jazz",
+      2.8
+     ],
+     [
+      "indie pop",
+      1.8
+     ],
+     [
+      "dream pop",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6399747231285802
+   },
+   "8": {
+    "used_by_n_genres": 3,
+    "firing": 0.06541588492808005,
+    "r_bert_valence": 0.0033160436070099122,
+    "r_bert_arousal": 0.05268993349730934,
+    "r_spotify_valence": 0.060367500236719954,
+    "r_spotify_energy": 0.00466549578420901,
+    "enriched_genres": [
+     [
+      "hard rock",
+      1.8
+     ],
+     [
+      "dream pop",
+      1.7
+     ],
+     [
+      "new wave",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7417163087152643
+   },
+   "4": {
+    "used_by_n_genres": 3,
+    "firing": 0.12970606629143214,
+    "r_bert_valence": -0.19421202546970912,
+    "r_bert_arousal": -0.25359421029338997,
+    "r_spotify_valence": -0.0017531717622842698,
+    "r_spotify_energy": -0.04379277487891223,
+    "enriched_genres": [
+     [
+      "country",
+      1.8
+     ],
+     [
+      "singer-songwriter",
+      1.8
+     ],
+     [
+      "pop punk",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.8418772149542693
+   },
+   "20": {
+    "used_by_n_genres": 3,
+    "firing": 0.10794246404002501,
+    "r_bert_valence": -0.024723856100407306,
+    "r_bert_arousal": -0.05149127515633038,
+    "r_spotify_valence": -0.07776941629704244,
+    "r_spotify_energy": -0.0327482644410464,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.6
+     ],
+     [
+      "hip hop",
+      2.4
+     ],
+     [
+      "shoegaze",
+      2.3
+     ]
+    ],
+    "seed_match_cos": 0.7292557854753788
+   },
+   "0": {
+    "used_by_n_genres": 3,
+    "firing": 0.05666041275797373,
+    "r_bert_valence": -0.06621085369324059,
+    "r_bert_arousal": -0.19534001103362383,
+    "r_spotify_valence": 0.020040245519822225,
+    "r_spotify_energy": -0.053844429202415584,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.9
+     ],
+     [
+      "punk",
+      2.2
+     ],
+     [
+      "thrash metal",
+      2.2
+     ]
+    ],
+    "seed_match_cos": 0.7071588404319528
+   },
+   "29": {
+    "used_by_n_genres": 3,
+    "firing": 0.12220137585991245,
+    "r_bert_valence": -0.1163894403061951,
+    "r_bert_arousal": -0.03799639313722551,
+    "r_spotify_valence": -0.04269917211247216,
+    "r_spotify_energy": -0.006297974241349369,
+    "enriched_genres": [
+     [
+      "metal",
+      1.9
+     ],
+     [
+      "progressive metal",
+      1.8
+     ],
+     [
+      "jazz",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.7149964209637649
+   },
+   "17": {
+    "used_by_n_genres": 2,
+    "firing": 0.08042526579111944,
+    "r_bert_valence": -0.21278296759899104,
+    "r_bert_arousal": -0.07283487107877483,
+    "r_spotify_valence": -0.027166112015682226,
+    "r_spotify_energy": -0.016622120438403436,
+    "enriched_genres": [
+     [
+      "hard rock",
+      1.6
+     ],
+     [
+      "folk",
+      1.5
+     ],
+     [
+      "progressive metal",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.8774894205479699
+   },
+   "3": {
+    "used_by_n_genres": 2,
+    "firing": 0.0675422138836773,
+    "r_bert_valence": 0.11612356641947408,
+    "r_bert_arousal": 0.11293800934147054,
+    "r_spotify_valence": 0.0218436383100165,
+    "r_spotify_energy": 0.02741902740819056,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      1.9
+     ],
+     [
+      "soul",
+      1.7
+     ],
+     [
+      "jazz",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7718040627457624
+   },
+   "10": {
+    "used_by_n_genres": 2,
+    "firing": 0.06278924327704816,
+    "r_bert_valence": 0.2176690010695903,
+    "r_bert_arousal": 0.044912038302652536,
+    "r_spotify_valence": 0.04728914321686316,
+    "r_spotify_energy": -0.07640242034090072,
+    "enriched_genres": [
+     [
+      "new wave",
+      1.6
+     ],
+     [
+      "post-punk",
+      1.5
+     ],
+     [
+      "rap",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.9133758550418689
+   },
+   "23": {
+    "used_by_n_genres": 2,
+    "firing": 0.0933083176985616,
+    "r_bert_valence": 0.1406384458318179,
+    "r_bert_arousal": -0.21753489269718446,
+    "r_spotify_valence": -0.0842696087658944,
+    "r_spotify_energy": -0.08073381536974608,
+    "enriched_genres": [
+     [
+      "progressive rock",
+      1.7
+     ],
+     [
+      "jazz",
+      1.6
+     ],
+     [
+      "metalcore",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7650284285774671
+   },
+   "14": {
+    "used_by_n_genres": 2,
+    "firing": 0.0691682301438399,
+    "r_bert_valence": 0.15993176113712934,
+    "r_bert_arousal": -0.08657135738485593,
+    "r_spotify_valence": 0.030289248778244373,
+    "r_spotify_energy": -0.054862081638480956,
+    "enriched_genres": [
+     [
+      "dream pop",
+      3.2
+     ],
+     [
+      "shoegaze",
+      1.9
+     ],
+     [
+      "classic rock",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6671050886586072
+   },
+   "21": {
+    "used_by_n_genres": 2,
+    "firing": 0.09731081926203877,
+    "r_bert_valence": 0.04818698227679491,
+    "r_bert_arousal": -0.055904182980631226,
+    "r_spotify_valence": -0.008492321569465375,
+    "r_spotify_energy": -0.013194711836034581,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.0
+     ],
+     [
+      "progressive rock",
+      1.7
+     ],
+     [
+      "synthpop",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6005377397928572
+   },
+   "18": {
+    "used_by_n_genres": 1,
+    "firing": 0.11557223264540338,
+    "r_bert_valence": 0.3193731629132522,
+    "r_bert_arousal": -0.20939231315800252,
+    "r_spotify_valence": -0.02467853410731525,
+    "r_spotify_energy": -0.09972037557155818,
+    "enriched_genres": [
+     [
+      "country",
+      1.7
+     ],
+     [
+      "thrash metal",
+      1.6
+     ],
+     [
+      "progressive rock",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6967341188658334
+   },
+   "27": {
+    "used_by_n_genres": 1,
+    "firing": 0.09843652282676672,
+    "r_bert_valence": 0.260629520489227,
+    "r_bert_arousal": 0.2855264824975166,
+    "r_spotify_valence": 0.12538945285751643,
+    "r_spotify_energy": 0.05231777596343622,
+    "enriched_genres": [
+     [
+      "hip hop",
+      1.9
+     ],
+     [
+      "dream pop",
+      1.4
+     ],
+     [
+      "soul",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.9589595451128059
+   },
+   "7": {
+    "used_by_n_genres": 1,
+    "firing": 0.11169480925578487,
+    "r_bert_valence": 0.05884876335350628,
+    "r_bert_arousal": -0.07673811095357094,
+    "r_spotify_valence": 0.0008246039524044258,
+    "r_spotify_energy": -0.008748670715003732,
+    "enriched_genres": [
+     [
+      "post-hardcore",
+      1.5
+     ],
+     [
+      "progressive rock",
+      1.4
+     ],
+     [
+      "post-punk",
+      1.3
+     ]
+    ],
+    "seed_match_cos": 0.6234833315546162
+   },
+   "25": {
+    "used_by_n_genres": 1,
+    "firing": 0.07267041901188243,
+    "r_bert_valence": 0.09333689876077168,
+    "r_bert_arousal": 0.08406658011894688,
+    "r_spotify_valence": 0.04672665442684145,
+    "r_spotify_energy": 0.003000559131494558,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.6
+     ],
+     [
+      "alternative rock",
+      1.4
+     ],
+     [
+      "indie rock",
+      1.3
+     ]
+    ],
+    "seed_match_cos": 0.6580845142301054
+   },
+   "1": {
+    "used_by_n_genres": 1,
+    "firing": 0.10118824265165728,
+    "r_bert_valence": 0.039135043291928726,
+    "r_bert_arousal": 0.045734418569929706,
+    "r_spotify_valence": 0.027822988131542808,
+    "r_spotify_energy": 0.031005823022640426,
+    "enriched_genres": [
+     [
+      "metalcore",
+      1.6
+     ],
+     [
+      "post-hardcore",
+      1.6
+     ],
+     [
+      "hip hop",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.8241912631891827
+   },
+   "13": {
+    "used_by_n_genres": 1,
+    "firing": 0.10781738586616635,
+    "r_bert_valence": -0.0031081469966338514,
+    "r_bert_arousal": 0.04102157624802982,
+    "r_spotify_valence": 0.0776911014434016,
+    "r_spotify_energy": -0.014634891767608276,
+    "enriched_genres": [
+     [
+      "rap",
+      2.6
+     ],
+     [
+      "post-punk",
+      1.4
+     ],
+     [
+      "progressive metal",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.8341927988618056
+   },
+   "5": {
+    "used_by_n_genres": 1,
+    "firing": 0.16823014383989993,
+    "r_bert_valence": -0.2140119446125733,
+    "r_bert_arousal": 0.22204495845858124,
+    "r_spotify_valence": -0.09980710531210242,
+    "r_spotify_energy": 0.1298979485899159,
+    "enriched_genres": [
+     [
+      "rap",
+      1.9
+     ],
+     [
+      "thrash metal",
+      1.9
+     ],
+     [
+      "death metal",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.9768992907538977
+   },
+   "6": {
+    "used_by_n_genres": 1,
+    "firing": 0.11307066916823015,
+    "r_bert_valence": 0.4671146424702974,
+    "r_bert_arousal": 0.45003325559563184,
+    "r_spotify_valence": 0.16495741699999533,
+    "r_spotify_energy": 0.04228357009516789,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.1
+     ],
+     [
+      "pop",
+      1.7
+     ],
+     [
+      "metalcore",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.9816675978601608
+   }
+  }
+ },
+ "lyrics_pca_F64": {
+  "mean_r2_1_2_3": {
+   "sae": [
+    0.358,
+    0.567,
+    0.706
+   ],
+   "random_atoms": [
+    0.327,
+    0.518,
+    0.654
+   ],
+   "random_groups": [
+    0.33,
+    0.528,
+    0.694
+   ]
+  },
+  "n_live": 63,
+  "seed_stability_median_cos": 0.7238204561259902,
+  "atoms_used_by_2plus_genres": 25,
+  "n_atoms_used": 48,
+  "median_abs_r_bert_arousal_used_atoms": 0.08067770274119859,
+  "genres": {
+   "pop": {
+    "n_test": 1114,
+    "atoms": [
+     46,
+     33,
+     56
+    ],
+    "r2_1_2_3": [
+     0.426,
+     0.61,
+     0.738
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.335,
+     0.608,
+     0.719
+    ]
+   },
+   "rock": {
+    "n_test": 720,
+    "atoms": [
+     32,
+     53,
+     31
+    ],
+    "r2_1_2_3": [
+     0.425,
+     0.644,
+     0.741
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.385,
+     0.617,
+     0.737
+    ]
+   },
+   "indie rock": {
+    "n_test": 246,
+    "atoms": [
+     43,
+     40,
+     8
+    ],
+    "r2_1_2_3": [
+     0.5,
+     0.685,
+     0.787
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.282,
+     0.503,
+     0.68
+    ]
+   },
+   "electronic": {
+    "n_test": 478,
+    "atoms": [
+     11,
+     23,
+     40
+    ],
+    "r2_1_2_3": [
+     0.295,
+     0.584,
+     0.721
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.247,
+     0.463,
+     0.654
+    ]
+   },
+   "folk": {
+    "n_test": 301,
+    "atoms": [
+     30,
+     41,
+     31
+    ],
+    "r2_1_2_3": [
+     0.378,
+     0.585,
+     0.751
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.322,
+     0.631,
+     0.735
+    ]
+   },
+   "soul": {
+    "n_test": 377,
+    "atoms": [
+     55,
+     50,
+     49
+    ],
+    "r2_1_2_3": [
+     0.267,
+     0.478,
+     0.601
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.455,
+     0.686,
+     0.802
+    ]
+   },
+   "rap": {
+    "n_test": 202,
+    "atoms": [
+     48,
+     22,
+     55
+    ],
+    "r2_1_2_3": [
+     0.467,
+     0.714,
+     0.806
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.43,
+     0.573,
+     0.662
+    ]
+   },
+   "alternative rock": {
+    "n_test": 130,
+    "atoms": [
+     52,
+     2,
+     60
+    ],
+    "r2_1_2_3": [
+     0.279,
+     0.451,
+     0.557
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.239,
+     0.395,
+     0.547
+    ]
+   },
+   "classic rock": {
+    "n_test": 183,
+    "atoms": [
+     60,
+     26,
+     13
+    ],
+    "r2_1_2_3": [
+     0.297,
+     0.568,
+     0.728
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.3,
+     0.485,
+     0.575
+    ]
+   },
+   "singer-songwriter": {
+    "n_test": 164,
+    "atoms": [
+     37,
+     17,
+     22
+    ],
+    "r2_1_2_3": [
+     0.198,
+     0.345,
+     0.571
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.466,
+     0.614,
+     0.745
+    ]
+   },
+   "indie pop": {
+    "n_test": 171,
+    "atoms": [
+     58,
+     14,
+     30
+    ],
+    "r2_1_2_3": [
+     0.529,
+     0.645,
+     0.723
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.317,
+     0.453,
+     0.605
+    ]
+   },
+   "post-hardcore": {
+    "n_test": 177,
+    "atoms": [
+     63,
+     31,
+     1
+    ],
+    "r2_1_2_3": [
+     0.506,
+     0.671,
+     0.782
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.225,
+     0.439,
+     0.606
+    ]
+   },
+   "punk": {
+    "n_test": 103,
+    "atoms": [
+     12,
+     37,
+     17
+    ],
+    "r2_1_2_3": [
+     0.3,
+     0.482,
+     0.635
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.361,
+     0.486,
+     0.729
+    ]
+   },
+   "pop punk": {
+    "n_test": 85,
+    "atoms": [
+     48,
+     22,
+     13
+    ],
+    "r2_1_2_3": [
+     0.345,
+     0.487,
+     0.733
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.275,
+     0.43,
+     0.579
+    ]
+   },
+   "progressive rock": {
+    "n_test": 180,
+    "atoms": [
+     22,
+     3,
+     49
+    ],
+    "r2_1_2_3": [
+     0.408,
+     0.754,
+     0.837
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.388,
+     0.616,
+     0.674
+    ]
+   },
+   "post-punk": {
+    "n_test": 116,
+    "atoms": [
+     26,
+     1,
+     61
+    ],
+    "r2_1_2_3": [
+     0.371,
+     0.608,
+     0.717
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.561,
+     0.795,
+     0.898
+    ]
+   },
+   "hard rock": {
+    "n_test": 192,
+    "atoms": [
+     36,
+     44,
+     13
+    ],
+    "r2_1_2_3": [
+     0.291,
+     0.494,
+     0.767
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.219,
+     0.444,
+     0.581
+    ]
+   },
+   "country": {
+    "n_test": 207,
+    "atoms": [
+     25,
+     59,
+     3
+    ],
+    "r2_1_2_3": [
+     0.351,
+     0.519,
+     0.668
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.316,
+     0.49,
+     0.567
+    ]
+   },
+   "metalcore": {
+    "n_test": 48,
+    "atoms": [
+     39,
+     42,
+     54
+    ],
+    "r2_1_2_3": [
+     0.398,
+     0.64,
+     0.735
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.259,
+     0.448,
+     0.685
+    ]
+   },
+   "new wave": {
+    "n_test": 132,
+    "atoms": [
+     1,
+     40,
+     2
+    ],
+    "r2_1_2_3": [
+     0.542,
+     0.659,
+     0.765
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.518,
+     0.682,
+     0.751
+    ]
+   },
+   "synthpop": {
+    "n_test": 106,
+    "atoms": [
+     10,
+     52,
+     55
+    ],
+    "r2_1_2_3": [
+     0.267,
+     0.429,
+     0.698
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.436,
+     0.566,
+     0.697
+    ]
+   },
+   "metal": {
+    "n_test": 90,
+    "atoms": [
+     39,
+     45,
+     41
+    ],
+    "r2_1_2_3": [
+     0.252,
+     0.434,
+     0.591
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.316,
+     0.476,
+     0.551
+    ]
+   },
+   "experimental": {
+    "n_test": 123,
+    "atoms": [
+     26,
+     44,
+     47
+    ],
+    "r2_1_2_3": [
+     0.469,
+     0.62,
+     0.754
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.241,
+     0.422,
+     0.616
+    ]
+   },
+   "shoegaze": {
+    "n_test": 61,
+    "atoms": [
+     27,
+     13,
+     14
+    ],
+    "r2_1_2_3": [
+     0.282,
+     0.486,
+     0.646
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.18,
+     0.408,
+     0.608
+    ]
+   },
+   "dream pop": {
+    "n_test": 36,
+    "atoms": [
+     46,
+     57,
+     54
+    ],
+    "r2_1_2_3": [
+     0.367,
+     0.511,
+     0.616
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.274,
+     0.447,
+     0.54
+    ]
+   },
+   "death metal": {
+    "n_test": 33,
+    "atoms": [
+     1,
+     34,
+     55
+    ],
+    "r2_1_2_3": [
+     0.322,
+     0.58,
+     0.683
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.291,
+     0.44,
+     0.654
+    ]
+   },
+   "progressive metal": {
+    "n_test": 105,
+    "atoms": [
+     62,
+     17,
+     14
+    ],
+    "r2_1_2_3": [
+     0.274,
+     0.519,
+     0.657
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.286,
+     0.56,
+     0.661
+    ]
+   },
+   "jazz": {
+    "n_test": 65,
+    "atoms": [
+     15,
+     12,
+     3
+    ],
+    "r2_1_2_3": [
+     0.256,
+     0.611,
+     0.757
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.317,
+     0.495,
+     0.636
+    ]
+   },
+   "hip hop": {
+    "n_test": 54,
+    "atoms": [
+     47,
+     59,
+     18
+    ],
+    "r2_1_2_3": [
+     0.331,
+     0.613,
+     0.703
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.234,
+     0.358,
+     0.473
+    ]
+   }
+  },
+  "atoms": {
+   "55": {
+    "used_by_n_genres": 4,
+    "firing": 0.039399624765478425,
+    "r_bert_valence": 0.10427443966067494,
+    "r_bert_arousal": 0.06014188440124247,
+    "r_spotify_valence": 0.07175418520958625,
+    "r_spotify_energy": 0.01161385910255562,
+    "enriched_genres": [
+     [
+      "rap",
+      2.5
+     ],
+     [
+      "hip hop",
+      1.9
+     ],
+     [
+      "shoegaze",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.9405626760186854
+   },
+   "22": {
+    "used_by_n_genres": 4,
+    "firing": 0.056035021888680425,
+    "r_bert_valence": 0.20464746676435439,
+    "r_bert_arousal": 0.1685712230145696,
+    "r_spotify_valence": 0.060842000453149914,
+    "r_spotify_energy": 0.0011655335164462005,
+    "enriched_genres": [
+     [
+      "rap",
+      2.0
+     ],
+     [
+      "progressive rock",
+      1.7
+     ],
+     [
+      "hip hop",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.7529315562292501
+   },
+   "13": {
+    "used_by_n_genres": 4,
+    "firing": 0.046153846153846156,
+    "r_bert_valence": 0.041252475116138755,
+    "r_bert_arousal": 0.12135169302981377,
+    "r_spotify_valence": 0.09670022896316,
+    "r_spotify_energy": 0.017586789209767924,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.0
+     ],
+     [
+      "country",
+      2.0
+     ],
+     [
+      "hard rock",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.8133881429369223
+   },
+   "1": {
+    "used_by_n_genres": 4,
+    "firing": 0.056910569105691054,
+    "r_bert_valence": -0.11116909193333513,
+    "r_bert_arousal": -0.050522997061474166,
+    "r_spotify_valence": -0.06059599171103526,
+    "r_spotify_energy": 0.009287944050787192,
+    "enriched_genres": [
+     [
+      "death metal",
+      5.9
+     ],
+     [
+      "post-hardcore",
+      2.8
+     ],
+     [
+      "thrash metal",
+      2.2
+     ]
+    ],
+    "seed_match_cos": 0.8691500629248542
+   },
+   "31": {
+    "used_by_n_genres": 3,
+    "firing": 0.040275171982489054,
+    "r_bert_valence": 0.14513482992131146,
+    "r_bert_arousal": 0.21627910331368078,
+    "r_spotify_valence": 0.1003500350777664,
+    "r_spotify_energy": 0.023359440596497888,
+    "enriched_genres": [
+     [
+      "rock",
+      1.7
+     ],
+     [
+      "thrash metal",
+      1.6
+     ],
+     [
+      "pop",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.8410414140504074
+   },
+   "40": {
+    "used_by_n_genres": 3,
+    "firing": 0.03151969981238274,
+    "r_bert_valence": -0.045890461797903445,
+    "r_bert_arousal": -0.07174552795605342,
+    "r_spotify_valence": 0.01412884160686829,
+    "r_spotify_energy": -0.02585002792134764,
+    "enriched_genres": [
+     [
+      "jazz",
+      2.4
+     ],
+     [
+      "dream pop",
+      1.8
+     ],
+     [
+      "progressive metal",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.7737209636141117
+   },
+   "26": {
+    "used_by_n_genres": 3,
+    "firing": 0.08492808005003127,
+    "r_bert_valence": -0.13377249912580946,
+    "r_bert_arousal": 0.037365754849425274,
+    "r_spotify_valence": -0.05666364475429727,
+    "r_spotify_energy": 0.04877377517650896,
+    "enriched_genres": [
+     [
+      "death metal",
+      3.9
+     ],
+     [
+      "progressive metal",
+      2.0
+     ],
+     [
+      "shoegaze",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.7207965951180565
+   },
+   "17": {
+    "used_by_n_genres": 3,
+    "firing": 0.04803001876172608,
+    "r_bert_valence": -0.09601195383186852,
+    "r_bert_arousal": -0.19430637496706485,
+    "r_spotify_valence": -0.02652303888460009,
+    "r_spotify_energy": -0.04605143281940749,
+    "enriched_genres": [
+     [
+      "singer-songwriter",
+      1.8
+     ],
+     [
+      "metalcore",
+      1.7
+     ],
+     [
+      "country",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.7833552705873943
+   },
+   "14": {
+    "used_by_n_genres": 3,
+    "firing": 0.12220137585991245,
+    "r_bert_valence": -0.19243884217822893,
+    "r_bert_arousal": 0.09415718427674026,
+    "r_spotify_valence": -0.055151519151336724,
+    "r_spotify_energy": 0.05148480386770374,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.6
+     ],
+     [
+      "experimental",
+      1.7
+     ],
+     [
+      "alternative rock",
+      1.3
+     ]
+    ],
+    "seed_match_cos": 0.7372489581635859
+   },
+   "3": {
+    "used_by_n_genres": 3,
+    "firing": 0.054409005628517824,
+    "r_bert_valence": 0.030905815932114666,
+    "r_bert_arousal": -0.09501143876471957,
+    "r_spotify_valence": -0.04700649162349059,
+    "r_spotify_energy": -0.01175171034596904,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.3
+     ],
+     [
+      "progressive rock",
+      2.2
+     ],
+     [
+      "jazz",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.725564717241578
+   },
+   "46": {
+    "used_by_n_genres": 2,
+    "firing": 0.05540963101938712,
+    "r_bert_valence": 0.22196781768284365,
+    "r_bert_arousal": -0.0715697788769531,
+    "r_spotify_valence": 0.01911756113613684,
+    "r_spotify_energy": -0.05391561236080329,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.5
+     ],
+     [
+      "singer-songwriter",
+      1.5
+     ],
+     [
+      "post-hardcore",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.9519576806479647
+   },
+   "30": {
+    "used_by_n_genres": 2,
+    "firing": 0.0772983114446529,
+    "r_bert_valence": -0.0034225655411978693,
+    "r_bert_arousal": -0.04771844794105611,
+    "r_spotify_valence": -0.04425335259543659,
+    "r_spotify_energy": -0.020834415259698133,
+    "enriched_genres": [
+     [
+      "shoegaze",
+      1.9
+     ],
+     [
+      "hip hop",
+      1.7
+     ],
+     [
+      "thrash metal",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6944749181616964
+   },
+   "41": {
+    "used_by_n_genres": 2,
+    "firing": 0.06816760475297061,
+    "r_bert_valence": -0.09469258859691279,
+    "r_bert_arousal": -0.13626125251046248,
+    "r_spotify_valence": -0.019904559813743634,
+    "r_spotify_energy": -0.05019158290637954,
+    "enriched_genres": [
+     [
+      "country",
+      1.8
+     ],
+     [
+      "singer-songwriter",
+      1.7
+     ],
+     [
+      "dream pop",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7343194273761771
+   },
+   "49": {
+    "used_by_n_genres": 2,
+    "firing": 0.04215134459036898,
+    "r_bert_valence": -0.07074054458505977,
+    "r_bert_arousal": -0.13219920565435145,
+    "r_spotify_valence": 0.014856103628185284,
+    "r_spotify_energy": -0.029569515787427336,
+    "enriched_genres": [
+     [
+      "synthpop",
+      2.0
+     ],
+     [
+      "soul",
+      2.0
+     ],
+     [
+      "shoegaze",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7633878422889917
+   },
+   "48": {
+    "used_by_n_genres": 2,
+    "firing": 0.04252657911194497,
+    "r_bert_valence": 0.07135230918450051,
+    "r_bert_arousal": -0.104195870045232,
+    "r_spotify_valence": -0.025161378746495572,
+    "r_spotify_energy": -0.01007556713142033,
+    "enriched_genres": [
+     [
+      "death metal",
+      3.6
+     ],
+     [
+      "jazz",
+      2.2
+     ],
+     [
+      "hard rock",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.7519506778015416
+   },
+   "52": {
+    "used_by_n_genres": 2,
+    "firing": 0.07104440275171983,
+    "r_bert_valence": -0.15946168484419312,
+    "r_bert_arousal": 0.10121693465908212,
+    "r_spotify_valence": -0.05135823802498002,
+    "r_spotify_energy": 0.06531705183433162,
+    "enriched_genres": [
+     [
+      "metalcore",
+      2.6
+     ],
+     [
+      "hard rock",
+      1.8
+     ],
+     [
+      "experimental",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.8379952597700144
+   },
+   "2": {
+    "used_by_n_genres": 2,
+    "firing": 0.06879299562226392,
+    "r_bert_valence": -0.035623436301890486,
+    "r_bert_arousal": 0.04971798814491671,
+    "r_spotify_valence": 0.05541043509192938,
+    "r_spotify_energy": 0.03254745341255711,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.7
+     ],
+     [
+      "new wave",
+      2.1
+     ],
+     [
+      "pop punk",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.663350635454978
+   },
+   "60": {
+    "used_by_n_genres": 2,
+    "firing": 0.05128205128205128,
+    "r_bert_valence": 0.08675182125909892,
+    "r_bert_arousal": -0.06382750349357563,
+    "r_spotify_valence": -0.04635893549346633,
+    "r_spotify_energy": -0.0412959650363536,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.4
+     ],
+     [
+      "alternative rock",
+      2.1
+     ],
+     [
+      "classic rock",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.8921934605147198
+   },
+   "37": {
+    "used_by_n_genres": 2,
+    "firing": 0.04477798624140088,
+    "r_bert_valence": -0.01450222617268744,
+    "r_bert_arousal": -0.032899959719400386,
+    "r_spotify_valence": -0.023196116842712805,
+    "r_spotify_energy": -0.015579189329951186,
+    "enriched_genres": [
+     [
+      "singer-songwriter",
+      1.8
+     ],
+     [
+      "post-punk",
+      1.5
+     ],
+     [
+      "new wave",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.5145215295388642
+   },
+   "12": {
+    "used_by_n_genres": 2,
+    "firing": 0.07279549718574109,
+    "r_bert_valence": -0.1592572022303485,
+    "r_bert_arousal": -0.3052351330511886,
+    "r_spotify_valence": -0.034629678431284526,
+    "r_spotify_energy": -0.10520820491164931,
+    "enriched_genres": [
+     [
+      "jazz",
+      2.5
+     ],
+     [
+      "progressive metal",
+      2.4
+     ],
+     [
+      "punk",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.8951746859908485
+   },
+   "44": {
+    "used_by_n_genres": 2,
+    "firing": 0.008380237648530332,
+    "r_bert_valence": 0.08795756400257074,
+    "r_bert_arousal": -0.07282820964003349,
+    "r_spotify_valence": -0.012025835722750044,
+    "r_spotify_energy": -0.04352426050067529,
+    "enriched_genres": [
+     [
+      "jazz",
+      5.5
+     ],
+     [
+      "dream pop",
+      3.3
+     ],
+     [
+      "progressive metal",
+      2.3
+     ]
+    ],
+    "seed_match_cos": 0.7710528768658511
+   },
+   "59": {
+    "used_by_n_genres": 2,
+    "firing": 0.06729205753595997,
+    "r_bert_valence": 0.2567522784535703,
+    "r_bert_arousal": 0.07619259231994649,
+    "r_spotify_valence": 0.054546963737036526,
+    "r_spotify_energy": 0.0012227569732527934,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.5
+     ],
+     [
+      "hard rock",
+      1.6
+     ],
+     [
+      "country",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.7130164684502331
+   },
+   "39": {
+    "used_by_n_genres": 2,
+    "firing": 0.039649781113195746,
+    "r_bert_valence": -0.035968667352710114,
+    "r_bert_arousal": -0.04130697794623457,
+    "r_spotify_valence": -0.020273442152423365,
+    "r_spotify_energy": -0.029505142844610765,
+    "enriched_genres": [
+     [
+      "metalcore",
+      3.7
+     ],
+     [
+      "jazz",
+      2.3
+     ],
+     [
+      "metal",
+      2.2
+     ]
+    ],
+    "seed_match_cos": 0.6769814352294213
+   },
+   "54": {
+    "used_by_n_genres": 2,
+    "firing": 0.029018136335209506,
+    "r_bert_valence": 0.026771561998045236,
+    "r_bert_arousal": 0.03602603268594182,
+    "r_spotify_valence": 0.041151771090398394,
+    "r_spotify_energy": -0.00591294637158864,
+    "enriched_genres": [
+     [
+      "shoegaze",
+      2.8
+     ],
+     [
+      "pop punk",
+      2.4
+     ],
+     [
+      "dream pop",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.5743184000040392
+   },
+   "47": {
+    "used_by_n_genres": 2,
+    "firing": 0.04965603502188868,
+    "r_bert_valence": -0.06240947367172077,
+    "r_bert_arousal": 0.06020723975307401,
+    "r_spotify_valence": -0.011257601373947723,
+    "r_spotify_energy": 0.028443972290157195,
+    "enriched_genres": [
+     [
+      "death metal",
+      2.4
+     ],
+     [
+      "metal",
+      2.2
+     ],
+     [
+      "hip hop",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.6676840530403126
+   },
+   "33": {
+    "used_by_n_genres": 1,
+    "firing": 0.040775484677923704,
+    "r_bert_valence": -0.058499880892370716,
+    "r_bert_arousal": -0.14642656144454333,
+    "r_spotify_valence": -0.02501856320646999,
+    "r_spotify_energy": -0.015485516313447181,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.6
+     ],
+     [
+      "post-hardcore",
+      1.9
+     ],
+     [
+      "punk",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.8487014941727143
+   },
+   "56": {
+    "used_by_n_genres": 1,
+    "firing": 0.05203252032520325,
+    "r_bert_valence": 0.2302593279467783,
+    "r_bert_arousal": 0.0323017487757205,
+    "r_spotify_valence": 0.038737977872310043,
+    "r_spotify_energy": -0.021692737499371256,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.7
+     ],
+     [
+      "synthpop",
+      2.2
+     ],
+     [
+      "indie pop",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.7238204561259902
+   },
+   "32": {
+    "used_by_n_genres": 1,
+    "firing": 0.06641651031894934,
+    "r_bert_valence": -0.15102995488681023,
+    "r_bert_arousal": 0.24992686107949905,
+    "r_spotify_valence": -0.014014048336111105,
+    "r_spotify_energy": 0.12989545850076029,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      1.9
+     ],
+     [
+      "metalcore",
+      1.9
+     ],
+     [
+      "alternative rock",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.6820774722028875
+   },
+   "53": {
+    "used_by_n_genres": 1,
+    "firing": 0.07442151344590368,
+    "r_bert_valence": -0.02910092443909456,
+    "r_bert_arousal": 0.14326399111976015,
+    "r_spotify_valence": 0.09600803148680714,
+    "r_spotify_energy": 0.013071260494448473,
+    "enriched_genres": [
+     [
+      "rap",
+      3.9
+     ],
+     [
+      "post-punk",
+      2.1
+     ],
+     [
+      "metalcore",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.9183067700174609
+   },
+   "43": {
+    "used_by_n_genres": 1,
+    "firing": 0.009255784865540963,
+    "r_bert_valence": 0.11503099641700272,
+    "r_bert_arousal": 0.08331894098849293,
+    "r_spotify_valence": 0.017010679748277923,
+    "r_spotify_energy": 0.0007922505178931118,
+    "enriched_genres": [
+     [
+      "indie rock",
+      2.6
+     ],
+     [
+      "country",
+      2.1
+     ],
+     [
+      "shoegaze",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.8676750376330032
+   },
+   "8": {
+    "used_by_n_genres": 1,
+    "firing": 0.07554721701063165,
+    "r_bert_valence": -0.13301374454565112,
+    "r_bert_arousal": 0.1249305317438158,
+    "r_spotify_valence": -0.09472194999148431,
+    "r_spotify_energy": 0.0669137216439913,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.5
+     ],
+     [
+      "progressive metal",
+      2.0
+     ],
+     [
+      "rap",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.8633349397955616
+   },
+   "11": {
+    "used_by_n_genres": 1,
+    "firing": 0.007004377736085053,
+    "r_bert_valence": 0.025496768975508743,
+    "r_bert_arousal": 0.02666024683220909,
+    "r_spotify_valence": -0.012218480123333198,
+    "r_spotify_energy": 0.007437629654790739,
+    "enriched_genres": [
+     [
+      "electronic",
+      3.9
+     ],
+     [
+      "jazz",
+      2.2
+     ],
+     [
+      "new wave",
+      2.2
+     ]
+    ],
+    "seed_match_cos": 0.5850784256157906
+   },
+   "23": {
+    "used_by_n_genres": 1,
+    "firing": 0.03364602876797999,
+    "r_bert_valence": 0.011347192722536282,
+    "r_bert_arousal": 0.08845207751676053,
+    "r_spotify_valence": 0.03163668128868233,
+    "r_spotify_energy": 0.037538062710945515,
+    "enriched_genres": [
+     [
+      "metalcore",
+      2.5
+     ],
+     [
+      "post-hardcore",
+      2.4
+     ],
+     [
+      "thrash metal",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.6899922613634599
+   },
+   "50": {
+    "used_by_n_genres": 1,
+    "firing": 0.03989993746091307,
+    "r_bert_valence": 0.07193737392832736,
+    "r_bert_arousal": 0.06995834456070414,
+    "r_spotify_valence": 0.022884315524291876,
+    "r_spotify_energy": 0.025644648586515766,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      3.1
+     ],
+     [
+      "post-hardcore",
+      1.8
+     ],
+     [
+      "experimental",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.9111955598263461
+   },
+   "58": {
+    "used_by_n_genres": 1,
+    "firing": 0.038899312070043775,
+    "r_bert_valence": 0.15988319492165404,
+    "r_bert_arousal": -0.011605572580738664,
+    "r_spotify_valence": 0.044310007322745884,
+    "r_spotify_energy": -0.023354273249110834,
+    "enriched_genres": [
+     [
+      "indie rock",
+      1.7
+     ],
+     [
+      "thrash metal",
+      1.6
+     ],
+     [
+      "metalcore",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.5939578734442386
+   },
+   "63": {
+    "used_by_n_genres": 1,
+    "firing": 0.04740462789243277,
+    "r_bert_valence": 0.1369274997337869,
+    "r_bert_arousal": -0.08817153179367189,
+    "r_spotify_valence": -0.022963059658966264,
+    "r_spotify_energy": -0.0251236701223755,
+    "enriched_genres": [
+     [
+      "post-hardcore",
+      2.6
+     ],
+     [
+      "country",
+      2.0
+     ],
+     [
+      "experimental",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6705746017284799
+   },
+   "61": {
+    "used_by_n_genres": 1,
+    "firing": 0.10694183864915573,
+    "r_bert_valence": -0.31405866876691707,
+    "r_bert_arousal": 0.001217090675933649,
+    "r_spotify_valence": -0.04333669518947305,
+    "r_spotify_energy": 0.042157062520302706,
+    "enriched_genres": [
+     [
+      "metal",
+      2.5
+     ],
+     [
+      "metalcore",
+      1.9
+     ],
+     [
+      "punk",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.8115915703390628
+   },
+   "36": {
+    "used_by_n_genres": 1,
+    "firing": 0.026016260162601626,
+    "r_bert_valence": 0.07649034255152729,
+    "r_bert_arousal": 0.0996426263243565,
+    "r_spotify_valence": 0.039111791822464596,
+    "r_spotify_energy": 0.009702477995788458,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.1
+     ],
+     [
+      "rap",
+      2.1
+     ],
+     [
+      "hard rock",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.5869272707584025
+   },
+   "25": {
+    "used_by_n_genres": 1,
+    "firing": 0.07029393370856786,
+    "r_bert_valence": 0.03199357091087043,
+    "r_bert_arousal": -0.17830369244018918,
+    "r_spotify_valence": -0.07326841343643907,
+    "r_spotify_energy": -0.03910069138602151,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      2.3
+     ],
+     [
+      "classic rock",
+      1.8
+     ],
+     [
+      "death metal",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6525755523530136
+   },
+   "42": {
+    "used_by_n_genres": 1,
+    "firing": 0.03514696685428393,
+    "r_bert_valence": 0.21147443803793467,
+    "r_bert_arousal": 0.23017826867510663,
+    "r_spotify_valence": 0.0868196747414344,
+    "r_spotify_energy": 0.058978368390455484,
+    "enriched_genres": [
+     [
+      "hard rock",
+      1.8
+     ],
+     [
+      "thrash metal",
+      1.8
+     ],
+     [
+      "electronic",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.715623688348768
+   },
+   "10": {
+    "used_by_n_genres": 1,
+    "firing": 0.03764853033145716,
+    "r_bert_valence": 0.12852045961516062,
+    "r_bert_arousal": -0.22654965520795775,
+    "r_spotify_valence": -0.019947625279102644,
+    "r_spotify_energy": -0.11090601917041829,
+    "enriched_genres": [
+     [
+      "singer-songwriter",
+      2.1
+     ],
+     [
+      "jazz",
+      2.0
+     ],
+     [
+      "hip hop",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.6536107119648747
+   },
+   "45": {
+    "used_by_n_genres": 1,
+    "firing": 0.05428392745465916,
+    "r_bert_valence": -0.1326168338178933,
+    "r_bert_arousal": 0.04369632119339289,
+    "r_spotify_valence": 0.0029958366608486787,
+    "r_spotify_energy": 0.03488860227726388,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      3.5
+     ],
+     [
+      "metal",
+      1.8
+     ],
+     [
+      "post-punk",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6495709886216715
+   },
+   "27": {
+    "used_by_n_genres": 1,
+    "firing": 0.05153220762976861,
+    "r_bert_valence": 0.08739551057652141,
+    "r_bert_arousal": 0.07803646449390424,
+    "r_spotify_valence": 0.004063321099075985,
+    "r_spotify_energy": -0.015357130667245108,
+    "enriched_genres": [
+     [
+      "metalcore",
+      2.0
+     ],
+     [
+      "indie pop",
+      1.9
+     ],
+     [
+      "shoegaze",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.5488884046480931
+   },
+   "57": {
+    "used_by_n_genres": 1,
+    "firing": 0.05240775484677924,
+    "r_bert_valence": -0.08981931570126625,
+    "r_bert_arousal": -0.1052851365685205,
+    "r_spotify_valence": -0.031029262875712244,
+    "r_spotify_energy": -0.018977225589883802,
+    "enriched_genres": [
+     [
+      "metalcore",
+      2.0
+     ],
+     [
+      "progressive rock",
+      1.8
+     ],
+     [
+      "rap",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.8559247956411181
+   },
+   "34": {
+    "used_by_n_genres": 1,
+    "firing": 0.035021888680425266,
+    "r_bert_valence": -0.05818592781239421,
+    "r_bert_arousal": 0.00669469625649171,
+    "r_spotify_valence": 0.00946774237186734,
+    "r_spotify_energy": 0.01067761762984629,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.6
+     ],
+     [
+      "death metal",
+      2.6
+     ],
+     [
+      "thrash metal",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.5793973891078529
+   },
+   "62": {
+    "used_by_n_genres": 1,
+    "firing": 0.05340838023764853,
+    "r_bert_valence": -0.07271598614881404,
+    "r_bert_arousal": -0.004297890368171525,
+    "r_spotify_valence": -0.0523794951329956,
+    "r_spotify_energy": -0.004478577443919515,
+    "enriched_genres": [
+     [
+      "shoegaze",
+      1.8
+     ],
+     [
+      "progressive metal",
+      1.8
+     ],
+     [
+      "hip hop",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6852983960081184
+   },
+   "15": {
+    "used_by_n_genres": 1,
+    "firing": 0.024890556597873672,
+    "r_bert_valence": -0.03974957275555524,
+    "r_bert_arousal": 0.021033824806383168,
+    "r_spotify_valence": -0.03482050382655096,
+    "r_spotify_energy": 0.010418327329903578,
+    "enriched_genres": [
+     [
+      "metal",
+      2.2
+     ],
+     [
+      "synthpop",
+      1.9
+     ],
+     [
+      "jazz",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.5576396842545649
+   },
+   "18": {
+    "used_by_n_genres": 1,
+    "firing": 0.03414634146341464,
+    "r_bert_valence": 0.20543380818199453,
+    "r_bert_arousal": -0.14780111773848648,
+    "r_spotify_valence": -0.015159929568102212,
+    "r_spotify_energy": -0.07454156000381722,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.4
+     ],
+     [
+      "shoegaze",
+      1.9
+     ],
+     [
+      "hard rock",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.6821769399033843
+   }
+  }
+ },
+ "audio_pca_F32": {
+  "mean_r2_1_2_3": {
+   "sae": [
+    0.256,
+    0.402,
+    0.508
+   ],
+   "random_atoms": [
+    0.26,
+    0.404,
+    0.503
+   ],
+   "random_groups": [
+    0.261,
+    0.394,
+    0.506
+   ]
+  },
+  "n_live": 32,
+  "seed_stability_median_cos": 0.788243299687664,
+  "atoms_used_by_2plus_genres": 23,
+  "n_atoms_used": 30,
+  "median_abs_r_bert_arousal_used_atoms": 0.034679940319111625,
+  "genres": {
+   "pop": {
+    "n_test": 1114,
+    "atoms": [
+     30,
+     20,
+     15
+    ],
+    "r2_1_2_3": [
+     0.09,
+     0.134,
+     0.164
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.393,
+     0.585,
+     0.718
+    ]
+   },
+   "rock": {
+    "n_test": 720,
+    "atoms": [
+     28,
+     11,
+     16
+    ],
+    "r2_1_2_3": [
+     0.185,
+     0.373,
+     0.573
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.342,
+     0.462,
+     0.639
+    ]
+   },
+   "indie rock": {
+    "n_test": 246,
+    "atoms": [
+     29,
+     13,
+     18
+    ],
+    "r2_1_2_3": [
+     0.407,
+     0.587,
+     0.668
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.327,
+     0.409,
+     0.491
+    ]
+   },
+   "electronic": {
+    "n_test": 478,
+    "atoms": [
+     12,
+     1,
+     3
+    ],
+    "r2_1_2_3": [
+     0.338,
+     0.49,
+     0.603
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.113,
+     0.179,
+     0.193
+    ]
+   },
+   "folk": {
+    "n_test": 301,
+    "atoms": [
+     2,
+     5,
+     29
+    ],
+    "r2_1_2_3": [
+     0.219,
+     0.34,
+     0.442
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.257,
+     0.41,
+     0.496
+    ]
+   },
+   "soul": {
+    "n_test": 377,
+    "atoms": [
+     2,
+     11,
+     29
+    ],
+    "r2_1_2_3": [
+     0.225,
+     0.393,
+     0.521
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.161,
+     0.256,
+     0.358
+    ]
+   },
+   "rap": {
+    "n_test": 202,
+    "atoms": [
+     12,
+     20,
+     6
+    ],
+    "r2_1_2_3": [
+     0.222,
+     0.313,
+     0.506
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.217,
+     0.424,
+     0.557
+    ]
+   },
+   "alternative rock": {
+    "n_test": 130,
+    "atoms": [
+     17,
+     6,
+     19
+    ],
+    "r2_1_2_3": [
+     0.231,
+     0.404,
+     0.49
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.216,
+     0.338,
+     0.383
+    ]
+   },
+   "classic rock": {
+    "n_test": 183,
+    "atoms": [
+     18,
+     27,
+     16
+    ],
+    "r2_1_2_3": [
+     0.241,
+     0.455,
+     0.563
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.233,
+     0.391,
+     0.509
+    ]
+   },
+   "singer-songwriter": {
+    "n_test": 164,
+    "atoms": [
+     0,
+     21,
+     6
+    ],
+    "r2_1_2_3": [
+     0.216,
+     0.376,
+     0.402
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.353,
+     0.544,
+     0.593
+    ]
+   },
+   "indie pop": {
+    "n_test": 171,
+    "atoms": [
+     0,
+     6,
+     9
+    ],
+    "r2_1_2_3": [
+     0.316,
+     0.452,
+     0.579
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.148,
+     0.307,
+     0.495
+    ]
+   },
+   "post-hardcore": {
+    "n_test": 177,
+    "atoms": [
+     31,
+     2,
+     6
+    ],
+    "r2_1_2_3": [
+     0.161,
+     0.292,
+     0.507
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.366,
+     0.494,
+     0.589
+    ]
+   },
+   "punk": {
+    "n_test": 103,
+    "atoms": [
+     13,
+     3,
+     11
+    ],
+    "r2_1_2_3": [
+     0.299,
+     0.468,
+     0.597
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.259,
+     0.369,
+     0.452
+    ]
+   },
+   "pop punk": {
+    "n_test": 85,
+    "atoms": [
+     5,
+     18,
+     8
+    ],
+    "r2_1_2_3": [
+     0.269,
+     0.469,
+     0.556
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.234,
+     0.354,
+     0.404
+    ]
+   },
+   "progressive rock": {
+    "n_test": 180,
+    "atoms": [
+     20,
+     8,
+     27
+    ],
+    "r2_1_2_3": [
+     0.182,
+     0.273,
+     0.356
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.145,
+     0.244,
+     0.3
+    ]
+   },
+   "post-punk": {
+    "n_test": 116,
+    "atoms": [
+     19,
+     30,
+     29
+    ],
+    "r2_1_2_3": [
+     0.225,
+     0.333,
+     0.433
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.084,
+     0.153,
+     0.228
+    ]
+   },
+   "hard rock": {
+    "n_test": 192,
+    "atoms": [
+     17,
+     13,
+     14
+    ],
+    "r2_1_2_3": [
+     0.369,
+     0.521,
+     0.593
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.609,
+     0.813,
+     0.857
+    ]
+   },
+   "country": {
+    "n_test": 207,
+    "atoms": [
+     17,
+     2,
+     6
+    ],
+    "r2_1_2_3": [
+     0.508,
+     0.625,
+     0.682
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.401,
+     0.576,
+     0.655
+    ]
+   },
+   "metalcore": {
+    "n_test": 48,
+    "atoms": [
+     22,
+     2,
+     8
+    ],
+    "r2_1_2_3": [
+     0.295,
+     0.488,
+     0.642
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.264,
+     0.416,
+     0.506
+    ]
+   },
+   "new wave": {
+    "n_test": 132,
+    "atoms": [
+     22,
+     21,
+     15
+    ],
+    "r2_1_2_3": [
+     0.376,
+     0.523,
+     0.558
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.342,
+     0.509,
+     0.631
+    ]
+   },
+   "synthpop": {
+    "n_test": 106,
+    "atoms": [
+     10,
+     7,
+     20
+    ],
+    "r2_1_2_3": [
+     0.247,
+     0.411,
+     0.539
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.192,
+     0.343,
+     0.512
+    ]
+   },
+   "metal": {
+    "n_test": 90,
+    "atoms": [
+     10,
+     21,
+     11
+    ],
+    "r2_1_2_3": [
+     0.15,
+     0.254,
+     0.379
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.219,
+     0.399,
+     0.489
+    ]
+   },
+   "experimental": {
+    "n_test": 123,
+    "atoms": [
+     2,
+     11,
+     17
+    ],
+    "r2_1_2_3": [
+     0.186,
+     0.365,
+     0.528
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.137,
+     0.294,
+     0.39
+    ]
+   },
+   "shoegaze": {
+    "n_test": 61,
+    "atoms": [
+     31,
+     8,
+     2
+    ],
+    "r2_1_2_3": [
+     0.23,
+     0.365,
+     0.451
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.266,
+     0.437,
+     0.513
+    ]
+   },
+   "dream pop": {
+    "n_test": 36,
+    "atoms": [
+     24,
+     21,
+     30
+    ],
+    "r2_1_2_3": [
+     0.221,
+     0.337,
+     0.421
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.198,
+     0.355,
+     0.506
+    ]
+   },
+   "death metal": {
+    "n_test": 33,
+    "atoms": [
+     26,
+     14,
+     6
+    ],
+    "r2_1_2_3": [
+     0.233,
+     0.324,
+     0.423
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.311,
+     0.477,
+     0.579
+    ]
+   },
+   "progressive metal": {
+    "n_test": 105,
+    "atoms": [
+     13,
+     25,
+     15
+    ],
+    "r2_1_2_3": [
+     0.169,
+     0.447,
+     0.532
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.135,
+     0.239,
+     0.347
+    ]
+   },
+   "jazz": {
+    "n_test": 65,
+    "atoms": [
+     2,
+     0,
+     13
+    ],
+    "r2_1_2_3": [
+     0.348,
+     0.474,
+     0.587
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.445,
+     0.63,
+     0.809
+    ]
+   },
+   "hip hop": {
+    "n_test": 54,
+    "atoms": [
+     20,
+     15,
+     30
+    ],
+    "r2_1_2_3": [
+     0.258,
+     0.366,
+     0.447
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.182,
+     0.312,
+     0.399
+    ]
+   }
+  },
+  "atoms": {
+   "2": {
+    "used_by_n_genres": 8,
+    "firing": 0.08267667292057536,
+    "r_bert_valence": 0.025915174446770554,
+    "r_bert_arousal": -0.03843507621159883,
+    "r_spotify_valence": -0.06806482889918618,
+    "r_spotify_energy": -0.1544610103376702,
+    "enriched_genres": [
+     [
+      "jazz",
+      3.9
+     ],
+     [
+      "soul",
+      1.8
+     ],
+     [
+      "dream pop",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.590911410454615
+   },
+   "6": {
+    "used_by_n_genres": 7,
+    "firing": 0.10056285178236397,
+    "r_bert_valence": -0.0943765408263032,
+    "r_bert_arousal": 0.0009085605707287696,
+    "r_spotify_valence": -0.020851417990491353,
+    "r_spotify_energy": 0.17349270387237803,
+    "enriched_genres": [
+     [
+      "death metal",
+      1.8
+     ],
+     [
+      "rock",
+      1.6
+     ],
+     [
+      "post-hardcore",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.724845962812682
+   },
+   "20": {
+    "used_by_n_genres": 5,
+    "firing": 0.11544715447154472,
+    "r_bert_valence": 0.07093356682980947,
+    "r_bert_arousal": 0.05219292211461393,
+    "r_spotify_valence": 0.15317930982608174,
+    "r_spotify_energy": -0.027713119599001714,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.1
+     ],
+     [
+      "synthpop",
+      1.9
+     ],
+     [
+      "post-punk",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6326045163779138
+   },
+   "11": {
+    "used_by_n_genres": 5,
+    "firing": 0.07492182614133834,
+    "r_bert_valence": 0.040841420641163105,
+    "r_bert_arousal": 0.08136981377571552,
+    "r_spotify_valence": 0.05502557521941342,
+    "r_spotify_energy": -0.009201713930190135,
+    "enriched_genres": [
+     [
+      "progressive rock",
+      1.6
+     ],
+     [
+      "soul",
+      1.5
+     ],
+     [
+      "dream pop",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.7388167274394083
+   },
+   "13": {
+    "used_by_n_genres": 5,
+    "firing": 0.10419011882426517,
+    "r_bert_valence": -0.006661494260930063,
+    "r_bert_arousal": -0.0324922638030709,
+    "r_spotify_valence": 0.023247589008214456,
+    "r_spotify_energy": -0.06971993945178409,
+    "enriched_genres": [
+     [
+      "punk",
+      2.1
+     ],
+     [
+      "shoegaze",
+      2.0
+     ],
+     [
+      "dream pop",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.680590691598217
+   },
+   "30": {
+    "used_by_n_genres": 4,
+    "firing": 0.06153846153846154,
+    "r_bert_valence": 0.026314809240742906,
+    "r_bert_arousal": -0.009619578123516897,
+    "r_spotify_valence": 0.02970209076764063,
+    "r_spotify_energy": -0.012374598226874098,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.7
+     ],
+     [
+      "hip hop",
+      2.4
+     ],
+     [
+      "singer-songwriter",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.4790652443556682
+   },
+   "15": {
+    "used_by_n_genres": 4,
+    "firing": 0.09293308317698562,
+    "r_bert_valence": 0.01168106140373832,
+    "r_bert_arousal": 0.04129826827618422,
+    "r_spotify_valence": 0.14902910730824886,
+    "r_spotify_energy": 0.07436232996185807,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.6
+     ],
+     [
+      "alternative rock",
+      2.1
+     ],
+     [
+      "metalcore",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.7862939701118891
+   },
+   "29": {
+    "used_by_n_genres": 4,
+    "firing": 0.12782989368355221,
+    "r_bert_valence": -0.035583574593513426,
+    "r_bert_arousal": -0.016272983352344023,
+    "r_spotify_valence": -0.09081470369999967,
+    "r_spotify_energy": -0.04525748354974093,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.0
+     ],
+     [
+      "progressive metal",
+      1.8
+     ],
+     [
+      "indie rock",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.9356108026766573
+   },
+   "17": {
+    "used_by_n_genres": 4,
+    "firing": 0.10168855534709194,
+    "r_bert_valence": 0.01997084102055874,
+    "r_bert_arousal": -0.03703059659998766,
+    "r_spotify_valence": -0.09649285931327606,
+    "r_spotify_energy": -0.065841620530426,
+    "enriched_genres": [
+     [
+      "country",
+      2.9
+     ],
+     [
+      "alternative rock",
+      2.0
+     ],
+     [
+      "jazz",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.8698873489206549
+   },
+   "21": {
+    "used_by_n_genres": 4,
+    "firing": 0.10519074421513445,
+    "r_bert_valence": 0.021812221173486426,
+    "r_bert_arousal": -0.0287983636497412,
+    "r_spotify_valence": -0.012811159052536762,
+    "r_spotify_energy": -0.11716796921657305,
+    "enriched_genres": [
+     [
+      "singer-songwriter",
+      1.9
+     ],
+     [
+      "death metal",
+      1.7
+     ],
+     [
+      "soul",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.814128604656557
+   },
+   "8": {
+    "used_by_n_genres": 4,
+    "firing": 0.11782363977485928,
+    "r_bert_valence": -0.02390616188404722,
+    "r_bert_arousal": -0.0048330333555601825,
+    "r_spotify_valence": -0.013809029856721342,
+    "r_spotify_energy": -0.022422335960441422,
+    "enriched_genres": [
+     [
+      "pop punk",
+      2.1
+     ],
+     [
+      "metalcore",
+      1.8
+     ],
+     [
+      "metal",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.9269616341838055
+   },
+   "18": {
+    "used_by_n_genres": 3,
+    "firing": 0.10444027517198248,
+    "r_bert_valence": 0.053529010545291716,
+    "r_bert_arousal": 0.014752785524771864,
+    "r_spotify_valence": 0.05913742309002878,
+    "r_spotify_energy": 0.016361210270256027,
+    "enriched_genres": [
+     [
+      "classic rock",
+      2.6
+     ],
+     [
+      "hard rock",
+      1.8
+     ],
+     [
+      "thrash metal",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.9783976546979398
+   },
+   "0": {
+    "used_by_n_genres": 3,
+    "firing": 0.07229518449030645,
+    "r_bert_valence": 0.002708542174970565,
+    "r_bert_arousal": -0.133937504414492,
+    "r_spotify_valence": -0.11610414132950922,
+    "r_spotify_energy": -0.23102962256085208,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.8
+     ],
+     [
+      "metalcore",
+      2.0
+     ],
+     [
+      "jazz",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.642487417109917
+   },
+   "16": {
+    "used_by_n_genres": 2,
+    "firing": 0.08192620387742339,
+    "r_bert_valence": -0.023569637587539504,
+    "r_bert_arousal": 0.020384275361561125,
+    "r_spotify_valence": -0.0126912016418925,
+    "r_spotify_energy": 0.10518352278976031,
+    "enriched_genres": [
+     [
+      "metalcore",
+      2.0
+     ],
+     [
+      "alternative rock",
+      1.8
+     ],
+     [
+      "punk",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.8311475299827246
+   },
+   "12": {
+    "used_by_n_genres": 2,
+    "firing": 0.061788617886178863,
+    "r_bert_valence": 0.013381794627308163,
+    "r_bert_arousal": 0.011587009269965122,
+    "r_spotify_valence": 0.032800692913339695,
+    "r_spotify_energy": 0.028435023984241012,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.1
+     ],
+     [
+      "rap",
+      2.1
+     ],
+     [
+      "indie pop",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.5061823021169355
+   },
+   "3": {
+    "used_by_n_genres": 2,
+    "firing": 0.09681050656660413,
+    "r_bert_valence": -0.03634555967096363,
+    "r_bert_arousal": -0.03686761683515235,
+    "r_spotify_valence": -0.02941988686710805,
+    "r_spotify_energy": -0.09223000555449205,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      3.9
+     ],
+     [
+      "punk",
+      2.3
+     ],
+     [
+      "classic rock",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6319877103240576
+   },
+   "5": {
+    "used_by_n_genres": 2,
+    "firing": 0.05290806754221388,
+    "r_bert_valence": 0.010651508254796892,
+    "r_bert_arousal": 0.0168306108945158,
+    "r_spotify_valence": -0.011073502985867293,
+    "r_spotify_energy": 0.05667989357383341,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.4
+     ],
+     [
+      "pop punk",
+      1.8
+     ],
+     [
+      "punk",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.5554321987211054
+   },
+   "19": {
+    "used_by_n_genres": 2,
+    "firing": 0.11244527829893683,
+    "r_bert_valence": 0.012067334134942619,
+    "r_bert_arousal": -0.028117071861215995,
+    "r_spotify_valence": -0.013203299983438511,
+    "r_spotify_energy": 0.004644436643932805,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      2.1
+     ],
+     [
+      "pop punk",
+      2.0
+     ],
+     [
+      "country",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.9516683933210554
+   },
+   "27": {
+    "used_by_n_genres": 2,
+    "firing": 0.06078799249530957,
+    "r_bert_valence": 0.006180147889198726,
+    "r_bert_arousal": -0.11484477708718174,
+    "r_spotify_valence": -0.09925350815325316,
+    "r_spotify_energy": -0.22907100084560955,
+    "enriched_genres": [
+     [
+      "folk",
+      2.2
+     ],
+     [
+      "classic rock",
+      1.8
+     ],
+     [
+      "progressive rock",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6700314072045748
+   },
+   "31": {
+    "used_by_n_genres": 2,
+    "firing": 0.0906816760475297,
+    "r_bert_valence": 0.008874265676883321,
+    "r_bert_arousal": -0.07105403376110468,
+    "r_spotify_valence": -0.026600730261064697,
+    "r_spotify_energy": -0.00968419462515522,
+    "enriched_genres": [
+     [
+      "shoegaze",
+      2.4
+     ],
+     [
+      "jazz",
+      1.9
+     ],
+     [
+      "metal",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.7317584143659827
+   },
+   "14": {
+    "used_by_n_genres": 2,
+    "firing": 0.11569731081926204,
+    "r_bert_valence": 0.09707131692276935,
+    "r_bert_arousal": 0.1389850894668027,
+    "r_spotify_valence": 0.09665551456431444,
+    "r_spotify_energy": 0.0606663517926732,
+    "enriched_genres": [
+     [
+      "soul",
+      1.4
+     ],
+     [
+      "electronic",
+      1.4
+     ],
+     [
+      "pop",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.8894087600678398
+   },
+   "22": {
+    "used_by_n_genres": 2,
+    "firing": 0.12607879924953097,
+    "r_bert_valence": 0.005961195594547281,
+    "r_bert_arousal": -0.10470614242680439,
+    "r_spotify_valence": 0.003466759992572601,
+    "r_spotify_energy": -0.016370751425337643,
+    "enriched_genres": [
+     [
+      "metalcore",
+      2.3
+     ],
+     [
+      "dream pop",
+      2.0
+     ],
+     [
+      "country",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.9549353600577852
+   },
+   "10": {
+    "used_by_n_genres": 2,
+    "firing": 0.04715447154471545,
+    "r_bert_valence": 0.019262785236575933,
+    "r_bert_arousal": -0.026088863519462033,
+    "r_spotify_valence": -0.029484687594449395,
+    "r_spotify_energy": -0.025306889863696894,
+    "enriched_genres": [
+     [
+      "classic rock",
+      2.1
+     ],
+     [
+      "folk",
+      1.6
+     ],
+     [
+      "indie rock",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.8663115102242143
+   },
+   "28": {
+    "used_by_n_genres": 1,
+    "firing": 0.10944340212632896,
+    "r_bert_valence": -0.03897553206254845,
+    "r_bert_arousal": -0.009413001221488393,
+    "r_spotify_valence": -0.01835479033689132,
+    "r_spotify_energy": 0.06478530026401484,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.3
+     ],
+     [
+      "post-punk",
+      1.9
+     ],
+     [
+      "hard rock",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.8479035814085596
+   },
+   "1": {
+    "used_by_n_genres": 1,
+    "firing": 0.1073170731707317,
+    "r_bert_valence": -0.1756085852749205,
+    "r_bert_arousal": 0.10863851170820925,
+    "r_spotify_valence": -0.14790048474171708,
+    "r_spotify_energy": 0.2652261573088906,
+    "enriched_genres": [
+     [
+      "metal",
+      2.9
+     ],
+     [
+      "death metal",
+      2.3
+     ],
+     [
+      "progressive metal",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.8097435977345622
+   },
+   "9": {
+    "used_by_n_genres": 1,
+    "firing": 0.06991869918699187,
+    "r_bert_valence": -0.042109951140816636,
+    "r_bert_arousal": -0.05765637745839471,
+    "r_spotify_valence": -0.11490681179259447,
+    "r_spotify_energy": -0.03464426854090796,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      4.5
+     ],
+     [
+      "death metal",
+      2.2
+     ],
+     [
+      "indie rock",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.5643652221424493
+   },
+   "7": {
+    "used_by_n_genres": 1,
+    "firing": 0.07116948092557848,
+    "r_bert_valence": -0.09365587354021618,
+    "r_bert_arousal": 0.008857537834552464,
+    "r_spotify_valence": -0.11380943983503547,
+    "r_spotify_energy": 0.0883679180518118,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      1.8
+     ],
+     [
+      "metal",
+      1.2
+     ],
+     [
+      "punk",
+      1.2
+     ]
+    ],
+    "seed_match_cos": 0.7843164220890894
+   },
+   "24": {
+    "used_by_n_genres": 1,
+    "firing": 0.2127579737335835,
+    "r_bert_valence": 0.024233083314895404,
+    "r_bert_arousal": -0.0663498542538775,
+    "r_spotify_valence": 0.018122747401034974,
+    "r_spotify_energy": -0.018600107092272333,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.1
+     ],
+     [
+      "punk",
+      1.5
+     ],
+     [
+      "new wave",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.9962190450830718
+   },
+   "26": {
+    "used_by_n_genres": 1,
+    "firing": 0.11844903064415259,
+    "r_bert_valence": -0.059635126952895585,
+    "r_bert_arousal": 0.01211257658775014,
+    "r_spotify_valence": -0.20309739818978884,
+    "r_spotify_energy": -0.064405417734793,
+    "enriched_genres": [
+     [
+      "death metal",
+      3.1
+     ],
+     [
+      "rap",
+      2.2
+     ],
+     [
+      "synthpop",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.9552400321571375
+   },
+   "25": {
+    "used_by_n_genres": 1,
+    "firing": 0.10043777360850531,
+    "r_bert_valence": 0.005277715713245457,
+    "r_bert_arousal": -0.07016812687807801,
+    "r_spotify_valence": -0.1095661590732366,
+    "r_spotify_energy": -0.1030337890533413,
+    "enriched_genres": [
+     [
+      "post-hardcore",
+      1.5
+     ],
+     [
+      "classic rock",
+      1.5
+     ],
+     [
+      "synthpop",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.7254003414001005
+   }
+  }
+ },
+ "audio_pca_F64": {
+  "mean_r2_1_2_3": {
+   "sae": [
+    0.343,
+    0.544,
+    0.688
+   ],
+   "random_atoms": [
+    0.322,
+    0.491,
+    0.62
+   ],
+   "random_groups": [
+    0.334,
+    0.548,
+    0.689
+   ]
+  },
+  "n_live": 61,
+  "seed_stability_median_cos": 0.6876254254959774,
+  "atoms_used_by_2plus_genres": 24,
+  "n_atoms_used": 43,
+  "median_abs_r_bert_arousal_used_atoms": 0.03250019469882414,
+  "genres": {
+   "pop": {
+    "n_test": 1114,
+    "atoms": [
+     15,
+     47,
+     12
+    ],
+    "r2_1_2_3": [
+     0.4,
+     0.555,
+     0.706
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.393,
+     0.585,
+     0.718
+    ]
+   },
+   "rock": {
+    "n_test": 720,
+    "atoms": [
+     61,
+     36,
+     62
+    ],
+    "r2_1_2_3": [
+     0.322,
+     0.678,
+     0.759
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.342,
+     0.507,
+     0.635
+    ]
+   },
+   "indie rock": {
+    "n_test": 246,
+    "atoms": [
+     31,
+     34,
+     29
+    ],
+    "r2_1_2_3": [
+     0.358,
+     0.557,
+     0.699
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.327,
+     0.447,
+     0.611
+    ]
+   },
+   "electronic": {
+    "n_test": 478,
+    "atoms": [
+     18,
+     57,
+     59
+    ],
+    "r2_1_2_3": [
+     0.383,
+     0.605,
+     0.699
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.34,
+     0.535,
+     0.693
+    ]
+   },
+   "folk": {
+    "n_test": 301,
+    "atoms": [
+     9,
+     28,
+     46
+    ],
+    "r2_1_2_3": [
+     0.414,
+     0.568,
+     0.661
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.398,
+     0.638,
+     0.76
+    ]
+   },
+   "soul": {
+    "n_test": 377,
+    "atoms": [
+     35,
+     44,
+     21
+    ],
+    "r2_1_2_3": [
+     0.235,
+     0.615,
+     0.699
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.247,
+     0.349,
+     0.485
+    ]
+   },
+   "rap": {
+    "n_test": 202,
+    "atoms": [
+     18,
+     42,
+     0
+    ],
+    "r2_1_2_3": [
+     0.34,
+     0.446,
+     0.512
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.254,
+     0.472,
+     0.702
+    ]
+   },
+   "alternative rock": {
+    "n_test": 130,
+    "atoms": [
+     52,
+     17,
+     50
+    ],
+    "r2_1_2_3": [
+     0.49,
+     0.688,
+     0.781
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.216,
+     0.383,
+     0.476
+    ]
+   },
+   "classic rock": {
+    "n_test": 183,
+    "atoms": [
+     54,
+     1,
+     42
+    ],
+    "r2_1_2_3": [
+     0.379,
+     0.537,
+     0.717
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.245,
+     0.41,
+     0.503
+    ]
+   },
+   "singer-songwriter": {
+    "n_test": 164,
+    "atoms": [
+     13,
+     12,
+     44
+    ],
+    "r2_1_2_3": [
+     0.266,
+     0.457,
+     0.629
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.353,
+     0.544,
+     0.635
+    ]
+   },
+   "indie pop": {
+    "n_test": 171,
+    "atoms": [
+     12,
+     2,
+     51
+    ],
+    "r2_1_2_3": [
+     0.303,
+     0.489,
+     0.643
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.363,
+     0.544,
+     0.648
+    ]
+   },
+   "post-hardcore": {
+    "n_test": 177,
+    "atoms": [
+     9,
+     52,
+     0
+    ],
+    "r2_1_2_3": [
+     0.33,
+     0.514,
+     0.721
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.366,
+     0.495,
+     0.703
+    ]
+   },
+   "punk": {
+    "n_test": 103,
+    "atoms": [
+     34,
+     61,
+     37
+    ],
+    "r2_1_2_3": [
+     0.319,
+     0.504,
+     0.801
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.259,
+     0.448,
+     0.566
+    ]
+   },
+   "pop punk": {
+    "n_test": 85,
+    "atoms": [
+     16,
+     8,
+     61
+    ],
+    "r2_1_2_3": [
+     0.352,
+     0.538,
+     0.719
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.234,
+     0.379,
+     0.589
+    ]
+   },
+   "progressive rock": {
+    "n_test": 180,
+    "atoms": [
+     8,
+     5,
+     58
+    ],
+    "r2_1_2_3": [
+     0.364,
+     0.574,
+     0.694
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.185,
+     0.362,
+     0.496
+    ]
+   },
+   "post-punk": {
+    "n_test": 116,
+    "atoms": [
+     19,
+     47,
+     0
+    ],
+    "r2_1_2_3": [
+     0.216,
+     0.382,
+     0.569
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.212,
+     0.311,
+     0.409
+    ]
+   },
+   "hard rock": {
+    "n_test": 192,
+    "atoms": [
+     59,
+     50,
+     13
+    ],
+    "r2_1_2_3": [
+     0.325,
+     0.562,
+     0.72
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.609,
+     0.813,
+     0.878
+    ]
+   },
+   "country": {
+    "n_test": 207,
+    "atoms": [
+     9,
+     50,
+     41
+    ],
+    "r2_1_2_3": [
+     0.513,
+     0.723,
+     0.816
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.41,
+     0.563,
+     0.664
+    ]
+   },
+   "metalcore": {
+    "n_test": 48,
+    "atoms": [
+     9,
+     51,
+     41
+    ],
+    "r2_1_2_3": [
+     0.4,
+     0.633,
+     0.769
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.436,
+     0.59,
+     0.719
+    ]
+   },
+   "new wave": {
+    "n_test": 132,
+    "atoms": [
+     55,
+     13,
+     15
+    ],
+    "r2_1_2_3": [
+     0.597,
+     0.765,
+     0.91
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.342,
+     0.57,
+     0.774
+    ]
+   },
+   "synthpop": {
+    "n_test": 106,
+    "atoms": [
+     20,
+     10,
+     47
+    ],
+    "r2_1_2_3": [
+     0.247,
+     0.41,
+     0.575
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.416,
+     0.582,
+     0.645
+    ]
+   },
+   "metal": {
+    "n_test": 90,
+    "atoms": [
+     21,
+     8,
+     47
+    ],
+    "r2_1_2_3": [
+     0.291,
+     0.51,
+     0.738
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.279,
+     0.447,
+     0.58
+    ]
+   },
+   "experimental": {
+    "n_test": 123,
+    "atoms": [
+     14,
+     30,
+     42
+    ],
+    "r2_1_2_3": [
+     0.366,
+     0.585,
+     0.78
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.335,
+     0.461,
+     0.54
+    ]
+   },
+   "shoegaze": {
+    "n_test": 61,
+    "atoms": [
+     40,
+     50,
+     8
+    ],
+    "r2_1_2_3": [
+     0.221,
+     0.428,
+     0.572
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.266,
+     0.505,
+     0.676
+    ]
+   },
+   "dream pop": {
+    "n_test": 36,
+    "atoms": [
+     33,
+     55,
+     21
+    ],
+    "r2_1_2_3": [
+     0.336,
+     0.493,
+     0.612
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.198,
+     0.355,
+     0.506
+    ]
+   },
+   "death metal": {
+    "n_test": 33,
+    "atoms": [
+     62,
+     2,
+     56
+    ],
+    "r2_1_2_3": [
+     0.245,
+     0.476,
+     0.572
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.446,
+     0.575,
+     0.651
+    ]
+   },
+   "progressive metal": {
+    "n_test": 105,
+    "atoms": [
+     51,
+     41,
+     36
+    ],
+    "r2_1_2_3": [
+     0.34,
+     0.51,
+     0.657
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.208,
+     0.347,
+     0.454
+    ]
+   },
+   "jazz": {
+    "n_test": 65,
+    "atoms": [
+     13,
+     51,
+     30
+    ],
+    "r2_1_2_3": [
+     0.248,
+     0.44,
+     0.596
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.468,
+     0.648,
+     0.744
+    ]
+   },
+   "hip hop": {
+    "n_test": 54,
+    "atoms": [
+     15,
+     37,
+     44
+    ],
+    "r2_1_2_3": [
+     0.345,
+     0.521,
+     0.624
+    ],
+    "random_atoms_r2_1_2_3": [
+     0.205,
+     0.382,
+     0.52
+    ]
+   }
+  },
+  "atoms": {
+   "47": {
+    "used_by_n_genres": 4,
+    "firing": 0.06854283927454659,
+    "r_bert_valence": -0.06611051799025043,
+    "r_bert_arousal": 0.033290904978655354,
+    "r_spotify_valence": -0.07459980517624107,
+    "r_spotify_energy": 0.08930284975740194,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      1.8
+     ],
+     [
+      "new wave",
+      1.5
+     ],
+     [
+      "metal",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.6451900345786978
+   },
+   "9": {
+    "used_by_n_genres": 4,
+    "firing": 0.08567854909318325,
+    "r_bert_valence": 0.03206691472818589,
+    "r_bert_arousal": -0.026849187080381365,
+    "r_spotify_valence": -0.031970766444582924,
+    "r_spotify_energy": -0.03721663547435967,
+    "enriched_genres": [
+     [
+      "metalcore",
+      3.2
+     ],
+     [
+      "jazz",
+      2.9
+     ],
+     [
+      "country",
+      2.1
+     ]
+    ],
+    "seed_match_cos": 0.9029070106555337
+   },
+   "50": {
+    "used_by_n_genres": 4,
+    "firing": 0.0803001876172608,
+    "r_bert_valence": -0.012671964590014696,
+    "r_bert_arousal": -0.03250019469882414,
+    "r_spotify_valence": -0.0817307829802701,
+    "r_spotify_energy": 0.01862668262682526,
+    "enriched_genres": [
+     [
+      "country",
+      2.3
+     ],
+     [
+      "alternative rock",
+      2.3
+     ],
+     [
+      "hard rock",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.5707352642092043
+   },
+   "13": {
+    "used_by_n_genres": 4,
+    "firing": 0.07517198248905566,
+    "r_bert_valence": -0.01096976020539433,
+    "r_bert_arousal": -0.07672738429686514,
+    "r_spotify_valence": -0.09673730307277406,
+    "r_spotify_energy": -0.21014485722258697,
+    "enriched_genres": [
+     [
+      "singer-songwriter",
+      2.8
+     ],
+     [
+      "jazz",
+      2.3
+     ],
+     [
+      "new wave",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.6917891671273364
+   },
+   "51": {
+    "used_by_n_genres": 4,
+    "firing": 0.05753595997498437,
+    "r_bert_valence": -0.011733360637568692,
+    "r_bert_arousal": -0.05556171053939906,
+    "r_spotify_valence": -0.005232573403445866,
+    "r_spotify_energy": -0.042250700105254155,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      3.3
+     ],
+     [
+      "progressive metal",
+      2.8
+     ],
+     [
+      "pop punk",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.7272973087915235
+   },
+   "8": {
+    "used_by_n_genres": 4,
+    "firing": 0.048655409631019386,
+    "r_bert_valence": -0.007158396908242683,
+    "r_bert_arousal": -0.007718726125713128,
+    "r_spotify_valence": -0.0367219452769424,
+    "r_spotify_energy": -0.018631818699036917,
+    "enriched_genres": [
+     [
+      "metal",
+      2.5
+     ],
+     [
+      "death metal",
+      2.5
+     ],
+     [
+      "pop punk",
+      2.4
+     ]
+    ],
+    "seed_match_cos": 0.7238755751764613
+   },
+   "15": {
+    "used_by_n_genres": 3,
+    "firing": 0.08467792370231395,
+    "r_bert_valence": 0.02642530174394697,
+    "r_bert_arousal": 0.02281517103357375,
+    "r_spotify_valence": 0.13062072562416657,
+    "r_spotify_energy": 0.06226511718443419,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.2
+     ],
+     [
+      "post-punk",
+      1.7
+     ],
+     [
+      "pop",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.6785885691331461
+   },
+   "12": {
+    "used_by_n_genres": 3,
+    "firing": 0.07592245153220763,
+    "r_bert_valence": 0.02236708778413975,
+    "r_bert_arousal": -0.11425265056926209,
+    "r_spotify_valence": -0.025037273170094996,
+    "r_spotify_energy": -0.11367615530168002,
+    "enriched_genres": [
+     [
+      "dream pop",
+      1.8
+     ],
+     [
+      "new wave",
+      1.7
+     ],
+     [
+      "pop",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6848370661847378
+   },
+   "61": {
+    "used_by_n_genres": 3,
+    "firing": 0.09380863039399624,
+    "r_bert_valence": -0.02940456912020713,
+    "r_bert_arousal": 0.03136213830602364,
+    "r_spotify_valence": 0.07913899863194301,
+    "r_spotify_energy": 0.06804548506409613,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      3.3
+     ],
+     [
+      "punk",
+      2.7
+     ],
+     [
+      "hard rock",
+      2.1
+     ]
+    ],
+    "seed_match_cos": 0.8146808586946177
+   },
+   "44": {
+    "used_by_n_genres": 3,
+    "firing": 0.06866791744840525,
+    "r_bert_valence": 0.06750499156012771,
+    "r_bert_arousal": 0.0957044408497181,
+    "r_spotify_valence": 0.14629098281456615,
+    "r_spotify_energy": 0.02528076259525976,
+    "enriched_genres": [
+     [
+      "electronic",
+      1.9
+     ],
+     [
+      "thrash metal",
+      1.8
+     ],
+     [
+      "post-punk",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.7459188338122977
+   },
+   "21": {
+    "used_by_n_genres": 3,
+    "firing": 0.07754846779237023,
+    "r_bert_valence": 0.03939216109501384,
+    "r_bert_arousal": 0.08056732552926385,
+    "r_spotify_valence": 0.07068012736356977,
+    "r_spotify_energy": -0.02239455758658639,
+    "enriched_genres": [
+     [
+      "death metal",
+      3.5
+     ],
+     [
+      "dream pop",
+      2.5
+     ],
+     [
+      "metal",
+      2.4
+     ]
+    ],
+    "seed_match_cos": 0.7760503201043393
+   },
+   "42": {
+    "used_by_n_genres": 3,
+    "firing": 0.07029393370856786,
+    "r_bert_valence": 0.02636966927299481,
+    "r_bert_arousal": 0.006305540841686601,
+    "r_spotify_valence": 0.0572423816632165,
+    "r_spotify_energy": 0.06289860054059318,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.4
+     ],
+     [
+      "dream pop",
+      2.4
+     ],
+     [
+      "jazz",
+      2.2
+     ]
+    ],
+    "seed_match_cos": 0.6492582884218935
+   },
+   "0": {
+    "used_by_n_genres": 3,
+    "firing": 0.044027517198248906,
+    "r_bert_valence": 0.03948089449763074,
+    "r_bert_arousal": -0.006808657538782968,
+    "r_spotify_valence": 0.01891232948932779,
+    "r_spotify_energy": 0.026250302178624074,
+    "enriched_genres": [
+     [
+      "post-punk",
+      2.3
+     ],
+     [
+      "death metal",
+      2.1
+     ],
+     [
+      "post-hardcore",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.6090673228961285
+   },
+   "41": {
+    "used_by_n_genres": 3,
+    "firing": 0.06291432145090682,
+    "r_bert_valence": -0.024550206969301304,
+    "r_bert_arousal": -0.047018520031622414,
+    "r_spotify_valence": -0.032246536619767924,
+    "r_spotify_energy": -0.14377619953931473,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.3
+     ],
+     [
+      "folk",
+      2.0
+     ],
+     [
+      "shoegaze",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.6361662847945743
+   },
+   "36": {
+    "used_by_n_genres": 2,
+    "firing": 0.02551594746716698,
+    "r_bert_valence": 0.00885135323483402,
+    "r_bert_arousal": -0.04550319272696205,
+    "r_spotify_valence": -0.06148383281762151,
+    "r_spotify_energy": -0.07364189991012063,
+    "enriched_genres": [
+     [
+      "classic rock",
+      3.0
+     ],
+     [
+      "experimental",
+      2.9
+     ],
+     [
+      "progressive rock",
+      2.2
+     ]
+    ],
+    "seed_match_cos": 0.5877148280860752
+   },
+   "62": {
+    "used_by_n_genres": 2,
+    "firing": 0.06341463414634146,
+    "r_bert_valence": -0.04199056529442061,
+    "r_bert_arousal": 0.02244831244004959,
+    "r_spotify_valence": -0.04076604657387801,
+    "r_spotify_energy": 0.09928429050736337,
+    "enriched_genres": [
+     [
+      "metalcore",
+      3.3
+     ],
+     [
+      "post-hardcore",
+      2.9
+     ],
+     [
+      "death metal",
+      2.4
+     ]
+    ],
+    "seed_match_cos": 0.6966359373236468
+   },
+   "34": {
+    "used_by_n_genres": 2,
+    "firing": 0.022013758599124453,
+    "r_bert_valence": -0.00962371533379965,
+    "r_bert_arousal": 0.023741359430567575,
+    "r_spotify_valence": -0.02296895224445652,
+    "r_spotify_energy": 0.017615131450877432,
+    "enriched_genres": [
+     [
+      "classic rock",
+      4.0
+     ],
+     [
+      "thrash metal",
+      2.8
+     ],
+     [
+      "punk",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.7270837002649413
+   },
+   "18": {
+    "used_by_n_genres": 2,
+    "firing": 0.04365228267667292,
+    "r_bert_valence": 0.035942269927670835,
+    "r_bert_arousal": 0.020059489575781183,
+    "r_spotify_valence": 0.06314195188296935,
+    "r_spotify_energy": -4.241362672459936e-05,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.9
+     ],
+     [
+      "hip hop",
+      2.1
+     ],
+     [
+      "electronic",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.6364078720232333
+   },
+   "59": {
+    "used_by_n_genres": 2,
+    "firing": 0.05928705440900563,
+    "r_bert_valence": 0.07809941514825357,
+    "r_bert_arousal": 0.11298156777916464,
+    "r_spotify_valence": 0.08322546991766752,
+    "r_spotify_energy": 0.06021439291327003,
+    "enriched_genres": [
+     [
+      "soul",
+      1.4
+     ],
+     [
+      "rap",
+      1.4
+     ],
+     [
+      "electronic",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.7739440234642754
+   },
+   "52": {
+    "used_by_n_genres": 2,
+    "firing": 0.083552220137586,
+    "r_bert_valence": -0.09270804652049533,
+    "r_bert_arousal": 0.08955655445934989,
+    "r_spotify_valence": 0.027277294021413014,
+    "r_spotify_energy": 0.2286598222577221,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      3.5
+     ],
+     [
+      "metal",
+      2.9
+     ],
+     [
+      "post-hardcore",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.7261482311320014
+   },
+   "2": {
+    "used_by_n_genres": 2,
+    "firing": 0.05028142589118199,
+    "r_bert_valence": -0.0838359939394424,
+    "r_bert_arousal": 0.01611339518870906,
+    "r_spotify_valence": -0.08556289154803023,
+    "r_spotify_energy": 0.0685528582608374,
+    "enriched_genres": [
+     [
+      "death metal",
+      3.6
+     ],
+     [
+      "metal",
+      2.0
+     ],
+     [
+      "indie rock",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.7033797592752544
+   },
+   "37": {
+    "used_by_n_genres": 2,
+    "firing": 0.04290181363352095,
+    "r_bert_valence": 0.040340385292459674,
+    "r_bert_arousal": -0.020421558472157073,
+    "r_spotify_valence": 0.03938329366089892,
+    "r_spotify_energy": -0.013062406023583075,
+    "enriched_genres": [
+     [
+      "dream pop",
+      2.6
+     ],
+     [
+      "new wave",
+      1.6
+     ],
+     [
+      "soul",
+      1.4
+     ]
+    ],
+    "seed_match_cos": 0.6904401352216798
+   },
+   "55": {
+    "used_by_n_genres": 2,
+    "firing": 0.08767979987492183,
+    "r_bert_valence": -0.020498835213123952,
+    "r_bert_arousal": -0.06577264286761911,
+    "r_spotify_valence": 0.016183010616183262,
+    "r_spotify_energy": 0.07740977322621675,
+    "enriched_genres": [
+     [
+      "new wave",
+      2.3
+     ],
+     [
+      "dream pop",
+      1.9
+     ],
+     [
+      "punk",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.8708018412914367
+   },
+   "30": {
+    "used_by_n_genres": 2,
+    "firing": 0.07217010631644778,
+    "r_bert_valence": 0.06177924493082561,
+    "r_bert_arousal": -0.0007487420044611353,
+    "r_spotify_valence": 0.035558356532345015,
+    "r_spotify_energy": -0.09289139593838563,
+    "enriched_genres": [
+     [
+      "pop punk",
+      2.1
+     ],
+     [
+      "experimental",
+      2.0
+     ],
+     [
+      "shoegaze",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.5928748829641804
+   },
+   "31": {
+    "used_by_n_genres": 1,
+    "firing": 0.05153220762976861,
+    "r_bert_valence": 0.007469886865432405,
+    "r_bert_arousal": -0.033088842314538756,
+    "r_spotify_valence": 0.007947399863609995,
+    "r_spotify_energy": -0.013624135318810375,
+    "enriched_genres": [
+     [
+      "post-punk",
+      1.8
+     ],
+     [
+      "hip hop",
+      1.8
+     ],
+     [
+      "progressive rock",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.6914840383946637
+   },
+   "29": {
+    "used_by_n_genres": 1,
+    "firing": 0.05340838023764853,
+    "r_bert_valence": -0.014694924124463644,
+    "r_bert_arousal": -0.014022811958660293,
+    "r_spotify_valence": -0.047623584733373345,
+    "r_spotify_energy": -0.03240806528685589,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      2.3
+     ],
+     [
+      "singer-songwriter",
+      2.2
+     ],
+     [
+      "progressive metal",
+      2.1
+     ]
+    ],
+    "seed_match_cos": 0.7123468665592159
+   },
+   "57": {
+    "used_by_n_genres": 1,
+    "firing": 0.03527204502814259,
+    "r_bert_valence": -0.05225690808499503,
+    "r_bert_arousal": 0.013461693975859395,
+    "r_spotify_valence": -0.062055701049712864,
+    "r_spotify_energy": 0.02034234843468657,
+    "enriched_genres": [
+     [
+      "new wave",
+      2.1
+     ],
+     [
+      "post-punk",
+      2.0
+     ],
+     [
+      "progressive metal",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.536127393633203
+   },
+   "28": {
+    "used_by_n_genres": 1,
+    "firing": 0.035897435897435895,
+    "r_bert_valence": 0.005825546849677876,
+    "r_bert_arousal": 0.033917797785468405,
+    "r_spotify_valence": 0.01567421097537374,
+    "r_spotify_energy": 0.07188234050111181,
+    "enriched_genres": [
+     [
+      "pop punk",
+      2.3
+     ],
+     [
+      "punk",
+      1.9
+     ],
+     [
+      "metalcore",
+      1.7
+     ]
+    ],
+    "seed_match_cos": 0.8405613543181626
+   },
+   "46": {
+    "used_by_n_genres": 1,
+    "firing": 0.015134459036898062,
+    "r_bert_valence": -0.018045360586003624,
+    "r_bert_arousal": 0.004630949286411729,
+    "r_spotify_valence": -0.03230215652497668,
+    "r_spotify_energy": 0.04915355051821619,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      8.3
+     ],
+     [
+      "metalcore",
+      2.8
+     ],
+     [
+      "progressive rock",
+      2.2
+     ]
+    ],
+    "seed_match_cos": 0.5824170734486789
+   },
+   "35": {
+    "used_by_n_genres": 1,
+    "firing": 0.025265791119449658,
+    "r_bert_valence": -0.02470493456110581,
+    "r_bert_arousal": -0.06369259884046669,
+    "r_spotify_valence": -0.11014492972225841,
+    "r_spotify_energy": -0.09995897025645573,
+    "enriched_genres": [
+     [
+      "post-hardcore",
+      2.2
+     ],
+     [
+      "dream pop",
+      2.2
+     ],
+     [
+      "post-punk",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.6405973766605048
+   },
+   "17": {
+    "used_by_n_genres": 1,
+    "firing": 0.06491557223264541,
+    "r_bert_valence": -0.001196938541264032,
+    "r_bert_arousal": -0.06751509696623068,
+    "r_spotify_valence": -0.0208363547404108,
+    "r_spotify_energy": -0.02606424744806505,
+    "enriched_genres": [
+     [
+      "alternative rock",
+      2.6
+     ],
+     [
+      "new wave",
+      2.2
+     ],
+     [
+      "shoegaze",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.6399146208612772
+   },
+   "54": {
+    "used_by_n_genres": 1,
+    "firing": 0.00225140712945591,
+    "r_bert_valence": 0.01085054847422249,
+    "r_bert_arousal": -0.018720771325411664,
+    "r_spotify_valence": -0.047255559207892206,
+    "r_spotify_energy": -0.061339417174558715,
+    "enriched_genres": [
+     [
+      "synthpop",
+      4.2
+     ],
+     [
+      "alternative rock",
+      3.4
+     ],
+     [
+      "indie pop",
+      2.6
+     ]
+    ],
+    "seed_match_cos": 0.771172939490042
+   },
+   "1": {
+    "used_by_n_genres": 1,
+    "firing": 0.07292057535959975,
+    "r_bert_valence": -0.14669596930745735,
+    "r_bert_arousal": 0.08322800036295558,
+    "r_spotify_valence": -0.1524588709644069,
+    "r_spotify_energy": 0.2057718820355994,
+    "enriched_genres": [
+     [
+      "death metal",
+      4.2
+     ],
+     [
+      "thrash metal",
+      3.4
+     ],
+     [
+      "metal",
+      2.7
+     ]
+    ],
+    "seed_match_cos": 0.8616598733170997
+   },
+   "16": {
+    "used_by_n_genres": 1,
+    "firing": 0.029518449030644153,
+    "r_bert_valence": 0.025009807274226872,
+    "r_bert_arousal": -0.027965643630616346,
+    "r_spotify_valence": -0.027275804778735667,
+    "r_spotify_energy": -0.00990442127182572,
+    "enriched_genres": [
+     [
+      "pop punk",
+      3.2
+     ],
+     [
+      "post-punk",
+      2.6
+     ],
+     [
+      "alternative rock",
+      2.6
+     ]
+    ],
+    "seed_match_cos": 0.6426102845692032
+   },
+   "5": {
+    "used_by_n_genres": 1,
+    "firing": 0.03827392120075047,
+    "r_bert_valence": 0.00416391471383455,
+    "r_bert_arousal": -0.0624225759771483,
+    "r_spotify_valence": -0.012134951081469827,
+    "r_spotify_energy": -0.08331745996851492,
+    "enriched_genres": [
+     [
+      "progressive metal",
+      2.2
+     ],
+     [
+      "progressive rock",
+      1.9
+     ],
+     [
+      "dream pop",
+      1.5
+     ]
+    ],
+    "seed_match_cos": 0.5874350447297887
+   },
+   "58": {
+    "used_by_n_genres": 1,
+    "firing": 0.027517198248905566,
+    "r_bert_valence": -0.016192827073070577,
+    "r_bert_arousal": -0.036517301476005036,
+    "r_spotify_valence": -0.06554526661985735,
+    "r_spotify_energy": -0.0663611695085523,
+    "enriched_genres": [
+     [
+      "metalcore",
+      3.0
+     ],
+     [
+      "classic rock",
+      2.6
+     ],
+     [
+      "thrash metal",
+      2.3
+     ]
+    ],
+    "seed_match_cos": 0.5793351277194371
+   },
+   "19": {
+    "used_by_n_genres": 1,
+    "firing": 0.035021888680425266,
+    "r_bert_valence": -0.0013815067839225792,
+    "r_bert_arousal": -0.02941947582454424,
+    "r_spotify_valence": -0.005474679302153494,
+    "r_spotify_energy": -0.050244293207137775,
+    "enriched_genres": [
+     [
+      "pop punk",
+      2.7
+     ],
+     [
+      "shoegaze",
+      2.3
+     ],
+     [
+      "post-punk",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.6882072470897052
+   },
+   "20": {
+    "used_by_n_genres": 1,
+    "firing": 0.037773608505315824,
+    "r_bert_valence": 0.012832889006932049,
+    "r_bert_arousal": -0.06882297339114347,
+    "r_spotify_valence": -0.10137939090783167,
+    "r_spotify_energy": -0.12285634323651135,
+    "enriched_genres": [
+     [
+      "jazz",
+      2.0
+     ],
+     [
+      "progressive metal",
+      1.8
+     ],
+     [
+      "indie rock",
+      1.6
+     ]
+    ],
+    "seed_match_cos": 0.5893187652906452
+   },
+   "10": {
+    "used_by_n_genres": 1,
+    "firing": 0.023014383989993746,
+    "r_bert_valence": 0.011229556749290557,
+    "r_bert_arousal": -0.015886559675726112,
+    "r_spotify_valence": 0.006473862841777864,
+    "r_spotify_energy": -0.007723818290100916,
+    "enriched_genres": [
+     [
+      "metal",
+      2.4
+     ],
+     [
+      "dream pop",
+      2.4
+     ],
+     [
+      "classic rock",
+      2.4
+     ]
+    ],
+    "seed_match_cos": 0.6804673799478901
+   },
+   "14": {
+    "used_by_n_genres": 1,
+    "firing": 0.05403377110694184,
+    "r_bert_valence": 0.004702332777358996,
+    "r_bert_arousal": 0.06301368734913615,
+    "r_spotify_valence": -0.09471259900894945,
+    "r_spotify_energy": -0.06915713770595555,
+    "enriched_genres": [
+     [
+      "rap",
+      2.1
+     ],
+     [
+      "soul",
+      2.0
+     ],
+     [
+      "experimental",
+      2.0
+     ]
+    ],
+    "seed_match_cos": 0.6876254254959774
+   },
+   "40": {
+    "used_by_n_genres": 1,
+    "firing": 0.07304565353345842,
+    "r_bert_valence": 0.024344338260929813,
+    "r_bert_arousal": 0.02081266895139945,
+    "r_spotify_valence": 0.12311906199532868,
+    "r_spotify_energy": 0.01605477568506917,
+    "enriched_genres": [
+     [
+      "hip hop",
+      2.5
+     ],
+     [
+      "progressive metal",
+      2.0
+     ],
+     [
+      "jazz",
+      1.9
+     ]
+    ],
+    "seed_match_cos": 0.5986694355943458
+   },
+   "33": {
+    "used_by_n_genres": 1,
+    "firing": 0.07954971857410882,
+    "r_bert_valence": -0.026645497387561917,
+    "r_bert_arousal": 0.004079191029954395,
+    "r_spotify_valence": -0.006147632110602857,
+    "r_spotify_energy": 0.08482842107825773,
+    "enriched_genres": [
+     [
+      "death metal",
+      3.0
+     ],
+     [
+      "alternative rock",
+      2.1
+     ],
+     [
+      "post-hardcore",
+      1.8
+     ]
+    ],
+    "seed_match_cos": 0.6018112055680588
+   },
+   "56": {
+    "used_by_n_genres": 1,
+    "firing": 0.03151969981238274,
+    "r_bert_valence": 0.0012715656538823704,
+    "r_bert_arousal": -0.045258701543928435,
+    "r_spotify_valence": -0.03158585288718342,
+    "r_spotify_energy": -0.0968153444080395,
+    "enriched_genres": [
+     [
+      "thrash metal",
+      5.9
+     ],
+     [
+      "singer-songwriter",
+      2.7
+     ],
+     [
+      "classic rock",
+      2.1
+     ]
+    ],
+    "seed_match_cos": 0.7874513371251902
+   }
+  }
+ }
+}
