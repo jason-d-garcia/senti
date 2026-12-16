@@ -1,0 +1,460 @@
+{
+ "42": {
+  "real": {
+   "n_clusters": 7,
+   "noise_frac": 0.7911,
+   "umap_seed_ari_heldout": 0.9307840440062392,
+   "lyrics_vs_audio_ari": 0.0808765865724437,
+   "lyrics_vs_audio_kappa": 0.19387848029987165,
+   "clusters": [
+    {
+     "cluster": 0,
+     "n_test": 3015,
+     "kappa_lyrics_vs_audio": 0.24479140012528278,
+     "top_tags": [
+      "ambient",
+      "ballad",
+      "chillout",
+      "post-rock",
+      "beautiful",
+      "darkwave",
+      "mellow",
+      "acoustic"
+     ],
+     "mood_tags": [
+      "chillout",
+      "beautiful",
+      "mellow",
+      "love"
+     ],
+     "mean_z": {
+      "spotify_valence": -0.3,
+      "spotify_energy": -0.47,
+      "danceability": -0.17,
+      "bert_valence": 0.01,
+      "bert_arousal": -0.65,
+      "year": -0.04
+     },
+     "songs": [
+      "More Than Bones - Demon Hunter",
+      "Master's Apprentices - Opeth",
+      "Squeeze - Fifth Harmony",
+      "409 in Your Coffeemaker - Green Day",
+      "Peace - Demon Hunter",
+      "Stale By Noon - Waxahatchee"
+     ]
+    },
+    {
+     "cluster": 1,
+     "n_test": 718,
+     "kappa_lyrics_vs_audio": 0.14218486528713936,
+     "top_tags": [
+      "blues",
+      "reggae",
+      "oldies",
+      "garage rock",
+      "soft rock",
+      "blues rock",
+      "alt-country",
+      "fip"
+     ],
+     "mood_tags": [],
+     "mean_z": {
+      "spotify_valence": 0.48,
+      "spotify_energy": -0.03,
+      "danceability": 0.27,
+      "bert_valence": 0.33,
+      "bert_arousal": 0.17,
+      "year": -0.12
+     },
+     "songs": [
+      "All the Right Things - Son Lux",
+      "Better Man - Paolo Nutini",
+      "Back On The Chain Gang - The Pretenders",
+      "The Ghost In Your Smile - Jarle Skavhellen",
+      "That's How Strong My Love Is - Otis Redding",
+      "Let's Go Rain - Jeff Tweedy"
+     ]
+    },
+    {
+     "cluster": 2,
+     "n_test": 1001,
+     "kappa_lyrics_vs_audio": 0.12343185041374716,
+     "top_tags": [
+      "math rock",
+      "jazz rock",
+      "steely dan",
+      "emo",
+      "garage rock",
+      "2014",
+      "jonas brothers",
+      "hip hop"
+     ],
+     "mood_tags": [],
+     "mean_z": {
+      "spotify_valence": 0.42,
+      "spotify_energy": 0.22,
+      "danceability": 0.09,
+      "bert_valence": -0.09,
+      "bert_arousal": 0.17,
+      "year": -0.02
+     },
+     "songs": [
+      "How to Rent a Room - Silver Jews",
+      "Johnny - Thin Lizzy",
+      "Fools Gold - Thin Lizzy",
+      "Hard To Make A Stand - Sheryl Crow",
+      "I Gotcha - Lupe Fiasco",
+      "Open Your Eyes - Staind"
+     ]
+    },
+    {
+     "cluster": 3,
+     "n_test": 584,
+     "kappa_lyrics_vs_audio": 0.16145220907494096,
+     "top_tags": [
+      "my chemical romance",
+      "female fronted metal",
+      "symphonic metal",
+      "rapcore",
+      "groove metal",
+      "alternative metal",
+      "gothic",
+      "gothic rock"
+     ],
+     "mood_tags": [],
+     "mean_z": {
+      "spotify_valence": -0.06,
+      "spotify_energy": 0.58,
+      "danceability": -0.24,
+      "bert_valence": -0.59,
+      "bert_arousal": 0.16,
+      "year": 0.21
+     },
+     "songs": [
+      "Together - Elisa",
+      "No Self Control - Peter Gabriel",
+      "Sunrise - Our Last Night",
+      "My Town - Hollywood Undead",
+      "Duality - Bayside",
+      "Take a Picture - Filter"
+     ]
+    },
+    {
+     "cluster": 4,
+     "n_test": 958,
+     "kappa_lyrics_vs_audio": 0.25312638149167566,
+     "top_tags": [
+      "black metal",
+      "melodic black metal",
+      "melodic death metal",
+      "death metal",
+      "slipknot",
+      "nu metal",
+      "doom metal",
+      "metal"
+     ],
+     "mood_tags": [],
+     "mean_z": {
+      "spotify_valence": -0.48,
+      "spotify_energy": 0.62,
+      "danceability": -0.64,
+      "bert_valence": -0.68,
+      "bert_arousal": 0.43,
+      "year": 0.04
+     },
+     "songs": [
+      "Desire In Violent Overture - Cradle of Filth",
+      "Royd - Coma Alliance",
+      "Among Two Storms - Rotting Christ",
+      "The Breeding Process - Aversions Crown",
+      "Holiday - Green Day",
+      "Abraxas - Therion"
+     ]
+    },
+    {
+     "cluster": 5,
+     "n_test": 983,
+     "kappa_lyrics_vs_audio": 0.17259931578854293,
+     "top_tags": [
+      "rnb",
+      "neo-soul",
+      "sexy",
+      "hip-hop",
+      "rap",
+      "britney spears",
+      "rapcore",
+      "reggae"
+     ],
+     "mood_tags": [
+      "sexy"
+     ],
+     "mean_z": {
+      "spotify_valence": 0.24,
+      "spotify_energy": 0.01,
+      "danceability": 0.49,
+      "bert_valence": 0.22,
+      "bert_arousal": 0.43,
+      "year": 0.13
+     },
+     "songs": [
+      "No Accusations - The Black Queen",
+      "Drippy - IAMDDB",
+      "Box Number - The Boys",
+      "Top Down - Brown & Gray",
+      "Better Together - Fifth Harmony",
+      "Jasmine - Jai Paul"
+     ]
+    },
+    {
+     "cluster": 6,
+     "n_test": 736,
+     "kappa_lyrics_vs_audio": 0.18299568249750908,
+     "top_tags": [
+      "big beat",
+      "techno",
+      "house",
+      "dance",
+      "disco",
+      "britney spears",
+      "electro",
+      "sexy"
+     ],
+     "mood_tags": [
+      "sexy"
+     ],
+     "mean_z": {
+      "spotify_valence": 0.57,
+      "spotify_energy": 0.37,
+      "danceability": 0.68,
+      "bert_valence": 0.84,
+      "bert_arousal": 1.0,
+      "year": -0.06
+     },
+     "songs": [
+      "Top Of The Pops - The Rezillos",
+      "Every Day Should Be A Holiday - The Dandy Warhols",
+      "If We Ever Meet Again (feat. Katy Perry) - Timbaland",
+      "Violently Happy - Bj\u00f6rk",
+      "Pigskin - Hollywood Undead",
+      "Like a Pen - The Knife"
+     ]
+    }
+   ]
+  },
+  "matched_null": {
+   "n_clusters": 2,
+   "noise_frac": 0.0,
+   "umap_seed_ari_heldout": 1.0,
+   "lyrics_vs_audio_ari": 0.09124162101702298,
+   "lyrics_vs_audio_kappa": 0.09169164620238224,
+   "clusters": []
+  },
+  "random_null": {
+   "n_clusters": 2,
+   "noise_frac": 0.9755333333333334,
+   "umap_seed_ari_heldout": 0.8586653710187159,
+   "lyrics_vs_audio_ari": 0.004188266162199358,
+   "lyrics_vs_audio_kappa": 0.019145217414402227,
+   "clusters": []
+  }
+ },
+ "7": {
+  "real": {
+   "n_clusters": 5,
+   "noise_frac": 0.7414,
+   "umap_seed_ari_heldout": 0.9316382050223534,
+   "lyrics_vs_audio_ari": 0.07140190529428188,
+   "lyrics_vs_audio_kappa": 0.20434335412072024,
+   "clusters": [
+    {
+     "cluster": 0,
+     "n_test": 2250,
+     "kappa_lyrics_vs_audio": 0.2654394250036666,
+     "top_tags": [
+      "k-pop",
+      "dance",
+      "trap",
+      "house",
+      "electro",
+      "sexy",
+      "r&amp;b",
+      "emo rap"
+     ],
+     "mood_tags": [
+      "sexy"
+     ],
+     "mean_z": {
+      "spotify_valence": 0.39,
+      "spotify_energy": 0.18,
+      "danceability": 0.58,
+      "bert_valence": 0.48,
+      "bert_arousal": 0.61,
+      "year": 0.12
+     },
+     "songs": [
+      "Desire - Moodymann",
+      "Strawberry Andr\u00e9 - Dance Gavin Dance",
+      "Love Will Save The World - Jessie J",
+      "Duck Duck Goose - CupcakKe",
+      "Overdriver - Astrobrite",
+      "Not Above That - Dawn Richard"
+     ]
+    },
+    {
+     "cluster": 1,
+     "n_test": 472,
+     "kappa_lyrics_vs_audio": 0.09766089857928051,
+     "top_tags": [
+      "blues",
+      "southern rock",
+      "blues rock",
+      "garage rock",
+      "reggae",
+      "fip",
+      "oldies",
+      "funk"
+     ],
+     "mood_tags": [],
+     "mean_z": {
+      "spotify_valence": 0.5,
+      "spotify_energy": 0.03,
+      "danceability": 0.07,
+      "bert_valence": 0.15,
+      "bert_arousal": 0.15,
+      "year": -0.14
+     },
+     "songs": [
+      "Let's Go Rain - Jeff Tweedy",
+      "2-4-6-8 Motorway - Tom Robinson Band",
+      "Daddy's Gonna Pay For Your Crashed Car - U2",
+      "Vegas - Sara Bareilles",
+      "The Ghost In Your Smile - Jarle Skavhellen",
+      "Tunnel of Love - Dire Straits"
+     ]
+    },
+    {
+     "cluster": 2,
+     "n_test": 3098,
+     "kappa_lyrics_vs_audio": 0.22243893128429926,
+     "top_tags": [
+      "piano",
+      "beautiful",
+      "coldplay",
+      "mellow",
+      "melancholy",
+      "soft rock",
+      "u2",
+      "acoustic"
+     ],
+     "mood_tags": [
+      "beautiful",
+      "mellow",
+      "melancholy",
+      "chillout"
+     ],
+     "mean_z": {
+      "spotify_valence": -0.22,
+      "spotify_energy": -0.4,
+      "danceability": -0.22,
+      "bert_valence": -0.05,
+      "bert_arousal": -0.55,
+      "year": -0.09
+     },
+     "songs": [
+      "Waterfall - With Confidence",
+      "It's Probably Me - Sting",
+      "Tiny Daggers - INXS",
+      "I've Wanted You - First Aid Kit",
+      "Name On a Matchbook - Springtime Carnivore",
+      "Someday We'll Know - New Radicals"
+     ]
+    },
+    {
+     "cluster": 3,
+     "n_test": 954,
+     "kappa_lyrics_vs_audio": 0.12920259559095937,
+     "top_tags": [
+      "gothic rock",
+      "gothic metal",
+      "gothic",
+      "female fronted metal",
+      "alternative metal",
+      "industrial",
+      "symphonic metal",
+      "metal"
+     ],
+     "mood_tags": [
+      "epic"
+     ],
+     "mean_z": {
+      "spotify_valence": -0.2,
+      "spotify_energy": 0.5,
+      "danceability": -0.32,
+      "bert_valence": -0.56,
+      "bert_arousal": 0.03,
+      "year": 0.11
+     },
+     "songs": [
+      "Little Games - The Colourist",
+      "Breathing - Jason Der\u00fclo",
+      "Hanging On - Falling in Reverse",
+      "Gloom Boys - Waterparks",
+      "Blindness - Metric",
+      "Our Truth - Lacuna Coil"
+     ]
+    },
+    {
+     "cluster": 4,
+     "n_test": 691,
+     "kappa_lyrics_vs_audio": 0.18075903698814522,
+     "top_tags": [
+      "black metal",
+      "death metal",
+      "melodic death metal",
+      "power metal",
+      "metalcore",
+      "heavy metal",
+      "alternative metal",
+      "metal"
+     ],
+     "mood_tags": [
+      "epic"
+     ],
+     "mean_z": {
+      "spotify_valence": -0.33,
+      "spotify_energy": 0.51,
+      "danceability": -0.53,
+      "bert_valence": -0.67,
+      "bert_arousal": 0.32,
+      "year": -0.04
+     },
+     "songs": [
+      "Learning to Fly - Pink Floyd",
+      "Ambrosia - Alesana",
+      "All My Friends Are Nobodies - Zebrahead",
+      "Murder - Coldplay",
+      "Moans - Parade Ground",
+      "Earth Death - Baths"
+     ]
+    }
+   ]
+  },
+  "matched_null": {
+   "n_clusters": 2,
+   "noise_frac": 0.0,
+   "umap_seed_ari_heldout": 1.0,
+   "lyrics_vs_audio_ari": 0.3199879727173263,
+   "lyrics_vs_audio_kappa": 0.3227023419985132,
+   "clusters": []
+  },
+  "random_null": {
+   "n_clusters": 2,
+   "noise_frac": 0.9883666666666666,
+   "umap_seed_ari_heldout": 0.34684322780512244,
+   "lyrics_vs_audio_ari": -0.00013041671442984296,
+   "lyrics_vs_audio_kappa": -0.00284267649809844,
+   "clusters": []
+  }
+ }
+}

@@ -811,6 +811,86 @@ def exp12(a):
     json.dump(res, open(a.out, "w"), indent=1)
 
 
+# ------------------------------------------------------------------ exp13: UMAP + HDBSCAN candidate concepts
+MOOD_TAGS = {"sad", "happy", "chill", "chillout", "mellow", "melancholic", "melancholy", "love", "romantic", "dark",
+             "energetic", "party", "relaxing", "calm", "upbeat", "uplifting", "aggressive", "angry", "depressing",
+             "dreamy", "atmospheric", "epic", "beautiful", "sexy", "fun", "feel good", "summer", "nostalgic", "night",
+             "emotional", "heartbreak", "breakup", "love songs", "peaceful", "haunting", "catchy", "groovy"}
+
+
+def exp13(a):
+    """Unsupervised candidate concepts. Shared space as in exp12 (genre + decade + popularity regressed out, artist
+    split, CCA on real pairs, top-d canonical variates; Z = mean of the standardized lyrics and audio sides).
+    UMAP (10-d) on Z of training songs, HDBSCAN clusters. Held-out songs are assigned with a kNN on Z, and separately
+    from the lyrics side only (u) and the audio side only (v); per-cluster agreement (Cohen kappa) between the
+    lyrics-only and audio-only assignment is the cross-model test. Nulls: the same pipeline with CCA fit on
+    (i) random partner songs and (ii) matched different-song pairs (genre + decade + popularity tercile).
+    Stability: a second UMAP seed (ARI on held-out assignments) and a second split. Naming: enriched tags (all, and
+    mood tags only), metadata correlations, songs nearest the cluster centre."""
+    import umap
+    from sklearn.cluster import HDBSCAN
+    from sklearn.metrics import adjusted_rand_score, cohen_kappa_score
+    from sklearn.neighbors import KNeighborsClassifier
+    tags = {r["id"]: set(t.strip() for t in r["tags"].split(",") if t.strip()) for r in csv.DictReader(open(a.tag_tsv), delimiter="\t")}
+    md = {r["id"]: r for r in csv.DictReader(open(a.meta_tsv), delimiter="\t")}
+    rows = {int(r["song"]): r for r in csv.DictReader(open(a.songs))}
+    Wb, bb = bert_readout(a.bert); res = {}
+    for seed in a.seeds_split:
+        S = load_songs(a.acts, a.songs, seed=seed); tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+        ids = [rows[int(s_)]["id"] for s_ in S["ids"]]
+        fget = lambda k_, dflt=0.0: np.array([float(md[i][k_]) if i in md and md[i][k_] not in ("", None) else dflt for i in ids])
+        year, pop = fget("release", 2000), fget("popularity", 0)
+        vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]
+        dec = (year // 10).astype(int); dvoc = sorted(set(dec[tr]))
+        Cv = np.c_[onehot(S["genre"], vocab), onehot(dec, dvoc), pop]
+        Lr, Ar = residualize(S["L"][tr], Cv[tr], S["L"], Cv), residualize(S["A"][tr], Cv[tr], S["A"], Cv)
+        wl, wa = Whiten(Lr[tr], a.k), Whiten(Ar[tr], a.k); X, Y = wl(Lr), wa(Ar)
+        qp = np.quantile(pop[tr], [1 / 3, 2 / 3]); key = np.array([f"{g}|{d}|{t}" for g, d, t in zip(S["genre"], dec, np.digitize(pop, qp))])
+        kid = {k_: i for i, k_ in enumerate(np.unique(key))}; grp = np.array([kid[k_] for k_ in key])
+        bv, ba = S["L"] @ Wb[0] + bb[0], S["L"] @ Wb[1] + bb[1]
+        meta_cols = {"spotify_valence": S["v"], "spotify_energy": S["e"], "danceability": fget("danceability"),
+                     "bert_valence": bv, "bert_arousal": ba, "year": year}
+        out_seed = {}
+        for variant in ["real", "matched_null", "random_null"]:
+            if variant == "real": Wx, Wy = cca_fit(X[tr], Y[tr], 1e-2)
+            else:
+                ptr = partners(tr, grp if variant == "matched_null" else None, S["art"], np.random.default_rng(0)); ok = ptr >= 0
+                Wx, Wy = cca_fit(X[ptr[ok]], Y[tr][ok], 1e-2)
+            d = a.dshared; U, V = X @ Wx[:, :d], Y @ Wy[:, :d]; U, V = U / U[tr].std(0), V / V[tr].std(0); Z = (U + V) / 2
+            sub = np.random.default_rng(0).choice(tr, min(a.umap_n, len(tr)), replace=False)
+            labs = {}
+            for us in (0, 1):
+                emb = umap.UMAP(n_components=10, n_neighbors=30, min_dist=0.0, random_state=us).fit_transform(Z[sub])
+                cl = HDBSCAN(min_cluster_size=a.min_cluster).fit_predict(emb); labs[us] = cl
+            cl = labs[0]; keep = cl >= 0; ncl = int(cl.max() + 1)
+            knn = KNeighborsClassifier(25).fit(Z[sub][keep], cl[keep])
+            pz, pu, pv = knn.predict(Z[te]), knn.predict(U[te]), knn.predict(V[te])
+            knn1 = KNeighborsClassifier(25).fit(Z[sub][labs[1] >= 0], labs[1][labs[1] >= 0])
+            row = {"n_clusters": ncl, "noise_frac": float((cl < 0).mean()), "umap_seed_ari_heldout": float(adjusted_rand_score(pz, knn1.predict(Z[te]))),
+                   "lyrics_vs_audio_ari": float(adjusted_rand_score(pu, pv)), "lyrics_vs_audio_kappa": float(cohen_kappa_score(pu, pv)), "clusters": []}
+            if variant == "real":
+                tt = [tags.get(ids[i], set()) for i in te]; cnt = defaultdict(int)
+                for t_ in tt:
+                    for x in t_: cnt[x] += 1
+                vt = [t for t, c in cnt.items() if c >= 40]; T = np.array([[t in t_ for t in vt] for t_ in tt]); base = T.mean(0) + 1e-3
+                for c in range(ncl):
+                    m = pz == c
+                    if m.sum() < 20: continue
+                    ku = float(cohen_kappa_score(pu == c, pv == c))
+                    r_ = (T[m].mean(0) + 1e-3) / base; top = [vt[j] for j in np.argsort(-r_) if T[m][:, j].sum() >= 5][:8]
+                    mood = [vt[j] for j in np.argsort(-r_) if vt[j] in MOOD_TAGS and T[m][:, j].sum() >= 5 and r_[j] > 1.3][:5]
+                    cen = Z[te][m].mean(0); near = np.argsort(((Z[te] - cen) ** 2).sum(1))[:6]
+                    row["clusters"].append({"cluster": c, "n_test": int(m.sum()), "kappa_lyrics_vs_audio": ku,
+                                            "top_tags": top, "mood_tags": mood,
+                                            "mean_z": {k_: round(float((v_[te][m].mean() - v_[te].mean()) / v_[te].std()), 2) for k_, v_ in meta_cols.items()},
+                                            "songs": [f"{rows[int(S['ids'][te][i])]['title']} - {rows[int(S['ids'][te][i])]['artist']}" for i in near]})
+                    print(seed, "cluster", json.dumps(row["clusters"][-1]), flush=True)
+            out_seed[variant] = row
+            print(seed, variant, json.dumps({k_: v_ for k_, v_ in row.items() if k_ != "clusters"}), flush=True)
+        res[str(seed)] = out_seed
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
 # ------------------------------------------------------------------ pairs for the mood-pair crosscoder
 def pairs(a):
     """Song-level partner maps within each artist split: 'mood' = same full genre tag set + same BERT valence x
@@ -980,7 +1060,7 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12", "exp13"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cat-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
@@ -993,8 +1073,9 @@ if __name__ == "__main__":
     ap.add_argument("--match-by", default="genre", choices=["genre", "genre_decade", "genre_decade_pop"])
     ap.add_argument("--seeds-split", type=int, nargs="+", default=[42, 7, 13])
     ap.add_argument("--tag-tsv"); ap.add_argument("--meta-tsv"); ap.add_argument("--ncomp", type=int, default=12)
+    ap.add_argument("--umap-n", type=int, default=30000); ap.add_argument("--min-cluster", type=int, default=150)
     ap.add_argument("--tags"); ap.add_argument("--m-atoms", type=int, default=3)
     ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12, "exp13": exp13}[a.step](a)

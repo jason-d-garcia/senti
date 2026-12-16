@@ -539,6 +539,50 @@ MERT is self-supervised, BERT was trained on valence/arousal only, and CCA uses 
   - Regressing out the first tag leaves subgenre.
   - The love/topic direction from round 10 may lie within the weak, unstable components.
 
+### 2026-12-16 (afternoon): round 13, UMAP + HDBSCAN candidate concepts (Jason's clustering idea)
+- *Method (`round4.py exp13`, `results/round4/exp13_clusters.json`):*
+  - Same confound-removed shared space as round 12 (top 8 canonical variates; Z = mean of the standardized lyrics and
+    audio sides).
+  - UMAP to 10 dims on 30k training songs, then HDBSCAN (min cluster 150).
+  - Held-out songs are assigned by kNN using Z, using the lyrics side only, and using the audio side only.
+  - *Cross-model test:* agreement between the lyrics-only and audio-only assignments (Cohen kappa).
+  - *Nulls:* CCA fit on random partner songs, and on matched different-song pairs (genre + decade + popularity).
+  - *Stability:* a second UMAP seed and a second split.
+  - *Naming afterwards:* enriched tags (all tags, and mood tags only), metadata, and songs near each cluster centre.
+- *Global results:*
+
+| | clusters | noise | UMAP-seed ARI | lyrics vs audio kappa |
+|---|---|---|---|---|
+| real, split 42 | 7 | 79% | 0.93 | 0.19 |
+| real, split 7 | 5 | 74% | 0.93 | 0.20 |
+| random-pair null | 2 | 98 to 99% | — | 0.00 |
+| matched null (42 / 7) | 2 | 0% | 1.00 | 0.09 / 0.32 |
+
+- *Clusters found on both splits (names are interpretations):*
+  1. **Mellow / melancholy** (about 3,000 test songs, the largest). Tags: ambient, ballad, piano, chillout,
+     beautiful, mellow, melancholy. Low BERT arousal (-0.55 to -0.65 sd) and low energy. Kappa 0.22 to 0.24.
+  2. **Dance / party** (700 to 2,250). Tags: dance, house, techno, disco, k-pop; mood tag "sexy". High valence,
+     arousal and danceability (BERT arousal +0.6 to +1.0 sd). Kappa 0.18 to 0.27.
+  3. **Extreme metal / dark-aggressive** (700 to 950). Tags: black and death metal. Negative valence (BERT -0.7 sd),
+     high energy, low danceability. Kappa 0.18 to 0.25.
+  4. **Blues / reggae / garage / oldies** (470 to 720). Positive Spotify valence (+0.5 sd). Kappa 0.10 to 0.14.
+  5. **Gothic / female-fronted metal** (580 to 950). Negative lyric valence (-0.6 sd), high energy; mood tag "epic".
+     Kappa 0.13 to 0.16.
+  - Split 42 only: **R&B / neo-soul / "sexy"** (980). High danceability and arousal.
+- **Reading:**
+  - Unsupervised clustering recovers a stable coarse emotion map: the corners of the valence x arousal circumplex
+    (mellow/melancholy = low arousal; dance = positive and high; extreme metal = negative and high), plus two style
+    pockets (blues/oldies, gothic metal).
+  - The only new candidate mood is "sexy/sensual" (dance and R&B clusters), and it is not stable across splits.
+- **Refutation:**
+  - Most songs (74 to 79%) belong to no cluster. The shared space is a continuum with a few dense pockets, not
+    discrete concepts.
+  - The clusters' cross-model agreement (kappa about 0.2) clearly beats random pairing (0). It does *not* robustly
+    beat the strict matched null, which forms one coarse two-way split with kappa 0.09 on one split and 0.32 on the
+    other.
+  - So the discrete clusters are a useful *map*, but cluster membership is not itself strong evidence of cross-model
+    emotion. Round 11's continuous directions, with their zero-shot transfer, remain the stronger result.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.
