@@ -1,0 +1,484 @@
+{
+ "real_F4096": {
+  "n_live": 2875,
+  "knn": 10,
+  "eigenvalues_quantiles": [
+   -0.0,
+   0.638,
+   0.809,
+   1.021,
+   1.211,
+   1.333,
+   1.508
+  ],
+  "graph": {
+   "bands": [
+    {
+     "band": 0,
+     "genre_acc": 0.35211970074812965,
+     "spotify_valence_r": 0.6450906308861496,
+     "spotify_energy_r": 0.7763134024212335,
+     "energy_share": 0.3131560846598446
+    },
+    {
+     "band": 1,
+     "genre_acc": 0.21512884455527848,
+     "spotify_valence_r": 0.3507686552961593,
+     "spotify_energy_r": 0.4227861393903693,
+     "energy_share": 0.19759226304872127
+    },
+    {
+     "band": 2,
+     "genre_acc": 0.2088113050706567,
+     "spotify_valence_r": 0.3117710707735936,
+     "spotify_energy_r": 0.39132870590536045,
+     "energy_share": 0.17650282519534286
+    },
+    {
+     "band": 3,
+     "genre_acc": 0.21014131338320866,
+     "spotify_valence_r": 0.3354029382285787,
+     "spotify_energy_r": 0.4061898863691444,
+     "energy_share": 0.1629534654994852
+    },
+    {
+     "band": 4,
+     "genre_acc": 0.19866999168744803,
+     "spotify_valence_r": 0.30783959325668886,
+     "spotify_energy_r": 0.37169795774596887,
+     "energy_share": 0.14979536159660614
+    }
+   ],
+   "genre_centroid_top5pct_energy": 0.5595362150410662,
+   "genre_centroid_lowband_energy": 0.5946502939926478,
+   "chance_genre_acc": 0.18520365752285953
+  },
+  "graph_nodes_permuted": {
+   "bands": [
+    {
+     "band": 0,
+     "genre_acc": 0.2887780548628429,
+     "spotify_valence_r": 0.5512644589434769,
+     "spotify_energy_r": 0.6900376235865497,
+     "energy_share": 0.20037253430532587
+    },
+    {
+     "band": 1,
+     "genre_acc": 0.2887780548628429,
+     "spotify_valence_r": 0.5296422063021088,
+     "spotify_energy_r": 0.6713321494520386,
+     "energy_share": 0.20012741781202772
+    },
+    {
+     "band": 2,
+     "genre_acc": 0.2912718204488778,
+     "spotify_valence_r": 0.5479905607935844,
+     "spotify_energy_r": 0.6748463204736899,
+     "energy_share": 0.2004644506303377
+    },
+    {
+     "band": 3,
+     "genre_acc": 0.3002493765586035,
+     "spotify_valence_r": 0.5351004094449062,
+     "spotify_energy_r": 0.6749718745461216,
+     "energy_share": 0.1997335228246929
+    },
+    {
+     "band": 4,
+     "genre_acc": 0.29659185369908564,
+     "spotify_valence_r": 0.5506086748748438,
+     "spotify_energy_r": 0.6728273517222046,
+     "energy_share": 0.19930207442761602
+    }
+   ],
+   "genre_centroid_top5pct_energy": 0.2793468304188706,
+   "genre_centroid_lowband_energy": 0.21025147480536574,
+   "chance_genre_acc": 0.18520365752285953
+  },
+  "random_orthonormal": {
+   "bands": [
+    {
+     "band": 0,
+     "genre_acc": 0.29559434746467167,
+     "spotify_valence_r": 0.5623742784070754,
+     "spotify_energy_r": 0.6763647991863821,
+     "energy_share": 0.20020506831507867
+    },
+    {
+     "band": 1,
+     "genre_acc": 0.2906068162926018,
+     "spotify_valence_r": 0.5457523531560231,
+     "spotify_energy_r": 0.6719124862870445,
+     "energy_share": 0.20015869974694778
+    },
+    {
+     "band": 2,
+     "genre_acc": 0.29659185369908564,
+     "spotify_valence_r": 0.5571267943540827,
+     "spotify_energy_r": 0.6881431003070084,
+     "energy_share": 0.20033924982805412
+    },
+    {
+     "band": 3,
+     "genre_acc": 0.2889443059019119,
+     "spotify_valence_r": 0.5244778278941663,
+     "spotify_energy_r": 0.6643049810701839,
+     "energy_share": 0.19956081350538057
+    },
+    {
+     "band": 4,
+     "genre_acc": 0.2980881130507066,
+     "spotify_valence_r": 0.5376479494927168,
+     "spotify_energy_r": 0.6849107864227005,
+     "energy_share": 0.19973616860454127
+    }
+   ],
+   "genre_centroid_top5pct_energy": 0.2788789848656693,
+   "genre_centroid_lowband_energy": 0.20209283155167607,
+   "chance_genre_acc": 0.18520365752285953
+  },
+  "low_modes": [
+   {
+    "mode": 1,
+    "eig": 0.04146734511361826,
+    "r_valence": 0.33352825064455954,
+    "r_energy": 0.06537784173874482,
+    "low": [
+     "All Directions - Son Lux",
+     "You're Damaged - Waxahatchee",
+     "visions - The Breathing Effect",
+     "Pneumonia - Bj\u00f6rk",
+     "The Fall of Glorieta Mountain - Esben and the Witch"
+    ],
+    "high": [
+     "Casey's Last Ride - Kris Kristofferson",
+     "Teenage Witch - John Maus",
+     "Seasons - Thundercat",
+     "Go Easy - Mac DeMarco",
+     "Chamber of Reflection - Mac DeMarco"
+    ]
+   },
+   {
+    "mode": 2,
+    "eig": 0.10729632773308394,
+    "r_valence": 0.14596890244299968,
+    "r_energy": -0.5489905349998319,
+    "low": [
+     "Yuggothian Spell - Sulphur Aeon",
+     "Of the Leper Butterflies - Ne Obliviscaris",
+     "Pallor Mortis - Funeral Mist",
+     "Never Forget, Never Repeat - Nervosa",
+     "Mother Anorexia - Anorexia Nervosa"
+    ],
+    "high": [
+     "One more time - Short radio edit - Daft Punk",
+     "Sleepy - Chief Keef",
+     "A Map, a String, a Light - Yvette Young",
+     "All Directions - Son Lux",
+     "The light (her hands were leaves) - Alexi Murdoch"
+    ]
+   },
+   {
+    "mode": 3,
+    "eig": 0.13306678641926817,
+    "r_valence": -0.12443936783821564,
+    "r_energy": -0.35668763328273034,
+    "low": [
+     "Chopsticks - YBN Almighty Jay",
+     "Real Muthaphuckkin G's - Eazy-E",
+     "4L - 21 Savage",
+     "In Da Club - 50 Cent",
+     "asmr - 21 Savage"
+    ],
+    "high": [
+     "All Directions - Son Lux",
+     "So It Shall Be - k.d. lang",
+     "Through The Dark - Alexi Murdoch",
+     "Angel - Jimi Hendrix",
+     "The light (her hands were leaves) - Alexi Murdoch"
+    ]
+   },
+   {
+    "mode": 4,
+    "eig": 0.1519017164417302,
+    "r_valence": 0.2373674073278798,
+    "r_energy": 0.16051179390388365,
+    "low": [
+     "Seasons - Thundercat",
+     "A Little More - Waxahatchee",
+     "Bright Blue Skies - Mitch James",
+     "Raising Your Voice... Trying to Stop an Echo - Hammock",
+     "Walk At Night - Cults"
+    ],
+    "high": [
+     "The State We're In - The Chemical Brothers",
+     "The Middle - Our Last Night",
+     "I Feel Love - Donna Summer",
+     "Love Somebody - Maroon 5",
+     "If It Makes You Feel Good - Donna Summer"
+    ]
+   },
+   {
+    "mode": 5,
+    "eig": 0.18464128400269159,
+    "r_valence": 0.061838325096915316,
+    "r_energy": 0.09092856079421185,
+    "low": [
+     "Yuggothian Spell - Sulphur Aeon",
+     "Transform All Suffering Into Plagues - Rotting Christ",
+     "Of the Leper Butterflies - Ne Obliviscaris",
+     "Chopsticks - YBN Almighty Jay",
+     "Pallor Mortis - Funeral Mist"
+    ],
+    "high": [
+     "Headstorm - Abandoned By Bears",
+     "All You Had to Do Was Stay - Taylor Swift",
+     "Undivided - Asking Alexandria",
+     "Cold - Five Finger Death Punch",
+     "Again - Flyleaf"
+    ]
+   }
+  ]
+ },
+ "songnull_F4096": {
+  "n_live": 2882,
+  "knn": 10,
+  "eigenvalues_quantiles": [
+   0.0,
+   0.632,
+   0.807,
+   1.022,
+   1.214,
+   1.337,
+   1.493
+  ],
+  "graph": {
+   "bands": [
+    {
+     "band": 0,
+     "genre_acc": 0.3469659185369909,
+     "spotify_valence_r": 0.6540009232239268,
+     "spotify_energy_r": 0.7709415490544888,
+     "energy_share": 0.3084012461573938
+    },
+    {
+     "band": 1,
+     "genre_acc": 0.2196176226101413,
+     "spotify_valence_r": 0.35042082627746346,
+     "spotify_energy_r": 0.39619302233481146,
+     "energy_share": 0.2006179005927011
+    },
+    {
+     "band": 2,
+     "genre_acc": 0.20116375727348296,
+     "spotify_valence_r": 0.33371139826625135,
+     "spotify_energy_r": 0.38706650235446743,
+     "energy_share": 0.17795425240358873
+    },
+    {
+     "band": 3,
+     "genre_acc": 0.20133000831255196,
+     "spotify_valence_r": 0.2992986856382707,
+     "spotify_energy_r": 0.3578020504386744,
+     "energy_share": 0.1638905938434704
+    },
+    {
+     "band": 4,
+     "genre_acc": 0.19900249376558604,
+     "spotify_valence_r": 0.26692253613449674,
+     "spotify_energy_r": 0.3482805254578159,
+     "energy_share": 0.1491360070028454
+    }
+   ],
+   "genre_centroid_top5pct_energy": 0.5583218604488089,
+   "genre_centroid_lowband_energy": 0.5947014430718814,
+   "chance_genre_acc": 0.18520365752285953
+  },
+  "graph_nodes_permuted": {
+   "bands": [
+    {
+     "band": 0,
+     "genre_acc": 0.29226932668329175,
+     "spotify_valence_r": 0.5452795659599486,
+     "spotify_energy_r": 0.6674876014518606,
+     "energy_share": 0.20095362358766627
+    },
+    {
+     "band": 1,
+     "genre_acc": 0.29542809642560264,
+     "spotify_valence_r": 0.5397039390047585,
+     "spotify_energy_r": 0.6753484321951583,
+     "energy_share": 0.1998607807142932
+    },
+    {
+     "band": 2,
+     "genre_acc": 0.29343308395677475,
+     "spotify_valence_r": 0.5376532620211565,
+     "spotify_energy_r": 0.6453003105564643,
+     "energy_share": 0.1993313576122257
+    },
+    {
+     "band": 3,
+     "genre_acc": 0.28911055694098087,
+     "spotify_valence_r": 0.5312386573074147,
+     "spotify_energy_r": 0.6692820846394697,
+     "energy_share": 0.20008530071331057
+    },
+    {
+     "band": 4,
+     "genre_acc": 0.2977556109725686,
+     "spotify_valence_r": 0.5603010944458834,
+     "spotify_energy_r": 0.677988153610593,
+     "energy_share": 0.1997689373725046
+    }
+   ],
+   "genre_centroid_top5pct_energy": 0.28076983269544276,
+   "genre_centroid_lowband_energy": 0.1984952835739312,
+   "chance_genre_acc": 0.18520365752285953
+  },
+  "random_orthonormal": {
+   "bands": [
+    {
+     "band": 0,
+     "genre_acc": 0.29576059850374065,
+     "spotify_valence_r": 0.5575451843272697,
+     "spotify_energy_r": 0.6656673232220861,
+     "energy_share": 0.200355370989123
+    },
+    {
+     "band": 1,
+     "genre_acc": 0.29792186201163756,
+     "spotify_valence_r": 0.5404672369525527,
+     "spotify_energy_r": 0.6671940832640498,
+     "energy_share": 0.20009091772212284
+    },
+    {
+     "band": 2,
+     "genre_acc": 0.2950955943474647,
+     "spotify_valence_r": 0.5412374539527292,
+     "spotify_energy_r": 0.6731625788981919,
+     "energy_share": 0.2001342074826078
+    },
+    {
+     "band": 3,
+     "genre_acc": 0.29044056525353285,
+     "spotify_valence_r": 0.5575216864161657,
+     "spotify_energy_r": 0.6656100596835816,
+     "energy_share": 0.19969980817082955
+    },
+    {
+     "band": 4,
+     "genre_acc": 0.29875311720698255,
+     "spotify_valence_r": 0.5344014430620019,
+     "spotify_energy_r": 0.6787750429134839,
+     "energy_share": 0.19971969563531694
+    }
+   ],
+   "genre_centroid_top5pct_energy": 0.2774047808120693,
+   "genre_centroid_lowband_energy": 0.19848421793903925,
+   "chance_genre_acc": 0.18520365752285953
+  },
+  "low_modes": [
+   {
+    "mode": 1,
+    "eig": 0.038186204147290695,
+    "r_valence": 0.3174423281705449,
+    "r_energy": 0.06902222216012727,
+    "low": [
+     "visions - The Breathing Effect",
+     "The light (her hands were leaves) - Alexi Murdoch",
+     "You're Damaged - Waxahatchee",
+     "So It Shall Be - k.d. lang",
+     "Don't Go to Anacita - Protomartyr"
+    ],
+    "high": [
+     "Slow Motion - Saint Motel",
+     "Chamber of Reflection - Mac DeMarco",
+     "Superheroes - Daft Punk",
+     "Casey's Last Ride - Kris Kristofferson",
+     "Good Things - Sleater-Kinney"
+    ]
+   },
+   {
+    "mode": 2,
+    "eig": 0.10996073820164184,
+    "r_valence": 0.16643844200578772,
+    "r_energy": -0.4518038622040248,
+    "low": [
+     "Clouds Over California - DevilDriver",
+     "I Ejaculate Fire - Dethklok",
+     "Mother Anorexia - Anorexia Nervosa",
+     "Never Forget, Never Repeat - Nervosa",
+     "Pallor Mortis - Funeral Mist"
+    ],
+    "high": [
+     "7 Min Freestyle - 21 Savage",
+     "4L - 21 Savage",
+     "Whole Lot - 21 Savage",
+     "Dead People - 21 Savage",
+     "Baby Girl - 21 Savage"
+    ]
+   },
+   {
+    "mode": 3,
+    "eig": 0.125471667294737,
+    "r_valence": 0.04156807070088493,
+    "r_energy": 0.44571272547642254,
+    "low": [
+     "The light (her hands were leaves) - Alexi Murdoch",
+     "Angel - Jimi Hendrix",
+     "Wealth - Talk Talk",
+     "So It Shall Be - k.d. lang",
+     "Down the River of Golden Dreams - Okkervil River"
+    ],
+    "high": [
+     "All Black Fit - CONVOLK",
+     "Whole Lot - 21 Savage",
+     "Rake It Up - Yo Gotti",
+     "4L - 21 Savage",
+     "Baby Girl - 21 Savage"
+    ]
+   },
+   {
+    "mode": 4,
+    "eig": 0.1464600983941865,
+    "r_valence": -0.22435702750955114,
+    "r_energy": -0.16822478217657952,
+    "low": [
+     "Come On! - The Hives",
+     "Sleepy Time Time - Cream",
+     "Slow Motion - Saint Motel",
+     "Middle of the Road - The Pretenders",
+     "Lose Yourself To Dance - Daft Punk"
+    ],
+    "high": [
+     "Good Things - Sleater-Kinney",
+     "Doesn't Mean Goodbye - Jon McLaughlin",
+     "Not Alone - McFly",
+     "Her Again - Sleater-Kinney",
+     "Walk At Night - Cults"
+    ]
+   },
+   {
+    "mode": 5,
+    "eig": 0.1852802281214176,
+    "r_valence": -0.11966936377392806,
+    "r_energy": -0.08511176543731011,
+    "low": [
+     "All I Need - Within Temptation",
+     "All You Had to Do Was Stay - Taylor Swift",
+     "Little Lies - Alexandra Stan",
+     "If You Love Someone - The Veronicas",
+     "Thousand Needles - Lea Michele"
+    ],
+    "high": [
+     "Speechless - Hanson",
+     "Whole Lot - 21 Savage",
+     "asmr - 21 Savage",
+     "4L - 21 Savage",
+     "Baby Girl - 21 Savage"
+    ]
+   }
+  ]
+ }
+}

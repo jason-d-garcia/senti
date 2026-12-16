@@ -246,11 +246,114 @@ on real or mood-matched pairs) do not isolate it. They spend their capacity on g
 - Other readings of the idea, not run: spectral (graph) decomposition of the feature co-activation matrix would mostly
   recover the genre clusters seen in the meta-SAE. CCA is already the spectral decomposition of the cross-covariance.
 
+### 2026-12-16 (morning): round 8, removing emotion-word directions (vector vs frequency removal)
+Jason asked whether emotion words give something that can be subtracted out, and whether a Fourier-style removal works
+better than plain vector subtraction (`round4.py exp8`, `results/round4/exp8_word_removal.json`).
+
+**(a) Vector removal.** The 240 emotion words were run through Senti's BERT using the "I feel ___" templates. In the
+lyrics model's whitened song-mean space, directions were built and projected out of the lyrics side. Three things
+were then re-measured: real-pair CCA (top-10 sum), mood-pair CCA (the identity-free emotion sharing) and lyrics probes.
+
+| Removed | real CCA | mood-pair CCA | lyrics to Spotify energy | lyrics to BERT arousal |
+|---|---|---|---|---|
+| nothing | 3.50 | 1.00 | 0.42 | 1.00 |
+| 2 word directions (valence +/-, arousal high/low) | 3.47 | 1.01 | 0.42 | 0.98 |
+| 2 random directions (10 draws) | 3.46 | 0.98 | 0.41 | 0.99 |
+| 15 word-category directions | 3.38 | 0.97 | 0.41 | 0.97 |
+| 15 random directions | 3.25 | 0.88 | 0.38 | 0.92 |
+| 15 directions, word labels shuffled | 3.40 | 0.99 | 0.41 | 0.98 |
+| **BERT's own V/A readout (2 directions)** | **2.97** | **0.40** | **0.20** | 0.00 |
+
+- **Emotion-word directions remove nothing beyond chance.** The 15 category directions remove even less than random
+  directions. The directions emotion words occupy (as short sentences) are not where the model stores the emotion of
+  whole songs' lyrics.
+- The model's own 2-dimensional V/A readout removes 60% of the identity-free mood-pair sharing and halves the
+  lyrics-to-energy probe. Random 2-direction removal costs 2%.
+- **Conclusion:** the shared emotion signal sits on the lyrics model's trained V/A readout axes, and word probes do
+  not find those axes.
+
+**(b) Frequency-domain removal.** The only ordered axis is time (catalogue 5 s clips), so each song's series of the
+top real-pair CCA variates was split into its DC component (song mean) and the AC remainder.
+- Cross-model correlation in the DC part: 0.27, 0.47, 0.20, 0.16 (variates 1 to 4). In the AC part: 0.07, 0.04,
+  0.01, 0.11.
+- The DC part holds 70 to 84% of the audio-side variance but only 28 to 37% of the lyrics side (lyric windows change
+  more within a song).
+- **Conclusion:** a low-pass filter (keep the song mean) keeps the shared signal, and a high-pass filter removes almost
+  all of it. As a removal tool, frequency filtering separates "what kind of song" (shared) from "what happens in the
+  moment" (mostly not shared). It does not isolate emotion from genre, because both are DC.
+- *Caveat:* these are 25 s excerpts. The small AC correlations (up to 0.11) were not compared with a time-shift null
+  here; round 6 found the mood-pair variates' AC correlation inside the null range.
+
+### 2026-12-16 (morning): round 7, SAE inside the shared space (Jason's composition idea)
+Question: can a higher-order concept such as a genre be broken into a few smaller shared concepts (Jason's
+illustrative example: punk = "angry" + "guitar")? Code: `round4.py exp7`. Data: `results/round4/exp7_shared_sae.json`.
+- *Shared space:* the mean of the two models' top-32 real-pairing canonical variates per song, with genre kept.
+- *Model:* a TopK SAE (k=3; 32 or 64 atoms; two seeds) trained on training songs.
+- *Test:* on held-out songs, each genre's centroid is decomposed with nonnegative greedy pursuit into 1 to 3 atoms.
+- *Controls:* random unit atoms; random song groups of the same size; the same SAE trained on a single model's top-32
+  PCA space (lyrics only, audio only).
+
+| Space, atoms | genre centroid R2 with 1 / 2 / 3 atoms | random atoms | random song groups | atoms reused by 2+ genres | seed stability (median cos) |
+|---|---|---|---|---|---|
+| shared, 32 | 0.31 / 0.39 / 0.41 | 0.10 / 0.18 / 0.23 | 0.13 / 0.19 / 0.23 | 22 of 28 | 0.95 |
+| shared, 64 | 0.38 / 0.47 / 0.50 | 0.14 / 0.25 / 0.34 | 0.17 / 0.28 / 0.35 | 27 of 40 | 0.74 |
+| lyrics only, 64 | 0.25 / 0.35 / 0.39 | 0.18 / 0.31 / 0.40 | 0.17 / 0.28 / 0.33 | 27 of 47 | 0.86 |
+| audio only, 64 | 0.34 / 0.43 / 0.48 | 0.15 / 0.26 / 0.35 | 0.19 / 0.31 / 0.40 | 23 of 45 | 0.96 |
+
+- **Composition holds.** In the shared space, genres decompose into a few stable atoms that are reused across genres.
+  This beats random atoms and random groups, and the lyrics-only space. It is only slightly better than the
+  audio-only space.
+  - Punk = atom 19 (enriched in punk, thrash metal, post-punk) + atom 18 (punk, pop punk, indie rock) + a third atom.
+  - Metal = atom 27 (metalcore, death metal) + atom 6 (hard rock, classic rock) + atom 33 (post-hardcore, pop punk).
+  - Hip hop = 3 atoms, R2 0.75. Death metal = R2 0.88.
+- **But the constituents are sub-scenes, not emotions.**
+  - Median |r| of the used atoms with BERT arousal is 0.06 to 0.08, *lower* than for the lyrics-only space's atoms
+    (0.13).
+  - Only two atoms read as emotional. Atom 30 (pop, hip hop, soul) has r 0.26 with BERT valence and 0.31 with BERT
+    arousal. Atom 51 (folk, jazz, singer-songwriter) has r -0.31 with Spotify energy.
+  - "Punk" is closer to "raw thrash/post-punk scene" + "pop-punk/indie scene" than to "angry" + "guitar".
+- **Verdict:** partial support. Higher-order concepts *are* sparse compositions of shared parts, and those parts are
+  stable and reusable. The parts are finer stylistic clusters, though, not affect + instrumentation. With genre left
+  in the space, style dominates the SAE's budget, the same lesson as the crosscoders.
+
+### 2026-12-16 (morning): round 9, graph Fourier transform of the codes (Jason's Fourier idea, at one instant)
+Code: `round4.py exp9`. Data: `results/round4/exp9_graph_fourier.json`.
+- *Graph:* nodes are the 2,875 live features of the artist-split F4096 crosscoder. Edges link each feature to its
+  10 nearest neighbours by co-activation across training songs.
+- *Basis:* eigenvectors of the normalized Laplacian. Low eigenvalues are modes that are smooth over the graph (broad);
+  high eigenvalues are sharp (specific).
+- *Method:* each held-out song's standardized code is transformed and split into 5 equal-size bands.
+- *Controls:* the same basis with nodes permuted (same spectrum, wrong graph); a random orthonormal basis; and the
+  song-level-null crosscoder's own graph.
+
+| Band (low to high) | genre accuracy (chance 0.19) | Spotify valence r | Spotify energy r | share of code energy |
+|---|---|---|---|---|
+| 0 (lowest) | 0.35 | 0.65 | 0.78 | 0.31 |
+| 1 | 0.22 | 0.35 | 0.42 | 0.20 |
+| 2 | 0.21 | 0.31 | 0.39 | 0.18 |
+| 3 | 0.21 | 0.34 | 0.41 | 0.16 |
+| 4 (highest) | 0.20 | 0.31 | 0.37 | 0.15 |
+| any band, permuted graph or random basis | 0.29 to 0.30 | 0.52 to 0.56 | 0.66 to 0.69 | 0.20 |
+
+- The graph basis is real structure. The low band concentrates genre and emotion well above any random band, and
+  genre centroids put 60% of their energy in it (random: 20%).
+- The lowest modes are broad axes:
+  - Mode 1 is mellow indie vs Americana (valence r 0.33).
+  - Mode 2 is extreme metal vs dance and rap (energy r -0.55).
+  - Mode 3 is trap vs folk (energy r -0.36).
+- **The hoped-for split did not appear.** The high-frequency bands do not carry finer emotional or instrumental
+  concepts. They carry *less* of everything, below random bands. Genre and emotion sit together in the same
+  low-frequency modes.
+- **The song-level null's graph gives the same picture** (band 0: genre 0.35, energy 0.77). The co-activation graph's
+  spectrum reflects how each model's features co-fire. It is not cross-model sharing.
+- **Verdict:** the graph Fourier transform is a good *coarse-graining* tool, with broad axes in the low band. It does
+  not decompose concepts into emotion and instrument parts, and it is not specific to cross-model structure.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.
-2. **Sparse coding *inside* the shared subspace.** Run an SAE on the 8-dim mood-pair CCA variates, to name emotion
-   directions within the shared space. Cheap, about 30 min.
+2. ~~SAE inside the shared space~~ (round 7: genres compose from stable shared atoms, but the atoms are sub-scenes).
+   Untested variant: the same SAE on the *genre-removed* mood-pair space, which might give emotion atoms. About 20 min.
 3. ~~Time-aligned catalogue clips~~ (done in round 6: no within-song tracking in 25 s excerpts).
 4. **Other MERT layers.** Test whether the shared arousal axis is strongest at a different layer. This needs
    re-extraction, about 3 h of GPU time.

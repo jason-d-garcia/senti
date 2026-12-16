@@ -311,6 +311,250 @@ def exp6(a):
     json.dump(res, open(a.out, "w"), indent=1)
 
 
+# ------------------------------------------------------------------ exp7: SAE inside the shared space
+def topk_sae(Z, F, k, seed, epochs=60):
+    import torch
+    torch.manual_seed(seed); Zt = torch.tensor(Z, dtype=torch.float32); d = Z.shape[1]
+    W = torch.nn.Parameter(torch.randn(F, d) / d ** .5); be = torch.nn.Parameter(torch.zeros(F)); bd = torch.nn.Parameter(torch.zeros(d))
+    opt = torch.optim.Adam([W, be, bd], lr=3e-3); g = torch.Generator().manual_seed(seed)
+    def enc(x):
+        a = (x - bd) @ (W / W.norm(dim=1, keepdim=True)).T + be
+        v, i = a.topk(k, dim=1); return torch.zeros_like(a).scatter(1, i, torch.relu(v))
+    for _ in range(epochs):
+        for b in torch.randperm(len(Zt), generator=g).split(512):
+            x = Zt[b]; Wn = W / W.norm(dim=1, keepdim=True)
+            loss = ((enc(x) @ Wn + bd - x) ** 2).sum(1).mean(); opt.zero_grad(); loss.backward(); opt.step()
+    with torch.no_grad():
+        Wn = (W / W.norm(dim=1, keepdim=True)).numpy().astype(np.float64)
+        return Wn, lambda x: enc(torch.tensor(x, dtype=torch.float32)).detach().numpy().astype(np.float64), bd.detach().numpy()
+
+
+def exp7(a):
+    """Jason's composition idea: is a genre (higher-order concept) a sparse combination of smaller shared concepts
+    (e.g. punk = 'angry' + 'guitar')? Shared space = mean of the two models' top-d canonical variates (real-pairing
+    CCA, genre kept). A TopK SAE is trained on it (train songs). On held-out songs:
+      - label every atom: r with BERT valence/arousal (lyrics model's own emotion readout), Spotify valence/energy,
+        and the genres it is most enriched in;
+      - decompose every genre centroid with nonnegative greedy pursuit over the atoms: R2 with 1, 2, 3 atoms;
+      - reuse: in how many genres' top-3 does each atom appear (composition needs atoms shared across genres).
+    Controls: (i) random unit atoms, same count; (ii) the same SAE trained on a single model's top-d PCA space
+    (lyrics only, audio only): composition should be cross-model only if (iii) beats them; (iv) seed stability
+    (atom matching across two seeds); (v) random song groups of each genre's size (centroid R2 baseline)."""
+    S = load_songs(a.acts, a.songs, seed=a.split_seed); W, b = bert_readout(a.bert)
+    tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+    wl, wa = Whiten(S["L"][tr], a.k), Whiten(S["A"][tr], a.k); X, Y = wl(S["L"]), wa(S["A"])
+    Wx, Wy = cca_fit(X[tr], Y[tr], 1e-3); d = a.dshared
+    spaces = {"shared_cca": (X @ Wx[:, :d] + Y @ Wy[:, :d]) / 2,
+              "lyrics_pca": X[:, :d], "audio_pca": Y[:, :d]}
+    bv = S["L"] @ W[0] + b[0]; ba = S["L"] @ W[1] + b[1]
+    gen = S["genre"]; top = [g for g in sorted(np.unique(gen[tr]), key=lambda g: -(gen[tr] == g).sum())[:30]]
+    def pursue(c, D, kmax=3):
+        from scipy.optimize import nnls
+        sel, out = [], []
+        for _ in range(kmax):
+            best = None
+            for j in range(len(D)):
+                if j in sel: continue
+                coef, rn = nnls(D[sel + [j]].T, c)
+                if best is None or rn < best[1]: best = (j, rn)
+            sel.append(best[0]); out.append(1 - best[1] ** 2 / (c @ c))
+        return sel, out
+    res = {"d_shared": d, "genres": top}
+    for name, Z in spaces.items():
+        mu, sd = Z[tr].mean(0), Z[tr].std(0); Z = (Z - mu) / sd
+        for F in a.sae_f:
+            Dw, enc, bd = topk_sae(Z[tr], F, a.topk, 0)
+            Dw1, _, _ = topk_sae(Z[tr], F, a.topk, 1)
+            Ct = enc(Z[te]); live = (Ct > 0).mean(0) > 0.002
+            cos = np.abs(Dw @ Dw1.T).max(1)
+            gm = Z[te].mean(0)
+            rows, use = {}, defaultdict(int)
+            R = {"sae": [], "random_atoms": [], "random_groups": []}
+            rng = np.random.default_rng(0); Dr = rng.standard_normal(Dw.shape); Dr /= np.linalg.norm(Dr, axis=1, keepdims=True)
+            for g in top:
+                m = te[gen[te] == g]
+                if len(m) < 30: continue
+                c = Z[m].mean(0) - gm
+                sel, r2 = pursue(c, Dw[live] if live.sum() else Dw); idx = np.where(live)[0][sel] if live.sum() else np.array(sel)
+                _, r2r = pursue(c, Dr)
+                grp = rng.choice(te, len(m), replace=False); _, r2g = pursue(Z[grp].mean(0) - gm, Dw[live])
+                R["sae"].append(r2); R["random_atoms"].append(r2r); R["random_groups"].append(r2g)
+                for j in idx: use[int(j)] += 1
+                rows[g] = {"n_test": int(len(m)), "atoms": [int(j) for j in idx], "r2_1_2_3": np.round(r2, 3).tolist(),
+                           "random_atoms_r2_1_2_3": np.round(r2r, 3).tolist()}
+            def rr(x, y): return float(np.corrcoef(x, y)[0, 1]) if x.std() > 0 else 0.0
+            atoms = {}
+            for j in sorted(use, key=lambda j: -use[j]):
+                f = Ct[:, j]; on = f > 0
+                enr = sorted(((float((gen[te][on] == g).mean() / max((gen[te] == g).mean(), 1e-9)), g) for g in top), reverse=True)[:3]
+                atoms[j] = {"used_by_n_genres": use[j], "firing": float(on.mean()),
+                            "r_bert_valence": rr(f, bv[te]), "r_bert_arousal": rr(f, ba[te]),
+                            "r_spotify_valence": rr(f, S["v"][te]), "r_spotify_energy": rr(f, S["e"][te]),
+                            "enriched_genres": [[g, round(e, 1)] for e, g in enr], "seed_match_cos": float(cos[j])}
+            M = {k_: np.array(v_).mean(0).round(3).tolist() for k_, v_ in R.items()}
+            emo = [abs(v_["r_bert_arousal"]) for v_ in atoms.values()]
+            res[f"{name}_F{F}"] = {"mean_r2_1_2_3": M, "n_live": int(live.sum()), "seed_stability_median_cos": float(np.median(cos[live])),
+                                   "atoms_used_by_2plus_genres": int(sum(v_ >= 2 for v_ in use.values())), "n_atoms_used": len(use),
+                                   "median_abs_r_bert_arousal_used_atoms": float(np.median(emo)) if emo else None,
+                                   "genres": rows, "atoms": {str(k_): v_ for k_, v_ in atoms.items()}}
+            print(name, F, json.dumps({k_: v_ for k_, v_ in res[f"{name}_F{F}"].items() if k_ not in ("genres", "atoms")}), flush=True)
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
+# ------------------------------------------------------------------ exp8: remove emotion-word directions
+def exp8(a):
+    """Jason's question: do emotion words give directions whose removal takes out the shared emotion structure, and
+    how does plain vector removal compare with a frequency-domain removal?
+    (a) Vector removal. The 240 emotion words (emotion_words.py, template sentences) go through Senti's BERT; in the
+        lyrics model's whitened song-mean space we take (i) 2 directions, positive-minus-negative valence words and
+        high-minus-low arousal words, and (ii) the 16 category centroids minus the grand mean (rank 15). Each set is
+        projected out of the lyrics side, then we re-measure: real-pair CCA (top-10 sum), the mood-pair rung (genre
+        removed; partners share full tag set + BERT mood bin), and held-out probes of Spotify valence/energy from the
+        lyrics side. Controls: random directions of the same count (10 draws) and the same construction with the
+        word labels shuffled (10 draws); reference: BERT's own V/A readout directions.
+    (b) Frequency-domain removal. Feature indices have no order, so the only frequency axis is time (catalogue 5 s
+        clips). The DC component (song mean) and the AC part are separated and the cross-model correlation of the
+        arousal variate is measured in each: removing DC is a high-pass filter, removing AC a low-pass filter."""
+    import torch
+    from emotion_words import WORDS, bert
+    words, quad_v, quad_a, cat = [], [], [], []
+    for c, (v, ar, ws) in WORDS.items():
+        for w in ws.split(): words.append(w); quad_v.append(v); quad_a.append(ar); cat.append(c)
+    quad_v, quad_a, cat = np.array(quad_v), np.array(quad_a), np.array(cat)
+    E, _ = bert(words, a.bert, torch.device("cuda" if torch.cuda.is_available() else "cpu")); E = E["template"].astype(np.float64)
+    S = load_songs(a.acts, a.songs, seed=a.split_seed); Wb, bb = bert_readout(a.bert)
+    tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+    vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]
+    full = np.array(["|".join(sorted(t.strip() for t in g.split(","))) for g in S["genres_all"]])
+    fv = {g: i for i, g in enumerate(np.unique(full))}; GF = np.array([fv[g] for g in full])
+    bv = S["L"] @ Wb[0] + bb[0]; ba = S["L"] @ Wb[1] + bb[1]
+    qbv = np.quantile(bv[tr], [.2, .4, .6, .8]); qba = np.quantile(ba[tr], [.2, .4, .6, .8])
+    mood = GF * 25 + np.digitize(bv, qbv) * 5 + np.digitize(ba, qba)
+    OH = onehot(S["genre"], vocab)
+    wl, wa = Whiten(S["L"][tr], a.k), Whiten(S["A"][tr], a.k); X0, Y = wl(S["L"]), wa(S["A"])
+    Xg0, Yg = wl(residualize(S["L"][tr], OH[tr], S["L"], OH)), wa(residualize(S["A"][tr], OH[tr], S["A"], OH))
+    Ew = wl(E)                                     # words in the same whitened lyrics space
+    ptr = partners(tr, mood, S["art"], np.random.default_rng(0)); pte = partners(te, mood, S["art"], np.random.default_rng(1))
+    okr, oke = ptr >= 0, pte >= 0
+
+    def dirs(qv, qa, ct):
+        d2 = np.stack([Ew[qv == "+"].mean(0) - Ew[qv == "-"].mean(0), Ew[qa == "high"].mean(0) - Ew[qa == "low"].mean(0)])
+        cents = np.stack([Ew[ct == c].mean(0) for c in np.unique(ct)]) - Ew.mean(0)
+        return {"va_2dirs": d2, "category_15dirs": cents}
+
+    def remove(Z, D):
+        Q = np.linalg.qr(D.T)[0][:, :np.linalg.matrix_rank(D)]; return Z - (Z @ Q) @ Q.T
+
+    def measure(D):
+        X = X0 if D is None else remove(X0, D); Xg = Xg0 if D is None else remove(Xg0, D)
+        Wx, Wy = cca_fit(X[tr], Y[tr], 1e-3); real = float(np.sum(cca_test(Wx, Wy, X[te], Y[te])[:10]))
+        Wx, Wy = cca_fit(Xg[ptr[okr]], Yg[tr][okr], 0.1); moodr = float(np.sum(cca_test(Wx, Wy, Xg[pte[oke]], Yg[te][oke])[:10]))
+        pv = ridge_r(X[tr], S["v"][tr], X[te], S["v"][te])[2]; pe = ridge_r(X[tr], S["e"][tr], X[te], S["e"][te])[2]
+        pbv = ridge_r(X[tr], ba[tr], X[te], ba[te])[2]
+        return {"real_cca_top10": real, "mood_pair_cca_top10": moodr, "lyr_probe_spotify_valence": pv,
+                "lyr_probe_spotify_energy": pe, "lyr_probe_bert_arousal": pbv}
+
+    res = {"none": measure(None), "bert_readout_2dirs": measure((np.linalg.pinv(wl.P) @ Wb.T).T)}
+    print("none", json.dumps(res["none"]), flush=True); print("bert_readout_2dirs", json.dumps(res["bert_readout_2dirs"]), flush=True)
+    real = dirs(quad_v, quad_a, cat); rng = np.random.default_rng(0)
+    for key, D in real.items():
+        r = measure(D); rnd = [measure(rng.standard_normal(D.shape)) for _ in range(a.draws)]
+        shf = []
+        for _ in range(a.draws):
+            pi = rng.permutation(len(words)); shf.append(measure(dirs(quad_v[pi], quad_a[pi], cat[pi])[key]))
+        agg = lambda L: {k_: [float(np.mean([x[k_] for x in L])), float(np.std([x[k_] for x in L]))] for k_ in L[0]}
+        res[key] = {"emotion_words": r, "random_dirs_mean_sd": agg(rnd), "shuffled_word_labels_mean_sd": agg(shf)}
+        print(key, json.dumps(res[key]), flush=True)
+    # (b) frequency split on the catalogue time series, using the real-pair CCA arousal-ish variates
+    if a.cat_acts:
+        Wx, Wy = cca_fit(X0[tr], Y[tr], 1e-3)
+        d = np.load(a.cat_acts); meta = d["meta"]; song = meta[:, 0].astype(int)
+        U = wl(d["lyrics"].astype(np.float64)) @ Wx[:, :4]; V = wa(d["audio"].astype(np.float64)) @ Wy[:, :4]
+        Um, has = song_mean(U, song, song.max() + 1); Vm, _ = song_mean(V, song, song.max() + 1)
+        out = {}
+        for j in range(4):
+            dc = float(np.corrcoef(Um[has, j], Vm[has, j])[0, 1])
+            ac = float(np.corrcoef(U[:, j] - Um[song, j], V[:, j] - Vm[song, j])[0, 1])
+            out[f"variate{j + 1}"] = {"dc_song_mean_r": dc, "ac_within_song_r": ac,
+                                      "dc_share_of_lyrics_var": float(Um[song, j].var() / U[:, j].var()),
+                                      "dc_share_of_audio_var": float(Vm[song, j].var() / V[:, j].var())}
+        res["frequency_split"] = out; print("frequency_split", json.dumps(out), flush=True)
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
+# ------------------------------------------------------------------ exp9: graph Fourier transform of the codes
+def exp9(a):
+    """Graph Fourier transform of crosscoder codes. Nodes = live features; edges = co-activation across training
+    songs (cosine of song-mean activations, symmetric kNN). Basis = eigenvectors of the normalized Laplacian, ordered
+    by eigenvalue (low = smooth over the co-activation graph = broad, high = sharp = specific). Each held-out song's
+    code is transformed and split into equal-size frequency bands. Questions: which band carries genre (top-30 first
+    tags, ridge classifier accuracy), Spotify valence/energy and BERT arousal (ridge r)? How concentrated is each
+    genre centroid's spectrum? Controls: the same basis with node labels permuted (random graph, same spectrum),
+    a random orthonormal basis, and the song-level-null crosscoder's own graph."""
+    import torch
+    from scipy.sparse import csr_matrix
+    from scipy.sparse.csgraph import laplacian
+    from sklearn.linear_model import RidgeClassifierCV
+    from sklearn.preprocessing import StandardScaler
+    from analyze import load_model
+    from train import load
+    rows = {int(r["song"]): r for r in csv.DictReader(open(a.songs))}; n_s = max(rows) + 1
+    Wb, bb = bert_readout(a.bert)
+    res = {}
+    for pair in a.pairs:                                   # name:ckpt
+        name, ck = pair.split(":")
+        c = torch.load(ck, map_location="cpu"); X, meta, split, _ = load(a.acts, c["min_words"], c["split_seed"], c.get("artist_split"))
+        song = meta[:, 0].astype(int); m, _ = load_model(ck); dev = torch.device("cuda" if torch.cuda.is_available() else "cpu"); m = m.to(dev)
+        F_ = []
+        with torch.no_grad():
+            for i in range(0, len(song), 8192):
+                F_.append(m.encode([torch.tensor(X["lyrics"][i:i + 8192], device=dev), torch.tensor(X["audio"][i:i + 8192], device=dev)]).cpu().numpy())
+        Fs, has = song_mean(np.concatenate(F_), song, n_s); Ls, _ = song_mean(X["lyrics"], song, n_s)
+        ss = np.full(n_s, -1); ss[song] = split; tr, te = np.where(has & (ss == 0))[0], np.where(has & (ss == 2))[0]
+        live = (Fs[tr] > 0).sum(0) >= 20; Fs = Fs[:, live].astype(np.float64); n = Fs.shape[1]
+        sc = StandardScaler().fit(Fs[tr]); Z = sc.transform(Fs)
+        A = Z[tr] / (np.linalg.norm(Z[tr], axis=0) + 1e-12); C = np.clip(A.T @ A, 0, None); np.fill_diagonal(C, 0)
+        k = a.knn; idx = np.argsort(-C, 1)[:, :k]; Wg = np.zeros_like(C)
+        np.put_along_axis(Wg, idx, np.take_along_axis(C, idx, 1), 1); Wg = np.maximum(Wg, Wg.T)
+        Lap = laplacian(csr_matrix(Wg), normed=True).toarray(); lam, U = np.linalg.eigh(Lap)
+        rng = np.random.default_rng(0)
+        bases = {"graph": U, "graph_nodes_permuted": U[rng.permutation(n)], "random_orthonormal": np.linalg.qr(rng.standard_normal((n, n)))[0]}
+        gen = np.array([(rows[s_]["genres"].split(",")[0].strip() if rows[s_]["genres"] else "none") for s_ in range(n_s)], dtype=object)
+        top = sorted(set(gen[tr]), key=lambda g: -(gen[tr] == g).sum())[:30]
+        yv = np.array([float(rows[s_]["fused_v"]) for s_ in range(n_s)]); ye = np.array([float(rows[s_]["fused_a"]) for s_ in range(n_s)])
+        out = {"n_live": int(n), "knn": k, "eigenvalues_quantiles": np.quantile(lam, [0, .1, .25, .5, .75, .9, 1]).round(3).tolist()}
+        bands = np.array_split(np.arange(n), a.bands)
+        trg, teg = tr[np.isin(gen[tr], top)], te[np.isin(gen[te], top)]
+        for bname, B in bases.items():
+            G = Z @ B; row = {"bands": []}
+            for bi, ix in enumerate(bands):
+                Gb = G[:, ix]
+                clf = RidgeClassifierCV(alphas=np.logspace(-1, 4, 6)).fit(Gb[trg], gen[trg].astype(str))
+                acc = float((clf.predict(Gb[teg]) == gen[teg].astype(str)).mean())
+                rv = ridge_r(Gb[tr], yv[tr], Gb[te], yv[te])[2]; re_ = ridge_r(Gb[tr], ye[tr], Gb[te], ye[te])[2]
+                row["bands"].append({"band": bi, "genre_acc": acc, "spotify_valence_r": rv, "spotify_energy_r": re_,
+                                     "energy_share": float((G[te][:, ix] ** 2).sum() / (G[te] ** 2).sum())})
+            # genre-centroid spectra: fraction of each centroid's energy in its top 5% of components, and in band 0
+            conc, low = [], []
+            for g in top:
+                cg = Z[te[gen[te] == g]].mean(0) - Z[te].mean(0); sp = (cg @ B) ** 2
+                conc.append(float(np.sort(sp)[::-1][: max(1, n // 20)].sum() / sp.sum())); low.append(float(sp[bands[0]].sum() / sp.sum()))
+            row["genre_centroid_top5pct_energy"] = float(np.mean(conc)); row["genre_centroid_lowband_energy"] = float(np.mean(low))
+            row["chance_genre_acc"] = float(max((gen[teg] == g).mean() for g in top))
+            out[bname] = row
+            print(name, bname, json.dumps(row), flush=True)
+        # what the lowest graph modes are: top songs and correlations
+        modes = []
+        for j in range(1, 6):
+            gj = Z[te] @ U[:, j]; o = np.argsort(gj)
+            nm = lambda t: f"{rows[int(te[t])]['title']} - {rows[int(te[t])]['artist']}"
+            modes.append({"mode": j, "eig": float(lam[j]), "r_valence": float(np.corrcoef(gj, yv[te])[0, 1]), "r_energy": float(np.corrcoef(gj, ye[te])[0, 1]),
+                          "low": [nm(t) for t in o[:5]], "high": [nm(t) for t in o[-5:]]})
+        out["low_modes"] = modes
+        res[name] = out
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
 # ------------------------------------------------------------------ pairs for the mood-pair crosscoder
 def pairs(a):
     """Song-level partner maps within each artist split: 'mood' = same full genre tag set + same BERT valence x
@@ -480,13 +724,16 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cat-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
     ap.add_argument("--ridges", type=float, nargs="+", default=[1e-3, 1e-2, 1e-1]); ap.add_argument("--seeds", type=int, default=3)
     ap.add_argument("--pairs", nargs="+", default=[])
     ap.add_argument("--settings", nargs="+", default=["raw", "genre_removed"])
+    ap.add_argument("--dshared", type=int, default=32); ap.add_argument("--sae-f", type=int, nargs="+", default=[32, 64])
+    ap.add_argument("--topk", type=int, default=3); ap.add_argument("--draws", type=int, default=10)
+    ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9}[a.step](a)
