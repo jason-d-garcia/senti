@@ -222,13 +222,35 @@ on real or mood-matched pairs) do not isolate it. They spend their capacity on g
   ballad vs angry metal). This is the direct sparse analogue of exp 4. About 1 h.
 - B. ~~Replication on a second split~~ (done, replicates). C. ~~Valence-specific pairs~~ (done, refuted).
 
+### 2026-12-16 (morning): round 6, Jason's signal-analysis idea (Fourier decomposition)
+- *Where it applies:* feature indices have no order, so a Fourier transform across features is undefined in any
+  useful sense. Time is ordered. The catalogue has 5 s clips at a 2.5 s hop with Whisper-aligned lyrics, so lyrics and
+  audio are paired moment by moment. There are 10 clips (about 25 s) per song, for 2,191 songs.
+- *Method (`round4.py exp6`):*
+  - Project every clip onto the top 4 mood-pair CCA variates (fit on Music4All as in exp 4), giving a lyrics-side and
+    an audio-side time series per song.
+  - (1) Pooled within-song correlation of the two series, with song means removed.
+  - (2) DFT cross-spectral coherence per frequency bin.
+  - Nulls: circular shifts of the lyrics series, and another song's series. The genre-only-pair CCA is the control.
+- *Result:* within-song correlation is 0.02 for the arousal variate. The circular-shift nulls range from -0.017 to
+  0.021, and the other-song null is -0.025. All variates and both CCAs give |r| at most 0.04, and coherence is at most
+  0.005 in every bin.
+- **Negative.** The shared arousal axis is a between-song property (what kind of song it is). It does not track
+  moment-to-moment changes within a 25 s excerpt.
+- *Caveats:*
+  - Excerpts are short (10 points per song), so only 5 frequency bins exist and slow section-level changes (verse to
+    chorus) are mostly out of reach.
+  - The circular-shift null is uninformative for coherence: a common shift changes only phase, so its coherence equals
+    the real one by construction. The within-song correlation is the valid test.
+  - Lyrics windows within a song overlap heavily, which damps lyric variation.
+- Other readings of the idea, not run: spectral (graph) decomposition of the feature co-activation matrix would mostly
+  recover the genre clusters seen in the meta-SAE. CCA is already the spectral decomposition of the cross-covariance.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.
 2. **Sparse coding *inside* the shared subspace.** Run an SAE on the 8-dim mood-pair CCA variates, to name emotion
    directions within the shared space. Cheap, about 30 min.
-3. **Time-aligned catalogue clips.** Use Whisper-aligned lyrics, where audio and lyrics are paired clip by clip, to
-   test whether the arousal axis tracks within-song dynamics (a chorus lifting vs a verse). The data exists; about
-   1 to 2 h.
+3. ~~Time-aligned catalogue clips~~ (done in round 6: no within-song tracking in 25 s excerpts).
 4. **Other MERT layers.** Test whether the shared arousal axis is strongest at a different layer. This needs
    re-extraction, about 3 h of GPU time.

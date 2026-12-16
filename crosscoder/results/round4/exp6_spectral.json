@@ -1,0 +1,262 @@
+{
+ "mood_pairs": {
+  "variate1": {
+   "within_song_r": 0.021026917800696866,
+   "n_songs": 2191,
+   "circular_shift_null_r": [
+    0.021,
+    -0.0,
+    -0.007,
+    -0.006,
+    -0.014,
+    -0.011,
+    0.009,
+    0.0,
+    -0.017
+   ],
+   "other_song_null_r": -0.024606894844287557,
+   "coherence_by_freq_cycles_per_song": [
+    0.001,
+    0.002,
+    0.005,
+    0.003,
+    0.001
+   ],
+   "coherence_shift_null_max": [
+    0.001,
+    0.002,
+    0.005,
+    0.003,
+    0.001
+   ],
+   "n_fully_worded_songs": 1758,
+   "clips_per_song": 10
+  },
+  "variate2": {
+   "within_song_r": 0.008356923553380753,
+   "n_songs": 2191,
+   "circular_shift_null_r": [
+    0.006,
+    -0.0,
+    -0.0,
+    -0.008,
+    -0.008,
+    0.003,
+    0.007,
+    -0.01,
+    0.008
+   ],
+   "other_song_null_r": 0.008206820672474451,
+   "coherence_by_freq_cycles_per_song": [
+    0.001,
+    0.001,
+    0.002,
+    0.0,
+    0.003
+   ],
+   "coherence_shift_null_max": [
+    0.001,
+    0.001,
+    0.002,
+    0.0,
+    0.003
+   ],
+   "n_fully_worded_songs": 1758,
+   "clips_per_song": 10
+  },
+  "variate3": {
+   "within_song_r": 0.02923596570685855,
+   "n_songs": 2191,
+   "circular_shift_null_r": [
+    0.017,
+    0.003,
+    -0.001,
+    -0.01,
+    -0.023,
+    -0.024,
+    -0.011,
+    -0.002,
+    0.013
+   ],
+   "other_song_null_r": 0.011177052643163595,
+   "coherence_by_freq_cycles_per_song": [
+    0.003,
+    0.001,
+    0.001,
+    0.0,
+    0.0
+   ],
+   "coherence_shift_null_max": [
+    0.003,
+    0.001,
+    0.001,
+    0.0,
+    0.0
+   ],
+   "n_fully_worded_songs": 1758,
+   "clips_per_song": 10
+  },
+  "variate4": {
+   "within_song_r": 0.008961977738478085,
+   "n_songs": 2191,
+   "circular_shift_null_r": [
+    -0.005,
+    -0.005,
+    -0.008,
+    0.001,
+    -0.003,
+    -0.009,
+    0.004,
+    -0.002,
+    0.017
+   ],
+   "other_song_null_r": 0.012021186123824416,
+   "coherence_by_freq_cycles_per_song": [
+    0.0,
+    0.0,
+    0.0,
+    0.003,
+    0.0
+   ],
+   "coherence_shift_null_max": [
+    0.0,
+    0.0,
+    0.0,
+    0.003,
+    0.0
+   ],
+   "n_fully_worded_songs": 1758,
+   "clips_per_song": 10
+  }
+ },
+ "genre_only_pairs": {
+  "variate1": {
+   "within_song_r": -0.023809328915004382,
+   "n_songs": 2191,
+   "circular_shift_null_r": [
+    -0.0,
+    0.003,
+    0.015,
+    0.013,
+    0.005,
+    0.006,
+    0.006,
+    -0.006,
+    -0.015
+   ],
+   "other_song_null_r": 0.005198854612272359,
+   "coherence_by_freq_cycles_per_song": [
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.003
+   ],
+   "coherence_shift_null_max": [
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.003
+   ],
+   "n_fully_worded_songs": 1758,
+   "clips_per_song": 10
+  },
+  "variate2": {
+   "within_song_r": -0.04227859706976201,
+   "n_songs": 2191,
+   "circular_shift_null_r": [
+    -0.017,
+    0.003,
+    -0.012,
+    -0.012,
+    0.008,
+    0.012,
+    0.026,
+    0.02,
+    0.01
+   ],
+   "other_song_null_r": -0.0035562345080183033,
+   "coherence_by_freq_cycles_per_song": [
+    0.002,
+    0.002,
+    0.003,
+    0.002,
+    0.003
+   ],
+   "coherence_shift_null_max": [
+    0.002,
+    0.002,
+    0.003,
+    0.002,
+    0.003
+   ],
+   "n_fully_worded_songs": 1758,
+   "clips_per_song": 10
+  },
+  "variate3": {
+   "within_song_r": 0.010109981912690582,
+   "n_songs": 2191,
+   "circular_shift_null_r": [
+    -0.004,
+    -0.017,
+    -0.007,
+    0.009,
+    0.01,
+    0.005,
+    -0.01,
+    -0.008,
+    0.009
+   ],
+   "other_song_null_r": -0.004037173929267337,
+   "coherence_by_freq_cycles_per_song": [
+    0.0,
+    0.002,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coherence_shift_null_max": [
+    0.0,
+    0.002,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_fully_worded_songs": 1758,
+   "clips_per_song": 10
+  },
+  "variate4": {
+   "within_song_r": -0.00010700719606905991,
+   "n_songs": 2191,
+   "circular_shift_null_r": [
+    -0.001,
+    0.013,
+    0.021,
+    0.013,
+    -0.016,
+    -0.014,
+    -0.001,
+    -0.012,
+    -0.005
+   ],
+   "other_song_null_r": 0.011078984231032913,
+   "coherence_by_freq_cycles_per_song": [
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001
+   ],
+   "coherence_shift_null_max": [
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001
+   ],
+   "n_fully_worded_songs": 1758,
+   "clips_per_song": 10
+  }
+ }
+}

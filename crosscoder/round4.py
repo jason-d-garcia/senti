@@ -250,6 +250,67 @@ def exp4(a):
     json.dump(res, open(a.out, "w"), indent=1)
 
 
+# ------------------------------------------------------------------ exp6: within-song dynamics / spectra
+def exp6(a):
+    """Jason's signal-analysis idea, in the one place it is well defined: time. Catalogue clips are 5 s windows at a
+    2.5 s hop with Whisper-aligned lyrics, so lyrics and audio are paired in time. Each clip is projected onto the
+    mood-pair CCA variates (fit on Music4All exactly as exp4, genre removed), giving a lyrics-side and an audio-side
+    time series per song. Tests: (1) pooled within-song correlation of the two series (song means removed);
+    (2) DFT cross-spectral coherence per frequency bin, on songs whose every clip has words. Nulls: circular time
+    shifts of the lyrics series within each song (keeps each song's spectrum, breaks alignment) and other songs'
+    series of the same length."""
+    S = load_songs(a.acts, a.songs, seed=a.split_seed); W, b = bert_readout(a.bert)
+    tr = np.where(S["split"] == 0)[0]
+    vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]
+    full = np.array(["|".join(sorted(t.strip() for t in g.split(","))) for g in S["genres_all"]])
+    fv = {g: i for i, g in enumerate(np.unique(full))}; GF = np.array([fv[g] for g in full])
+    bv = S["L"] @ W[0] + b[0]; ba = S["L"] @ W[1] + b[1]
+    qbv = np.quantile(bv[tr], [.2, .4, .6, .8]); qba = np.quantile(ba[tr], [.2, .4, .6, .8])
+    OH = onehot(S["genre"], vocab)
+    Lx, Ax = residualize(S["L"][tr], OH[tr], S["L"], OH), residualize(S["A"][tr], OH[tr], S["A"], OH)
+    wl, wa = Whiten(Lx[tr], a.k), Whiten(Ax[tr], a.k); X, Y = wl(Lx), wa(Ax)
+    res = {}
+    for gname, grp in [("mood_pairs", GF * 25 + np.digitize(bv, qbv) * 5 + np.digitize(ba, qba)), ("genre_only_pairs", GF)]:
+        ptr = partners(tr, grp, S["art"], np.random.default_rng(0)); ok = ptr >= 0
+        Wx, Wy = cca_fit(X[ptr[ok]], Y[tr][ok], 0.1)
+        d = np.load(a.cat_acts); meta = d["meta"]; song = meta[:, 0].astype(int); words = meta[:, 2]
+        U = wl(d["lyrics"].astype(np.float64)) @ Wx[:, :4]; V = wa(d["audio"].astype(np.float64)) @ Wy[:, :4]
+        out = {}
+        for j in range(4):
+            series = []
+            for s_ in np.unique(song):
+                i = np.where(song == s_)[0]; i = i[np.argsort(meta[i, 1])]
+                series.append((U[i, j], V[i, j], words[i] >= 1))
+            # (1) pooled within-song correlation on clips with words
+            def pooled(ser):
+                xs, ys = [], []
+                for u, v, w in ser:
+                    if w.sum() >= 4: xs.append(u[w] - u[w].mean()); ys.append(v[w] - v[w].mean())
+                x, y = np.concatenate(xs), np.concatenate(ys); return float(np.corrcoef(x, y)[0, 1]), len(xs)
+            r, n = pooled(series)
+            shifts = [pooled([(np.roll(u, k), v, np.roll(w, k) & w) for u, v, w in series])[0] for k in range(1, 10)]
+            rng = np.random.default_rng(0); perm = rng.permutation(len(series))
+            other = pooled([(series[p][0], v, series[p][2] & w) for (u, v, w), p in zip(series, perm)
+                            if len(series[p][0]) == len(u)])[0]
+            # (2) cross-spectral coherence on fully worded songs (equal length only)
+            L = int(np.median([len(u) for u, _, _ in series]))
+            full_ = [(u, v) for u, v, w in series if len(u) == L and w.all()]
+            def coh(pairs_):
+                Fu = np.array([np.fft.rfft(u - u.mean()) for u, _ in pairs_]); Fv = np.array([np.fft.rfft(v - v.mean()) for _, v in pairs_])
+                Sxy = (Fu * np.conj(Fv)).mean(0); Sxx = (np.abs(Fu) ** 2).mean(0); Syy = (np.abs(Fv) ** 2).mean(0)
+                return (np.abs(Sxy) ** 2 / (Sxx * Syy + 1e-12))[1:]
+            c_real = coh(full_) if len(full_) >= 20 else None
+            c_null = [coh([(np.roll(u, k), v) for u, v in full_]) for k in range(1, L)] if c_real is not None else []
+            out[f"variate{j + 1}"] = {"within_song_r": r, "n_songs": n, "circular_shift_null_r": np.round(shifts, 3).tolist(),
+                                      "other_song_null_r": other,
+                                      "coherence_by_freq_cycles_per_song": None if c_real is None else np.round(c_real, 3).tolist(),
+                                      "coherence_shift_null_max": None if c_real is None else np.round(np.max(c_null, 0), 3).tolist(),
+                                      "n_fully_worded_songs": len(full_), "clips_per_song": L}
+            print(gname, j + 1, json.dumps(out[f"variate{j + 1}"]), flush=True)
+        res[gname] = out
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
 # ------------------------------------------------------------------ pairs for the mood-pair crosscoder
 def pairs(a):
     """Song-level partner maps within each artist split: 'mood' = same full genre tag set + same BERT valence x
@@ -419,7 +480,7 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cat-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
@@ -428,4 +489,4 @@ if __name__ == "__main__":
     ap.add_argument("--settings", nargs="+", default=["raw", "genre_removed"])
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6}[a.step](a)
