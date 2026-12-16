@@ -182,10 +182,23 @@ identity. The control is the same fit on pairs matched on genre only.
    so what the two models agree on is mood. This recovers a clean cross-model arousal axis that transfers to human
    ratings, and a weaker valence axis.
 
-**Proposed next directions (round 5, not started)**
+**Replication and valence check (round 4e)**
+- *Second artist split (seed 7):* exp 4 replicates.
+  - Variate 1 correlates 0.89 with BERT arousal; human arousal r 0.51 (lyrics side) and 0.76 (audio side).
+  - Held-out real-pair canonical correlations are 0.47 and 0.43.
+  - Extremes: Sara Bareilles and Annie Lennox ballads vs LMFAO, 2NE1 and Skrillex.
+  - The genre-only control again gives a metal axis (Wolfheart, Abigor).
+- *Valence-specific pairs:* partners matched on genre and arousal, compared with partners also matched on valence.
+  - Arousal-only pairs already produce the arousal axis (0.94 with BERT arousal) and a variate tied to BERT valence
+    (-0.45).
+  - Adding valence matching barely changes the human-valence probe: 0.31 vs 0.25, with overlapping CIs.
+  - **Refuted:** a valence-specific shared axis. The valence-looking variate is not driven by valence matching.
+- **Final round-4 conclusion:** the lyrics model and the audio model share an *arousal* axis that is not song or
+  artist identity, not genre (beyond full tag sets) and not just Spotify energy. It replicates across splits and
+  predicts human arousal ratings zero-shot. Valence sharing is weak and not established.
+
+**Proposed next directions (round 5)**
 - A. *Mood-pair crosscoder.* Train the sparse crosscoder on the exp-4 mood-matched pairs instead of real pairs, with
   a genre-only-pair twin as its null, and test whether sparse features now separate emotions (for example sad
   ballad vs angry metal). This is the direct sparse analogue of exp 4. About 1 h.
-- B. *Second-seed and second-split replication* of exp 1 and exp 4 (split seed 7). About 20 min CPU.
-- C. *Valence focus.* Valence is the weak link. Repeat exp 4 with only the BERT valence bin (arousal held fixed), to
-  look for a valence-specific shared axis. About 20 min CPU.
+- B. ~~Replication on a second split~~ (done, replicates). C. ~~Valence-specific pairs~~ (done, refuted).

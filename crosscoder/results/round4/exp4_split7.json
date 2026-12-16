@@ -1,0 +1,412 @@
+{
+ "genre_removed": {
+  "mood_pairs": {
+   "real_pair_test_cc_first8": [
+    0.471,
+    0.426,
+    0.249,
+    0.234,
+    0.143,
+    0.047,
+    0.101,
+    0.053
+   ],
+   "corr_with_bert_va_lyr_side": [
+    [
+     0.381,
+     0.89
+    ],
+    [
+     -0.519,
+     0.3
+    ],
+    [
+     0.534,
+     0.027
+    ],
+    [
+     0.007,
+     -0.021
+    ],
+    [
+     -0.078,
+     0.075
+    ],
+    [
+     0.015,
+     -0.041
+    ],
+    [
+     0.083,
+     0.03
+    ],
+    [
+     -0.068,
+     0.05
+    ]
+   ],
+   "corr_with_spotify_ve_audio_side": [
+    [
+     0.428,
+     0.346
+    ],
+    [
+     -0.161,
+     0.278
+    ],
+    [
+     0.16,
+     0.02
+    ],
+    [
+     -0.017,
+     -0.255
+    ],
+    [
+     0.139,
+     0.045
+    ],
+    [
+     -0.07,
+     -0.032
+    ],
+    [
+     -0.023,
+     0.06
+    ],
+    [
+     -0.07,
+     -0.048
+    ]
+   ],
+   "human_corr_v_a_lyr_side": [
+    [
+     0.2,
+     0.511
+    ],
+    [
+     -0.253,
+     -0.008
+    ],
+    [
+     0.222,
+     -0.25
+    ],
+    [
+     0.15,
+     0.182
+    ],
+    [
+     -0.084,
+     0.061
+    ],
+    [
+     0.126,
+     0.372
+    ],
+    [
+     0.214,
+     0.228
+    ],
+    [
+     -0.001,
+     0.022
+    ]
+   ],
+   "human_corr_v_a_audio_side": [
+    [
+     0.305,
+     0.756
+    ],
+    [
+     -0.03,
+     0.413
+    ],
+    [
+     0.051,
+     -0.364
+    ],
+    [
+     -0.263,
+     0.066
+    ],
+    [
+     -0.006,
+     0.29
+    ],
+    [
+     -0.037,
+     0.131
+    ],
+    [
+     -0.026,
+     -0.077
+    ],
+    [
+     0.134,
+     0.239
+    ]
+   ],
+   "probe_lyrics_valence": {
+    "test_r": 0.28228696926304375,
+    "human_r": 0.2437391997746939,
+    "human_ci": [
+     0.038088250274024814,
+     0.43145031410482687
+    ]
+   },
+   "probe_lyrics_energy": {
+    "test_r": 0.26399565784983003,
+    "human_r": 0.3265222316432848,
+    "human_ci": [
+     0.11926381560577953,
+     0.5156458980193502
+    ]
+   },
+   "probe_audio_valence": {
+    "test_r": 0.5132239558193272,
+    "human_r": 0.32102212278472125,
+    "human_ci": [
+     0.08303480416240523,
+     0.5258459975998896
+    ]
+   },
+   "probe_audio_energy": {
+    "test_r": 0.5146892786240639,
+    "human_r": 0.7038031214544744,
+    "human_ci": [
+     0.5930635914558164,
+     0.7992277582962075
+    ]
+   },
+   "variate1_low": [
+    "I. Flight Of The Navigator - Childish Gambino",
+    "Flight Of The Navigator - Childish Gambino",
+    "Into the West - Annie Lennox",
+    "December - Sara Bareilles",
+    "Lay Me Down Tonight - Morten Harket",
+    "Night Cries - Arctic Lake",
+    "Primitive - Annie Lennox",
+    "Loneliness (Winter) - Wintersun",
+    "Walking Lightly - Junip",
+    "First of May - Bee Gees"
+   ],
+   "variate1_high": [
+    "Somebody Dance With Me - DJ Bobo",
+    "Wa$$up - Wa$$up",
+    "So Hot - BLACKPINK",
+    "Fuego - The Cheetah Girls",
+    "Right Hand Hi - Kid Sister",
+    "Dynamite - Jamiroquai",
+    "Sexy and I Know It - LMFAO",
+    "CRAZY DOG - Bigbang",
+    "Can't Nobody - 2NE1",
+    "Dirty Vibe - Skrillex"
+   ]
+  },
+  "genre_only_pairs": {
+   "real_pair_test_cc_first8": [
+    0.451,
+    0.342,
+    0.288,
+    0.222,
+    0.101,
+    0.081,
+    0.083,
+    0.037
+   ],
+   "corr_with_bert_va_lyr_side": [
+    [
+     -0.445,
+     -0.049
+    ],
+    [
+     -0.026,
+     -0.447
+    ],
+    [
+     0.242,
+     0.336
+    ],
+    [
+     -0.31,
+     0.132
+    ],
+    [
+     -0.024,
+     0.227
+    ],
+    [
+     0.04,
+     -0.03
+    ],
+    [
+     -0.051,
+     0.232
+    ],
+    [
+     0.103,
+     0.081
+    ]
+   ],
+   "corr_with_spotify_ve_audio_side": [
+    [
+     -0.291,
+     0.111
+    ],
+    [
+     -0.155,
+     -0.349
+    ],
+    [
+     0.232,
+     -0.026
+    ],
+    [
+     -0.004,
+     -0.058
+    ],
+    [
+     0.171,
+     0.201
+    ],
+    [
+     -0.077,
+     -0.044
+    ],
+    [
+     0.091,
+     0.146
+    ],
+    [
+     -0.048,
+     -0.112
+    ]
+   ],
+   "human_corr_v_a_lyr_side": [
+    [
+     -0.231,
+     -0.199
+    ],
+    [
+     -0.045,
+     -0.252
+    ],
+    [
+     0.122,
+     0.118
+    ],
+    [
+     -0.181,
+     0.045
+    ],
+    [
+     -0.13,
+     0.003
+    ],
+    [
+     0.068,
+     0.232
+    ],
+    [
+     0.19,
+     0.34
+    ],
+    [
+     0.164,
+     0.05
+    ]
+   ],
+   "human_corr_v_a_audio_side": [
+    [
+     -0.284,
+     -0.502
+    ],
+    [
+     -0.245,
+     -0.419
+    ],
+    [
+     0.051,
+     0.243
+    ],
+    [
+     -0.115,
+     0.452
+    ],
+    [
+     0.026,
+     0.168
+    ],
+    [
+     0.044,
+     0.015
+    ],
+    [
+     -0.001,
+     0.394
+    ],
+    [
+     0.066,
+     -0.029
+    ]
+   ],
+   "probe_lyrics_valence": {
+    "test_r": 0.26797667656007124,
+    "human_r": 0.21169888403954118,
+    "human_ci": [
+     -0.00668535143334341,
+     0.4057531372645849
+    ]
+   },
+   "probe_lyrics_energy": {
+    "test_r": 0.24656003244280483,
+    "human_r": 0.28302279514881207,
+    "human_ci": [
+     0.08374269514078023,
+     0.4674258354983034
+    ]
+   },
+   "probe_audio_valence": {
+    "test_r": 0.4258449748039635,
+    "human_r": 0.20918091675116762,
+    "human_ci": [
+     -0.02647254851168695,
+     0.4092229562188047
+    ]
+   },
+   "probe_audio_energy": {
+    "test_r": 0.4522349486835809,
+    "human_r": 0.43521982348992316,
+    "human_ci": [
+     0.2448202738402195,
+     0.590253511765845
+    ]
+   },
+   "variate1_low": [
+    "Lost Time - Rothy",
+    "Somebody to love - Bigbang",
+    "Wa$$up - Wa$$up",
+    "Dominant Woman - Wa$$up",
+    "I Feel Good - EXID",
+    "CRAZY DOG - Bigbang",
+    "Baby I Miss You - 2NE1",
+    "Changes - Faul & Wad Ad",
+    "House of Love - RuPaul",
+    "SHE BAD - MYTEEN"
+   ],
+   "variate1_high": [
+    "Frozen Gaze - Psycroptic",
+    "Forging Towards the Sunset - Anaal Nathrakh",
+    "You Can't Save Me, So Stop Fucking Trying - Anaal Nathrakh",
+    "Everlasting Fall - Wolfheart",
+    "Nemesis - Wolfheart",
+    "Breakwater - Wolfheart",
+    "The Hunt - Wolfheart",
+    "All Hail Darkness And Evil - Abigor",
+    "Ghost of Karelia - Wolfheart",
+    "Resistance - Wolfheart"
+   ]
+  }
+ }
+}
