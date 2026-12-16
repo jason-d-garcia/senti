@@ -1,0 +1,822 @@
+{
+ "genre_removed": {
+  "mood_pairs": {
+   "real_pair_test_cc_first8": [
+    0.448,
+    0.462,
+    0.202,
+    0.162,
+    0.13,
+    0.126,
+    0.065,
+    0.086
+   ],
+   "corr_with_bert_va_lyr_side": [
+    [
+     0.318,
+     0.904
+    ],
+    [
+     0.564,
+     -0.241
+    ],
+    [
+     -0.53,
+     -0.037
+    ],
+    [
+     -0.032,
+     0.125
+    ],
+    [
+     -0.046,
+     -0.106
+    ],
+    [
+     0.032,
+     -0.066
+    ],
+    [
+     -0.04,
+     0.021
+    ],
+    [
+     -0.058,
+     -0.046
+    ]
+   ],
+   "corr_with_spotify_ve_audio_side": [
+    [
+     0.379,
+     0.367
+    ],
+    [
+     0.245,
+     -0.339
+    ],
+    [
+     -0.092,
+     -0.018
+    ],
+    [
+     0.154,
+     -0.023
+    ],
+    [
+     -0.123,
+     -0.155
+    ],
+    [
+     -0.041,
+     -0.028
+    ],
+    [
+     0.078,
+     0.096
+    ],
+    [
+     0.002,
+     0.009
+    ]
+   ],
+   "human_corr_v_a_lyr_side": [
+    [
+     0.178,
+     0.52
+    ],
+    [
+     0.137,
+     0.015
+    ],
+    [
+     -0.344,
+     0.024
+    ],
+    [
+     0.02,
+     0.291
+    ],
+    [
+     0.037,
+     -0.097
+    ],
+    [
+     -0.276,
+     -0.309
+    ],
+    [
+     -0.135,
+     -0.051
+    ],
+    [
+     -0.087,
+     -0.012
+    ]
+   ],
+   "human_corr_v_a_audio_side": [
+    [
+     0.256,
+     0.749
+    ],
+    [
+     0.078,
+     -0.204
+    ],
+    [
+     -0.001,
+     0.352
+    ],
+    [
+     -0.121,
+     0.337
+    ],
+    [
+     -0.199,
+     -0.053
+    ],
+    [
+     0.1,
+     0.092
+    ],
+    [
+     0.093,
+     -0.116
+    ],
+    [
+     -0.148,
+     -0.124
+    ]
+   ],
+   "probe_lyrics_valence": {
+    "test_r": 0.32227893381996364,
+    "human_r": 0.18534302428708366,
+    "human_ci": [
+     -0.006522046347606802,
+     0.37919842708472584
+    ]
+   },
+   "probe_lyrics_energy": {
+    "test_r": 0.2792621339397947,
+    "human_r": 0.45260241982062244,
+    "human_ci": [
+     0.278218408172377,
+     0.5912232908329899
+    ]
+   },
+   "probe_audio_valence": {
+    "test_r": 0.510580002663714,
+    "human_r": 0.3096701185729901,
+    "human_ci": [
+     0.09827890173536269,
+     0.49494035728777525
+    ]
+   },
+   "probe_audio_energy": {
+    "test_r": 0.5290997214266496,
+    "human_r": 0.6657598401937507,
+    "human_ci": [
+     0.5393349199824924,
+     0.7684112045029593
+    ]
+   },
+   "variate1_low": [
+    "Wildflower - Sheryl Crow",
+    "I'll See You Again - Westlife",
+    "What Are You Doing New Year's Eve - Azealia Banks",
+    "Our Farewell - Within Temptation",
+    "Pictures - Mojave 3",
+    "Someone in the Dark - Michael Jackson",
+    "December - Norah Jones",
+    "Pieces of The Day - Zola Blood",
+    "Another Day - Within Temptation",
+    "Empty Handed - Lea Michele"
+   ],
+   "variate1_high": [
+    "PLAY - Tokyo Machine",
+    "Old School Joint - Missy Elliott",
+    "I Wanna Have Some Fun - Samantha Fox",
+    "Masquerade - RANIA",
+    "Coco Banana - Alexandra Stan",
+    "Jack - Breach",
+    "melty world - Kizuna Ai",
+    "Hit Me Hard - Noisuf-X",
+    "Crazy - Alexandra Stan",
+    "GIRLS GONE WILD - BANANALEMON"
+   ]
+  },
+  "genre_only_pairs": {
+   "real_pair_test_cc_first8": [
+    0.462,
+    0.256,
+    0.288,
+    0.199,
+    0.16,
+    0.015,
+    0.027,
+    0.033
+   ],
+   "corr_with_bert_va_lyr_side": [
+    [
+     -0.425,
+     -0.02
+    ],
+    [
+     0.121,
+     0.399
+    ],
+    [
+     -0.339,
+     -0.122
+    ],
+    [
+     -0.221,
+     0.174
+    ],
+    [
+     -0.175,
+     0.269
+    ],
+    [
+     -0.032,
+     0.044
+    ],
+    [
+     -0.103,
+     0.127
+    ],
+    [
+     -0.194,
+     -0.285
+    ]
+   ],
+   "corr_with_spotify_ve_audio_side": [
+    [
+     -0.311,
+     0.228
+    ],
+    [
+     0.017,
+     0.259
+    ],
+    [
+     -0.164,
+     0.048
+    ],
+    [
+     0.109,
+     0.15
+    ],
+    [
+     0.218,
+     0.202
+    ],
+    [
+     -0.057,
+     -0.062
+    ],
+    [
+     0.009,
+     0.09
+    ],
+    [
+     -0.102,
+     -0.126
+    ]
+   ],
+   "human_corr_v_a_lyr_side": [
+    [
+     -0.023,
+     -0.254
+    ],
+    [
+     0.073,
+     0.086
+    ],
+    [
+     -0.177,
+     -0.179
+    ],
+    [
+     -0.307,
+     -0.062
+    ],
+    [
+     -0.014,
+     0.392
+    ],
+    [
+     0.078,
+     -0.328
+    ],
+    [
+     0.036,
+     0.227
+    ],
+    [
+     -0.021,
+     -0.174
+    ]
+   ],
+   "human_corr_v_a_audio_side": [
+    [
+     -0.253,
+     -0.562
+    ],
+    [
+     0.21,
+     0.372
+    ],
+    [
+     0.093,
+     -0.01
+    ],
+    [
+     -0.062,
+     0.435
+    ],
+    [
+     -0.072,
+     0.143
+    ],
+    [
+     -0.127,
+     -0.204
+    ],
+    [
+     -0.039,
+     0.198
+    ],
+    [
+     -0.269,
+     -0.254
+    ]
+   ],
+   "probe_lyrics_valence": {
+    "test_r": 0.310708659425699,
+    "human_r": 0.02157824423383547,
+    "human_ci": [
+     -0.1909190663416932,
+     0.23211319001903838
+    ]
+   },
+   "probe_lyrics_energy": {
+    "test_r": 0.22455012166405044,
+    "human_r": 0.30347556554442223,
+    "human_ci": [
+     0.10246790085930779,
+     0.47858736320613454
+    ]
+   },
+   "probe_audio_valence": {
+    "test_r": 0.45192655727703857,
+    "human_r": 0.11826121048252783,
+    "human_ci": [
+     -0.08678113275156486,
+     0.3170125293843601
+    ]
+   },
+   "probe_audio_energy": {
+    "test_r": 0.43829763270925337,
+    "human_r": 0.5033190794334292,
+    "human_ci": [
+     0.34587148918402727,
+     0.647337187699623
+    ]
+   },
+   "variate1_low": [
+    "Heartbeat - Buddy Holly",
+    "Hit Me Hard - Noisuf-X",
+    "Retro - SHINee",
+    "200% - Akdong Musician",
+    "Bam Bam - Sister Nancy",
+    "Pana - Tekno",
+    "Beautiful - Beast",
+    "Shook! - Sylar",
+    "God's Plan - Our Last Night",
+    "The Troubled Story of Boris Becker's Balls - Give Us Barabba"
+   ],
+   "variate1_high": [
+    "Bound Sphinx - Full of Hell",
+    "Realm of Plagues - Funeral Mist",
+    "Shattered Knife - Full of Hell",
+    "Iridium - Dark Tranquillity",
+    "Terrifyer - Pig Destroyer",
+    "Silence Calls the Storm - Quo Vadis",
+    "Thirst - Numenorean",
+    "Exiled Archangels - Rotting Christ",
+    "Rituals of Power - Misery Index",
+    "The Choir Invisible - Misery Index"
+   ]
+  }
+ },
+ "genre_energy_removed": {
+  "mood_pairs": {
+   "real_pair_test_cc_first8": [
+    0.452,
+    0.379,
+    0.205,
+    0.148,
+    0.109,
+    0.136,
+    0.051,
+    0.086
+   ],
+   "corr_with_bert_va_lyr_side": [
+    [
+     -0.594,
+     -0.617
+    ],
+    [
+     0.322,
+     -0.597
+    ],
+    [
+     -0.523,
+     -0.051
+    ],
+    [
+     -0.016,
+     0.132
+    ],
+    [
+     -0.03,
+     -0.131
+    ],
+    [
+     0.034,
+     -0.07
+    ],
+    [
+     0.043,
+     -0.037
+    ],
+    [
+     0.063,
+     0.04
+    ]
+   ],
+   "corr_with_spotify_ve_audio_side": [
+    [
+     -0.427,
+     -0.001
+    ],
+    [
+     0.168,
+     -0.029
+    ],
+    [
+     -0.079,
+     0.011
+    ],
+    [
+     0.187,
+     0.001
+    ],
+    [
+     -0.0,
+     0.027
+    ],
+    [
+     -0.03,
+     -0.002
+    ],
+    [
+     -0.033,
+     0.002
+    ],
+    [
+     -0.0,
+     0.004
+    ]
+   ],
+   "human_corr_v_a_lyr_side": [
+    [
+     -0.218,
+     -0.504
+    ],
+    [
+     -0.05,
+     -0.347
+    ],
+    [
+     -0.344,
+     0.036
+    ],
+    [
+     0.017,
+     0.3
+    ],
+    [
+     -0.005,
+     -0.057
+    ],
+    [
+     -0.279,
+     -0.304
+    ],
+    [
+     0.121,
+     0.042
+    ],
+    [
+     0.088,
+     0.002
+    ]
+   ],
+   "human_corr_v_a_audio_side": [
+    [
+     -0.287,
+     -0.747
+    ],
+    [
+     -0.123,
+     -0.614
+    ],
+    [
+     -0.013,
+     0.315
+    ],
+    [
+     -0.053,
+     0.341
+    ],
+    [
+     -0.239,
+     -0.135
+    ],
+    [
+     0.002,
+     -0.057
+    ],
+    [
+     -0.178,
+     -0.019
+    ],
+    [
+     0.115,
+     0.072
+    ]
+   ],
+   "probe_lyrics_valence": {
+    "test_r": 0.31856218243150025,
+    "human_r": 0.18017425950497384,
+    "human_ci": [
+     -0.02141484270978955,
+     0.38411500139997956
+    ]
+   },
+   "probe_lyrics_energy": {
+    "test_r": 0.013582711457816633,
+    "human_r": -0.010208284640902798,
+    "human_ci": [
+     -0.21433781441490118,
+     0.1887082048857064
+    ]
+   },
+   "probe_audio_valence": {
+    "test_r": 0.48720292957059175,
+    "human_r": 0.2630537271350121,
+    "human_ci": [
+     0.04159307844193422,
+     0.46144873090292077
+    ]
+   },
+   "probe_audio_energy": {
+    "test_r": -0.029960381289830272,
+    "human_r": -0.5792659901192759,
+    "human_ci": [
+     -0.6869268565657008,
+     -0.4639507980630153
+    ]
+   },
+   "variate1_low": [
+    "Hit Me Hard - Noisuf-X",
+    "Coco Banana - Alexandra Stan",
+    "Jack - Breach",
+    "200% - Akdong Musician",
+    "Crazy - Alexandra Stan",
+    "Retro - SHINee",
+    "GIRLS GONE WILD - BANANALEMON",
+    "cassius 1999 (radio edit) - Cassius",
+    "melty world - Kizuna Ai",
+    "Shake It Up Tonight - Cheryl Lynn"
+   ],
+   "variate1_high": [
+    "The Shining - Anorexia Nervosa",
+    "Laid Down - Numenorean",
+    "Bloom - Sorrow Plagues",
+    "Exiled Archangels - Rotting Christ",
+    "Eyrie - Ne Obliviscaris",
+    "Rituals of Power - Misery Index",
+    "Terrifyer - Pig Destroyer",
+    "The Choir Invisible - Misery Index",
+    "Iridium - Dark Tranquillity",
+    "Thirst - Numenorean"
+   ]
+  },
+  "genre_only_pairs": {
+   "real_pair_test_cc_first8": [
+    0.456,
+    0.206,
+    0.289,
+    0.18,
+    0.131,
+    0.014,
+    0.015,
+    0.023
+   ],
+   "corr_with_bert_va_lyr_side": [
+    [
+     -0.418,
+     -0.161
+    ],
+    [
+     -0.178,
+     -0.241
+    ],
+    [
+     -0.302,
+     -0.135
+    ],
+    [
+     -0.197,
+     0.074
+    ],
+    [
+     0.267,
+     -0.16
+    ],
+    [
+     -0.004,
+     -0.04
+    ],
+    [
+     -0.168,
+     0.037
+    ],
+    [
+     -0.096,
+     -0.24
+    ]
+   ],
+   "corr_with_spotify_ve_audio_side": [
+    [
+     -0.393,
+     0.001
+    ],
+    [
+     0.117,
+     -0.02
+    ],
+    [
+     -0.247,
+     -0.015
+    ],
+    [
+     -0.009,
+     0.015
+    ],
+    [
+     -0.073,
+     -0.021
+    ],
+    [
+     0.029,
+     -0.003
+    ],
+    [
+     -0.048,
+     -0.023
+    ],
+    [
+     -0.008,
+     0.004
+    ]
+   ],
+   "human_corr_v_a_lyr_side": [
+    [
+     -0.033,
+     -0.366
+    ],
+    [
+     -0.103,
+     0.063
+    ],
+    [
+     -0.139,
+     -0.264
+    ],
+    [
+     -0.275,
+     -0.241
+    ],
+    [
+     0.11,
+     -0.176
+    ],
+    [
+     -0.093,
+     0.323
+    ],
+    [
+     0.011,
+     0.178
+    ],
+    [
+     0.018,
+     -0.144
+    ]
+   ],
+   "human_corr_v_a_audio_side": [
+    [
+     -0.288,
+     -0.651
+    ],
+    [
+     -0.134,
+     -0.145
+    ],
+    [
+     0.083,
+     -0.101
+    ],
+    [
+     -0.046,
+     0.376
+    ],
+    [
+     0.155,
+     -0.123
+    ],
+    [
+     0.087,
+     0.158
+    ],
+    [
+     -0.043,
+     0.227
+    ],
+    [
+     -0.242,
+     -0.302
+    ]
+   ],
+   "probe_lyrics_valence": {
+    "test_r": 0.3354381284906724,
+    "human_r": 0.056417931823417054,
+    "human_ci": [
+     -0.16331896752791103,
+     0.2659217150493463
+    ]
+   },
+   "probe_lyrics_energy": {
+    "test_r": 0.01128415945091264,
+    "human_r": 0.17131475171209642,
+    "human_ci": [
+     -0.04553497053271222,
+     0.38176955442374827
+    ]
+   },
+   "probe_audio_valence": {
+    "test_r": 0.4820069634225081,
+    "human_r": 0.08113689630916379,
+    "human_ci": [
+     -0.11920950340308929,
+     0.2843295940465399
+    ]
+   },
+   "probe_audio_energy": {
+    "test_r": -0.009308658362073568,
+    "human_r": -0.38796051681149574,
+    "human_ci": [
+     -0.5717553960994917,
+     -0.20326694077392185
+    ]
+   },
+   "variate1_low": [
+    "Hit Me Hard - Noisuf-X",
+    "Retro - SHINee",
+    "200% - Akdong Musician",
+    "melty world - Kizuna Ai",
+    "Beautiful - Beast",
+    "Bam Bam - Sister Nancy",
+    "Pana - Tekno",
+    "Shock - Beast",
+    "Heartbeat - Buddy Holly",
+    "GIRLS GONE WILD - BANANALEMON"
+   ],
+   "variate1_high": [
+    "Shattered Knife - Full of Hell",
+    "Realm of Plagues - Funeral Mist",
+    "Burst Synapse - Full of Hell",
+    "Silence Calls the Storm - Quo Vadis",
+    "Exiled Archangels - Rotting Christ",
+    "Thirst - Numenorean",
+    "Rituals of Power - Misery Index",
+    "The Choir Invisible - Misery Index",
+    "Terrifyer - Pig Destroyer",
+    "Iridium - Dark Tranquillity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1038 @@
+{
+ "drop_F1024_vs_songshuf": {
+  "threshold_null_p99": 0.08973510637879367,
+  "n_selected_real": 111,
+  "n_selected_null": 3,
+  "n_alive_real": 315,
+  "cross_fvu_real": [
+   0.9607058167457581,
+   0.9334366917610168
+  ],
+  "cross_fvu_null": [
+   1.0037903785705566,
+   1.0044883489608765
+  ],
+  "top_agreement_real": [
+   0.34599998593330383,
+   0.3610000014305115,
+   0.3720000088214874,
+   0.42500001192092896,
+   0.4269999861717224
+  ],
+  "spotify_valence": {
+   "selected": 0.6099121170928198,
+   "random_same_size": 0.5186387153559497
+  },
+  "spotify_energy": {
+   "selected": 0.7527987711343952,
+   "random_same_size": 0.6268341871394402
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.1280080722201206,
+   "lyrics_half_energy": 0.12859206529392464,
+   "audio_half_valence": 0.1382571550146633,
+   "audio_half_energy": 0.2204361182743553
+  },
+  "per_side_label_r_same_sign_frac_energy": 0.8378378378378378,
+  "top_features": [
+   {
+    "feature": 827,
+    "agree": 0.42723432183265686,
+    "r_valence": -0.22978828297486462,
+    "r_energy": 0.2812779699826015,
+    "top_songs": [
+     "Scars of the Crucifix - Deicide",
+     "Fallacy - Dying Fetus",
+     "Atrocious By Nature - Dying Fetus",
+     "Weaken The Structure - Dying Fetus",
+     "Devout Atrocity - Dying Fetus",
+     "End It Now - Obituary"
+    ]
+   },
+   {
+    "feature": 306,
+    "agree": 0.4251384139060974,
+    "r_valence": 0.044526791932428846,
+    "r_energy": 0.018404495342142203,
+    "top_songs": [
+     "Hello - Ice Cube",
+     "Hell On Earth (Front Lines) - Mobb Deep",
+     "44 Bars - Logic",
+     "Alpha Omega - Machine Gun Kelly",
+     "Ether - Nas",
+     "Cartoons - CupcakKe"
+    ]
+   },
+   {
+    "feature": 253,
+    "agree": 0.3715875744819641,
+    "r_valence": 0.0960218108233694,
+    "r_energy": -0.008774082509221836,
+    "top_songs": [
+     "Love a Girl Right - Little Mix",
+     "We Should Be Together - Pia Mia",
+     "Girlfriend - Bea Miller",
+     "Do Ya Thang - Rihanna",
+     "make up - Ariana Grande",
+     "All in My Head (Flex) - Fifth Harmony"
+    ]
+   },
+   {
+    "feature": 865,
+    "agree": 0.36058706045150757,
+    "r_valence": -0.16107494698921607,
+    "r_energy": 0.2733582204594723,
+    "top_songs": [
+     "Satan's Boundaries Unchained - Ketzer",
+     "Metal Meltdown - Judas Priest",
+     "Devout Atrocity - Dying Fetus",
+     "The Killchain - Bolt Thrower",
+     "Gears Of War - Megadeth",
+     "Ignition - Trivium"
+    ]
+   },
+   {
+    "feature": 250,
+    "agree": 0.34619012475013733,
+    "r_valence": 0.1765412358243919,
+    "r_energy": 0.11511841315253639,
+    "top_songs": [
+     "Everyone's A Pussy (Fuck You Dude) - Hunx and His Punx",
+     "Up All Night - Mac Miller",
+     "Loca People - Radio Edit - Sak Noel",
+     "M.F.P.O.T.Y. - Cher Lloyd",
+     "Sorry for Party Rocking - LMFAO",
+     "Hey Iggy - Iggy Azalea"
+    ]
+   },
+   {
+    "feature": 790,
+    "agree": 0.34408998489379883,
+    "r_valence": -0.15159845371731562,
+    "r_energy": -0.29574943811012844,
+    "top_songs": [
+     "Some Day One Day - Queen",
+     "Where Hope and Daylight Die - Summoning",
+     "If You Go Away - Scott Walker",
+     "Give He Take You - Tony Molina",
+     "Never Dreamed You'd Leave In Summer - Joan Baez",
+     "A Conversation - Ben Whishaw"
+    ]
+   },
+   {
+    "feature": 542,
+    "agree": 0.3373095393180847,
+    "r_valence": -0.20654565043953768,
+    "r_energy": 0.23576349903792296,
+    "top_songs": [
+     "Martyr - Septicflesh",
+     "Violence Is Forever - Nails",
+     "Deviation Will Not Be Tolerated - Skinless",
+     "Breeding the Spawn - Suffocation",
+     "What Lies Beyond - Hate Eternal",
+     "Shadow of Eternal Sin - Thy Art Is Murder"
+    ]
+   },
+   {
+    "feature": 6,
+    "agree": 0.3342706561088562,
+    "r_valence": 0.2892797182607767,
+    "r_energy": 0.03917452865436216,
+    "top_songs": [
+     "Seeing You This Way - Minnie Riperton",
+     "Let's Dance - 1999 Remastered Version - David Bowie",
+     "Dizzy Miss Lizzy - The Beatles",
+     "You Make Me Feel... (feat. Sabi) - Cobra Starship",
+     "All Around The World - Paulina Rubio",
+     "I Feel Love - Donna Summer"
+    ]
+   }
+  ],
+  "human_valence_r": 0.18544924578634395,
+  "human_valence_ci": [
+   -0.005570388914639143,
+   0.372198702156623
+  ],
+  "human_energy_r": 0.6352530261961543,
+  "human_energy_ci": [
+   0.49638307384661373,
+   0.7547437396182117
+  ]
+ },
+ "drop_F1024_vs_genreshuf": {
+  "threshold_null_p99": 0.30853996574878684,
+  "n_selected_real": 11,
+  "n_selected_null": 3,
+  "n_alive_real": 315,
+  "cross_fvu_real": [
+   0.9607058167457581,
+   0.9334366917610168
+  ],
+  "cross_fvu_null": [
+   0.9867961406707764,
+   0.9852870106697083
+  ],
+  "top_agreement_real": [
+   0.34599998593330383,
+   0.3610000014305115,
+   0.3720000088214874,
+   0.42500001192092896,
+   0.4269999861717224
+  ],
+  "spotify_valence": {
+   "selected": 0.37801951017911467,
+   "random_same_size": 0.246824805514118
+  },
+  "spotify_energy": {
+   "selected": 0.5266457270030357,
+   "random_same_size": 0.2252187152136406
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.1611223283876928,
+   "lyrics_half_energy": 0.24113521145295505,
+   "audio_half_valence": 0.12350235491176181,
+   "audio_half_energy": 0.43382935820914986
+  },
+  "per_side_label_r_same_sign_frac_energy": 0.9090909090909091,
+  "top_features": [
+   {
+    "feature": 827,
+    "agree": 0.42723432183265686,
+    "r_valence": -0.22978828297486462,
+    "r_energy": 0.2812779699826015,
+    "top_songs": [
+     "Scars of the Crucifix - Deicide",
+     "Fallacy - Dying Fetus",
+     "Atrocious By Nature - Dying Fetus",
+     "Weaken The Structure - Dying Fetus",
+     "Devout Atrocity - Dying Fetus",
+     "End It Now - Obituary"
+    ]
+   },
+   {
+    "feature": 306,
+    "agree": 0.4251384139060974,
+    "r_valence": 0.044526791932428846,
+    "r_energy": 0.018404495342142203,
+    "top_songs": [
+     "Hello - Ice Cube",
+     "Hell On Earth (Front Lines) - Mobb Deep",
+     "44 Bars - Logic",
+     "Alpha Omega - Machine Gun Kelly",
+     "Ether - Nas",
+     "Cartoons - CupcakKe"
+    ]
+   },
+   {
+    "feature": 253,
+    "agree": 0.3715875744819641,
+    "r_valence": 0.0960218108233694,
+    "r_energy": -0.008774082509221836,
+    "top_songs": [
+     "Love a Girl Right - Little Mix",
+     "We Should Be Together - Pia Mia",
+     "Girlfriend - Bea Miller",
+     "Do Ya Thang - Rihanna",
+     "make up - Ariana Grande",
+     "All in My Head (Flex) - Fifth Harmony"
+    ]
+   },
+   {
+    "feature": 865,
+    "agree": 0.36058706045150757,
+    "r_valence": -0.16107494698921607,
+    "r_energy": 0.2733582204594723,
+    "top_songs": [
+     "Satan's Boundaries Unchained - Ketzer",
+     "Metal Meltdown - Judas Priest",
+     "Devout Atrocity - Dying Fetus",
+     "The Killchain - Bolt Thrower",
+     "Gears Of War - Megadeth",
+     "Ignition - Trivium"
+    ]
+   },
+   {
+    "feature": 250,
+    "agree": 0.34619012475013733,
+    "r_valence": 0.1765412358243919,
+    "r_energy": 0.11511841315253639,
+    "top_songs": [
+     "Everyone's A Pussy (Fuck You Dude) - Hunx and His Punx",
+     "Up All Night - Mac Miller",
+     "Loca People - Radio Edit - Sak Noel",
+     "M.F.P.O.T.Y. - Cher Lloyd",
+     "Sorry for Party Rocking - LMFAO",
+     "Hey Iggy - Iggy Azalea"
+    ]
+   },
+   {
+    "feature": 790,
+    "agree": 0.34408998489379883,
+    "r_valence": -0.15159845371731562,
+    "r_energy": -0.29574943811012844,
+    "top_songs": [
+     "Some Day One Day - Queen",
+     "Where Hope and Daylight Die - Summoning",
+     "If You Go Away - Scott Walker",
+     "Give He Take You - Tony Molina",
+     "Never Dreamed You'd Leave In Summer - Joan Baez",
+     "A Conversation - Ben Whishaw"
+    ]
+   },
+   {
+    "feature": 542,
+    "agree": 0.3373095393180847,
+    "r_valence": -0.20654565043953768,
+    "r_energy": 0.23576349903792296,
+    "top_songs": [
+     "Martyr - Septicflesh",
+     "Violence Is Forever - Nails",
+     "Deviation Will Not Be Tolerated - Skinless",
+     "Breeding the Spawn - Suffocation",
+     "What Lies Beyond - Hate Eternal",
+     "Shadow of Eternal Sin - Thy Art Is Murder"
+    ]
+   },
+   {
+    "feature": 6,
+    "agree": 0.3342706561088562,
+    "r_valence": 0.2892797182607767,
+    "r_energy": 0.03917452865436216,
+    "top_songs": [
+     "Seeing You This Way - Minnie Riperton",
+     "Let's Dance - 1999 Remastered Version - David Bowie",
+     "Dizzy Miss Lizzy - The Beatles",
+     "You Make Me Feel... (feat. Sabi) - Cobra Starship",
+     "All Around The World - Paulina Rubio",
+     "I Feel Love - Donna Summer"
+    ]
+   }
+  ],
+  "human_valence_r": 0.3245177892960241,
+  "human_valence_ci": [
+   0.15890792488457167,
+   0.4807344962631321
+  ],
+  "human_energy_r": 0.38757158406432196,
+  "human_energy_ci": [
+   0.26062799668681863,
+   0.5516476561455942
+  ]
+ },
+ "drop_F1024_vs_moodshuf": {
+  "threshold_null_p99": 0.33657640516757986,
+  "n_selected_real": 7,
+  "n_selected_null": 3,
+  "n_alive_real": 315,
+  "cross_fvu_real": [
+   0.9607058167457581,
+   0.9334366917610168
+  ],
+  "cross_fvu_null": [
+   0.9862491488456726,
+   0.9832640290260315
+  ],
+  "top_agreement_real": [
+   0.34599998593330383,
+   0.3610000014305115,
+   0.3720000088214874,
+   0.42500001192092896,
+   0.4269999861717224
+  ],
+  "spotify_valence": {
+   "selected": 0.32224868396005246,
+   "random_same_size": 0.17485584219547498
+  },
+  "spotify_energy": {
+   "selected": 0.40891165982361666,
+   "random_same_size": 0.2493527750667223
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.1611223283876928,
+   "lyrics_half_energy": 0.24352509465314073,
+   "audio_half_valence": 0.12350235491176181,
+   "audio_half_energy": 0.47972974358221765
+  },
+  "per_side_label_r_same_sign_frac_energy": 1.0,
+  "top_features": [
+   {
+    "feature": 827,
+    "agree": 0.42723432183265686,
+    "r_valence": -0.22978828297486462,
+    "r_energy": 0.2812779699826015,
+    "top_songs": [
+     "Scars of the Crucifix - Deicide",
+     "Fallacy - Dying Fetus",
+     "Atrocious By Nature - Dying Fetus",
+     "Weaken The Structure - Dying Fetus",
+     "Devout Atrocity - Dying Fetus",
+     "End It Now - Obituary"
+    ]
+   },
+   {
+    "feature": 306,
+    "agree": 0.4251384139060974,
+    "r_valence": 0.044526791932428846,
+    "r_energy": 0.018404495342142203,
+    "top_songs": [
+     "Hello - Ice Cube",
+     "Hell On Earth (Front Lines) - Mobb Deep",
+     "44 Bars - Logic",
+     "Alpha Omega - Machine Gun Kelly",
+     "Ether - Nas",
+     "Cartoons - CupcakKe"
+    ]
+   },
+   {
+    "feature": 253,
+    "agree": 0.3715875744819641,
+    "r_valence": 0.0960218108233694,
+    "r_energy": -0.008774082509221836,
+    "top_songs": [
+     "Love a Girl Right - Little Mix",
+     "We Should Be Together - Pia Mia",
+     "Girlfriend - Bea Miller",
+     "Do Ya Thang - Rihanna",
+     "make up - Ariana Grande",
+     "All in My Head (Flex) - Fifth Harmony"
+    ]
+   },
+   {
+    "feature": 865,
+    "agree": 0.36058706045150757,
+    "r_valence": -0.16107494698921607,
+    "r_energy": 0.2733582204594723,
+    "top_songs": [
+     "Satan's Boundaries Unchained - Ketzer",
+     "Metal Meltdown - Judas Priest",
+     "Devout Atrocity - Dying Fetus",
+     "The Killchain - Bolt Thrower",
+     "Gears Of War - Megadeth",
+     "Ignition - Trivium"
+    ]
+   },
+   {
+    "feature": 250,
+    "agree": 0.34619012475013733,
+    "r_valence": 0.1765412358243919,
+    "r_energy": 0.11511841315253639,
+    "top_songs": [
+     "Everyone's A Pussy (Fuck You Dude) - Hunx and His Punx",
+     "Up All Night - Mac Miller",
+     "Loca People - Radio Edit - Sak Noel",
+     "M.F.P.O.T.Y. - Cher Lloyd",
+     "Sorry for Party Rocking - LMFAO",
+     "Hey Iggy - Iggy Azalea"
+    ]
+   },
+   {
+    "feature": 790,
+    "agree": 0.34408998489379883,
+    "r_valence": -0.15159845371731562,
+    "r_energy": -0.29574943811012844,
+    "top_songs": [
+     "Some Day One Day - Queen",
+     "Where Hope and Daylight Die - Summoning",
+     "If You Go Away - Scott Walker",
+     "Give He Take You - Tony Molina",
+     "Never Dreamed You'd Leave In Summer - Joan Baez",
+     "A Conversation - Ben Whishaw"
+    ]
+   },
+   {
+    "feature": 542,
+    "agree": 0.3373095393180847,
+    "r_valence": -0.20654565043953768,
+    "r_energy": 0.23576349903792296,
+    "top_songs": [
+     "Martyr - Septicflesh",
+     "Violence Is Forever - Nails",
+     "Deviation Will Not Be Tolerated - Skinless",
+     "Breeding the Spawn - Suffocation",
+     "What Lies Beyond - Hate Eternal",
+     "Shadow of Eternal Sin - Thy Art Is Murder"
+    ]
+   }
+  ],
+  "human_valence_r": 0.21138984353263995,
+  "human_valence_ci": [
+   0.03155988054853075,
+   0.39426848125530567
+  ],
+  "human_energy_r": 0.44548742514584794,
+  "human_energy_ci": [
+   0.26612120572294307,
+   0.5833280469817734
+  ]
+ },
+ "drop_F4096_vs_songshuf": {
+  "threshold_null_p99": 0.17768691718578322,
+  "n_selected_real": 33,
+  "n_selected_null": 3,
+  "n_alive_real": 268,
+  "cross_fvu_real": [
+   0.9635339975357056,
+   0.9451576471328735
+  ],
+  "cross_fvu_null": [
+   1.0045744180679321,
+   1.0046354532241821
+  ],
+  "top_agreement_real": [
+   0.32499998807907104,
+   0.35499998927116394,
+   0.3610000014305115,
+   0.41600000858306885,
+   0.4300000071525574
+  ],
+  "spotify_valence": {
+   "selected": 0.5073624917827337,
+   "random_same_size": 0.35822097771880945
+  },
+  "spotify_energy": {
+   "selected": 0.6544354438714045,
+   "random_same_size": 0.5081503128607203
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.16270749028736028,
+   "lyrics_half_energy": 0.20881505192674488,
+   "audio_half_valence": 0.1323129112778376,
+   "audio_half_energy": 0.18171998571642092
+  },
+  "per_side_label_r_same_sign_frac_energy": 0.7878787878787878,
+  "top_features": [
+   {
+    "feature": 2126,
+    "agree": 0.4302467405796051,
+    "r_valence": -0.15424926313773962,
+    "r_energy": 0.16144701542148618,
+    "top_songs": [
+     "Tormentor - Kreator",
+     "Nocturnal Evil - Beherit",
+     "Necrophiliac - Slayer",
+     "Silent Scream - Slayer",
+     "Terror Tactics - Cavalera Conspiracy",
+     "Hardening of the Arteries - Slayer"
+    ]
+   },
+   {
+    "feature": 88,
+    "agree": 0.4158188998699188,
+    "r_valence": 0.144622414730159,
+    "r_energy": 0.08835540472480445,
+    "top_songs": [
+     "Bounce - Iggy Azalea",
+     "Young'n - Fabolous",
+     "Fatty Boom Boom - Die Antwoord",
+     "The Jump Off - Lil' Kim",
+     "Shake Appeal - The Stooges",
+     "Da Real HoodBabies - Lil Gotit"
+    ]
+   },
+   {
+    "feature": 3782,
+    "agree": 0.36077815294265747,
+    "r_valence": -0.17954637227954917,
+    "r_energy": 0.25752618517137904,
+    "top_songs": [
+     "Devout Atrocity - Dying Fetus",
+     "Satan's Boundaries Unchained - Ketzer",
+     "I Dark Lord - Venom",
+     "The Killchain - Bolt Thrower",
+     "I-10 - Tsjuder",
+     "Nostrum - Meshuggah"
+    ]
+   },
+   {
+    "feature": 558,
+    "agree": 0.35499441623687744,
+    "r_valence": 0.25357659374900304,
+    "r_energy": 0.012203190922008032,
+    "top_songs": [
+     "I Can Make It Better - The Whispers",
+     "Too Much of a Good Thing - Kylie Minogue",
+     "Got To Be Real - Cheryl Lynn",
+     "Old School Joint - Missy Elliott",
+     "You Want This - Janet Jackson",
+     "Catch Me If You Can - M. Pokora"
+    ]
+   },
+   {
+    "feature": 2799,
+    "agree": 0.3246338963508606,
+    "r_valence": 0.07503297014234231,
+    "r_energy": -0.015574721217314779,
+    "top_songs": [
+     "Baby I - Ariana Grande",
+     "We Should Be Together - Pia Mia",
+     "This Time - JoJo",
+     "Really - BLACKPINK",
+     "Love a Girl Right - Little Mix",
+     "Don't Forget About Us - Mariah Carey"
+    ]
+   },
+   {
+    "feature": 2271,
+    "agree": 0.3162796199321747,
+    "r_valence": -0.18826186180977847,
+    "r_energy": 0.1824294926766749,
+    "top_songs": [
+     "Violence Is Forever - Nails",
+     "Conquer All - Behemoth",
+     "Thou Shalt Not Speak His Name (The Scythe Of Cosmic Chaos) - Sulphur Aeon",
+     "Breeding the Spawn - Suffocation",
+     "Shadow of Eternal Sin - Thy Art Is Murder",
+     "Deviation Will Not Be Tolerated - Skinless"
+    ]
+   },
+   {
+    "feature": 3563,
+    "agree": 0.3125106990337372,
+    "r_valence": -0.03029229256161039,
+    "r_energy": -0.03872606392107422,
+    "top_songs": [
+     "4L - 21 Savage",
+     "Hot - Key Glock",
+     "Bucket List - Gucci Mane",
+     "Piped Up - Comethazine",
+     "NO. 9 - Playboi Carti",
+     "Chopsticks - YBN Almighty Jay"
+    ]
+   },
+   {
+    "feature": 663,
+    "agree": 0.3105792701244354,
+    "r_valence": -0.07579928297222056,
+    "r_energy": 0.23119498991667442,
+    "top_songs": [
+     "Prepare Your Weapon - Escape the Fate",
+     "My Demons - Fight The Fury",
+     "Overcome - Creed",
+     "Live Free Or Let Me Die - Skillet",
+     "Better Place - Saint Asonia",
+     "Escapist - Oceans Ate Alaska"
+    ]
+   }
+  ],
+  "human_valence_r": 0.1517905332250269,
+  "human_valence_ci": [
+   -0.02778588451983275,
+   0.3465724161683362
+  ],
+  "human_energy_r": 0.5225952464134894,
+  "human_energy_ci": [
+   0.3519760128475553,
+   0.6612250782095469
+  ]
+ },
+ "drop_F4096_vs_genreshuf": {
+  "threshold_null_p99": 0.2917600744962695,
+  "n_selected_real": 12,
+  "n_selected_null": 3,
+  "n_alive_real": 268,
+  "cross_fvu_real": [
+   0.9635339975357056,
+   0.9451576471328735
+  ],
+  "cross_fvu_null": [
+   0.9880393147468567,
+   0.9863202571868896
+  ],
+  "top_agreement_real": [
+   0.32499998807907104,
+   0.35499998927116394,
+   0.3610000014305115,
+   0.41600000858306885,
+   0.4300000071525574
+  ],
+  "spotify_valence": {
+   "selected": 0.3495980622747103,
+   "random_same_size": 0.23315089433552116
+  },
+  "spotify_energy": {
+   "selected": 0.4537642371269681,
+   "random_same_size": 0.2550487163674443
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.18569555337416976,
+   "lyrics_half_energy": 0.21058310878711428,
+   "audio_half_valence": 0.1307053289685177,
+   "audio_half_energy": 0.28073647977823235
+  },
+  "per_side_label_r_same_sign_frac_energy": 0.8333333333333334,
+  "top_features": [
+   {
+    "feature": 2126,
+    "agree": 0.4302467405796051,
+    "r_valence": -0.15424926313773962,
+    "r_energy": 0.16144701542148618,
+    "top_songs": [
+     "Tormentor - Kreator",
+     "Nocturnal Evil - Beherit",
+     "Necrophiliac - Slayer",
+     "Silent Scream - Slayer",
+     "Terror Tactics - Cavalera Conspiracy",
+     "Hardening of the Arteries - Slayer"
+    ]
+   },
+   {
+    "feature": 88,
+    "agree": 0.4158188998699188,
+    "r_valence": 0.144622414730159,
+    "r_energy": 0.08835540472480445,
+    "top_songs": [
+     "Bounce - Iggy Azalea",
+     "Young'n - Fabolous",
+     "Fatty Boom Boom - Die Antwoord",
+     "The Jump Off - Lil' Kim",
+     "Shake Appeal - The Stooges",
+     "Da Real HoodBabies - Lil Gotit"
+    ]
+   },
+   {
+    "feature": 3782,
+    "agree": 0.36077815294265747,
+    "r_valence": -0.17954637227954917,
+    "r_energy": 0.25752618517137904,
+    "top_songs": [
+     "Devout Atrocity - Dying Fetus",
+     "Satan's Boundaries Unchained - Ketzer",
+     "I Dark Lord - Venom",
+     "The Killchain - Bolt Thrower",
+     "I-10 - Tsjuder",
+     "Nostrum - Meshuggah"
+    ]
+   },
+   {
+    "feature": 558,
+    "agree": 0.35499441623687744,
+    "r_valence": 0.25357659374900304,
+    "r_energy": 0.012203190922008032,
+    "top_songs": [
+     "I Can Make It Better - The Whispers",
+     "Too Much of a Good Thing - Kylie Minogue",
+     "Got To Be Real - Cheryl Lynn",
+     "Old School Joint - Missy Elliott",
+     "You Want This - Janet Jackson",
+     "Catch Me If You Can - M. Pokora"
+    ]
+   },
+   {
+    "feature": 2799,
+    "agree": 0.3246338963508606,
+    "r_valence": 0.07503297014234231,
+    "r_energy": -0.015574721217314779,
+    "top_songs": [
+     "Baby I - Ariana Grande",
+     "We Should Be Together - Pia Mia",
+     "This Time - JoJo",
+     "Really - BLACKPINK",
+     "Love a Girl Right - Little Mix",
+     "Don't Forget About Us - Mariah Carey"
+    ]
+   },
+   {
+    "feature": 2271,
+    "agree": 0.3162796199321747,
+    "r_valence": -0.18826186180977847,
+    "r_energy": 0.1824294926766749,
+    "top_songs": [
+     "Violence Is Forever - Nails",
+     "Conquer All - Behemoth",
+     "Thou Shalt Not Speak His Name (The Scythe Of Cosmic Chaos) - Sulphur Aeon",
+     "Breeding the Spawn - Suffocation",
+     "Shadow of Eternal Sin - Thy Art Is Murder",
+     "Deviation Will Not Be Tolerated - Skinless"
+    ]
+   },
+   {
+    "feature": 3563,
+    "agree": 0.3125106990337372,
+    "r_valence": -0.03029229256161039,
+    "r_energy": -0.03872606392107422,
+    "top_songs": [
+     "4L - 21 Savage",
+     "Hot - Key Glock",
+     "Bucket List - Gucci Mane",
+     "Piped Up - Comethazine",
+     "NO. 9 - Playboi Carti",
+     "Chopsticks - YBN Almighty Jay"
+    ]
+   },
+   {
+    "feature": 663,
+    "agree": 0.3105792701244354,
+    "r_valence": -0.07579928297222056,
+    "r_energy": 0.23119498991667442,
+    "top_songs": [
+     "Prepare Your Weapon - Escape the Fate",
+     "My Demons - Fight The Fury",
+     "Overcome - Creed",
+     "Live Free Or Let Me Die - Skillet",
+     "Better Place - Saint Asonia",
+     "Escapist - Oceans Ate Alaska"
+    ]
+   }
+  ],
+  "human_valence_r": 0.1393878160359315,
+  "human_valence_ci": [
+   -0.021937163027644632,
+   0.26017610094857435
+  ],
+  "human_energy_r": 0.16106162383220307,
+  "human_energy_ci": [
+   -0.03223184922223893,
+   0.38540330109558885
+  ]
+ },
+ "drop_F4096_vs_moodshuf": {
+  "threshold_null_p99": 0.3606290245056154,
+  "n_selected_real": 3,
+  "n_selected_null": 3,
+  "n_alive_real": 268,
+  "cross_fvu_real": [
+   0.9635339975357056,
+   0.9451576471328735
+  ],
+  "cross_fvu_null": [
+   0.9866427183151245,
+   0.9847832322120667
+  ],
+  "top_agreement_real": [
+   0.32499998807907104,
+   0.35499998927116394,
+   0.3610000014305115,
+   0.41600000858306885,
+   0.4300000071525574
+  ],
+  "spotify_valence": {
+   "selected": 0.23939942539631826,
+   "random_same_size": 0.10207787822372545
+  },
+  "spotify_energy": {
+   "selected": 0.27310319306404873,
+   "random_same_size": 0.14398006734921256
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.15056455716999587,
+   "lyrics_half_energy": 0.2594640856892011,
+   "audio_half_valence": 0.2052631206917138,
+   "audio_half_energy": 0.5252956891077614
+  },
+  "per_side_label_r_same_sign_frac_energy": 1.0,
+  "top_features": [
+   {
+    "feature": 2126,
+    "agree": 0.4302467405796051,
+    "r_valence": -0.15424926313773962,
+    "r_energy": 0.16144701542148618,
+    "top_songs": [
+     "Tormentor - Kreator",
+     "Nocturnal Evil - Beherit",
+     "Necrophiliac - Slayer",
+     "Silent Scream - Slayer",
+     "Terror Tactics - Cavalera Conspiracy",
+     "Hardening of the Arteries - Slayer"
+    ]
+   },
+   {
+    "feature": 88,
+    "agree": 0.4158188998699188,
+    "r_valence": 0.144622414730159,
+    "r_energy": 0.08835540472480445,
+    "top_songs": [
+     "Bounce - Iggy Azalea",
+     "Young'n - Fabolous",
+     "Fatty Boom Boom - Die Antwoord",
+     "The Jump Off - Lil' Kim",
+     "Shake Appeal - The Stooges",
+     "Da Real HoodBabies - Lil Gotit"
+    ]
+   },
+   {
+    "feature": 3782,
+    "agree": 0.36077815294265747,
+    "r_valence": -0.17954637227954917,
+    "r_energy": 0.25752618517137904,
+    "top_songs": [
+     "Devout Atrocity - Dying Fetus",
+     "Satan's Boundaries Unchained - Ketzer",
+     "I Dark Lord - Venom",
+     "The Killchain - Bolt Thrower",
+     "I-10 - Tsjuder",
+     "Nostrum - Meshuggah"
+    ]
+   }
+  ],
+  "human_valence_r": 0.04672150086519896,
+  "human_valence_ci": [
+   -0.10703327704564772,
+   0.2244219310062368
+  ],
+  "human_energy_r": 0.4157350530981668,
+  "human_energy_ci": [
+   0.3069752442888528,
+   0.5362685909209925
+  ]
+ },
+ "drop_F1024_seed1_vs_songshuf": {
+  "threshold_null_p99": 0.13824855387210816,
+  "n_selected_real": 59,
+  "n_selected_null": 3,
+  "n_alive_real": 281,
+  "cross_fvu_real": [
+   0.9600401520729065,
+   0.9364486932754517
+  ],
+  "cross_fvu_null": [
+   1.0038566589355469,
+   1.0054861307144165
+  ],
+  "top_agreement_real": [
+   0.3610000014305115,
+   0.36800000071525574,
+   0.3799999952316284,
+   0.38600000739097595,
+   0.4350000023841858
+  ],
+  "spotify_valence": {
+   "selected": 0.5475936792721754,
+   "random_same_size": 0.47361448182997457
+  },
+  "spotify_energy": {
+   "selected": 0.7134542617714263,
+   "random_same_size": 0.5885277713887433
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.14666565122031172,
+   "lyrics_half_energy": 0.15055128842224433,
+   "audio_half_valence": 0.1496365955764209,
+   "audio_half_energy": 0.3044395530262058
+  },
+  "per_side_label_r_same_sign_frac_energy": 0.864406779661017,
+  "top_features": [
+   {
+    "feature": 966,
+    "agree": 0.43459782004356384,
+    "r_valence": -0.19613210736989276,
+    "r_energy": 0.29462427055114315,
+    "top_songs": [
+     "Satan's Boundaries Unchained - Ketzer",
+     "Devout Atrocity - Dying Fetus",
+     "Blooddawn - Marduk",
+     "Terror Tactics - Cavalera Conspiracy",
+     "Fostering the Divide - Immolation",
+     "Talvisota - Sabaton"
+    ]
+   },
+   {
+    "feature": 607,
+    "agree": 0.3857061564922333,
+    "r_valence": 0.12663116408494715,
+    "r_energy": 0.007814823892068197,
+    "top_songs": [
+     "Baby I - Ariana Grande",
+     "Don't Forget About Us - Mariah Carey",
+     "Breezy (2018) - JoJo",
+     "Boombox - Laura Marano",
+     "Really - BLACKPINK",
+     "Curious - Amerie"
+    ]
+   },
+   {
+    "feature": 181,
+    "agree": 0.3795926570892334,
+    "r_valence": -0.16358391600484926,
+    "r_energy": 0.1293601598143024,
+    "top_songs": [
+     "Breeding the Spawn - Suffocation",
+     "Anti - Mayhem",
+     "Dark Age Of Ruin - Hate Eternal",
+     "Lungs Into Gills - Sulphur Aeon",
+     "Frowning, Existing - Sargeist",
+     "Thou Shalt Not Speak His Name (The Scythe Of Cosmic Chaos) - Sulphur Aeon"
+    ]
+   },
+   {
+    "feature": 5,
+    "agree": 0.36788684129714966,
+    "r_valence": -0.1371328490231279,
+    "r_energy": 0.08892366940062968,
+    "top_songs": [
+     "New Moon - Swallow the Sun",
+     "Sleepless Swans - Swallow the Sun",
+     "Heavy Lies the Crown - Draconian",
+     "Still Beats Your Name - Killswitch Engage",
+     "The Promethean Song - Insomnium",
+     "Secrets of the Earth - Ghost Brigade"
+    ]
+   },
+   {
+    "feature": 984,
+    "agree": 0.36093634366989136,
+    "r_valence": -0.018765304565138093,
+    "r_energy": -0.037449219138446,
+    "top_songs": [
+     "Up-Top Baby - YBN Nahmir",
+     "BUT I STILL RESPECT WOMEN - smokepurpp",
+     "Chopsticks - YBN Almighty Jay",
+     "Bucket List - Gucci Mane",
+     "Da Real HoodBabies - Lil Gotit",
+     "Hot - Key Glock"
+    ]
+   },
+   {
+    "feature": 323,
+    "agree": 0.33213338255882263,
+    "r_valence": 0.0764397921946627,
+    "r_energy": 0.044360479997319645,
+    "top_songs": [
+     "As the World Turns - Eminem",
+     "Hell On Earth (Front Lines) - Mobb Deep",
+     "Brick or Bat - Ocean Wisdom",
+     "44 Bars - Logic",
+     "Innermission - Logic",
+     "Brain Damage - Eminem"
+    ]
+   },
+   {
+    "feature": 504,
+    "agree": 0.3304256200790405,
+    "r_valence": 0.18210764187292822,
+    "r_energy": 0.1078997920134675,
+    "top_songs": [
+     "Sucker - Charli XCX",
+     "Loca People - Radio Edit - Sak Noel",
+     "B*tch I'm Bella Thorne - Bella Thorne",
+     "Krispy Kreme - smokepurpp",
+     "Hey Iggy - Iggy Azalea",
+     "Everyone's A Pussy (Fuck You Dude) - Hunx and His Punx"
+    ]
+   },
+   {
+    "feature": 695,
+    "agree": 0.32264789938926697,
+    "r_valence": -0.21175051881170717,
+    "r_energy": 0.2767105257017075,
+    "top_songs": [
+     "Shadow of Eternal Sin - Thy Art Is Murder",
+     "Deviation Will Not Be Tolerated - Skinless",
+     "Martyr - Septicflesh",
+     "Inadequate - Rings of Saturn",
+     "Release - Sectioned",
+     "You Can't Save Me, So Stop Fucking Trying - Anaal Nathrakh"
+    ]
+   }
+  ],
+  "human_valence_r": 0.224392564580349,
+  "human_valence_ci": [
+   0.03561363687922087,
+   0.3987901938262491
+  ],
+  "human_energy_r": 0.6108878911013337,
+  "human_energy_ci": [
+   0.4687620532465471,
+   0.7290433742950977
+  ]
+ }
+}

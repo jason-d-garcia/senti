@@ -1,0 +1,411 @@
+"""Round 4: three experiments looking for cross-model emotion structure, judged by held-out agreement rather than by
+decoder norms (designs proposed by an independent agent; see RESEARCH_LOG.md). All use artist-disjoint splits.
+
+exp1  CCA on song-mean activations with a ladder of pairing nulls:
+        a random partner song | b same genre | c same genre + same Spotify valence x energy bin |
+        c2 same genre + same BERT-predicted valence x arousal bin | d real pairing.
+      b-a = genre, c-b = mood-mediated, d-c = topic/identity. Then: do the shared variates carry emotion beyond
+      random / PCA projections of the same size (Spotify and zero-shot human labels)? Repeated after genre removal.
+exp2  Is BERT's own valence/arousal readout more predictable from MERT than other lyrics directions?
+exp3  Held-out per-feature agreement between the lyrics-only and audio-only encoder halves of trained crosscoders
+      (modality-dropout crosscoders vs plain ones, each with a song-level null twin).
+
+    python crosscoder/round4.py exp1 --acts dedup.npz --songs songs.csv --cat-acts acts_10s.npz --cat-songs cat_songs.csv \
+        --study senti_ratings.csv --bert va_model_state.bin --out r4_exp1.json
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+from collections import defaultdict
+
+import numpy as np
+
+from analyze import song_mean
+
+
+# ------------------------------------------------------------------ data
+def load_songs(acts, songs_csv, min_words=3, seed=42):
+    d = np.load(acts); meta = d["meta"]; keep = meta[:, 2] >= min_words; song = meta[keep, 0].astype(int)
+    rows = {int(r["song"]): r for r in csv.DictReader(open(songs_csv))}; n_s = max(rows) + 1
+    L, has = song_mean(d["lyrics"][keep].astype(np.float32), song, n_s); A, _ = song_mean(d["audio"][keep].astype(np.float32), song, n_s)
+    ids = np.where(has)[0]
+    art = np.array([rows[s]["artist"].strip().lower() for s in ids])
+    # artist-level split, identical to train.load(..., artist_split=...)
+    key_all = np.array([rows[s]["artist"].strip().lower() for s in song])
+    u = np.unique(key_all); rng = np.random.default_rng(seed); rng.shuffle(u); n = len(u)
+    part = {a: 0 for a in u[: int(.8 * n)]} | {a: 1 for a in u[int(.8 * n): int(.9 * n)]} | {a: 2 for a in u[int(.9 * n):]}
+    split = np.array([part[a] for a in art])
+    genre = np.array([(rows[s]["genres"].split(",")[0].strip() if rows[s]["genres"] else "none") for s in ids])
+    genres_all = np.array([rows[s]["genres"] or "none" for s in ids])
+    sv = np.array([float(rows[s]["fused_v"]) for s in ids]); se = np.array([float(rows[s]["fused_a"]) for s in ids])
+    titles = {rows[s]["title"].strip().lower() for s in ids[split == 0]}
+    return dict(L=L[ids].astype(np.float64), A=A[ids].astype(np.float64), art=art, split=split, genre=genre, genres_all=genres_all, v=sv, e=se,
+                train_titles=titles, ids=ids)
+
+
+def load_catalogue(cat_acts, cat_songs, study, train_titles):
+    d = np.load(cat_acts); meta = d["meta"]; kw = meta[:, 2] >= 3; song = meta[kw, 0].astype(int)
+    rows = list(csv.DictReader(open(cat_songs))); n_s = len(rows)
+    L, has = song_mean(d["lyrics"][kw].astype(np.float32), song, n_s); A, _ = song_mean(d["audio"][kw].astype(np.float32), song, n_s)
+    acc = defaultdict(list)
+    for r in csv.DictReader(open(study)):
+        if r.get("skipped") == "true" or not r["v"]: continue
+        acc[r["song"]].append((float(r["v"]), float(r["a"])))
+    key = {f"{s['title']}|{s['artist']}": i for i, s in enumerate(rows)}
+    idx, hv, ha = [], [], []
+    for k, v in acc.items():
+        i = key.get(k)
+        if i is None or not has[i] or rows[i]["title"].strip().lower() in train_titles: continue
+        idx.append(i); m = np.mean(v, 0); hv.append(m[0]); ha.append(m[1])
+    idx = np.array(idx)
+    return dict(L=L[idx].astype(np.float64), A=A[idx].astype(np.float64), hv=np.array(hv), ha=np.array(ha), n=len(idx))
+
+
+def bert_readout(path):
+    import torch
+    sd = torch.load(path, map_location="cpu")
+    return sd["out.weight"].float().numpy().astype(np.float64), sd["out.bias"].float().numpy().astype(np.float64)
+
+
+class Whiten:
+    def __init__(self, X, k):
+        self.mu = X.mean(0); U, S, Vt = np.linalg.svd(X - self.mu, full_matrices=False)
+        self.P = Vt[:k].T / (S[:k] / np.sqrt(len(X)))
+    def __call__(self, X): return (X - self.mu) @ self.P
+
+
+def residualize(Xtr, Ctr, X, C):
+    B = np.linalg.lstsq(np.c_[Ctr, np.ones(len(Ctr))], Xtr, rcond=None)[0]
+    return X - np.c_[C, np.ones(len(C))] @ B
+
+
+def onehot(genre, vocab):
+    return (genre[:, None] == np.array(vocab)[None]).astype(np.float64)
+
+
+def ridge_r(Xtr, ytr, Xte, yte):
+    from sklearn.linear_model import RidgeCV
+    from sklearn.preprocessing import StandardScaler
+    s = StandardScaler().fit(Xtr); m = RidgeCV(alphas=np.logspace(-2, 5, 15)).fit(s.transform(Xtr), ytr)
+    return m, s, float(np.corrcoef(m.predict(s.transform(Xte)), yte)[0, 1])
+
+
+def boot_ci(a, b, n=1000, seed=0):
+    rng = np.random.default_rng(seed); r = []
+    for _ in range(n):
+        i = rng.integers(0, len(a), len(a)); r.append(np.corrcoef(a[i], b[i])[0, 1])
+    return [float(np.quantile(r, .025)), float(np.quantile(r, .975))]
+
+
+# ------------------------------------------------------------------ CCA
+def cca_fit(X, Y, r):
+    n = len(X); Cxx = X.T @ X / n + r * np.eye(X.shape[1]); Cyy = Y.T @ Y / n + r * np.eye(Y.shape[1]); Cxy = X.T @ Y / n
+    def isqrt(C):
+        w, V = np.linalg.eigh(C); return V @ np.diag(w ** -.5) @ V.T
+    Kx, Ky = isqrt(Cxx), isqrt(Cyy); U, S, Vt = np.linalg.svd(Kx @ Cxy @ Ky)
+    return Kx @ U, Ky @ Vt.T
+
+
+def cca_test(Wx, Wy, X, Y, k=32):
+    a, b = X @ Wx[:, :k], Y @ Wy[:, :k]
+    return [float(np.corrcoef(a[:, i], b[:, i])[0, 1]) for i in range(k)]
+
+
+def partners(idx, groups, art, rng):
+    """For each song in idx, a partner in the same group (any if groups is None) by a different artist; -1 if none."""
+    out = np.full(len(idx), -1)
+    g = np.zeros(len(idx), int) if groups is None else groups[idx]
+    for gv in np.unique(g):
+        pos = np.where(g == gv)[0]
+        if len(pos) < 2: continue
+        for _ in range(5):                                         # a few shuffles; keep the first different-artist hit
+            perm = rng.permutation(pos); cand = np.roll(perm, 1)
+            for p, c in zip(perm, cand):
+                if out[p] < 0 and art[idx[p]] != art[idx[c]]: out[p] = idx[c]
+    return out
+
+
+def exp1(a):
+    S = load_songs(a.acts, a.songs); C = load_catalogue(a.cat_acts, a.cat_songs, a.study, S["train_titles"])
+    W, b = bert_readout(a.bert)
+    tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+    vocab = [g for g, _ in sorted(defaultdict(int, {g: (S["genre"][tr] == g).sum() for g in np.unique(S["genre"][tr])}).items(), key=lambda x: -x[1])[:30]]
+    gid = {g: i for i, g in enumerate(vocab)}; G = np.array([gid.get(g, len(vocab)) for g in S["genre"]])
+    qv = np.quantile(S["v"][tr], [.2, .4, .6, .8]); qe = np.quantile(S["e"][tr], [.2, .4, .6, .8])
+    spot_bin = G * 25 + np.digitize(S["v"], qv) * 5 + np.digitize(S["e"], qe)
+    bv = S["L"] @ W[0] + b[0]; ba = S["L"] @ W[1] + b[1]
+    qbv = np.quantile(bv[tr], [.2, .4, .6, .8]); qba = np.quantile(ba[tr], [.2, .4, .6, .8])
+    bert_bin = G * 25 + np.digitize(bv, qbv) * 5 + np.digitize(ba, qba)
+    res = {"n_songs": {"train": len(tr), "val": len(va), "test": len(te)}, "n_catalogue_study": C["n"], "settings": {}}
+    full = np.array(["|".join(sorted(t.strip() for t in rows_g.split(","))) for rows_g in S["genres_all"]])
+    fv = {g: i for i, g in enumerate(np.unique(full))}; GF = np.array([fv[g] for g in full])
+    fine_bert_bin = GF * 25 + np.digitize(bv, qbv) * 5 + np.digitize(ba, qba)
+    for setting in a.settings:
+        Lx, Ax = S["L"].copy(), S["A"].copy(); Lc, Ac = C["L"].copy(), C["A"].copy()
+        if setting == "genre_energy_removed":     # refutation: remove genre and Spotify energy from both sides
+            OH = np.c_[onehot(S["genre"], vocab), S["e"]]
+            Lx, Ax = residualize(Lx[tr], OH[tr], Lx, OH), residualize(Ax[tr], OH[tr], Ax, OH)
+        if setting == "genre_removed":
+            OH = onehot(S["genre"], vocab)
+            Lx, Ax = residualize(Lx[tr], OH[tr], Lx, OH), residualize(Ax[tr], OH[tr], Ax, OH)
+            # catalogue songs have no Music4All genre tags: leave as is (zero-shot on raw catalogue)
+        wl, wa = Whiten(Lx[tr], a.k), Whiten(Ax[tr], a.k)
+        X, Y = wl(Lx), wa(Ax); Xc, Yc = wl(Lc), wa(Ac)
+        # choose ridge on validation, real pairing
+        best = max(a.ridges, key=lambda r: sum(cca_test(*cca_fit(X[tr], Y[tr], r), X[va], Y[va])[:10]))
+        out = {"ridge": best, "rungs": {}}
+        rungs = {"a_random": None, "b_genre": G, "c_genre_spotify_mood": spot_bin, "c2_genre_bert_mood": bert_bin,
+                 "b2_full_tagset": GF, "c3_full_tagset_bert_mood": fine_bert_bin}
+        for name, grp in list(rungs.items()) + [("d_real", "real")]:
+            vals = []
+            for seed in range(a.seeds):
+                rng = np.random.default_rng(seed)
+                if isinstance(grp, str): ptr, pte = tr, te
+                else:
+                    ptr, pte = partners(tr, grp, S["art"], rng), partners(te, grp, S["art"], rng)
+                okr, oke = ptr >= 0, pte >= 0
+                # audio of song s is paired with lyrics of its partner: X (lyrics) from partner, Y (audio) from s
+                if not isinstance(grp, str):
+                    Wx, Wy = cca_fit(X[ptr[okr]], Y[tr][okr], best)
+                    cc = cca_test(Wx, Wy, X[pte[oke]], Y[te][oke])
+                else:
+                    Wx, Wy = cca_fit(X[tr], Y[tr], best); cc = cca_test(Wx, Wy, X[te], Y[te])
+                vals.append(cc)
+                if isinstance(grp, str): break
+            v = np.array(vals)
+            out["rungs"][name] = {"top10_sum_mean": float(v[:, :10].sum(1).mean()), "top10_sum_sd": float(v[:, :10].sum(1).std()),
+                                  "first8_mean": v.mean(0)[:8].round(4).tolist(),
+                                  "pairs_train": int((ptr >= 0).sum()) if not isinstance(grp, str) else len(tr),
+                                  "pairs_test": int((pte >= 0).sum()) if not isinstance(grp, str) else len(te)}
+        # emotion content of the real-pairing canonical variates vs same-size random / PCA projections
+        Wx, Wy = cca_fit(X[tr], Y[tr], best); k = a.kprobe; rng = np.random.default_rng(0)
+        probes = {}
+        for side, Z, Zc, Wz in [("lyrics", X, Xc, Wx), ("audio", Y, Yc, Wy)]:
+            feats = {"cca": Wz[:, :k], "pca": np.eye(Z.shape[1])[:, :k]}
+            rand = [np.linalg.qr(rng.standard_normal((Z.shape[1], k)))[0] for _ in range(20)]
+            for tgt, y, hy in [("spotify_valence", S["v"], C["hv"]), ("spotify_energy", S["e"], C["ha"])]:
+                row = {}
+                for fn, P in feats.items():
+                    m, s, r = ridge_r(Z[tr] @ P, y[tr], Z[te] @ P, y[te])
+                    hp = m.predict(s.transform(Zc @ P))
+                    row[fn] = {"test_r": r, "human_r": float(np.corrcoef(hp, hy)[0, 1]), "human_ci": boot_ci(hp, hy)}
+                rr = [ridge_r(Z[tr] @ P, y[tr], Z[te] @ P, y[te]) for P in rand]
+                row["random"] = {"test_r": float(np.mean([x[2] for x in rr])), "test_r_sd": float(np.std([x[2] for x in rr])),
+                                 "human_r": float(np.mean([np.corrcoef(x[0].predict(x[1].transform(Zc @ P)), hy)[0, 1] for x, P in zip(rr, rand)]))}
+                probes[f"{side}/{tgt}"] = row
+        out["probes_k%d" % k] = probes
+        res["settings"][setting] = out
+        print(setting, json.dumps({n_: (v_["top10_sum_mean"], v_["top10_sum_sd"]) for n_, v_ in out["rungs"].items()}), flush=True)
+        print(setting, json.dumps({k_: {f: round(v2["test_r"], 3) for f, v2 in v_.items()} for k_, v_ in probes.items()}), flush=True)
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
+# ------------------------------------------------------------------ exp4
+def exp4(a):
+    """Mood-pair CCA: fit CCA only on (lyrics of partner, audio of song) pairs matched on full genre tag set + BERT
+    mood bin, different artist, with genre (+ optionally Spotify energy) regressed out. Any shared direction it finds
+    cannot come from song/artist identity. Then: what do its top variates encode, on held-out real pairs and on the
+    human study? Control: the same fit on b2 (genre-only matched) pairs."""
+    S = load_songs(a.acts, a.songs, seed=a.split_seed); C = load_catalogue(a.cat_acts, a.cat_songs, a.study, S["train_titles"])
+    W, b = bert_readout(a.bert)
+    tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+    vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]
+    full = np.array(["|".join(sorted(t.strip() for t in g.split(","))) for g in S["genres_all"]])
+    fv = {g: i for i, g in enumerate(np.unique(full))}; GF = np.array([fv[g] for g in full])
+    bv = S["L"] @ W[0] + b[0]; ba = S["L"] @ W[1] + b[1]
+    qbv = np.quantile(bv[tr], [.2, .4, .6, .8]); qba = np.quantile(ba[tr], [.2, .4, .6, .8])
+    groups = {"mood_pairs": GF * 25 + np.digitize(bv, qbv) * 5 + np.digitize(ba, qba), "genre_only_pairs": GF}
+    if a.valence_only:   # valence-specific: partners share genre + arousal bin; one group matches valence too
+        groups = {"valence_pairs": GF * 25 + np.digitize(bv, qbv) * 5 + np.digitize(ba, qba), "arousal_only_pairs": GF * 5 + np.digitize(ba, qba)}
+    res = {}
+    for setting in a.settings:
+        OH = onehot(S["genre"], vocab) if setting == "genre_removed" else np.c_[onehot(S["genre"], vocab), S["e"]]
+        Lx, Ax = residualize(S["L"][tr], OH[tr], S["L"], OH), residualize(S["A"][tr], OH[tr], S["A"], OH)
+        wl, wa = Whiten(Lx[tr], a.k), Whiten(Ax[tr], a.k); X, Y = wl(Lx), wa(Ax); Xc, Yc = wl(C["L"]), wa(C["A"])
+        out = {}
+        for gname, grp in groups.items():
+            ptr = partners(tr, grp, S["art"], np.random.default_rng(0)); ok = ptr >= 0
+            Wx, Wy = cca_fit(X[ptr[ok]], Y[tr][ok], 0.1)
+            k = a.kprobe; row = {"real_pair_test_cc_first8": np.round(cca_test(Wx, Wy, X[te], Y[te], k), 3).tolist()}
+            u, v = X[te] @ Wx[:, :k], Y[te] @ Wy[:, :k]
+            row["corr_with_bert_va_lyr_side"] = [[round(float(np.corrcoef(u[:, i], t[te])[0, 1]), 3) for t in (bv, ba)] for i in range(k)]
+            row["corr_with_spotify_ve_audio_side"] = [[round(float(np.corrcoef(v[:, i], t[te])[0, 1]), 3) for t in (S["v"], S["e"])] for i in range(k)]
+            uc, vc = Xc @ Wx[:, :k], Yc @ Wy[:, :k]
+            row["human_corr_v_a_lyr_side"] = [[round(float(np.corrcoef(uc[:, i], h)[0, 1]), 3) for h in (C["hv"], C["ha"])] for i in range(k)]
+            row["human_corr_v_a_audio_side"] = [[round(float(np.corrcoef(vc[:, i], h)[0, 1]), 3) for h in (C["hv"], C["ha"])] for i in range(k)]
+            for side, Z, Zc, Wz in [("lyrics", X, Xc, Wx), ("audio", Y, Yc, Wy)]:
+                for tgt, y, hy in [("valence", S["v"], C["hv"]), ("energy", S["e"], C["ha"])]:
+                    m, sc, r = ridge_r(Z[tr] @ Wz[:, :k], y[tr], Z[te] @ Wz[:, :k], y[te]); hp = m.predict(sc.transform(Zc @ Wz[:, :k]))
+                    row[f"probe_{side}_{tgt}"] = {"test_r": r, "human_r": float(np.corrcoef(hp, hy)[0, 1]), "human_ci": boot_ci(hp, hy)}
+            # top/bottom test songs of variate 1 (lyrics side + audio side averaged)
+            z = (u[:, 0] / u[:, 0].std() + v[:, 0] / v[:, 0].std()) / 2; o = np.argsort(z)
+            rows = {int(r_["song"]): r_ for r_ in csv.DictReader(open(a.songs))}
+            nm = lambda i: f"{rows[int(S['ids'][te][i])]['title']} - {rows[int(S['ids'][te][i])]['artist']}"
+            row["variate1_low"] = [nm(i) for i in o[:10]]; row["variate1_high"] = [nm(i) for i in o[-10:]]
+            out[gname] = row
+            print(setting, gname, json.dumps({k_: v_ for k_, v_ in row.items() if not k_.startswith("variate")}), flush=True)
+        res[setting] = out
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
+# ------------------------------------------------------------------ exp2
+def exp2(a):
+    from sklearn.linear_model import RidgeCV
+    from sklearn.preprocessing import StandardScaler
+    S = load_songs(a.acts, a.songs); C = load_catalogue(a.cat_acts, a.cat_songs, a.study, S["train_titles"])
+    W, b = bert_readout(a.bert)
+    tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+    vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]
+
+    def r2_targets(A, T, trn, tst):
+        s = StandardScaler().fit(A[trn]); m = RidgeCV(alphas=np.logspace(-1, 5, 13)).fit(s.transform(A[trn]), T[trn])
+        P = m.predict(s.transform(A[tst])); Tt = T[tst]
+        return 1 - ((P - Tt) ** 2).sum(0) / ((Tt - Tt.mean(0)) ** 2).sum(0), m, s
+
+    res = {}
+    for setting in ["raw", "covariates_removed", "top2_pcs_removed"]:
+        L, A = S["L"].copy(), S["A"].copy()
+        if setting == "top2_pcs_removed":
+            mu = L[tr].mean(0); Vt = np.linalg.svd(L[tr] - mu, full_matrices=False)[2][:2]
+            L = L - ((L - mu) @ Vt.T) @ Vt
+        wl = Whiten(L[tr], a.k); Lw = wl(L)
+        rng = np.random.default_rng(0)
+        Uw = rng.standard_normal((a.k, 200)); Uw /= np.linalg.norm(Uw, axis=0)
+        Ur = rng.standard_normal((L.shape[1], 200)); Ur /= np.linalg.norm(Ur, axis=0)
+        T = np.c_[L @ W[0] + b[0], L @ W[1] + b[1], Lw @ Uw, (L - L[tr].mean(0)) @ Ur, Lw[:, :50]]
+        if setting == "covariates_removed":
+            Cv = np.c_[onehot(S["genre"], vocab), S["e"]]
+            T = residualize(T[tr], Cv[tr], T, Cv); A = residualize(A[tr], Cv[tr], A, Cv)
+        R2, m, s = r2_targets(A, T, tr, te)
+        rv, ra, rw, rr, pcs = R2[0], R2[1], R2[2:202], R2[202:402], R2[402:452]
+        res[setting] = {"r2_bert_valence": float(rv), "r2_bert_arousal": float(ra),
+                        "pct_valence_vs_whitened_random": float((rw < rv).mean()), "pct_arousal_vs_whitened_random": float((rw < ra).mean()),
+                        "pct_valence_vs_raw_random": float((rr < rv).mean()), "pct_arousal_vs_raw_random": float((rr < ra).mean()),
+                        "whitened_random_r2_median_p95": [float(np.median(rw)), float(np.quantile(rw, .95))],
+                        "raw_random_r2_median_p95": [float(np.median(rr)), float(np.quantile(rr, .95))],
+                        "pc_r2_first10": pcs[:10].round(3).tolist(), "pct_valence_vs_pcs": float((pcs < rv).mean())}
+        print(setting, json.dumps(res[setting]), flush=True)
+    # human test: audio -> BERT valence (trained on Music4All) vs audio -> Spotify valence, on catalogue study songs
+    h = {}
+    for nm, tgt, hy in [("valence", S["L"] @ W[0] + b[0], C["hv"]), ("arousal", S["L"] @ W[1] + b[1], C["ha"])]:
+        spot = S["v"] if nm == "valence" else S["e"]
+        m1, s1, _ = ridge_r(S["A"][tr], tgt[tr], S["A"][te], tgt[te]); m2, s2, _ = ridge_r(S["A"][tr], spot[tr], S["A"][te], spot[te])
+        p1 = m1.predict(s1.transform(C["A"])); p2 = m2.predict(s2.transform(C["A"]))
+        r1, r2, r12 = np.corrcoef(p1, hy)[0, 1], np.corrcoef(p2, hy)[0, 1], np.corrcoef(p1, p2)[0, 1]
+        partial = (r1 - r2 * r12) / np.sqrt((1 - r2 ** 2) * (1 - r12 ** 2))
+        lyr = C["L"] @ W[0 if nm == "valence" else 1] + b[0 if nm == "valence" else 1]
+        h[nm] = {"audio_to_bert_r_human": float(r1), "ci": boot_ci(p1, hy), "audio_to_spotify_r_human": float(r2),
+                 "partial_r_bert_path_given_spotify_path": float(partial), "bert_on_true_lyrics_r_human": float(np.corrcoef(lyr, hy)[0, 1])}
+    res["human_catalogue"] = h | {"n": C["n"]}
+    print("human", json.dumps(res["human_catalogue"]), flush=True)
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
+# ------------------------------------------------------------------ exp3
+def load_catalogue_codes(a, ckpt):
+    """Catalogue study songs (titles seen in Music4All training removed by load_catalogue) encoded by a crosscoder."""
+    import torch
+    from analyze import load_model
+    ck = torch.load(ckpt, map_location="cpu"); m, _ = load_model(ckpt)
+    S = load_songs(a.acts, a.songs); C = load_catalogue(a.cat_acts, a.cat_songs, a.study, S["train_titles"])
+    xl = (C["L"] - np.array(ck["norm"]["lyrics"][0])) / ck["norm"]["lyrics"][1]
+    xa = (C["A"] - np.array(ck["norm"]["audio"][0])) / ck["norm"]["audio"][1]
+    with torch.no_grad():
+        F = m.encode([torch.tensor(xl, dtype=torch.float32), torch.tensor(xa, dtype=torch.float32)]).numpy()
+    return {"F": F, "hv": C["hv"], "ha": C["ha"]}
+
+
+def exp3(a):
+    import torch
+    from analyze import load_model
+    from reprobe import probe64
+    from train import load
+    rows = {int(r["song"]): r for r in csv.DictReader(open(a.songs))}; n_s = max(rows) + 1
+    yv = np.array([float(rows[s]["fused_v"]) if s in rows else np.nan for s in range(n_s)])
+    ye = np.array([float(rows[s]["fused_a"]) if s in rows else np.nan for s in range(n_s)])
+    dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    res = {}
+    for pair in a.pairs:                                            # "name:real.pt:null.pt"
+        name, rk, nk = pair.split(":")
+        ck = torch.load(rk, map_location="cpu")
+        X, meta, split, _ = load(a.acts, ck["min_words"], ck["split_seed"], ck.get("artist_split"))
+        song = meta[:, 0].astype(int); ss = np.full(n_s, -1); ss[song] = split
+        out = {}
+        for which, path in [("real", rk), ("null", nk)]:
+            m, rec = load_model(path); m = m.to(dev)
+            pl, pa, F = [], [], []
+            with torch.no_grad():
+                for i in range(0, len(song), 8192):
+                    xl = torch.tensor(X["lyrics"][i:i + 8192], device=dev); xa = torch.tensor(X["audio"][i:i + 8192], device=dev)
+                    pl.append((xl @ m.W_enc[0]).cpu().numpy()); pa.append((xa @ m.W_enc[1]).cpu().numpy())
+                    F.append(m.encode([xl, xa]).cpu().numpy())
+            Pl, has = song_mean(np.concatenate(pl), song, n_s); Pa, _ = song_mean(np.concatenate(pa), song, n_s)
+            Fs, _ = song_mean(np.concatenate(F), song, n_s)
+            te, tr = has & (ss == 2), has & (ss == 0)
+            al, aa = Pl[te] - Pl[te].mean(0), Pa[te] - Pa[te].mean(0)
+            agree = (al * aa).sum(0) / (np.sqrt((al ** 2).sum(0) * (aa ** 2).sum(0)) + 1e-12)
+            out[which] = {"agree": agree, "Fs": Fs, "tr": tr, "te": te, "rec": rec, "Pl": Pl, "Pa": Pa,
+                          "alive": (Fs[tr] > 0).sum(0) >= 20}
+        thr = float(np.quantile(out["null"]["agree"][out["null"]["alive"]], .99))
+        r_ = out["real"]; sel = r_["alive"] & (r_["agree"] > thr); nsel = out["null"]["alive"] & (out["null"]["agree"] > thr)
+        row = {"threshold_null_p99": thr, "n_selected_real": int(sel.sum()), "n_selected_null": int(nsel.sum()),
+               "n_alive_real": int(r_["alive"].sum()), "cross_fvu_real": r_["rec"].get("cross_fvu_lyr2aud_aud2lyr"),
+               "cross_fvu_null": out["null"]["rec"].get("cross_fvu_lyr2aud_aud2lyr"),
+               "top_agreement_real": np.sort(r_["agree"][r_["alive"]])[-5:].round(3).tolist()}
+        rng = np.random.default_rng(0)
+        for tgt, y in [("spotify_valence", yv), ("spotify_energy", ye)]:
+            okt, oke = r_["tr"] & np.isfinite(y), r_["te"] & np.isfinite(y)
+            Fs = r_["Fs"]
+            if sel.sum() >= 3:
+                p = probe64(Fs[okt][:, sel], y[okt], Fs[oke][:, sel], y[oke], rng)["pearson"]
+                live = np.where(r_["alive"])[0]
+                draws = []
+                for _ in range(5):
+                    pick = rng.choice(live, int(sel.sum()), replace=False)
+                    draws.append(probe64(Fs[okt][:, pick], y[okt], Fs[oke][:, pick], y[oke], rng)["pearson"])
+                row[tgt] = {"selected": p, "random_same_size": float(np.mean(draws))}
+        if sel.sum():
+            Pl, Pa = r_["Pl"], r_["Pa"]; te_ = r_["te"]
+            def cols_r(M, y):
+                ok = te_ & np.isfinite(y); Mm = M[ok][:, sel] - M[ok][:, sel].mean(0); yy = y[ok] - y[ok].mean()
+                return (Mm * yy[:, None]).sum(0) / (np.sqrt((Mm ** 2).sum(0) * (yy ** 2).sum()) + 1e-12)
+            row["per_side_label_r_median"] = {f"{side}_{t}": float(np.median(np.abs(cols_r(M, y)))) for side, M in [("lyrics_half", Pl), ("audio_half", Pa)]
+                                              for t, y in [("valence", yv), ("energy", ye)]}
+            row["per_side_label_r_same_sign_frac_energy"] = float((np.sign(cols_r(Pl, ye)) == np.sign(cols_r(Pa, ye))).mean())
+            top = []
+            for j in np.where(sel)[0][np.argsort(-r_["agree"][sel])][:8]:
+                ts = np.argsort(-r_["Fs"][:, j])[:6]
+                top.append({"feature": int(j), "agree": float(r_["agree"][j]),
+                            "r_valence": float(np.corrcoef(r_["Fs"][te_ & np.isfinite(yv), j], yv[te_ & np.isfinite(yv)])[0, 1]),
+                            "r_energy": float(np.corrcoef(r_["Fs"][te_ & np.isfinite(ye), j], ye[te_ & np.isfinite(ye)])[0, 1]),
+                            "top_songs": [f"{rows[int(t)]['title']} - {rows[int(t)]['artist']}" for t in ts if int(t) in rows]})
+            row["top_features"] = top
+            if a.cat_acts and sel.sum() >= 3:
+                from train import artist_of  # noqa: F401  (keeps import side effects identical)
+                Cc = load_catalogue_codes(a, rk)
+                for tgt, y, hk in [("valence", yv, "hv"), ("energy", ye, "ha")]:
+                    okt = r_["tr"] & np.isfinite(y)
+                    from sklearn.linear_model import RidgeCV
+                    from sklearn.preprocessing import StandardScaler
+                    sc = StandardScaler().fit(r_["Fs"][okt][:, sel]); mm = RidgeCV(alphas=np.logspace(-1, 5, 13)).fit(sc.transform(r_["Fs"][okt][:, sel]), y[okt])
+                    hp = mm.predict(sc.transform(Cc["F"][:, sel])); row[f"human_{tgt}_r"] = float(np.corrcoef(hp, Cc[hk])[0, 1])
+                    row[f"human_{tgt}_ci"] = boot_ci(hp, Cc[hk])
+        res[name] = row
+        print(name, json.dumps(row), flush=True)
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4"])
+    ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
+    ap.add_argument("--cat-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
+    ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
+    ap.add_argument("--ridges", type=float, nargs="+", default=[1e-3, 1e-2, 1e-1]); ap.add_argument("--seeds", type=int, default=3)
+    ap.add_argument("--pairs", nargs="+", default=[])
+    ap.add_argument("--settings", nargs="+", default=["raw", "genre_removed"])
+    ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
+    a = ap.parse_args()
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4}[a.step](a)

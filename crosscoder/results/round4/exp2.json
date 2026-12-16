@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "r2_bert_valence": 0.17317460015503683,
+  "r2_bert_arousal": 0.24013375620477395,
+  "pct_valence_vs_whitened_random": 1.0,
+  "pct_arousal_vs_whitened_random": 1.0,
+  "pct_valence_vs_raw_random": 0.93,
+  "pct_arousal_vs_raw_random": 1.0,
+  "whitened_random_r2_median_p95": [
+   0.011634266788087766,
+   0.027973653559541328
+  ],
+  "raw_random_r2_median_p95": [
+   0.0794126784990472,
+   0.18290313862950536
+  ],
+  "pc_r2_first10": [
+   0.173,
+   0.035,
+   0.225,
+   0.057,
+   0.1,
+   0.07,
+   0.104,
+   0.002,
+   0.044,
+   0.041
+  ],
+  "pct_valence_vs_pcs": 0.96
+ },
+ "covariates_removed": {
+  "r2_bert_valence": 0.09180082456249017,
+  "r2_bert_arousal": 0.1284228431073997,
+  "pct_valence_vs_whitened_random": 1.0,
+  "pct_arousal_vs_whitened_random": 1.0,
+  "pct_valence_vs_raw_random": 0.95,
+  "pct_arousal_vs_raw_random": 1.0,
+  "whitened_random_r2_median_p95": [
+   0.006316640447679822,
+   0.016358530389284247
+  ],
+  "raw_random_r2_median_p95": [
+   0.040637511461876386,
+   0.09166698413546076
+  ],
+  "pc_r2_first10": [
+   0.09,
+   0.024,
+   0.114,
+   0.022,
+   0.046,
+   0.038,
+   0.079,
+   0.003,
+   0.029,
+   0.03
+  ],
+  "pct_valence_vs_pcs": 0.98
+ },
+ "top2_pcs_removed": {
+  "r2_bert_valence": 0.08099653021806685,
+  "r2_bert_arousal": 0.26293448163177013,
+  "pct_valence_vs_whitened_random": 1.0,
+  "pct_arousal_vs_whitened_random": 1.0,
+  "pct_valence_vs_raw_random": 0.615,
+  "pct_arousal_vs_raw_random": 1.0,
+  "whitened_random_r2_median_p95": [
+   0.009676019964253546,
+   0.021268710232778973
+  ],
+  "raw_random_r2_median_p95": [
+   0.06397120379887539,
+   0.17107829817184206
+  ],
+  "pc_r2_first10": [
+   0.225,
+   0.057,
+   0.1,
+   0.07,
+   0.104,
+   0.002,
+   0.044,
+   0.041,
+   0.051,
+   0.018
+  ],
+  "pct_valence_vs_pcs": 0.94
+ },
+ "human_catalogue": {
+  "valence": {
+   "audio_to_bert_r_human": 0.20710507610382767,
+   "ci": [
+    -0.0022843858172463356,
+    0.3957093017987215
+   ],
+   "audio_to_spotify_r_human": 0.2468467464893665,
+   "partial_r_bert_path_given_spotify_path": 0.07590963503342654,
+   "bert_on_true_lyrics_r_human": 0.4523893003139084
+  },
+  "arousal": {
+   "audio_to_bert_r_human": 0.7566037155492309,
+   "ci": [
+    0.6696576178340449,
+    0.8278725915614557
+   ],
+   "audio_to_spotify_r_human": 0.7345684204568315,
+   "partial_r_bert_path_given_spotify_path": 0.4729284550647073,
+   "bert_on_true_lyrics_r_human": 0.49820474564094797
+  },
+  "n": 83
+ }
+}

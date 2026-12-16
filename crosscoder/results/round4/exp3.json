@@ -1,0 +1,112 @@
+{
+ "drop_F4096": {
+  "threshold_null_p99": 0.17768691718578322,
+  "n_selected_real": 33,
+  "n_selected_null": 3,
+  "n_alive_real": 268,
+  "cross_fvu_real": [
+   0.9635339975357056,
+   0.9451576471328735
+  ],
+  "cross_fvu_null": [
+   1.0045744180679321,
+   1.0046354532241821
+  ],
+  "top_agreement_real": [
+   0.32499998807907104,
+   0.35499998927116394,
+   0.3610000014305115,
+   0.41600000858306885,
+   0.4300000071525574
+  ],
+  "spotify_valence": {
+   "selected": 0.5073624917827337,
+   "random_same_size": 0.35822097771880945
+  },
+  "spotify_energy": {
+   "selected": 0.6544354438714045,
+   "random_same_size": 0.5081503128607203
+  }
+ },
+ "drop_F1024": {
+  "threshold_null_p99": 0.08973510637879367,
+  "n_selected_real": 111,
+  "n_selected_null": 3,
+  "n_alive_real": 315,
+  "cross_fvu_real": [
+   0.9607058167457581,
+   0.9334366917610168
+  ],
+  "cross_fvu_null": [
+   1.0037903785705566,
+   1.0044883489608765
+  ],
+  "top_agreement_real": [
+   0.34599998593330383,
+   0.3610000014305115,
+   0.3720000088214874,
+   0.42500001192092896,
+   0.4269999861717224
+  ],
+  "spotify_valence": {
+   "selected": 0.6099121170928198,
+   "random_same_size": 0.5186387153559497
+  },
+  "spotify_energy": {
+   "selected": 0.7527987711343952,
+   "random_same_size": 0.6268341871394402
+  }
+ },
+ "plain_F4096": {
+  "threshold_null_p99": 0.14126194611191756,
+  "n_selected_real": 24,
+  "n_selected_null": 29,
+  "n_alive_real": 2875,
+  "cross_fvu_real": [
+   1.0154536962509155,
+   1.018868088722229
+  ],
+  "cross_fvu_null": [
+   1.0386748313903809,
+   1.060657024383545
+  ],
+  "top_agreement_real": [
+   0.20100000500679016,
+   0.20800000429153442,
+   0.20900000631809235,
+   0.21400000154972076,
+   0.2370000034570694
+  ],
+  "spotify_valence": {
+   "selected": 0.2876034741274423,
+   "random_same_size": 0.14406306990340892
+  },
+  "spotify_energy": {
+   "selected": 0.3238550254801172,
+   "random_same_size": 0.22268010497171872
+  }
+ },
+ "plain_songsplit_F4096": {
+  "threshold_null_p99": 0.1533468420803547,
+  "n_selected_real": 26,
+  "n_selected_null": 29,
+  "n_alive_real": 2884,
+  "cross_fvu_real": null,
+  "cross_fvu_null": null,
+  "top_agreement_real": [
+   0.20000000298023224,
+   0.20000000298023224,
+   0.2029999941587448,
+   0.2280000001192093,
+   0.24400000274181366
+  ],
+  "spotify_valence": {
+   "selected": 0.23217983258757469,
+   "random_same_size": 0.16526285851131695
+  },
+  "spotify_energy": {
+   "selected": 0.3531277582792733,
+   "random_same_size": 0.2380745906898735
+  }
+ }
+}
