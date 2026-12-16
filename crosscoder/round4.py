@@ -653,6 +653,93 @@ def exp10(a):
     json.dump(res, open(a.out, "w"), indent=1)
 
 
+# ------------------------------------------------------------------ exp11: the LEACE emotion directions, in depth
+def exp11(a):
+    """Deeper tests of the round-10 finding (one LEACE direction per emotion tag in the cross-model CCA space).
+    Per split seed (artist splits), in the top-d canonical variates u (lyrics) and v (audio), standardized:
+      1. erasure: cross-model CCA drop for each emotion vs (a) random songs of the same size and (b) random songs with
+         the same first-genre distribution (genre-matched null), and again with genre one-hots regressed out first;
+      2. distinctness: cosines between emotion directions; R2 of each direction from BERT's V/A readout and Spotify
+         V/E regression directions;
+      3. cross-model alignment: canonical coordinates are paired, so cos(d_u, d_v) asks whether an emotion sits on
+         the same shared axis in both models; zero-shot transfer: classifier fit on u (lyrics) of train songs scored
+         on v (audio) of test songs (and the reverse); controls: random-song and genre-matched directions;
+      4. one-sided erasure: erase from u only; does v still detect it, and how much CCA is lost;
+      5. human study: catalogue study songs projected on each direction (lyrics side, audio side) vs human V/A."""
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.metrics import roc_auc_score
+    rows_id = {int(r["song"]): r["id"] for r in csv.DictReader(open(a.songs))}
+    tg = {r["id"]: r for r in csv.DictReader(open(a.tags))}; fams = [k for k in next(iter(tg.values())) if k != "id"]
+    Wb, bb = bert_readout(a.bert); res = {"families": fams, "seeds": {}}
+    for seed in a.seeds_split:
+        S = load_songs(a.acts, a.songs, seed=seed)
+        T = np.array([[int(tg[rows_id[int(s_)]][f]) if rows_id[int(s_)] in tg else 0 for f in fams] for s_ in S["ids"]]).astype(bool)
+        tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+        wl, wa = Whiten(S["L"][tr], a.k), Whiten(S["A"][tr], a.k); X, Y = wl(S["L"]), wa(S["A"])
+        Wx, Wy = cca_fit(X[tr], Y[tr], 1e-3); d = a.dshared
+        U, V = X @ Wx[:, :d], Y @ Wy[:, :d]; mu, sdu, mv, sdv = U[tr].mean(0), U[tr].std(0), V[tr].mean(0), V[tr].std(0)
+        U, V = (U - mu) / sdu, (V - mv) / sdv
+        C = load_catalogue(a.cat_acts, a.cat_songs, a.study, S["train_titles"])
+        Uc, Vc = ((wl(C["L"]) @ Wx[:, :d]) - mu) / sdu, ((wa(C["A"]) @ Wy[:, :d]) - mv) / sdv
+        vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]; OH = onehot(S["genre"], vocab)
+        Ug, Vg = residualize(U[tr], OH[tr], U, OH), residualize(V[tr], OH[tr], V, OH)
+        bv, ba = S["L"] @ Wb[0] + bb[0], S["L"] @ Wb[1] + bb[1]
+        reg = lambda Z, y: np.linalg.lstsq(np.c_[Z[tr], np.ones(len(tr))], y[tr], rcond=None)[0][:-1]
+        ref = {"bert_valence": reg(U, bv), "bert_arousal": reg(U, ba), "spotify_valence_v": reg(V, S["v"]), "spotify_energy_v": reg(V, S["e"])}
+        rng = np.random.default_rng(seed)
+
+        def cca10(A_, B_): Wu, Wv = cca_fit(A_[tr], B_[tr], 1e-3); return float(np.sum(cca_test(Wu, Wv, A_[te], B_[te], 10)))
+        def po(M, v_): q = v_ / np.linalg.norm(v_); return M - np.outer(M @ q, q)
+        def md(Z, m): return Z[tr][m[tr]].mean(0) - Z[tr][~m[tr]].mean(0)
+        def rand_mask(m, genre_matched):
+            out = np.zeros(len(m), bool)
+            for sp in (tr, va, te):
+                if not genre_matched: out[rng.choice(sp, int(m[sp].sum()), replace=False)] = True; continue
+                for g in np.unique(S["genre"][sp][m[sp]]):
+                    need = int((S["genre"][sp][m[sp]] == g).sum()); pool = sp[(S["genre"][sp] == g) & ~m[sp]]
+                    if len(pool): out[rng.choice(pool, min(need, len(pool)), replace=False)] = True
+            return out
+        def xfer(m, A_, B_):     # fit on A_ (train), score B_ (test)
+            if m[te].sum() < 5: return None
+            clf = LogisticRegression(max_iter=500).fit(A_[tr], m[tr]); return float(roc_auc_score(m[te], clf.decision_function(B_[te])))
+        def auc(Z, m): return xfer(m, Z, Z)
+        base = {"cca": cca10(U, V), "cca_genre_removed": cca10(Ug, Vg)}
+        out = {"base": base, "emotions": {}}
+        dirs_u, dirs_v = {}, {}
+        for j, f in enumerate(fams):
+            m = T[:, j]; du, dv = md(U, m), md(V, m); dirs_u[f], dirs_v[f] = du, dv
+            e = {"n": int(m.sum()),
+                 "cca_drop": base["cca"] - cca10(po(U, du), po(V, dv)),
+                 "cca_drop_genre_removed": base["cca_genre_removed"] - cca10(po(Ug, md(Ug, m)), po(Vg, md(Vg, m))),
+                 "cca_drop_lyrics_side_only": base["cca"] - cca10(po(U, du), V),
+                 "auc_v_after_u_only_erasure": auc(V, m), "auc_u": auc(U, m), "auc_v": auc(V, m),
+                 "cos_u_v": float(du @ dv / np.linalg.norm(du) / np.linalg.norm(dv)),
+                 "xfer_lyrics_to_audio": xfer(m, U, V), "xfer_audio_to_lyrics": xfer(m, V, U),
+                 "xfer_genre_removed_l2a": xfer(m, Ug, Vg),
+                 "cos_with_refs": {k_: float(du @ r_ / np.linalg.norm(du) / np.linalg.norm(r_)) if k_.startswith("bert") else
+                                   float(dv @ r_ / np.linalg.norm(dv) / np.linalg.norm(r_)) for k_, r_ in ref.items()},
+                 "human": {f"{side}_{h}": float(np.corrcoef(Zc @ dd, C[hk])[0, 1]) for side, Zc, dd in [("lyr", Uc, du), ("aud", Vc, dv)]
+                           for h, hk in [("valence", "hv"), ("arousal", "ha")]}}
+            ctl = {"random": [], "genre_matched": []}
+            for kind in ctl:
+                for _ in range(a.draws):
+                    r_ = rand_mask(m, kind == "genre_matched"); ru, rv = md(U, r_), md(V, r_)
+                    ctl[kind].append({"cca_drop": base["cca"] - cca10(po(U, ru), po(V, rv)),
+                                      "cca_drop_genre_removed": base["cca_genre_removed"] - cca10(po(Ug, md(Ug, r_)), po(Vg, md(Vg, r_))),
+                                      "cos_u_v": float(ru @ rv / np.linalg.norm(ru) / np.linalg.norm(rv)),
+                                      "xfer_lyrics_to_audio": xfer(r_, U, V), "xfer_genre_removed_l2a": xfer(r_, Ug, Vg)})
+            e["controls"] = {k_: {kk: [float(np.mean([x[kk] for x in v_])), float(np.std([x[kk] for x in v_]))] for kk in v_[0]} for k_, v_ in ctl.items()}
+            out["emotions"][f] = e
+            print(seed, f, json.dumps(e), flush=True)
+        out["cos_between_emotions_u"] = {f"{f1}|{f2}": round(float(dirs_u[f1] @ dirs_u[f2] / np.linalg.norm(dirs_u[f1]) / np.linalg.norm(dirs_u[f2])), 3)
+                                         for i1, f1 in enumerate(fams) for f2 in fams[i1 + 1:]}
+        out["cos_between_emotions_v"] = {f"{f1}|{f2}": round(float(dirs_v[f1] @ dirs_v[f2] / np.linalg.norm(dirs_v[f1]) / np.linalg.norm(dirs_v[f2])), 3)
+                                         for i1, f1 in enumerate(fams) for f2 in fams[i1 + 1:]}
+        print(seed, "cos_u", json.dumps(out["cos_between_emotions_u"]), flush=True)
+        res["seeds"][str(seed)] = out
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
 # ------------------------------------------------------------------ pairs for the mood-pair crosscoder
 def pairs(a):
     """Song-level partner maps within each artist split: 'mood' = same full genre tag set + same BERT valence x
@@ -822,7 +909,7 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cat-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
@@ -832,8 +919,9 @@ if __name__ == "__main__":
     ap.add_argument("--dshared", type=int, default=32); ap.add_argument("--sae-f", type=int, nargs="+", default=[32, 64])
     ap.add_argument("--topk", type=int, default=3); ap.add_argument("--draws", type=int, default=10)
     ap.add_argument("--moodpair-space", action="store_true")
+    ap.add_argument("--seeds-split", type=int, nargs="+", default=[42, 7, 13])
     ap.add_argument("--tags"); ap.add_argument("--m-atoms", type=int, default=3)
     ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11}[a.step](a)

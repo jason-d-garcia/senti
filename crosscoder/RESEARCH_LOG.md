@@ -403,6 +403,87 @@ Code: `round4.py exp9`. Data: `results/round4/exp9_graph_fourier.json`.
   selective. Sparse "engrams" are not a reliable way to find or remove them. The shared space holds at least three
   emotion-related directions: arousal (sad, calm), valence (happy, dark) and love/topic.
 
+### 2026-12-16 (afternoon): round 11, the emotion directions in depth
+This round probes and tries to refute round 10 (`round4.py exp11`, `results/round4/exp11_leace.json`).
+- *Setup:* three artist splits (seeds 42, 7, 13), the same 32-d canonical space, and the Last.fm emotion families.
+  Each emotion's direction is its train-set mean difference (binary LEACE), taken separately on the lyrics side (u)
+  and the audio side (v).
+- *New null:* **genre-matched random songs**, i.e. random untagged songs with the same first-genre distribution as
+  the emotion's songs (5 draws per split). This is stronger than round 10's plain random-song null.
+
+**1. Erasure vs genre.** Erasing a direction from both sides lowers cross-model CCA (top-10 sum, base 3.40 to 3.50).
+Values are the mean over 3 splits; spread across splits is at most 0.04.
+
+| Emotion (songs) | drop, raw space | genre-matched null | plain random null | drop, genre regressed out | genre-matched null |
+|---|---|---|---|---|---|
+| sad (1,066) | 0.36 | 0.29 | 0.12 | **0.31** | 0.16 |
+| dark (518) | 0.33 | 0.28 | 0.12 | **0.26** | 0.19 |
+| happy (473) | 0.30 | 0.43 | 0.09 | **0.22** | 0.17 |
+| love (2,451) | 0.38 | 0.48 | 0.11 | 0.24 | 0.21 |
+| calm (2,110) | 0.34 | 0.38 | 0.12 | 0.27 | 0.28 |
+| energetic (811) | 0.18 | 0.27 | 0.11 | 0.14 | 0.20 |
+
+- **Refutation, partial:** in the raw space, round 10's "2 to 3x random" erasure effect is mostly genre. Genre-matched
+  random songs remove as much or more for happy, love, calm and energetic.
+- With genre regressed out, *sad* (about 2x its null), *dark* and *happy* still remove more shared correlation than
+  genre-matched songs. Calm, love and energetic do not.
+
+**2. Cross-model zero-shot transfer: the strongest result.** A logistic classifier for the emotion is trained on the
+*lyrics-side* coordinates of training songs, then scored on the *audio-side* coordinates of held-out songs. The
+canonical axes are paired, so this asks whether the emotion sits on the same shared axis in both models.
+
+| Emotion | lyrics to audio AUC | audio to lyrics | lyrics to audio, genre removed | genre-matched null (genre removed) | plain random null |
+|---|---|---|---|---|---|
+| sad | 0.79 | 0.73 | **0.76** | 0.52 | 0.50 |
+| calm | 0.77 | 0.68 | **0.72** | 0.54 | 0.51 |
+| dark | 0.71 | 0.65 | 0.67 | 0.61 | 0.51 |
+| happy | 0.71 | 0.68 | **0.65** | 0.54 | 0.51 |
+| love | 0.73 | 0.71 | **0.63** | 0.51 | 0.50 |
+| energetic | 0.67 | 0.66 | **0.63** | 0.53 | 0.51 |
+
+- All six emotions transfer zero-shot from the lyrics model to the audio model above genre-matched nulls, on all
+  three splits. Sad and calm transfer best (0.76 and 0.72 with genre removed, vs a null of about 0.53). Dark is the
+  weakest relative to its null.
+
+**3. Do the directions form an emotion map?** Cosines with reference directions are averaged over splits. BERT
+directions are on the lyrics side; Spotify directions are on the audio side.
+
+| Direction | BERT valence | BERT arousal | Spotify valence | Spotify energy | reading |
+|---|---|---|---|---|---|
+| sad | -0.44 | -0.76 | -0.67 | -0.67 | low arousal, negative |
+| calm | 0.30 | -0.76 | -0.26 | -0.78 | low arousal, mildly positive |
+| happy | 0.73 | 0.37 | 0.72 | 0.17 | positive valence |
+| dark | -0.44 | -0.13 | -0.55 | -0.16 | negative valence |
+| love | 0.43 | -0.20 | 0.06 | -0.40 | positive *lyrics*, soft *music* |
+| energetic | 0.21 | 0.29 | -0.01 | 0.29 | weakly aroused |
+
+- Cosines between emotion directions (lyrics side, seed 42): sad-calm 0.45, sad-dark 0.45, sad-happy -0.44,
+  happy-dark -0.45, calm-energetic -0.21. On the audio side: sad-calm 0.59, sad-happy -0.46.
+- Read together, this is a **valence x arousal circumplex in the shared space**: happy opposite sad and dark, calm
+  near sad on the low-arousal side, and energetic opposite calm.
+- **Love** is positive only on the lyrics model's valence (0.43) and is neutral on Spotify valence (0.06). Musically
+  it leans soft (energy -0.40). That fits "love" being a lyrical *topic* with a typical soft sound, not an affect.
+
+**4. Erasing from one model only.** Erasing from the lyrics side alone removes 70 to 90% of the cross-model CCA drop
+of two-sided erasure. The direction is mostly the part of the shared axis that the lyrics model contributes.
+
+**5. Human listening study (n=83, zero-shot, consistent across splits).**
+- Audio side: sad r -0.73 with human arousal and -0.33 with human valence; calm r -0.69 with arousal; happy r 0.49
+  with valence and 0.56 with arousal; love r -0.56 with arousal.
+- Lyrics side, same signs and weaker: sad -0.53 with arousal; calm -0.49.
+- Dark and energetic are weak (|r| up to 0.40).
+
+**Verdict after round 11:**
+- *Survives:* Last.fm emotion categories correspond to directions in the shared lyrics-audio space that transfer
+  zero-shot from one model to the other beyond genre (AUC 0.63 to 0.76 vs about 0.53), replicate on three splits,
+  line up as a valence x arousal circumplex, and predict human ratings.
+- *Refuted:* the large raw erasure effect as evidence of emotion; it is mostly genre. Beyond genre, erasure is clear
+  only for sad, and modest for dark and happy.
+- *Caveats:*
+  - Tags are sparse and noisy (regex families over user tags).
+  - The genre-matched null controls the first genre tag only. Era, language and vocal style could still confound.
+  - The human tests use un-residualized catalogue activations.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.
