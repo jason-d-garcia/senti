@@ -361,6 +361,48 @@ Code: `round4.py exp9`. Data: `results/round4/exp9_graph_fourier.json`.
 - **Verdict:** the graph Fourier transform is a good *coarse-graining* tool, with broad axes in the low band. It does
   not decompose concepts into emotion and instrument parts, and it is not specific to cross-model structure.
 
+### 2026-12-16 (midday): round 10, emotion-tag "engrams" and concept erasure (Jason's last idea)
+- *Labels:* Music4All's Last.fm tags (`id_tags.csv`) were grouped into six emotion families by regex. Tagged songs in
+  the dedup set: sad 1,066, calm 2,110, love 2,451, dark 518, energetic 811, happy 473.
+- *Space:* the cross-model space, i.e. the top-32 real-pairing canonical variates for lyrics (u) and audio (v), as
+  song means with the artist split.
+- *Method,* for each emotion E (`round4.py exp10`, `results/round4/exp10_engram.json`):
+  - **Engram:** a TopK SAE (32 atoms) is trained *only* on E's training songs. The 3 atoms that best pick out E on
+    validation songs are E's engram, and their decoder span is projected out of both u and v.
+  - **LEACE:** linear concept erasure of E. The variates are whitened, so this means removing the E-vs-rest
+    mean-difference direction, separately in u and v.
+- *Measured on held-out songs:* detection AUC for every family, which shows selectivity; cross-model CCA (top-10
+  sum); and probes for Spotify valence/energy and BERT arousal.
+- *Controls:* the same two pipelines with E replaced by random songs of the same size (3 draws), and 3 random
+  directions.
+
+| Erase | own-emotion AUC (before 0.76 to 0.85) | cross-model CCA (before 3.50) | random-song control CCA |
+|---|---|---|---|
+| engram, 3 SAE atoms | drops 0.01 to 0.07 | 3.04 to 3.40 | 3.16 to 3.21 (random dirs 3.14 to 3.25) |
+| LEACE, 1 direction per side | to 0.46 to 0.55 (chance) | 3.11 to 3.34 | 3.36 to 3.45 |
+
+- **The engram idea does not work as an eraser.** Engram atoms barely separate their emotion (validation AUC 0.53 to
+  0.60). Removing them lowers detection of the target by only 0.01 to 0.07, and lowers cross-model sharing no more
+  than random directions do.
+  - The "happy" and "energetic" engram atoms lean toward arousal (r 0.17 to 0.33) and fire on disco, house, hip hop
+    and reggae.
+  - The "sad", "calm" and "dark" engram atoms are scene atoms (shoegaze, doom metal, post-punk).
+  - The same lesson as rounds 3 to 9: a sparse dictionary on one emotion's songs learns that subset's sub-styles.
+- **LEACE does work, selectively, and its side effects map the emotions.** One direction per side removes each
+  emotion to chance while leaving most other emotions detectable. Each emotion's direction also carries 0.1 to 0.4 of
+  cross-model correlation, against 0.05 to 0.14 when a random-song direction is erased.
+  - Erasing **sad** or **calm** also takes out arousal: the BERT-arousal probe goes from 0.91 to 0.57 or 0.61, and the
+    energy probe from 0.78 to 0.57 or 0.48. These tags sit on the shared arousal axis.
+  - Erasing **happy** or **dark** takes out valence (probe 0.44 to 0.32) but not arousal.
+  - Erasing **love** leaves both valence and arousal intact, yet still removes 0.38 of cross-model correlation. This
+    is a third shared direction, probably lyrical topic rather than affect.
+  - Erasing **energetic** removes the least shared structure (0.15).
+- *Caveat:* LEACE detection going to chance is guaranteed by construction for linear probes. The informative results
+  are the side effects (other emotions, V/A probes, cross-model CCA) and their comparison with random-song erasure.
+- **Verdict:** emotions are linearly erasable from the shared space, one direction each, and that erasure is
+  selective. Sparse "engrams" are not a reliable way to find or remove them. The shared space holds at least three
+  emotion-related directions: arousal (sad, calm), valence (happy, dark) and love/topic.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.

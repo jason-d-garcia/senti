@@ -566,6 +566,93 @@ def exp9(a):
     json.dump(res, open(a.out, "w"), indent=1)
 
 
+# ------------------------------------------------------------------ exp10: one emotion's SAE "engram" and erasure
+def exp10(a):
+    """Jason's last idea. Music4All Last.fm tags give emotion families (sad, calm, love, dark, energetic, happy;
+    regex families built from id_tags.csv into emo_tags.csv). Work in the cross-model space: u = lyrics-side and
+    v = audio-side top-d real-pairing canonical variates (song means, artist split).
+    For each emotion E:
+      engram: a TopK SAE trained only on E-tagged training songs (shared coords (u+v)/2); its m atoms that best
+              separate E from non-E songs on validation (AUC) are E's engram; erase = project their decoder span out of
+              both u and v.
+      LEACE:  for whitened variates, linear concept erasure of a binary concept = remove the class-mean-difference
+              direction (fit on train), separately in u and v.
+    Measured on held-out songs after erasure: detection AUC of every emotion family (selectivity), cross-model
+    canonical correlation (top-10 sum, refit on train), Spotify valence/energy probes, BERT arousal.
+    Controls: the same pipelines with E replaced by a random song set of the same size (5 draws); the SAE on a
+    size-matched random subset; and erasing m random directions."""
+    S = load_songs(a.acts, a.songs, seed=a.split_seed); W, b = bert_readout(a.bert)
+    rows = {int(r["song"]): r["id"] for r in csv.DictReader(open(a.songs))}
+    tg = {r["id"]: r for r in csv.DictReader(open(a.tags))}; fams = [k for k in next(iter(tg.values())) if k != "id"]
+    T = np.array([[int(tg[rows[int(s_)]][f]) if rows[int(s_)] in tg else 0 for f in fams] for s_ in S["ids"]])
+    tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+    wl, wa = Whiten(S["L"][tr], a.k), Whiten(S["A"][tr], a.k); X, Y = wl(S["L"]), wa(S["A"])
+    Wx, Wy = cca_fit(X[tr], Y[tr], 1e-3); d = a.dshared
+    U0, V0 = X @ Wx[:, :d], Y @ Wy[:, :d]; mu_u, sd_u, mu_v, sd_v = U0[tr].mean(0), U0[tr].std(0), V0[tr].mean(0), V0[tr].std(0)
+    U0, V0 = (U0 - mu_u) / sd_u, (V0 - mu_v) / sd_v
+    ba = S["L"] @ W[1] + b[1]
+    from sklearn.metrics import roc_auc_score
+    from sklearn.linear_model import LogisticRegression
+
+    def auc(Z, y):
+        if y[tr].sum() < 10 or y[te].sum() < 5: return None
+        m = LogisticRegression(C=1.0, max_iter=500).fit(Z[tr], y[tr]); return float(roc_auc_score(y[te], m.decision_function(Z[te])))
+
+    def measure(U, V):
+        Wu, Wv = cca_fit(U[tr], V[tr], 1e-3); cc = float(np.sum(cca_test(Wu, Wv, U[te], V[te], 10)))
+        Zc = np.c_[U, V]
+        return {"cca_top10": cc, **{f"auc_{f}": auc(Zc, T[:, j]) for j, f in enumerate(fams)},
+                "u_spotify_valence_r": ridge_r(U[tr], S["v"][tr], U[te], S["v"][te])[2],
+                "v_spotify_energy_r": ridge_r(V[tr], S["e"][tr], V[te], S["e"][te])[2],
+                "u_bert_arousal_r": ridge_r(U[tr], ba[tr], U[te], ba[te])[2]}
+
+    def proj_out(M, D):
+        Q = np.linalg.qr(np.atleast_2d(D).T)[0]; return M - (M @ Q) @ Q.T
+
+    def engram(pos_mask, seed):
+        Z = (U0 + V0) / 2; trn = tr[pos_mask[tr]]
+        Dw, enc, _ = topk_sae(Z[trn], a.sae_f[0], a.topk, seed)
+        Cv = enc(Z[va]); yv = pos_mask[va]
+        sc = [roc_auc_score(yv, Cv[:, j]) if Cv[:, j].std() > 0 else .5 for j in range(len(Dw))]
+        pick = np.argsort(sc)[::-1][: a.m_atoms]
+        return Dw[pick], [float(sc[j]) for j in pick], Dw, enc
+
+    res = {"families": fams, "n_tagged": {f: int(T[:, j].sum()) for j, f in enumerate(fams)}, "none": measure(U0, V0)}
+    print("none", json.dumps(res["none"]), flush=True)
+    rng = np.random.default_rng(0)
+    for j, f in enumerate(fams):
+        pos = T[:, j].astype(bool)
+        if pos[tr].sum() < 100: continue
+        out = {"n_train": int(pos[tr].sum())}
+        D, scs, Dfull, enc = engram(pos, 0); out["engram_atom_val_auc"] = scs
+        # what the engram atoms are: correlations on held-out songs among all songs
+        Zte = enc(((U0 + V0) / 2)[te]); lab = []
+        for k_, (dvec, sc_) in enumerate(zip(D, scs)):
+            jj = int(np.argmax(np.abs(Dfull @ dvec))); f_ = Zte[:, jj]
+            lab.append({"auc": sc_, "r_bert_arousal": float(np.corrcoef(f_, ba[te])[0, 1]) if f_.std() > 0 else 0.0,
+                        "r_spotify_valence": float(np.corrcoef(f_, S["v"][te])[0, 1]) if f_.std() > 0 else 0.0,
+                        "r_spotify_energy": float(np.corrcoef(f_, S["e"][te])[0, 1]) if f_.std() > 0 else 0.0,
+                        "top_genres": [g for g, _ in sorted(((g, ((S["genre"][te][f_ > 0] == g).mean() + 1e-9) / ((S["genre"][te] == g).mean() + 1e-9)) for g in np.unique(S["genre"][te]) if (S["genre"][te] == g).sum() >= 30), key=lambda x: -x[1])[:3]]})
+        out["engram_atoms"] = lab
+        out["engram_erased"] = measure(proj_out(U0, D), proj_out(V0, D))
+        du = U0[tr][pos[tr]].mean(0) - U0[tr][~pos[tr]].mean(0); dv = V0[tr][pos[tr]].mean(0) - V0[tr][~pos[tr]].mean(0)
+        out["leace_erased"] = measure(proj_out(U0, du), proj_out(V0, dv))
+        ctrl_e, ctrl_l, ctrl_r = [], [], []
+        for r_ in range(a.draws):
+            rp = np.zeros(len(pos), bool)
+            for sp in (tr, va, te): rp[rng.choice(sp, int(pos[sp].sum()), replace=False)] = True
+            Dr, _, _, _ = engram(rp, r_ + 1); ctrl_e.append(measure(proj_out(U0, Dr), proj_out(V0, Dr)))
+            du_r = U0[tr][rp[tr]].mean(0) - U0[tr][~rp[tr]].mean(0); dv_r = V0[tr][rp[tr]].mean(0) - V0[tr][~rp[tr]].mean(0)
+            ctrl_l.append(measure(proj_out(U0, du_r), proj_out(V0, dv_r)))
+            Rd = rng.standard_normal((a.m_atoms, d)); ctrl_r.append(measure(proj_out(U0, Rd), proj_out(V0, Rd)))
+        agg = lambda L: {k_: (float(np.mean([x[k_] for x in L if x[k_] is not None])) if any(x[k_] is not None for x in L) else None) for k_ in L[0]}
+        out["control_engram_random_songs"] = agg(ctrl_e); out["control_leace_random_songs"] = agg(ctrl_l); out["control_random_dirs"] = agg(ctrl_r)
+        res[f] = out
+        print(f, json.dumps({k_: v_ for k_, v_ in out.items() if k_ != "engram_atoms"}), flush=True)
+        print(f, "atoms", json.dumps(lab), flush=True)
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
 # ------------------------------------------------------------------ pairs for the mood-pair crosscoder
 def pairs(a):
     """Song-level partner maps within each artist split: 'mood' = same full genre tag set + same BERT valence x
@@ -735,7 +822,7 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cat-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
@@ -745,7 +832,8 @@ if __name__ == "__main__":
     ap.add_argument("--dshared", type=int, default=32); ap.add_argument("--sae-f", type=int, nargs="+", default=[32, 64])
     ap.add_argument("--topk", type=int, default=3); ap.add_argument("--draws", type=int, default=10)
     ap.add_argument("--moodpair-space", action="store_true")
+    ap.add_argument("--tags"); ap.add_argument("--m-atoms", type=int, default=3)
     ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10}[a.step](a)
