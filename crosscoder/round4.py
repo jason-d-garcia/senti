@@ -1002,6 +1002,189 @@ def exp14(a):
     json.dump(res, open(a.out, "w"), indent=1)
 
 
+# ------------------------------------------------------------------ exp16: crosscoder explanations of song choices
+def exp16(a):
+    """'Why was this song picked?' in the style of feature-level explanations of LLM outputs.
+    Songs are encoded with the artist-split dropout crosscoder (song means of feature activations). A pick for a
+    held-out query is its nearest held-out song by another artist (cosine of codes). The explanation is the features
+    that contribute most to the query.pick dot product, each labeled from its top-activating training songs (enriched
+    Last.fm tags, strongest emotion family) and split into lyrics vs audio share (encoder pre-activation from each side).
+    Checks: (i) faithfulness: zeroing the top-3 explanation features in the query moves the pick down the ranking more
+    than zeroing 3 random co-active features or the 3 largest query features; (ii) label validity: explanation
+    labels hit tags shared by query and pick more than random co-active features; (iii) the same pipeline on the
+    song-shuffled and genre-matched null crosscoders; (iv) pick quality (shared-tag Jaccard) vs random songs and vs
+    raw-embedding cosine."""
+    import torch
+    from analyze import load_model
+    from train import load
+    tags = {r["id"]: set(t.strip() for t in r["tags"].split(",") if t.strip()) for r in csv.DictReader(open(a.tag_tsv), delimiter="\t")}
+    rows = {int(r["song"]): r for r in csv.DictReader(open(a.songs))}; n_s = max(rows) + 1
+    fam_rows = {r["id"]: r for r in csv.DictReader(open(a.tags))}; fams = [k for k in next(iter(fam_rows.values())) if k not in ("id", "year", "popularity")]
+    dev = torch.device("cuda" if torch.cuda.is_available() else "cpu"); rng = np.random.default_rng(0); res = {}
+    for pair in a.pairs:                                   # name:model.pt
+        name, path = pair.split(":")
+        ck = torch.load(path, map_location="cpu"); X, meta, split, _ = load(a.acts, ck["min_words"], ck["split_seed"], ck.get("artist_split"))
+        song = meta[:, 0].astype(int); m, _ = load_model(path); m = m.to(dev)
+        F, PL, PA = [], [], []
+        with torch.no_grad():
+            for i in range(0, len(song), 8192):
+                xl = torch.tensor(X["lyrics"][i:i + 8192], device=dev); xa = torch.tensor(X["audio"][i:i + 8192], device=dev)
+                F.append(m.encode([xl, xa]).cpu().numpy()); PL.append((xl @ m.W_enc[0]).cpu().numpy()); PA.append((xa @ m.W_enc[1]).cpu().numpy())
+        Fs, has = song_mean(np.concatenate(F), song, n_s); Pl, _ = song_mean(np.concatenate(PL), song, n_s); Pa, _ = song_mean(np.concatenate(PA), song, n_s)
+        ss = np.full(n_s, -1); ss[song] = split
+        ids = np.where(has)[0]; Fs, Pl, Pa, sp = Fs[ids], Pl[ids], Pa[ids], ss[ids]
+        mid = [rows[int(i)]["id"] for i in ids]; art = np.array([rows[int(i)]["artist"].strip().lower() for i in ids])
+        TG = [tags.get(x, set()) for x in mid]
+        T = np.array([[int(fam_rows[x][f]) if x in fam_rows else 0 for f in fams] for x in mid]).astype(bool)
+        tr, te = np.where(sp == 0)[0], np.where(sp == 2)[0]
+        cnt = defaultdict(int)
+        for i in tr:
+            for t in TG[i]: cnt[t] += 1
+        vt = [t for t, c in cnt.items() if c >= 50]; vi = {t: j for j, t in enumerate(vt)}
+        TM = np.zeros((len(ids), len(vt)), bool)
+        for i, tt in enumerate(TG):
+            for t in tt:
+                if t in vi: TM[i, vi[t]] = True
+        base = TM[tr].mean(0) + 1e-3
+        alive = (Fs[tr] > 0).sum(0) >= 20
+        labels = {}
+        for f in np.where(alive)[0]:
+            top = tr[np.argsort(-Fs[tr, f])[:100]]
+            enr = (TM[top].mean(0) + 1e-3) / base; tl = [vt[j] for j in np.argsort(-enr) if TM[top, j].sum() >= 8][:3]
+            fr = [(fams[j], float(np.corrcoef(Fs[tr, f], T[tr, j])[0, 1])) for j in range(len(fams))]; fe = max(fr, key=lambda x: abs(x[1]))
+            lp, ap = np.clip(Pl[top, f], 0, None).mean(), np.clip(Pa[top, f], 0, None).mean()
+            labels[int(f)] = {"tags": tl, "emotion": [fe[0], round(fe[1], 3)], "lyrics_share": float(lp / (lp + ap + 1e-9)),
+                              "songs": [f"{rows[int(ids[i])]['title']} - {rows[int(ids[i])]['artist']}" for i in top[:3]]}
+        Fn = Fs / (np.linalg.norm(Fs, axis=1, keepdims=True) + 1e-9)
+        Q = rng.choice(te, min(a.n_queries, len(te)), replace=False); out = {"n_alive": int(alive.sum()), "n_tags": len(vt)}
+        stats = defaultdict(list); cases = []
+        for q in Q:
+            sim = Fn[te] @ Fn[q]; sim[art[te] == art[q]] = -9; b = te[int(np.argmax(sim))]
+            contrib = Fs[q] * Fs[b]; co = np.where(contrib > 0)[0]
+            if len(co) < 6: continue
+            top3 = co[np.argsort(-contrib[co])[:3]]
+            share = float(contrib[top3].sum() / contrib.sum())
+            def rank_after(zero):
+                fq = Fs[q].copy(); fq[zero] = 0; fq /= np.linalg.norm(fq) + 1e-9
+                s2 = Fn[te] @ fq; s2[art[te] == art[q]] = -9; return int((s2 > s2[te == b][0]).sum())
+            rnd = rng.choice(co, 3, replace=False); mag = np.argsort(-Fs[q])[:3]
+            stats["rank_after_top3"].append(rank_after(top3)); stats["rank_after_random3"].append(rank_after(rnd)); stats["rank_after_magnitude3"].append(rank_after(mag))
+            stats["top3_share"].append(share)
+            shared = TG[q] & TG[b]
+            stats["pick_jaccard"].append(len(shared) / max(1, len(TG[q] | TG[b])))
+            r_ = rng.choice(te); stats["random_jaccard"].append(len(TG[q] & TG[r_]) / max(1, len(TG[q] | TG[r_])))
+            if shared:
+                hit = lambda fs: float(np.mean([bool(set(labels.get(int(f), {"tags": []})["tags"]) & shared) for f in fs]))
+                stats["label_hit_top3"].append(hit(top3)); stats["label_hit_random3"].append(hit(rnd))
+            stats["lyrics_share_top3"].append(float(np.mean([labels[int(f)]["lyrics_share"] for f in top3 if int(f) in labels] or [np.nan])))
+            if len(cases) < a.n_cases:
+                cases.append({"query": f"{rows[int(ids[q])]['title']} - {rows[int(ids[q])]['artist']}", "query_tags": sorted(TG[q])[:8],
+                              "pick": f"{rows[int(ids[b])]['title']} - {rows[int(ids[b])]['artist']}", "pick_tags": sorted(TG[b])[:8],
+                              "because": [{"feature": int(f), "share": round(float(contrib[f] / contrib.sum()), 3), **labels.get(int(f), {})} for f in top3]})
+        out["summary"] = {k_: [float(np.nanmean(v_)), float(np.nanmedian(v_))] for k_, v_ in stats.items()}
+        out["frac_pick_leaves_top1"] = {k_: float(np.mean(np.array(stats[k_]) > 0)) for k_ in ("rank_after_top3", "rank_after_random3", "rank_after_magnitude3")}
+        out["cases"] = cases; res[name] = out
+        print(name, json.dumps({k_: v_ for k_, v_ in out.items() if k_ != "cases"}), flush=True)
+    # raw-embedding picks for comparison (no crosscoder): cosine on standardized [lyrics, audio] song means
+    S = load_songs(a.acts, a.songs); mid = [rows[int(i)]["id"] for i in S["ids"]]; TG = [tags.get(x, set()) for x in mid]
+    Z = np.c_[(S["L"] - S["L"].mean(0)) / S["L"].std(0), (S["A"] - S["A"].mean(0)) / S["A"].std(0)]; Z /= np.linalg.norm(Z, axis=1, keepdims=True)
+    te = np.where(S["split"] == 2)[0]; jac = []
+    for q in rng.choice(te, min(a.n_queries, len(te)), replace=False):
+        sim = Z[te] @ Z[q]; sim[S["art"][te] == S["art"][q]] = -9; b = te[int(np.argmax(sim))]; jac.append(len(TG[q] & TG[b]) / max(1, len(TG[q] | TG[b])))
+    res["raw_embedding_pick_jaccard"] = float(np.mean(jac))
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
+# ------------------------------------------------------------------ exp17: more emotions than valence x arousal
+MOOD_WORDS = sorted(MOOD_TAGS | {"melancholic", "nostalgic", "dreamy", "romantic", "sensual", "hopeful", "uplifting", "haunting",
+    "epic", "peaceful", "relaxing", "upbeat", "party", "fun", "emotional", "heartbreak", "lonely", "bittersweet", "euphoric",
+    "intense", "energetic", "chill", "mellow", "sad", "happy", "calm", "love", "melancholy", "depressing", "atmospheric",
+    "beautiful", "feel good", "summer", "night", "rainy day", "sleep", "workout", "driving", "psychedelic", "trippy", "quirky",
+    "cheerful", "soothing", "inspirational", "inspiring", "powerful", "cool", "weird", "angry", "aggressive", "dark", "sexy",
+    "funny", "groovy", "catchy", "smooth", "hypnotic", "ethereal", "angst", "longing", "lust", "anthem", "wistful", "moody",
+    "eerie", "creepy", "playful", "triumphant", "dramatic", "tender", "bitter", "rage", "chillout", "love song", "love songs",
+    "breakup", "sentimental", "spiritual", "meditative", "mysterious", "sad songs", "happy songs", "loneliness"})
+
+
+def exp17(a):
+    """Decompose the shared emotion space into more emotions. For every Last.fm mood tag with enough songs:
+    its lyrics->audio transfer in the genre-removed shared space (as exp11) vs a genre+decade+popularity matched null;
+    then the same after projecting the valence x arousal plane out of both sides (lyrics side: BERT V/A readout
+    directions; audio side: Spotify valence/energy directions): what survives is shared emotion *beyond* the
+    circumplex. Geometry: lyrics-side vs audio-side tag-direction similarity matrices (RSA, vs a label-permutation
+    null), dimensionality (participation ratio) of significant tag directions vs matched-null directions, and
+    data-driven families by clustering tags on their audio-side directions. Two splits."""
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.metrics import roc_auc_score
+    from scipy.cluster.hierarchy import linkage, fcluster
+    tags = {r["id"]: set(t.strip().lower() for t in r["tags"].split(",") if t.strip()) for r in csv.DictReader(open(a.tag_tsv), delimiter="\t")}
+    md_ = {r["id"]: r for r in csv.DictReader(open(a.meta_tsv), delimiter="\t")}
+    rows = {int(r["song"]): r for r in csv.DictReader(open(a.songs))}; Wb, bb = bert_readout(a.bert); res = {}
+    for seed in a.seeds_split:
+        S = load_songs(a.acts, a.songs, seed=seed); tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+        ids = [rows[int(s_)]["id"] for s_ in S["ids"]]; TG = [tags.get(i, set()) for i in ids]
+        words = [w for w in MOOD_WORDS if sum(w in t for t in TG) >= a.min_tag]
+        T = np.array([[w in t for w in words] for t in TG])
+        fget = lambda k_, d_: np.array([float(md_[i][k_]) if i in md_ and md_[i][k_] not in ("", None) else d_ for i in ids])
+        year, pop = fget("release", 2000), fget("popularity", 0); qp = np.quantile(pop[tr], [1 / 3, 2 / 3])
+        mkey = np.array([f"{g}|{int(y // 10)}|{t}" for g, y, t in zip(S["genre"], year, np.digitize(pop, qp))], dtype=object)
+        wl, wa = Whiten(S["L"][tr], a.k), Whiten(S["A"][tr], a.k); X, Y = wl(S["L"]), wa(S["A"])
+        Wx, Wy = cca_fit(X[tr], Y[tr], 1e-3); d = a.dshared
+        U, V = X @ Wx[:, :d], Y @ Wy[:, :d]; U, V = (U - U[tr].mean(0)) / U[tr].std(0), (V - V[tr].mean(0)) / V[tr].std(0)
+        vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]; OH = onehot(S["genre"], vocab)
+        Ug, Vg = residualize(U[tr], OH[tr], U, OH), residualize(V[tr], OH[tr], V, OH)
+        bv, ba = S["L"] @ Wb[0] + bb[0], S["L"] @ Wb[1] + bb[1]
+        reg = lambda Z, y: np.linalg.lstsq(np.c_[Z[tr], np.ones(len(tr))], y[tr], rcond=None)[0][:-1]
+        def po_plane(Z, d1, d2):
+            Qm, _ = np.linalg.qr(np.c_[d1, d2]); return Z - (Z @ Qm) @ Qm.T
+        Ur = po_plane(Ug, reg(Ug, bv), reg(Ug, ba)); Vr = po_plane(Vg, reg(Vg, S["v"]), reg(Vg, S["e"]))
+        rng = np.random.default_rng(seed)
+        def rand_mask(m):
+            out = np.zeros(len(m), bool)
+            for sp in (tr, va, te):
+                for g_ in np.unique(mkey[sp][m[sp]]):
+                    need = int((mkey[sp][m[sp]] == g_).sum()); pool = sp[(mkey[sp] == g_) & ~m[sp]]
+                    if len(pool): out[rng.choice(pool, min(need, len(pool)), replace=False)] = True
+            return out
+        def xfer(m, A_, B_):
+            if m[te].sum() < 5: return np.nan
+            clf = LogisticRegression(max_iter=300).fit(A_[tr], m[tr]); return float(roc_auc_score(m[te], clf.decision_function(B_[te])))
+        mdir = lambda Z, m: Z[tr][m[tr]].mean(0) - Z[tr][~m[tr]].mean(0)
+        per = {}; DU, DV, NU, NV = [], [], [], []
+        for j, w in enumerate(words):
+            m = T[:, j]; nulls = [rand_mask(m) for _ in range(a.draws)]
+            r = {"n": int(m.sum()), "xfer": xfer(m, Ug, Vg), "xfer_null": [xfer(x, Ug, Vg) for x in nulls],
+                 "xfer_beyond_va": xfer(m, Ur, Vr), "xfer_beyond_va_null": [xfer(x, Ur, Vr) for x in nulls],
+                 "corr": {k_: float(np.corrcoef(m[te], v_[te])[0, 1]) for k_, v_ in [("bert_valence", bv), ("bert_arousal", ba), ("spotify_valence", S["v"]), ("spotify_energy", S["e"])]}}
+            for k_ in ("xfer", "xfer_beyond_va"):
+                nn_ = np.array(r[k_ + "_null"]); r[k_ + "_null_mean"] = float(np.nanmean(nn_)); r[k_ + "_beats_all_nulls"] = bool(r[k_] > np.nanmax(nn_))
+            per[w] = r; DU.append(mdir(Ur, m)); DV.append(mdir(Vr, m)); NU.append(mdir(Ur, nulls[0])); NV.append(mdir(Vr, nulls[0]))
+            print(seed, w, json.dumps({k_: (round(v_, 3) if isinstance(v_, float) else v_) for k_, v_ in r.items() if not k_.endswith("_null")}), flush=True)
+        DU, DV, NU, NV = map(np.array, (DU, DV, NU, NV))
+        cosm = lambda D: (D / np.linalg.norm(D, axis=1, keepdims=True)) @ (D / np.linalg.norm(D, axis=1, keepdims=True)).T
+        iu = np.triu_indices(len(words), 1)
+        rsa = float(np.corrcoef(cosm(DU)[iu], cosm(DV)[iu])[0, 1])
+        perm = []
+        for _ in range(500):
+            p_ = rng.permutation(len(words)); perm.append(np.corrcoef(cosm(DU)[iu], cosm(DV)[p_][:, p_][iu])[0, 1])
+        rsa_null_dirs = float(np.corrcoef(cosm(NU)[iu], cosm(NV)[iu])[0, 1])
+        def pr(D):
+            ev = np.linalg.svd(D - D.mean(0), compute_uv=False) ** 2; return float(ev.sum() ** 2 / (ev ** 2).sum())
+        sig = [j for j, w in enumerate(words) if per[w]["xfer_beyond_va_beats_all_nulls"]]
+        fam = {}
+        if len(sig) >= 4:
+            Dn = DV[sig] / np.linalg.norm(DV[sig], axis=1, keepdims=True)
+            cl = fcluster(linkage(Dn, "average", metric="cosine"), t=a.n_fam, criterion="maxclust")
+            for c in np.unique(cl): fam[int(c)] = [words[sig[i]] for i in np.where(cl == c)[0]]
+        res[str(seed)] = {"words": words, "per_tag": per,
+                          "rsa_lyrics_vs_audio_beyond_va": rsa, "rsa_perm_p": float(np.mean(np.array(perm) >= rsa)), "rsa_matched_null_dirs": rsa_null_dirs,
+                          "n_sig_beyond_va": len(sig), "sig_beyond_va": [words[j] for j in sig],
+                          "participation_ratio_sig": pr(DV[sig]) if len(sig) > 2 else None, "participation_ratio_null": pr(NV[sig]) if len(sig) > 2 else None,
+                          "families_beyond_va": fam}
+        print(seed, json.dumps({k_: v_ for k_, v_ in res[str(seed)].items() if k_ not in ("per_tag", "words")}), flush=True)
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
 # ------------------------------------------------------------------ pairs for the mood-pair crosscoder
 def pairs(a):
     """Song-level partner maps within each artist split: 'mood' = same full genre tag set + same BERT valence x
@@ -1171,7 +1354,7 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12", "exp13", "exp14"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12", "exp13", "exp14", "exp16", "exp17"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cat-acts"); ap.add_argument("--ref-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
@@ -1184,9 +1367,11 @@ if __name__ == "__main__":
     ap.add_argument("--match-by", default="genre", choices=["genre", "genre_decade", "genre_decade_pop"])
     ap.add_argument("--seeds-split", type=int, nargs="+", default=[42, 7, 13])
     ap.add_argument("--tag-tsv"); ap.add_argument("--meta-tsv"); ap.add_argument("--ncomp", type=int, default=12)
+    ap.add_argument("--n-queries", type=int, default=2000); ap.add_argument("--n-cases", type=int, default=12)
+    ap.add_argument("--min-tag", type=int, default=150); ap.add_argument("--n-fam", type=int, default=6)
     ap.add_argument("--umap-n", type=int, default=30000); ap.add_argument("--min-cluster", type=int, default=150)
     ap.add_argument("--tags"); ap.add_argument("--m-atoms", type=int, default=3)
     ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12, "exp13": exp13, "exp14": exp14}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12, "exp13": exp13, "exp14": exp14, "exp16": exp16, "exp17": exp17}[a.step](a)

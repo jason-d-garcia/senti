@@ -678,6 +678,82 @@ This is lit-review direction 5: sparse shared emotion units have only been seen 
     are empty (nan).
   - This is one CLAP checkpoint, and the crosscoders use one seed.
 
+### 2026-12-16 (evening): round 16, crosscoder "explanations" of song picks (Jason's request)
+This is feature-level explanation in the style used for LLM outputs (`round4.py exp16`, `results/round4/exp16_explanations.json`).
+- *Method:*
+  - Dropout crosscoder (F=1024, artist split) song codes on Music4All.
+  - *Pick* = nearest held-out song by another artist (cosine of codes), for 2,000 held-out queries.
+  - *Explanation* = the 3 features contributing most to the query·pick dot product.
+  - *Feature labels* come from the feature's top-100 training songs: enriched Last.fm tags, the strongest emotion
+    family, and lyrics vs audio share of the encoder input.
+  - The same pipeline runs on the song-shuffled and genre-matched null crosscoders.
+- *Results:*
+
+| | real | song null | genre null |
+|---|---|---|---|
+| top-3 features' share of similarity | 0.82 | 0.81 | 0.80 |
+| pick's median rank after zeroing the top 3 / 3 random co-active / 3 largest query features | 1,447 / 4 / 896 | 1,612 / 3 / 1,048 | 1,466 / 3 / 907 |
+| label hits a tag shared by query and pick (top 3 vs random 3) | 0.21 vs 0.12 | 0.19 vs 0.11 | 0.18 vs 0.12 |
+| pick's tag Jaccard with the query (random song 0.03; raw-embedding cosine 0.086) | 0.083 | 0.071 | 0.073 |
+
+- **Reading:**
+  - The explanations are *faithful*: a handful of features carry the pick, and removing them moves it far more than
+    random or largest-magnitude features do.
+  - But faithfulness is equally high for the null crosscoders, so it is a property of sparse codes, not evidence of
+    shared meaning.
+  - The labels are what you would want to read, but mostly genre and scene. Examples:
+    - Thin Lizzy "Suicide" -> Soul Asylum "Misery", because of a hard-rock/alt-metal feature (77%).
+    - Scorpions -> Misfits, because of a speed/thrash-metal feature.
+    - Saint Motel -> McFly, because of piano/acoustic singer-songwriter features.
+  - Emotion barely appears: every top feature's correlation with an emotion family is |r| < 0.13.
+  - Most explanation features are single-modality: lyrics share is about 0.03 or about 0.98, rarely in between.
+  - The crosscoder's picks are no better than plain embedding cosine (0.083 vs 0.086 Jaccard), and only slightly
+    better than the song-null model's (0.071).
+- **Verdict:** crosscoder explanations work mechanically and give readable stories. However, they explain picks in
+  genre and scene terms and do not beat the nulls on label validity. For emotion-level explanations, the named
+  emotion *directions* (rounds 11 and 17) are the better vocabulary. Not done: explaining picks by projection onto
+  those directions.
+
+### 2026-12-16 (evening): round 17, decomposing the emotion space into more emotions (Jason's request)
+(`round4.py exp17`, `results/round4/exp17_more_emotions.json`, splits 42 and 7)
+- *Method:*
+  - Every Last.fm mood tag with at least 150 songs: 18 tags (beautiful, mellow, sad, melancholic, melancholy, love,
+    chill, chillout, dreamy, ethereal, atmospheric, psychedelic, epic, party, sexy, catchy, happy, summer).
+  - For each tag: lyrics->audio transfer in the genre-removed shared space vs 5 genre + decade + popularity matched
+    random-song draws.
+  - Then the same **after projecting the valence x arousal plane out of both sides** (lyrics side: BERT V/A readout
+    directions; audio side: Spotify valence/energy directions).
+  - *Geometry:* RSA between the lyrics-side and audio-side tag-similarity matrices (vs label permutation and vs
+    matched-null directions), and clustering of the beyond-V/A tags on their audio-side directions.
+- *Results:*
+  - With the plane removed, **8 tags still transfer above every matched-null draw on both splits**: beautiful,
+    chill, chillout, epic, melancholic, party, psychedelic and sexy. Their AUCs beyond V/A are 0.57 to 0.75, vs null
+    means of 0.46 to 0.59.
+  - Strongest: party (0.70 / 0.75), sexy (0.78 / 0.65), psychedelic (0.65 / 0.71), chillout (0.70 / 0.66),
+    melancholic (0.58 / 0.62), epic (0.59 / 0.60).
+  - Not stable on both splits: sad, love, happy, dreamy, ethereal, atmospheric.
+  - **The tag geometry agrees across models beyond V/A:** RSA 0.59 / 0.54, vs 0.22 / 0.26 for matched-null
+    directions, permutation p < 0.002.
+  - *Data-driven families* (audio-side clustering; similar on both splits):
+    - tender/melancholic (beautiful, melancholic, mellow, sad, love)
+    - chill (chill, chillout)
+    - dreamy/psychedelic (psychedelic, dreamy, atmospheric)
+    - epic (epic, ethereal)
+    - sensual/party (sexy, party, catchy)
+    - happy, on its own in split 7.
+  - Dimensionality was not established: the significant tags' participation ratio (5.4 / 6.0) is no higher than for
+    as many matched-null directions (5.1 / 7.1).
+- **Reading:**
+  - The shared space holds more than two emotion dimensions. Beyond the valence x arousal plane, lyrics and audio
+    share directions for **sensual/party, epic, tender/melancholic, chill and psychedelic/dreamy**, and the tags keep
+    the same relative layout in both models.
+  - "Sensual" now replicates across both splits, which it did not in round 13's clusters.
+- *Caveats:*
+  - Only 5 null draws, so "beats every draw" is about p < 0.17 per tag and split. Requiring both splits tightens this.
+  - Only a linear V/A plane is removed.
+  - Chillout and psychedelic are half genre names (genre is regressed out, but only the first tag).
+  - Tags are sparse (152 to 1,519 songs).
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.

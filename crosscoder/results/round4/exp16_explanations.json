@@ -1,0 +1,2860 @@
+{
+ "real": {
+  "n_alive": 315,
+  "n_tags": 407,
+  "summary": {
+   "rank_after_top3": [
+    1943.5228070175438,
+    1447.0
+   ],
+   "rank_after_random3": [
+    146.06466165413534,
+    4.0
+   ],
+   "rank_after_magnitude3": [
+    1378.1258145363408,
+    896.0
+   ],
+   "top3_share": [
+    0.8149525478967747,
+    0.8322468996047974
+   ],
+   "pick_jaccard": [
+    0.08280746822100206,
+    0.0
+   ],
+   "random_jaccard": [
+    0.029242695483296985,
+    0.0
+   ],
+   "lyrics_share_top3": [
+    0.6819295973531783,
+    0.6712293637295564
+   ],
+   "label_hit_top3": [
+    0.2081320450885668,
+    0.0
+   ],
+   "label_hit_random3": [
+    0.12238325281803542,
+    0.0
+   ]
+  },
+  "frac_pick_leaves_top1": {
+   "rank_after_top3": 1.0,
+   "rank_after_random3": 0.6947368421052632,
+   "rank_after_magnitude3": 0.993483709273183
+  },
+  "cases": [
+   {
+    "query": "Happy Accidents - Saint Motel",
+    "query_tags": [
+     "american",
+     "indie",
+     "indie pop",
+     "indie rock"
+    ],
+    "pick": "Walk in the Sun - McFly",
+    "pick_tags": [
+     "mcfly",
+     "relaxing",
+     "rock",
+     "slow"
+    ],
+    "because": [
+     {
+      "feature": 233,
+      "share": 0.294,
+      "tags": [
+       "piano",
+       "singer-songwriter",
+       "acoustic"
+      ],
+      "emotion": [
+       "sad",
+       0.094
+      ],
+      "lyrics_share": 0.03408342972397804,
+      "songs": [
+       "p.s. - Gnash",
+       "Creep - Soap&Skin",
+       "Purple People - Tori Amos"
+      ]
+     },
+     {
+      "feature": 790,
+      "share": 0.148,
+      "tags": [
+       "folk",
+       "acoustic",
+       "singer-songwriter"
+      ],
+      "emotion": [
+       "sad",
+       0.089
+      ],
+      "lyrics_share": 0.8771880865097046,
+      "songs": [
+       "Where Hope and Daylight Die - Summoning",
+       "If You Go Away - Scott Walker",
+       "Give He Take You - Tony Molina"
+      ]
+     },
+     {
+      "feature": 936,
+      "share": 0.14,
+      "tags": [
+       "progressive metal",
+       "folk",
+       "singer-songwriter"
+      ],
+      "emotion": [
+       "sad",
+       0.081
+      ],
+      "lyrics_share": 0.06385981291532516,
+      "songs": [
+       "Smaointe - Enya",
+       "Swallow Song - Vashti Bunyan",
+       "Lay Me Down Tonight - Morten Harket"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Bad Dream - Hands Like Houses",
+    "query_tags": [
+     "alternative rock",
+     "electronic",
+     "experimental",
+     "post-hardcore",
+     "rock"
+    ],
+    "pick": "Bulletproof - Five Finger Death Punch",
+    "pick_tags": [
+     "five finger death punch",
+     "groove metal",
+     "metal",
+     "metalcore"
+    ],
+    "because": [
+     {
+      "feature": 133,
+      "share": 0.353,
+      "tags": [
+       "noise rock",
+       "black metal",
+       "progressive metal"
+      ],
+      "emotion": [
+       "dark",
+       0.042
+      ],
+      "lyrics_share": 0.045196931809186935,
+      "songs": [
+       "The Flammable Man - Daughters",
+       "Cursed Realms (Of the Winterdemons) - Sunn O)))",
+       "I Will Not Follow - Nails"
+      ]
+     },
+     {
+      "feature": 349,
+      "share": 0.17,
+      "tags": [
+       "punk",
+       "hard rock",
+       "indie rock"
+      ],
+      "emotion": [
+       "love",
+       -0.019
+      ],
+      "lyrics_share": 0.15014182031154633,
+      "songs": [
+       "Ohm - Yo La Tengo",
+       "Atrophy - The Antlers",
+       "Wish - Flying Saucer Attack"
+      ]
+     },
+     {
+      "feature": 570,
+      "share": 0.099,
+      "tags": [
+       "trap",
+       "rap",
+       "hip-hop"
+      ],
+      "emotion": [
+       "love",
+       -0.049
+      ],
+      "lyrics_share": 0.9501148462295532,
+      "songs": [
+       "Get Me Outta Here - Jet",
+       "SLINGSHOT - Lil Xan",
+       "Not Listening - Papa Roach"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Butch - Saint Motel",
+    "query_tags": [
+     "dance",
+     "happy",
+     "indie",
+     "indie pop"
+    ],
+    "pick": "You're So Square (Baby, I Don't Care) - Buddy Holly",
+    "pick_tags": [
+     "50s",
+     "classic rock",
+     "oldies",
+     "rockabilly"
+    ],
+    "because": [
+     {
+      "feature": 148,
+      "share": 0.421,
+      "tags": [
+       "psychedelic",
+       "80s",
+       "classic rock"
+      ],
+      "emotion": [
+       "love",
+       0.039
+      ],
+      "lyrics_share": 0.9766737818717957,
+      "songs": [
+       "When You Smile - The Flaming Lips",
+       "Na Na Na Na Naa - Kaiser Chiefs",
+       "Tortoise And The Hare - The Moody Blues"
+      ]
+     },
+     {
+      "feature": 923,
+      "share": 0.352,
+      "tags": [
+       "instrumental",
+       "ambient",
+       "electronic"
+      ],
+      "emotion": [
+       "love",
+       -0.01
+      ],
+      "lyrics_share": 0.9861916899681091,
+      "songs": [
+       "Keep Me There - Nicolas Jaar",
+       "One of These Days - Pink Floyd",
+       "Planet of the Shapes - Orbital"
+      ]
+     },
+     {
+      "feature": 6,
+      "share": 0.209,
+      "tags": [
+       "dance",
+       "pop",
+       "80s"
+      ],
+      "emotion": [
+       "love",
+       0.062
+      ],
+      "lyrics_share": 0.9087912440299988,
+      "songs": [
+       "Seeing You This Way - Minnie Riperton",
+       "Let's Dance - 1999 Remastered Version - David Bowie",
+       "Dizzy Miss Lizzy - The Beatles"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "HERON FLOW 2 - Mick Jenkins",
+    "query_tags": [
+     "hip hop",
+     "hip-hop",
+     "rap",
+     "underground hip-hop"
+    ],
+    "pick": "Devil's Backbone - The Civil Wars",
+    "pick_tags": [
+     "alternative",
+     "americana",
+     "blues",
+     "folk"
+    ],
+    "because": [
+     {
+      "feature": 349,
+      "share": 0.346,
+      "tags": [
+       "punk",
+       "hard rock",
+       "indie rock"
+      ],
+      "emotion": [
+       "love",
+       -0.019
+      ],
+      "lyrics_share": 0.15014182031154633,
+      "songs": [
+       "Ohm - Yo La Tengo",
+       "Atrophy - The Antlers",
+       "Wish - Flying Saucer Attack"
+      ]
+     },
+     {
+      "feature": 923,
+      "share": 0.336,
+      "tags": [
+       "instrumental",
+       "ambient",
+       "electronic"
+      ],
+      "emotion": [
+       "love",
+       -0.01
+      ],
+      "lyrics_share": 0.9861916899681091,
+      "songs": [
+       "Keep Me There - Nicolas Jaar",
+       "One of These Days - Pink Floyd",
+       "Planet of the Shapes - Orbital"
+      ]
+     },
+     {
+      "feature": 368,
+      "share": 0.095,
+      "tags": [
+       "psychedelic",
+       "progressive rock",
+       "classic rock"
+      ],
+      "emotion": [
+       "love",
+       -0.025
+      ],
+      "lyrics_share": 0.9359919428825378,
+      "songs": [
+       "I'm Still a Man (Lord Have Mercy) - Willie West",
+       "Fried My Little Brains - The Kills",
+       "The Child - Alex Gopher"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Smile - Uncle Kracker",
+    "query_tags": [
+     "country",
+     "male vocalists",
+     "pop",
+     "top 40",
+     "uncle kracker"
+    ],
+    "pick": "Beautiful - Tweet",
+    "pick_tags": [
+     "female vocalists",
+     "rnb",
+     "soul",
+     "tweet"
+    ],
+    "because": [
+     {
+      "feature": 6,
+      "share": 0.714,
+      "tags": [
+       "dance",
+       "pop",
+       "80s"
+      ],
+      "emotion": [
+       "love",
+       0.062
+      ],
+      "lyrics_share": 0.9087912440299988,
+      "songs": [
+       "Seeing You This Way - Minnie Riperton",
+       "Let's Dance - 1999 Remastered Version - David Bowie",
+       "Dizzy Miss Lizzy - The Beatles"
+      ]
+     },
+     {
+      "feature": 396,
+      "share": 0.138,
+      "tags": [
+       "love",
+       "80s",
+       "pop"
+      ],
+      "emotion": [
+       "love",
+       0.126
+      ],
+      "lyrics_share": 0.909107506275177,
+      "songs": [
+       "Never Be Alone - Shawn Mendes",
+       "All I Ask of You - Andrew Lloyd Webber",
+       "I'll Always Be Right There - Bryan Adams"
+      ]
+     },
+     {
+      "feature": 923,
+      "share": 0.05,
+      "tags": [
+       "instrumental",
+       "ambient",
+       "electronic"
+      ],
+      "emotion": [
+       "love",
+       -0.01
+      ],
+      "lyrics_share": 0.9861916899681091,
+      "songs": [
+       "Keep Me There - Nicolas Jaar",
+       "One of These Days - Pink Floyd",
+       "Planet of the Shapes - Orbital"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Demon Dance - Parov Stelar",
+    "query_tags": [
+     "nu jazz"
+    ],
+    "pick": "The Fashion Party - The Neon Judgement",
+    "pick_tags": [
+     "ebm",
+     "industrial",
+     "new wave",
+     "old school ebm"
+    ],
+    "because": [
+     {
+      "feature": 923,
+      "share": 0.734,
+      "tags": [
+       "instrumental",
+       "ambient",
+       "electronic"
+      ],
+      "emotion": [
+       "love",
+       -0.01
+      ],
+      "lyrics_share": 0.9861916899681091,
+      "songs": [
+       "Keep Me There - Nicolas Jaar",
+       "One of These Days - Pink Floyd",
+       "Planet of the Shapes - Orbital"
+      ]
+     },
+     {
+      "feature": 102,
+      "share": 0.114,
+      "tags": [
+       "techno",
+       "ebm",
+       "disco"
+      ],
+      "emotion": [
+       "love",
+       -0.032
+      ],
+      "lyrics_share": 0.06830859929323196,
+      "songs": [
+       "Synthicide - SSQ",
+       "3 A. M. - The KLF",
+       "CBM - Kelly Lee Owens"
+      ]
+     },
+     {
+      "feature": 250,
+      "share": 0.049,
+      "tags": [
+       "trap",
+       "rap",
+       "hip-hop"
+      ],
+      "emotion": [
+       "sad",
+       -0.033
+      ],
+      "lyrics_share": 0.7374321222305298,
+      "songs": [
+       "Up All Night - Mac Miller",
+       "Loca People - Radio Edit - Sak Noel",
+       "M.F.P.O.T.Y. - Cher Lloyd"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "That Voice Again - Peter Gabriel",
+    "query_tags": [
+     "80s",
+     "peter gabriel",
+     "pop",
+     "progressive rock"
+    ],
+    "pick": "Strange Entity - Oscar and the Wolf",
+    "pick_tags": [
+     "dance",
+     "dream pop",
+     "electropop",
+     "herz-2"
+    ],
+    "because": [
+     {
+      "feature": 148,
+      "share": 0.512,
+      "tags": [
+       "psychedelic",
+       "80s",
+       "classic rock"
+      ],
+      "emotion": [
+       "love",
+       0.039
+      ],
+      "lyrics_share": 0.9766737818717957,
+      "songs": [
+       "When You Smile - The Flaming Lips",
+       "Na Na Na Na Naa - Kaiser Chiefs",
+       "Tortoise And The Hare - The Moody Blues"
+      ]
+     },
+     {
+      "feature": 396,
+      "share": 0.174,
+      "tags": [
+       "love",
+       "80s",
+       "pop"
+      ],
+      "emotion": [
+       "love",
+       0.126
+      ],
+      "lyrics_share": 0.909107506275177,
+      "songs": [
+       "Never Be Alone - Shawn Mendes",
+       "All I Ask of You - Andrew Lloyd Webber",
+       "I'll Always Be Right There - Bryan Adams"
+      ]
+     },
+     {
+      "feature": 260,
+      "share": 0.084,
+      "tags": [
+       "rnb",
+       "hip hop",
+       "soul"
+      ],
+      "emotion": [
+       "calm",
+       0.028
+      ],
+      "lyrics_share": 0.049645546823740005,
+      "songs": [
+       "Free - Prince",
+       "Carry On - XXXTentacion",
+       "1, 2 Step - Ciara"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Suicide - Thin Lizzy",
+    "query_tags": [
+     "classic rock",
+     "hard rock"
+    ],
+    "pick": "Misery - Soul Asylum",
+    "pick_tags": [
+     "90s",
+     "alternative",
+     "alternative rock",
+     "grunge",
+     "rock"
+    ],
+    "because": [
+     {
+      "feature": 1008,
+      "share": 0.766,
+      "tags": [
+       "hard rock",
+       "alternative rock",
+       "metal"
+      ],
+      "emotion": [
+       "love",
+       -0.032
+      ],
+      "lyrics_share": 0.9845906496047974,
+      "songs": [
+       "All Alone Am I - Brenda Lee",
+       "My Own Worst Enemy - Lit",
+       "I Hope I Don't Wake Up - Trade Wind"
+      ]
+     },
+     {
+      "feature": 278,
+      "share": 0.083,
+      "tags": [
+       "hair metal",
+       "punk rock",
+       "punk"
+      ],
+      "emotion": [
+       "calm",
+       -0.049
+      ],
+      "lyrics_share": 0.09755126386880875,
+      "songs": [
+       "Guilt Parade - The Birthday Party",
+       "You're in Trouble - Ratt",
+       "Annihilate This Week - Black Flag"
+      ]
+     },
+     {
+      "feature": 865,
+      "share": 0.074,
+      "tags": [
+       "speed metal",
+       "thrash metal",
+       "black metal"
+      ],
+      "emotion": [
+       "love",
+       -0.059
+      ],
+      "lyrics_share": 0.9218580722808838,
+      "songs": [
+       "Satan's Boundaries Unchained - Ketzer",
+       "Metal Meltdown - Judas Priest",
+       "Devout Atrocity - Dying Fetus"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Moon Dog - Prefab Sprout",
+    "query_tags": [
+     "fip",
+     "mid",
+     "pop"
+    ],
+    "pick": "Only A Fool Would Say That - Steely Dan",
+    "pick_tags": [
+     "classic rock",
+     "fip",
+     "jazz rock",
+     "steely dan"
+    ],
+    "because": [
+     {
+      "feature": 173,
+      "share": 0.406,
+      "tags": [
+       "70s",
+       "90s",
+       "electronic"
+      ],
+      "emotion": [
+       "sad",
+       -0.031
+      ],
+      "lyrics_share": 0.9400923848152161,
+      "songs": [
+       "Challenge - Lolo Zoua\u00ef",
+       "In My Dreams 2015 - Kid Cudi",
+       "Keep Me There - Nicolas Jaar"
+      ]
+     },
+     {
+      "feature": 772,
+      "share": 0.363,
+      "tags": [
+       "folk",
+       "soul",
+       "indie rock"
+      ],
+      "emotion": [
+       "love",
+       0.023
+      ],
+      "lyrics_share": 0.9794518947601318,
+      "songs": [
+       "Suffocation - White Ring",
+       "Lucky Cloud - Arthur Russell",
+       "Trenchtown Rock - Sublime"
+      ]
+     },
+     {
+      "feature": 554,
+      "share": 0.14,
+      "tags": [
+       "celtic",
+       "new age",
+       "christmas"
+      ],
+      "emotion": [
+       "calm",
+       0.06
+      ],
+      "lyrics_share": 0.9034005403518677,
+      "songs": [
+       "The Mummers' Dance - Loreena McKennitt",
+       "Hickory Wind - The Byrds",
+       "It's So Nice (To See Old Friends) - Minnie Riperton"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Blackout - Scorpions",
+    "query_tags": [
+     "80s",
+     "classic rock",
+     "hard rock",
+     "heavy metal",
+     "rock"
+    ],
+    "pick": "Astro Zombies - Misfits",
+    "pick_tags": [
+     "horror punk",
+     "misfits",
+     "punk",
+     "punk rock"
+    ],
+    "because": [
+     {
+      "feature": 865,
+      "share": 0.631,
+      "tags": [
+       "speed metal",
+       "thrash metal",
+       "black metal"
+      ],
+      "emotion": [
+       "love",
+       -0.059
+      ],
+      "lyrics_share": 0.9218580722808838,
+      "songs": [
+       "Satan's Boundaries Unchained - Ketzer",
+       "Metal Meltdown - Judas Priest",
+       "Devout Atrocity - Dying Fetus"
+      ]
+     },
+     {
+      "feature": 278,
+      "share": 0.132,
+      "tags": [
+       "hair metal",
+       "punk rock",
+       "punk"
+      ],
+      "emotion": [
+       "calm",
+       -0.049
+      ],
+      "lyrics_share": 0.09755126386880875,
+      "songs": [
+       "Guilt Parade - The Birthday Party",
+       "You're in Trouble - Ratt",
+       "Annihilate This Week - Black Flag"
+      ]
+     },
+     {
+      "feature": 923,
+      "share": 0.098,
+      "tags": [
+       "instrumental",
+       "ambient",
+       "electronic"
+      ],
+      "emotion": [
+       "love",
+       -0.01
+      ],
+      "lyrics_share": 0.9861916899681091,
+      "songs": [
+       "Keep Me There - Nicolas Jaar",
+       "One of These Days - Pink Floyd",
+       "Planet of the Shapes - Orbital"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Lost In Space - Misfits",
+    "query_tags": [
+     "horror punk",
+     "punk rock"
+    ],
+    "pick": "The Only - Static-X",
+    "pick_tags": [
+     "industrial",
+     "industrial metal",
+     "metal",
+     "nu metal",
+     "rock"
+    ],
+    "because": [
+     {
+      "feature": 899,
+      "share": 0.462,
+      "tags": [
+       "melodic hardcore",
+       "pop punk",
+       "screamo"
+      ],
+      "emotion": [
+       "calm",
+       -0.061
+      ],
+      "lyrics_share": 0.12349358201026917,
+      "songs": [
+       "House of Cards - Madina Lake",
+       "Long Shot, Lost Cause - Post Season",
+       "Metalingus - Alter Bridge"
+      ]
+     },
+     {
+      "feature": 865,
+      "share": 0.237,
+      "tags": [
+       "speed metal",
+       "thrash metal",
+       "black metal"
+      ],
+      "emotion": [
+       "love",
+       -0.059
+      ],
+      "lyrics_share": 0.9218580722808838,
+      "songs": [
+       "Satan's Boundaries Unchained - Ketzer",
+       "Metal Meltdown - Judas Priest",
+       "Devout Atrocity - Dying Fetus"
+      ]
+     },
+     {
+      "feature": 457,
+      "share": 0.153,
+      "tags": [
+       "stoner metal",
+       "sludge",
+       "post-metal"
+      ],
+      "emotion": [
+       "calm",
+       -0.054
+      ],
+      "lyrics_share": 0.06276959925889969,
+      "songs": [
+       "Said And Done - Kylesa",
+       "Vastness and Sorrow - Wolves in the Throne Room",
+       "Left to Wander - Neurosis"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Murdrum - Liars",
+    "query_tags": [
+     "experimental",
+     "indie",
+     "indie rock",
+     "noise",
+     "noise rock",
+     "post-punk"
+    ],
+    "pick": "Conquest - The White Stripes",
+    "pick_tags": [
+     "alternative",
+     "alternative rock",
+     "garage rock",
+     "indie rock",
+     "rock"
+    ],
+    "because": [
+     {
+      "feature": 148,
+      "share": 0.317,
+      "tags": [
+       "psychedelic",
+       "80s",
+       "classic rock"
+      ],
+      "emotion": [
+       "love",
+       0.039
+      ],
+      "lyrics_share": 0.9766737818717957,
+      "songs": [
+       "When You Smile - The Flaming Lips",
+       "Na Na Na Na Naa - Kaiser Chiefs",
+       "Tortoise And The Hare - The Moody Blues"
+      ]
+     },
+     {
+      "feature": 570,
+      "share": 0.222,
+      "tags": [
+       "trap",
+       "rap",
+       "hip-hop"
+      ],
+      "emotion": [
+       "love",
+       -0.049
+      ],
+      "lyrics_share": 0.9501148462295532,
+      "songs": [
+       "Get Me Outta Here - Jet",
+       "SLINGSHOT - Lil Xan",
+       "Not Listening - Papa Roach"
+      ]
+     },
+     {
+      "feature": 865,
+      "share": 0.216,
+      "tags": [
+       "speed metal",
+       "thrash metal",
+       "black metal"
+      ],
+      "emotion": [
+       "love",
+       -0.059
+      ],
+      "lyrics_share": 0.9218580722808838,
+      "songs": [
+       "Satan's Boundaries Unchained - Ketzer",
+       "Metal Meltdown - Judas Priest",
+       "Devout Atrocity - Dying Fetus"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "song_null": {
+  "n_alive": 235,
+  "n_tags": 407,
+  "summary": {
+   "rank_after_top3": [
+    2107.86986986987,
+    1612.0
+   ],
+   "rank_after_random3": [
+    127.32682682682683,
+    3.0
+   ],
+   "rank_after_magnitude3": [
+    1588.038038038038,
+    1047.5
+   ],
+   "top3_share": [
+    0.8063889400617735,
+    0.8208373486995697
+   ],
+   "pick_jaccard": [
+    0.07107268912824467,
+    0.0
+   ],
+   "random_jaccard": [
+    0.03023976912865802,
+    0.0
+   ],
+   "lyrics_share_top3": [
+    0.7267550575342174,
+    0.6674393722787499
+   ],
+   "label_hit_top3": [
+    0.19322344322344326,
+    0.0
+   ],
+   "label_hit_random3": [
+    0.11309523809523808,
+    0.0
+   ]
+  },
+  "frac_pick_leaves_top1": {
+   "rank_after_top3": 1.0,
+   "rank_after_random3": 0.6786786786786787,
+   "rank_after_magnitude3": 0.997997997997998
+  },
+  "cases": [
+   {
+    "query": "Dreams - TV on the Radio",
+    "query_tags": [
+     "alternative",
+     "experimental",
+     "indie",
+     "indie rock"
+    ],
+    "pick": "Royd - Coma Alliance",
+    "pick_tags": [
+     "darkwave",
+     "gothic",
+     "industrial",
+     "synthpop"
+    ],
+    "because": [
+     {
+      "feature": 119,
+      "share": 0.302,
+      "tags": [
+       "brutal death metal",
+       "speed metal",
+       "thrash metal"
+      ],
+      "emotion": [
+       "love",
+       -0.063
+      ],
+      "lyrics_share": 0.9916260838508606,
+      "songs": [
+       "Satan's Boundaries Unchained - Ketzer",
+       "Crushing the Holy - Ketzer",
+       "Beast in Black - Beast in Black"
+      ]
+     },
+     {
+      "feature": 702,
+      "share": 0.225,
+      "tags": [
+       "post-punk",
+       "psychedelic",
+       "new wave"
+      ],
+      "emotion": [
+       "love",
+       -0.044
+      ],
+      "lyrics_share": 0.9881965517997742,
+      "songs": [
+       "Plaistow Flex Out - Squarepusher",
+       "Capers - The Birthday Party",
+       "Sleeptalker - TOPS"
+      ]
+     },
+     {
+      "feature": 19,
+      "share": 0.112,
+      "tags": [
+       "deep house",
+       "techno",
+       "house"
+      ],
+      "emotion": [
+       "love",
+       -0.036
+      ],
+      "lyrics_share": 0.01787547394633293,
+      "songs": [
+       "Synthicide - SSQ",
+       "CBM - Kelly Lee Owens",
+       "Time - Pachanga Boys"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Baby Let Me Take You (In My Arms) - Detroit Emeralds",
+    "query_tags": [
+     "1972",
+     "oldies",
+     "pop",
+     "soul"
+    ],
+    "pick": "He's So Shy - The Pointer Sisters",
+    "pick_tags": [
+     "80s",
+     "disco",
+     "female vocalists",
+     "pop",
+     "soul"
+    ],
+    "because": [
+     {
+      "feature": 558,
+      "share": 0.857,
+      "tags": [
+       "dance",
+       "rnb",
+       "pop"
+      ],
+      "emotion": [
+       "love",
+       0.077
+      ],
+      "lyrics_share": 0.9960724711418152,
+      "songs": [
+       "Hummer - Foals",
+       "Tender - Blur",
+       "Come on, Come On - Cheap Trick"
+      ]
+     },
+     {
+      "feature": 594,
+      "share": 0.071,
+      "tags": [
+       "soul",
+       "folk",
+       "indie rock"
+      ],
+      "emotion": [
+       "sad",
+       -0.021
+      ],
+      "lyrics_share": 0.9932383298873901,
+      "songs": [
+       "Suffocation - White Ring",
+       "Lucky Cloud - Arthur Russell",
+       "Trenchtown Rock - Sublime"
+      ]
+     },
+     {
+      "feature": 1002,
+      "share": 0.032,
+      "tags": [
+       "disco",
+       "funk",
+       "80s"
+      ],
+      "emotion": [
+       "sad",
+       -0.035
+      ],
+      "lyrics_share": 0.00631013372913003,
+      "songs": [
+       "casket - Geneva Jacuzzi",
+       "Try It Out - Gino Soccio",
+       "Don't Mess Up This Good Thing - Janet Jackson"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "It Only Hurts - Default",
+    "query_tags": [
+     "alternative",
+     "alternative rock",
+     "default",
+     "rock"
+    ],
+    "pick": "New Romantics - Hands Like Houses",
+    "pick_tags": [
+     "post-hardcore"
+    ],
+    "because": [
+     {
+      "feature": 148,
+      "share": 0.386,
+      "tags": [
+       "folk",
+       "singer-songwriter",
+       "indie"
+      ],
+      "emotion": [
+       "sad",
+       0.028
+      ],
+      "lyrics_share": 0.9932330846786499,
+      "songs": [
+       "When Last I Spoke to Carol - Morrissey",
+       "The Worst In You - Andy Shauf",
+       "The Black Dog Runs at Night - Angelo Badalamenti"
+      ]
+     },
+     {
+      "feature": 317,
+      "share": 0.344,
+      "tags": [
+       "emocore",
+       "post-hardcore",
+       "pop punk"
+      ],
+      "emotion": [
+       "calm",
+       -0.061
+      ],
+      "lyrics_share": 0.0030403845012187958,
+      "songs": [
+       "God, If You Are Above... - Falling in Reverse",
+       "Playing the Victim - The Story So Far",
+       "Rise of the Runaways - Crown the Empire"
+      ]
+     },
+     {
+      "feature": 594,
+      "share": 0.171,
+      "tags": [
+       "soul",
+       "folk",
+       "indie rock"
+      ],
+      "emotion": [
+       "sad",
+       -0.021
+      ],
+      "lyrics_share": 0.9932383298873901,
+      "songs": [
+       "Suffocation - White Ring",
+       "Lucky Cloud - Arthur Russell",
+       "Trenchtown Rock - Sublime"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Our Proof of Life - Dark Tranquillity",
+    "query_tags": [
+     "death metal",
+     "melodic death metal",
+     "metal"
+    ],
+    "pick": "Ironclad - Sleater-Kinney",
+    "pick_tags": [
+     "alternative rock",
+     "american",
+     "female vocalists",
+     "omg",
+     "riot grrrl",
+     "rock"
+    ],
+    "because": [
+     {
+      "feature": 1022,
+      "share": 0.658,
+      "tags": [
+       "acoustic",
+       "singer-songwriter",
+       "folk"
+      ],
+      "emotion": [
+       "calm",
+       0.026
+      ],
+      "lyrics_share": 0.0074008554220199585,
+      "songs": [
+       "Machine Gun Silhouette - Jack White",
+       "Mind's Mirrors - Meshuggah",
+       "Benfica - Panda Bear"
+      ]
+     },
+     {
+      "feature": 286,
+      "share": 0.133,
+      "tags": [
+       "black metal",
+       "doom metal",
+       "hardcore"
+      ],
+      "emotion": [
+       "love",
+       -0.021
+      ],
+      "lyrics_share": 0.014959127642214298,
+      "songs": [
+       "Two Year Plan - Such Gold",
+       "Dogwalk - Pity Sex",
+       "Intoxicated - Lacuna Coil"
+      ]
+     },
+     {
+      "feature": 1008,
+      "share": 0.105,
+      "tags": [
+       "hard rock",
+       "alternative rock",
+       "female vocalists"
+      ],
+      "emotion": [
+       "sad",
+       0.045
+      ],
+      "lyrics_share": 0.9951013922691345,
+      "songs": [
+       "All Alone Am I - Brenda Lee",
+       "I Hope I Don't Wake Up - Trade Wind",
+       "Million Miles From Home - Dune"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Intimidated - 2009 Remaster - Britney Spears",
+    "query_tags": [
+     "britney spears",
+     "dance",
+     "female vocalists",
+     "pop"
+    ],
+    "pick": "Only U - Ashanti",
+    "pick_tags": [
+     "ashanti",
+     "female vocalists",
+     "pop",
+     "rnb",
+     "sexy",
+     "soul"
+    ],
+    "because": [
+     {
+      "feature": 558,
+      "share": 0.782,
+      "tags": [
+       "dance",
+       "rnb",
+       "pop"
+      ],
+      "emotion": [
+       "love",
+       0.077
+      ],
+      "lyrics_share": 0.9960724711418152,
+      "songs": [
+       "Hummer - Foals",
+       "Tender - Blur",
+       "Come on, Come On - Cheap Trick"
+      ]
+     },
+     {
+      "feature": 639,
+      "share": 0.109,
+      "tags": [
+       "k-pop",
+       "dance",
+       "electronic"
+      ],
+      "emotion": [
+       "love",
+       0.03
+      ],
+      "lyrics_share": 0.9906107187271118,
+      "songs": [
+       "Na Na Na Na Naa - Kaiser Chiefs",
+       "When You Smile - The Flaming Lips",
+       "Tortoise And The Hare - The Moody Blues"
+      ]
+     },
+     {
+      "feature": 962,
+      "share": 0.051,
+      "tags": [
+       "rnb",
+       "soul",
+       "hip-hop"
+      ],
+      "emotion": [
+       "love",
+       0.051
+      ],
+      "lyrics_share": 0.01205073855817318,
+      "songs": [
+       "Use My Shoulder (2018) - JoJo",
+       "My Man - Qveen Herby",
+       "Ya Man Ain't Me - Chris Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Undress - Oscar and the Wolf",
+    "query_tags": [
+     "2014 single",
+     "2015 single",
+     "belgian",
+     "british",
+     "dream pop",
+     "indie",
+     "suziko-rockwerchter"
+    ],
+    "pick": "Perfect Lover - Britney Spears",
+    "pick_tags": [
+     "britney spears",
+     "dance",
+     "female vocalists",
+     "pop",
+     "sexy"
+    ],
+    "because": [
+     {
+      "feature": 558,
+      "share": 0.947,
+      "tags": [
+       "dance",
+       "rnb",
+       "pop"
+      ],
+      "emotion": [
+       "love",
+       0.077
+      ],
+      "lyrics_share": 0.9960724711418152,
+      "songs": [
+       "Hummer - Foals",
+       "Tender - Blur",
+       "Come on, Come On - Cheap Trick"
+      ]
+     },
+     {
+      "feature": 396,
+      "share": 0.031,
+      "tags": [
+       "electronic",
+       "british",
+       "dance"
+      ],
+      "emotion": [
+       "happy",
+       0.026
+      ],
+      "lyrics_share": 0.9954123497009277,
+      "songs": [
+       "Let's Dance - 1999 Remastered Version - David Bowie",
+       "Keep Me There - Nicolas Jaar",
+       "Morning Dessert (Intro) - Christina Aguilera"
+      ]
+     },
+     {
+      "feature": 1008,
+      "share": 0.014,
+      "tags": [
+       "hard rock",
+       "alternative rock",
+       "female vocalists"
+      ],
+      "emotion": [
+       "sad",
+       0.045
+      ],
+      "lyrics_share": 0.9951013922691345,
+      "songs": [
+       "All Alone Am I - Brenda Lee",
+       "I Hope I Don't Wake Up - Trade Wind",
+       "Million Miles From Home - Dune"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Blame - Gravity Kills",
+    "query_tags": [
+     "77davez-all-tracks",
+     "industrial",
+     "industrial metal",
+     "industrial rock"
+    ],
+    "pick": "In the Name of God - Rotting Christ",
+    "pick_tags": [
+     "best of 2019",
+     "black metal",
+     "dark metal",
+     "melodic black metal",
+     "top20 of 2019"
+    ],
+    "because": [
+     {
+      "feature": 119,
+      "share": 0.418,
+      "tags": [
+       "brutal death metal",
+       "speed metal",
+       "thrash metal"
+      ],
+      "emotion": [
+       "love",
+       -0.063
+      ],
+      "lyrics_share": 0.9916260838508606,
+      "songs": [
+       "Satan's Boundaries Unchained - Ketzer",
+       "Crushing the Holy - Ketzer",
+       "Beast in Black - Beast in Black"
+      ]
+     },
+     {
+      "feature": 693,
+      "share": 0.293,
+      "tags": [
+       "old school death metal",
+       "norwegian black metal",
+       "brutal death metal"
+      ],
+      "emotion": [
+       "love",
+       -0.057
+      ],
+      "lyrics_share": 0.0019468871178105474,
+      "songs": [
+       "Buried By Time and Dust - Mayhem",
+       "Injustice - Terrorizer",
+       "Icon - Bolt Thrower"
+      ]
+     },
+     {
+      "feature": 19,
+      "share": 0.119,
+      "tags": [
+       "deep house",
+       "techno",
+       "house"
+      ],
+      "emotion": [
+       "love",
+       -0.036
+      ],
+      "lyrics_share": 0.01787547394633293,
+      "songs": [
+       "Synthicide - SSQ",
+       "CBM - Kelly Lee Owens",
+       "Time - Pachanga Boys"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Poison Prince - Amy Macdonald",
+    "query_tags": [
+     "female vocalists",
+     "pop",
+     "rock",
+     "scottish",
+     "singer-songwriter"
+    ],
+    "pick": "Tough Love - Forth Wanderers",
+    "pick_tags": [
+     "emo",
+     "indie",
+     "indie rock",
+     "rock"
+    ],
+    "because": [
+     {
+      "feature": 396,
+      "share": 0.303,
+      "tags": [
+       "electronic",
+       "british",
+       "dance"
+      ],
+      "emotion": [
+       "happy",
+       0.026
+      ],
+      "lyrics_share": 0.9954123497009277,
+      "songs": [
+       "Let's Dance - 1999 Remastered Version - David Bowie",
+       "Keep Me There - Nicolas Jaar",
+       "Morning Dessert (Intro) - Christina Aguilera"
+      ]
+     },
+     {
+      "feature": 639,
+      "share": 0.166,
+      "tags": [
+       "k-pop",
+       "dance",
+       "electronic"
+      ],
+      "emotion": [
+       "love",
+       0.03
+      ],
+      "lyrics_share": 0.9906107187271118,
+      "songs": [
+       "Na Na Na Na Naa - Kaiser Chiefs",
+       "When You Smile - The Flaming Lips",
+       "Tortoise And The Hare - The Moody Blues"
+      ]
+     },
+     {
+      "feature": 897,
+      "share": 0.144,
+      "tags": [
+       "shoegaze",
+       "black metal",
+       "dream pop"
+      ],
+      "emotion": [
+       "calm",
+       -0.049
+      ],
+      "lyrics_share": 0.011906792409718037,
+      "songs": [
+       "I Am The Walrus - Live Glasgow Cathouse, June '94 - Oasis",
+       "Hunting Eyes - Sargeist",
+       "To Be Remembered - Cult of Luna"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Regarding the Walmart Parking Lot on 88th Street - dad thighs",
+    "query_tags": [
+     "emo"
+    ],
+    "pick": "Home - Numenorean",
+    "pick_tags": [
+     "metal",
+     "post-black metal"
+    ],
+    "because": [
+     {
+      "feature": 1008,
+      "share": 0.499,
+      "tags": [
+       "hard rock",
+       "alternative rock",
+       "female vocalists"
+      ],
+      "emotion": [
+       "sad",
+       0.045
+      ],
+      "lyrics_share": 0.9951013922691345,
+      "songs": [
+       "All Alone Am I - Brenda Lee",
+       "I Hope I Don't Wake Up - Trade Wind",
+       "Million Miles From Home - Dune"
+      ]
+     },
+     {
+      "feature": 897,
+      "share": 0.275,
+      "tags": [
+       "shoegaze",
+       "black metal",
+       "dream pop"
+      ],
+      "emotion": [
+       "calm",
+       -0.049
+      ],
+      "lyrics_share": 0.011906792409718037,
+      "songs": [
+       "I Am The Walrus - Live Glasgow Cathouse, June '94 - Oasis",
+       "Hunting Eyes - Sargeist",
+       "To Be Remembered - Cult of Luna"
+      ]
+     },
+     {
+      "feature": 133,
+      "share": 0.154,
+      "tags": [
+       "noise",
+       "sludge",
+       "doom metal"
+      ],
+      "emotion": [
+       "dark",
+       0.064
+      ],
+      "lyrics_share": 0.025822918862104416,
+      "songs": [
+       "Cursed Realms (Of the Winterdemons) - Sunn O)))",
+       "Wrong Bag - Health",
+       "Surrogate - The Dillinger Escape Plan"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Bullfight - A Day to Remember",
+    "query_tags": [
+     "a day to remember",
+     "english lyrics",
+     "male vocalist",
+     "post-hardcore"
+    ],
+    "pick": "Thank You for the Venom - My Chemical Romance",
+    "pick_tags": [
+     "alternative",
+     "emo",
+     "my chemical romance",
+     "punk",
+     "punk rock",
+     "rock"
+    ],
+    "because": [
+     {
+      "feature": 317,
+      "share": 0.725,
+      "tags": [
+       "emocore",
+       "post-hardcore",
+       "pop punk"
+      ],
+      "emotion": [
+       "calm",
+       -0.061
+      ],
+      "lyrics_share": 0.0030403845012187958,
+      "songs": [
+       "God, If You Are Above... - Falling in Reverse",
+       "Playing the Victim - The Story So Far",
+       "Rise of the Runaways - Crown the Empire"
+      ]
+     },
+     {
+      "feature": 1008,
+      "share": 0.079,
+      "tags": [
+       "hard rock",
+       "alternative rock",
+       "female vocalists"
+      ],
+      "emotion": [
+       "sad",
+       0.045
+      ],
+      "lyrics_share": 0.9951013922691345,
+      "songs": [
+       "All Alone Am I - Brenda Lee",
+       "I Hope I Don't Wake Up - Trade Wind",
+       "Million Miles From Home - Dune"
+      ]
+     },
+     {
+      "feature": 148,
+      "share": 0.044,
+      "tags": [
+       "folk",
+       "singer-songwriter",
+       "indie"
+      ],
+      "emotion": [
+       "sad",
+       0.028
+      ],
+      "lyrics_share": 0.9932330846786499,
+      "songs": [
+       "When Last I Spoke to Carol - Morrissey",
+       "The Worst In You - Andy Shauf",
+       "The Black Dog Runs at Night - Angelo Badalamenti"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Advice & Vices - Chelsea Wolfe",
+    "query_tags": [
+     "alternative",
+     "experimental",
+     "folk",
+     "indie"
+    ],
+    "pick": "In Love With The Dead Man - Bokka",
+    "pick_tags": [
+     "2018 single",
+     "downtempo",
+     "electronic",
+     "polish"
+    ],
+    "because": [
+     {
+      "feature": 183,
+      "share": 0.631,
+      "tags": [
+       "instrumental",
+       "ambient",
+       "electronic"
+      ],
+      "emotion": [
+       "dark",
+       0.01
+      ],
+      "lyrics_share": 0.9968786835670471,
+      "songs": [
+       "Keep Me There - Nicolas Jaar",
+       "One of These Days - Pink Floyd",
+       "Planet of the Shapes - Orbital"
+      ]
+     },
+     {
+      "feature": 1008,
+      "share": 0.216,
+      "tags": [
+       "hard rock",
+       "alternative rock",
+       "female vocalists"
+      ],
+      "emotion": [
+       "sad",
+       0.045
+      ],
+      "lyrics_share": 0.9951013922691345,
+      "songs": [
+       "All Alone Am I - Brenda Lee",
+       "I Hope I Don't Wake Up - Trade Wind",
+       "Million Miles From Home - Dune"
+      ]
+     },
+     {
+      "feature": 847,
+      "share": 0.052,
+      "tags": [
+       "acoustic",
+       "folk",
+       "singer-songwriter"
+      ],
+      "emotion": [
+       "sad",
+       0.069
+      ],
+      "lyrics_share": 0.9953864812850952,
+      "songs": [
+       "Never Dreamed You'd Leave In Summer - Joan Baez",
+       "Nothing Takes the Place of You - Joss Stone",
+       "On My Own - Glee Cast"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Another Life - GusGus",
+    "query_tags": [
+     "electronic",
+     "house",
+     "icelandic",
+     "play"
+    ],
+    "pick": "Home - Vicetone",
+    "pick_tags": [
+     "dance",
+     "electronic",
+     "house",
+     "progressive house"
+    ],
+    "because": [
+     {
+      "feature": 160,
+      "share": 0.42,
+      "tags": [
+       "christmas",
+       "jazz",
+       "folk"
+      ],
+      "emotion": [
+       "calm",
+       0.061
+      ],
+      "lyrics_share": 0.9953410029411316,
+      "songs": [
+       "It's So Nice (To See Old Friends) - Minnie Riperton",
+       "Apple Orchard - Beach House",
+       "Hickory Wind - The Byrds"
+      ]
+     },
+     {
+      "feature": 498,
+      "share": 0.267,
+      "tags": [
+       "techno",
+       "trance",
+       "eurodance"
+      ],
+      "emotion": [
+       "energetic",
+       0.071
+      ],
+      "lyrics_share": 0.00991745200008154,
+      "songs": [
+       "Reagan's Skeleton - Yeasayer",
+       "Secret - Radio Edit - Absolom",
+       "Cold Heart - Dusky"
+      ]
+     },
+     {
+      "feature": 847,
+      "share": 0.152,
+      "tags": [
+       "acoustic",
+       "folk",
+       "singer-songwriter"
+      ],
+      "emotion": [
+       "sad",
+       0.069
+      ],
+      "lyrics_share": 0.9953864812850952,
+      "songs": [
+       "Never Dreamed You'd Leave In Summer - Joan Baez",
+       "Nothing Takes the Place of You - Joss Stone",
+       "On My Own - Glee Cast"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "genre_null": {
+  "n_alive": 231,
+  "n_tags": 407,
+  "summary": {
+   "rank_after_top3": [
+    1878.5205205205204,
+    1465.5
+   ],
+   "rank_after_random3": [
+    105.78078078078079,
+    3.0
+   ],
+   "rank_after_magnitude3": [
+    1407.11011011011,
+    906.5
+   ],
+   "top3_share": [
+    0.8000616413038653,
+    0.8125133216381073
+   ],
+   "pick_jaccard": [
+    0.07252320863431976,
+    0.0
+   ],
+   "random_jaccard": [
+    0.03285966341521897,
+    0.0
+   ],
+   "label_hit_top3": [
+    0.17652212001752077,
+    0.0
+   ],
+   "label_hit_random3": [
+    0.11782742006132281,
+    0.0
+   ],
+   "lyrics_share_top3": [
+    0.8039457733664583,
+    0.9608301520347595
+   ]
+  },
+  "frac_pick_leaves_top1": {
+   "rank_after_top3": 1.0,
+   "rank_after_random3": 0.6906906906906907,
+   "rank_after_magnitude3": 0.9954954954954955
+  },
+  "cases": [
+   {
+    "query": "Stop Me If You Think You've Heard This One Before - The Smiths",
+    "query_tags": [
+     "80s",
+     "alternative",
+     "british",
+     "indie",
+     "new wave",
+     "the smiths"
+    ],
+    "pick": "She - Suede",
+    "pick_tags": [
+     "british",
+     "britpop",
+     "indie",
+     "rock"
+    ],
+    "because": [
+     {
+      "feature": 994,
+      "share": 0.268,
+      "tags": [
+       "nu metal",
+       "rap",
+       "hip-hop"
+      ],
+      "emotion": [
+       "love",
+       -0.045
+      ],
+      "lyrics_share": 0.9752824306488037,
+      "songs": [
+       "Parking Lot (Skit) - Eminem",
+       "Get Like - Nosaj Thing",
+       "The Kiss (Skit) - Eminem"
+      ]
+     },
+     {
+      "feature": 953,
+      "share": 0.219,
+      "tags": [
+       "shoegaze",
+       "post-punk",
+       "psychedelic"
+      ],
+      "emotion": [
+       "love",
+       -0.048
+      ],
+      "lyrics_share": 0.9900544285774231,
+      "songs": [
+       "36 - System of a Down",
+       "I'm Still a Man (Lord Have Mercy) - Willie West",
+       "Super Stupid - Funkadelic"
+      ]
+     },
+     {
+      "feature": 865,
+      "share": 0.154,
+      "tags": [
+       "ambient",
+       "electronic",
+       "indie rock"
+      ],
+      "emotion": [
+       "dark",
+       0.011
+      ],
+      "lyrics_share": 0.9954809546470642,
+      "songs": [
+       "Keep Me There - Nicolas Jaar",
+       "One of These Days - Pink Floyd",
+       "Planet of the Shapes - Orbital"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Watch the Tapes - LCD Soundsystem",
+    "query_tags": [
+     "electronic",
+     "poptron"
+    ],
+    "pick": "I Wish - Skee-Lo",
+    "pick_tags": [
+     "90s",
+     "hip hop",
+     "hip-hop",
+     "old school",
+     "rap"
+    ],
+    "because": [
+     {
+      "feature": 374,
+      "share": 0.289,
+      "tags": [
+       "disco",
+       "soundtrack",
+       "dance"
+      ],
+      "emotion": [
+       "happy",
+       0.049
+      ],
+      "lyrics_share": 0.9852460026741028,
+      "songs": [
+       "Red Balloon - Never Shout Never",
+       "Magical Mystery Tour - The Beatles",
+       "Good Times - Chic"
+      ]
+     },
+     {
+      "feature": 530,
+      "share": 0.222,
+      "tags": [
+       "folk",
+       "singer-songwriter",
+       "soul"
+      ],
+      "emotion": [
+       "love",
+       0.024
+      ],
+      "lyrics_share": 0.9905937314033508,
+      "songs": [
+       "Suffocation - White Ring",
+       "Lucky Cloud - Arthur Russell",
+       "Dirty Hands - Black Lips"
+      ]
+     },
+     {
+      "feature": 714,
+      "share": 0.135,
+      "tags": [
+       "pop punk",
+       "punk",
+       "punk rock"
+      ],
+      "emotion": [
+       "happy",
+       0.028
+      ],
+      "lyrics_share": 0.9522565007209778,
+      "songs": [
+       "Hard To Be Myself - Fickle Friends",
+       "Party Talk - Craft Spells",
+       "Making Out - No Doubt"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Swervo - G Herbo",
+    "query_tags": [
+     "drill",
+     "hip-hop"
+    ],
+    "pick": "can't leave without it - 21 Savage",
+    "pick_tags": [
+     "21 savage",
+     "gunna",
+     "hip-hop",
+     "lil baby",
+     "rap"
+    ],
+    "because": [
+     {
+      "feature": 407,
+      "share": 0.299,
+      "tags": [
+       "trap",
+       "gangsta rap",
+       "cloud rap"
+      ],
+      "emotion": [
+       "love",
+       -0.026
+      ],
+      "lyrics_share": 0.6804004907608032,
+      "songs": [
+       "Up-Top Baby - YBN Nahmir",
+       "Out My Way - Juice WRLD",
+       "Cloned Existence - UnoTheActivist"
+      ]
+     },
+     {
+      "feature": 951,
+      "share": 0.241,
+      "tags": [
+       "trap",
+       "cloud rap",
+       "rap"
+      ],
+      "emotion": [
+       "love",
+       -0.018
+      ],
+      "lyrics_share": 0.15880075097084045,
+      "songs": [
+       "GORGEOUS - ThouxanBanFauni",
+       "Nu Uh - Lil Pump",
+       "Call Casting - Migos"
+      ]
+     },
+     {
+      "feature": 564,
+      "share": 0.151,
+      "tags": [
+       "brutal death metal",
+       "grindcore",
+       "thrash metal"
+      ],
+      "emotion": [
+       "love",
+       -0.065
+      ],
+      "lyrics_share": 0.9661545157432556,
+      "songs": [
+       "Satan's Boundaries Unchained - Ketzer",
+       "I Dark Lord - Venom",
+       "Ignition - Trivium"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Nobody Wins - The Veronicas",
+    "query_tags": [
+     "australian",
+     "female vocalists",
+     "pop",
+     "pop rock",
+     "rock",
+     "the veronicas"
+    ],
+    "pick": "M.A.H. - U.S. Girls",
+    "pick_tags": [
+     "alternative dance",
+     "art pop",
+     "be-my-baby drum",
+     "experimental",
+     "noise",
+     "psychedelic",
+     "psychedelic pop"
+    ],
+    "because": [
+     {
+      "feature": 1008,
+      "share": 0.571,
+      "tags": [
+       "hard rock",
+       "female vocalists",
+       "alternative rock"
+      ],
+      "emotion": [
+       "sad",
+       0.039
+      ],
+      "lyrics_share": 0.9968153238296509,
+      "songs": [
+       "All Alone Am I - Brenda Lee",
+       "My Own Worst Enemy - Lit",
+       "Million Miles From Home - Dune"
+      ]
+     },
+     {
+      "feature": 530,
+      "share": 0.144,
+      "tags": [
+       "folk",
+       "singer-songwriter",
+       "soul"
+      ],
+      "emotion": [
+       "love",
+       0.024
+      ],
+      "lyrics_share": 0.9905937314033508,
+      "songs": [
+       "Suffocation - White Ring",
+       "Lucky Cloud - Arthur Russell",
+       "Dirty Hands - Black Lips"
+      ]
+     },
+     {
+      "feature": 831,
+      "share": 0.078,
+      "tags": [
+       "emo",
+       "punk",
+       "indie pop"
+      ],
+      "emotion": [
+       "sad",
+       0.039
+      ],
+      "lyrics_share": 0.9910544157028198,
+      "songs": [
+       "Cry - Kelly Clarkson",
+       "I Love You so Much It Hurts - Patsy Cline",
+       "Forever Dumb - Surf Curse"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "No Other Love - Ronnie Hilton",
+    "query_tags": [
+     "50s",
+     "easy listening",
+     "male vocalists",
+     "pop"
+    ],
+    "pick": "Someone in the Dark - Michael Jackson",
+    "pick_tags": [
+     "80s",
+     "michael jackson",
+     "pop",
+     "soul"
+    ],
+    "because": [
+     {
+      "feature": 661,
+      "share": 0.536,
+      "tags": [
+       "classic rock",
+       "singer-songwriter",
+       "folk"
+      ],
+      "emotion": [
+       "love",
+       0.064
+      ],
+      "lyrics_share": 0.9842987656593323,
+      "songs": [
+       "Lay Down - Touch Sensitive",
+       "Apple Orchard - Beach House",
+       "A Time For Us - Joe Pass"
+      ]
+     },
+     {
+      "feature": 120,
+      "share": 0.243,
+      "tags": [
+       "indie folk",
+       "piano",
+       "singer-songwriter"
+      ],
+      "emotion": [
+       "sad",
+       0.094
+      ],
+      "lyrics_share": 0.019094044342637062,
+      "songs": [
+       "Joke or a Lie - Sharon Van Etten",
+       "To Find You - Sing Street",
+       "Smaointe - Enya"
+      ]
+     },
+     {
+      "feature": 160,
+      "share": 0.123,
+      "tags": [
+       "celtic",
+       "new age",
+       "christmas"
+      ],
+      "emotion": [
+       "calm",
+       0.046
+      ],
+      "lyrics_share": 0.9940745830535889,
+      "songs": [
+       "Ring Them Bells - Bob Dylan",
+       "The Mummers' Dance - Loreena McKennitt",
+       "Song for Athene - John Tavener"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Dress Up in You - Belle and Sebastian",
+    "query_tags": [
+     "alternative",
+     "indie",
+     "indie pop",
+     "twee"
+    ],
+    "pick": "Lex Talionis - Rotting Christ",
+    "pick_tags": [
+     "black metal",
+     "dark metal",
+     "melodic black metal"
+    ],
+    "because": [
+     {
+      "feature": 778,
+      "share": 0.29,
+      "tags": [
+       "shoegaze",
+       "death metal",
+       "hardcore"
+      ],
+      "emotion": [
+       "love",
+       -0.027
+      ],
+      "lyrics_share": 0.013522992841899395,
+      "songs": [
+       "My Fears Have Become Phobias - As Blood Runs Black",
+       "The Day Seattle Died - Cold",
+       "Hospitality - Funeral for a Friend"
+      ]
+     },
+     {
+      "feature": 31,
+      "share": 0.234,
+      "tags": [
+       "70s",
+       "singer-songwriter",
+       "folk"
+      ],
+      "emotion": [
+       "calm",
+       0.024
+      ],
+      "lyrics_share": 0.0149776516482234,
+      "songs": [
+       "Benfica - Panda Bear",
+       "Machine Gun Silhouette - Jack White",
+       "Bye Bye (One Night Kind) - Sunrise Avenue"
+      ]
+     },
+     {
+      "feature": 545,
+      "share": 0.163,
+      "tags": [
+       "shoegaze",
+       "dream pop",
+       "punk rock"
+      ],
+      "emotion": [
+       "calm",
+       -0.033
+      ],
+      "lyrics_share": 0.020805729553103447,
+      "songs": [
+       "The Prison of Mirrors - Xasthur",
+       "Burial Society - Have a Nice Life",
+       "One by One All Day - The Shins"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Holy Ground - Taylor Swift",
+    "query_tags": [
+     "country",
+     "female vocalists",
+     "pop",
+     "taylor swift"
+    ],
+    "pick": "Serenity - Toby Hitchcock",
+    "pick_tags": [
+     "aor",
+     "hard rock",
+     "melodic rock"
+    ],
+    "because": [
+     {
+      "feature": 530,
+      "share": 0.506,
+      "tags": [
+       "folk",
+       "singer-songwriter",
+       "soul"
+      ],
+      "emotion": [
+       "love",
+       0.024
+      ],
+      "lyrics_share": 0.9905937314033508,
+      "songs": [
+       "Suffocation - White Ring",
+       "Lucky Cloud - Arthur Russell",
+       "Dirty Hands - Black Lips"
+      ]
+     },
+     {
+      "feature": 661,
+      "share": 0.234,
+      "tags": [
+       "classic rock",
+       "singer-songwriter",
+       "folk"
+      ],
+      "emotion": [
+       "love",
+       0.064
+      ],
+      "lyrics_share": 0.9842987656593323,
+      "songs": [
+       "Lay Down - Touch Sensitive",
+       "Apple Orchard - Beach House",
+       "A Time For Us - Joe Pass"
+      ]
+     },
+     {
+      "feature": 673,
+      "share": 0.148,
+      "tags": [
+       "dance",
+       "rnb",
+       "pop"
+      ],
+      "emotion": [
+       "love",
+       0.079
+      ],
+      "lyrics_share": 0.971275806427002,
+      "songs": [
+       "Hummer - Foals",
+       "Tender - Blur",
+       "Stop Your Crying - Spiritualized"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Saviers Road - Anderson .Paak",
+    "query_tags": [
+     "anderson paak",
+     "gilles peterson",
+     "hip hop",
+     "rap"
+    ],
+    "pick": "One Love - Nas",
+    "pick_tags": [
+     "90s",
+     "classic",
+     "hip hop",
+     "hip-hop",
+     "nas",
+     "rap"
+    ],
+    "because": [
+     {
+      "feature": 901,
+      "share": 0.539,
+      "tags": [
+       "eminem",
+       "underground hip-hop",
+       "gangsta rap"
+      ],
+      "emotion": [
+       "love",
+       -0.021
+      ],
+      "lyrics_share": 0.13009679317474365,
+      "songs": [
+       "Brick or Bat - Ocean Wisdom",
+       "Gremlins - Danny Brown",
+       "Hell On Earth (Front Lines) - Mobb Deep"
+      ]
+     },
+     {
+      "feature": 407,
+      "share": 0.096,
+      "tags": [
+       "trap",
+       "gangsta rap",
+       "cloud rap"
+      ],
+      "emotion": [
+       "love",
+       -0.026
+      ],
+      "lyrics_share": 0.6804004907608032,
+      "songs": [
+       "Up-Top Baby - YBN Nahmir",
+       "Out My Way - Juice WRLD",
+       "Cloned Existence - UnoTheActivist"
+      ]
+     },
+     {
+      "feature": 1008,
+      "share": 0.082,
+      "tags": [
+       "hard rock",
+       "female vocalists",
+       "alternative rock"
+      ],
+      "emotion": [
+       "sad",
+       0.039
+      ],
+      "lyrics_share": 0.9968153238296509,
+      "songs": [
+       "All Alone Am I - Brenda Lee",
+       "My Own Worst Enemy - Lit",
+       "Million Miles From Home - Dune"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Rainbow Connections - Garfunkel and Oates",
+    "query_tags": [
+     "acoustic",
+     "comedy",
+     "female vocalist",
+     "female vocalists",
+     "folk",
+     "indie"
+    ],
+    "pick": "Someone in the Dark - Michael Jackson",
+    "pick_tags": [
+     "80s",
+     "michael jackson",
+     "pop",
+     "soul"
+    ],
+    "because": [
+     {
+      "feature": 661,
+      "share": 0.689,
+      "tags": [
+       "classic rock",
+       "singer-songwriter",
+       "folk"
+      ],
+      "emotion": [
+       "love",
+       0.064
+      ],
+      "lyrics_share": 0.9842987656593323,
+      "songs": [
+       "Lay Down - Touch Sensitive",
+       "Apple Orchard - Beach House",
+       "A Time For Us - Joe Pass"
+      ]
+     },
+     {
+      "feature": 120,
+      "share": 0.162,
+      "tags": [
+       "indie folk",
+       "piano",
+       "singer-songwriter"
+      ],
+      "emotion": [
+       "sad",
+       0.094
+      ],
+      "lyrics_share": 0.019094044342637062,
+      "songs": [
+       "Joke or a Lie - Sharon Van Etten",
+       "To Find You - Sing Street",
+       "Smaointe - Enya"
+      ]
+     },
+     {
+      "feature": 160,
+      "share": 0.052,
+      "tags": [
+       "celtic",
+       "new age",
+       "christmas"
+      ],
+      "emotion": [
+       "calm",
+       0.046
+      ],
+      "lyrics_share": 0.9940745830535889,
+      "songs": [
+       "Ring Them Bells - Bob Dylan",
+       "The Mummers' Dance - Loreena McKennitt",
+       "Song for Athene - John Tavener"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "Dry Ice - Green Day",
+    "query_tags": [
+     "green day",
+     "punk",
+     "punk rock",
+     "rock"
+    ],
+    "pick": "My Love - Westlife",
+    "pick_tags": [
+     "boybands",
+     "irish",
+     "pop",
+     "westlife"
+    ],
+    "because": [
+     {
+      "feature": 661,
+      "share": 0.52,
+      "tags": [
+       "classic rock",
+       "singer-songwriter",
+       "folk"
+      ],
+      "emotion": [
+       "love",
+       0.064
+      ],
+      "lyrics_share": 0.9842987656593323,
+      "songs": [
+       "Lay Down - Touch Sensitive",
+       "Apple Orchard - Beach House",
+       "A Time For Us - Joe Pass"
+      ]
+     },
+     {
+      "feature": 530,
+      "share": 0.291,
+      "tags": [
+       "folk",
+       "singer-songwriter",
+       "soul"
+      ],
+      "emotion": [
+       "love",
+       0.024
+      ],
+      "lyrics_share": 0.9905937314033508,
+      "songs": [
+       "Suffocation - White Ring",
+       "Lucky Cloud - Arthur Russell",
+       "Dirty Hands - Black Lips"
+      ]
+     },
+     {
+      "feature": 459,
+      "share": 0.075,
+      "tags": [
+       "motown",
+       "oldies",
+       "love"
+      ],
+      "emotion": [
+       "love",
+       0.131
+      ],
+      "lyrics_share": 0.9041171073913574,
+      "songs": [
+       "I Love You Because - Elvis Presley",
+       "Thank You Girl - The Beatles",
+       "Thank You For Loving Me - Bon Jovi"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "i think you're really cool - Guardin",
+    "query_tags": [
+     "emo trap",
+     "lo-fi"
+    ],
+    "pick": "The Socialites - Dirty Projectors",
+    "pick_tags": [
+     "experimental",
+     "indie",
+     "indie rock",
+     "rock"
+    ],
+    "because": [
+     {
+      "feature": 714,
+      "share": 0.223,
+      "tags": [
+       "pop punk",
+       "punk",
+       "punk rock"
+      ],
+      "emotion": [
+       "happy",
+       0.028
+      ],
+      "lyrics_share": 0.9522565007209778,
+      "songs": [
+       "Hard To Be Myself - Fickle Friends",
+       "Party Talk - Craft Spells",
+       "Making Out - No Doubt"
+      ]
+     },
+     {
+      "feature": 31,
+      "share": 0.191,
+      "tags": [
+       "70s",
+       "singer-songwriter",
+       "folk"
+      ],
+      "emotion": [
+       "calm",
+       0.024
+      ],
+      "lyrics_share": 0.0149776516482234,
+      "songs": [
+       "Benfica - Panda Bear",
+       "Machine Gun Silhouette - Jack White",
+       "Bye Bye (One Night Kind) - Sunrise Avenue"
+      ]
+     },
+     {
+      "feature": 362,
+      "share": 0.131,
+      "tags": [
+       "dance",
+       "electronic",
+       "indie"
+      ],
+      "emotion": [
+       "love",
+       0.035
+      ],
+      "lyrics_share": 0.9819934368133545,
+      "songs": [
+       "When You Smile - The Flaming Lips",
+       "Na Na Na Na Naa - Kaiser Chiefs",
+       "Tortoise And The Hare - The Moody Blues"
+      ]
+     }
+    ]
+   },
+   {
+    "query": "I'm So Excited - The Pointer Sisters",
+    "query_tags": [
+     "80s",
+     "dance",
+     "disco",
+     "pop"
+    ],
+    "pick": "Take Me - Donna Summer",
+    "pick_tags": [
+     "70s",
+     "disco",
+     "female vocalists",
+     "pop",
+     "sexy"
+    ],
+    "because": [
+     {
+      "feature": 673,
+      "share": 0.912,
+      "tags": [
+       "dance",
+       "rnb",
+       "pop"
+      ],
+      "emotion": [
+       "love",
+       0.079
+      ],
+      "lyrics_share": 0.971275806427002,
+      "songs": [
+       "Hummer - Foals",
+       "Tender - Blur",
+       "Stop Your Crying - Spiritualized"
+      ]
+     },
+     {
+      "feature": 865,
+      "share": 0.068,
+      "tags": [
+       "ambient",
+       "electronic",
+       "indie rock"
+      ],
+      "emotion": [
+       "dark",
+       0.011
+      ],
+      "lyrics_share": 0.9954809546470642,
+      "songs": [
+       "Keep Me There - Nicolas Jaar",
+       "One of These Days - Pink Floyd",
+       "Planet of the Shapes - Orbital"
+      ]
+     },
+     {
+      "feature": 662,
+      "share": 0.011,
+      "tags": [
+       "disco",
+       "motown",
+       "funk"
+      ],
+      "emotion": [
+       "sad",
+       -0.031
+      ],
+      "lyrics_share": 0.15857253968715668,
+      "songs": [
+       "My Old Piano - Diana Ross",
+       "I Can Make It Better - The Whispers",
+       "Good Times - Chic"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "raw_embedding_pick_jaccard": 0.08638902070152069
+}
