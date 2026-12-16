@@ -1,0 +1,266 @@
+{
+ "cc_F256": {
+  "threshold_null_p99": 0.1759749814867973,
+  "n_selected_real": 1,
+  "n_selected_null": 3,
+  "n_alive_real": 256,
+  "cross_fvu_real": [
+   1.0156444311141968,
+   1.0335537195205688
+  ],
+  "cross_fvu_null": [
+   1.019436240196228,
+   1.027688980102539
+  ],
+  "top_agreement_real": [
+   0.13899999856948853,
+   0.13899999856948853,
+   0.14399999380111694,
+   0.14900000393390656,
+   0.19200000166893005
+  ],
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.1474192833149506,
+   "lyrics_half_energy": 0.07284354733130573,
+   "audio_half_valence": 0.33491648563613335,
+   "audio_half_energy": 0.0974077831412197
+  },
+  "per_side_label_r_same_sign_frac_energy": 1.0,
+  "top_features": [
+   {
+    "feature": 234,
+    "agree": 0.19240175187587738,
+    "r_valence": -0.2178232821783955,
+    "r_energy": -0.1108591916741626,
+    "top_songs": [
+     "Can't You See - Women",
+     "Funeralium - Funeralium",
+     "Guggenheim Wax Museum - Have a Nice Life",
+     "Burial Society - Have a Nice Life",
+     "Samsara - Parkway Drive",
+     "Birth and Death of the Pillars of Creation - Agalloch"
+    ]
+   }
+  ]
+ },
+ "cc_drop_F256": {
+  "threshold_null_p99": 0.3490903049707415,
+  "n_selected_real": 2,
+  "n_selected_null": 3,
+  "n_alive_real": 237,
+  "cross_fvu_real": [
+   0.9778366684913635,
+   0.9430968761444092
+  ],
+  "cross_fvu_null": [
+   0.9840510487556458,
+   0.9781317114830017
+  ],
+  "top_agreement_real": [
+   0.30399999022483826,
+   0.3109999895095825,
+   0.3400000035762787,
+   0.36800000071525574,
+   0.4129999876022339
+  ],
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.20887208464153298,
+   "lyrics_half_energy": 0.25847283645100655,
+   "audio_half_valence": 0.06276665063815842,
+   "audio_half_energy": 0.608564176368497
+  },
+  "per_side_label_r_same_sign_frac_energy": 1.0,
+  "top_features": [
+   {
+    "feature": 87,
+    "agree": 0.4130059480667114,
+    "r_valence": -0.2190660791929255,
+    "r_energy": 0.3068449115199826,
+    "top_songs": [
+     "Sins of Omission - Testament",
+     "Curse You All Men - Emperor",
+     "Dedicated - Parkway Drive",
+     "Villainy Thrives - Trivium",
+     "Beyond Oblivion - Trivium",
+     "Sleep is for the Dead - Enterprise Earth"
+    ]
+   },
+   {
+    "feature": 114,
+    "agree": 0.3683663606643677,
+    "r_valence": -0.21105957027312913,
+    "r_energy": 0.22390655413528765,
+    "top_songs": [
+     "Immortally Condemned - Suffocation",
+     "Thou Shalt Not Speak His Name (The Scythe Of Cosmic Chaos) - Sulphur Aeon",
+     "Lord of Terror - Tsjuder",
+     "Breeding the Spawn - Suffocation",
+     "Lest We Forget - Bolt Thrower",
+     "Trifixion - Deicide"
+    ]
+   }
+  ]
+ },
+ "cc_F1024": {
+  "threshold_null_p99": 0.1469117976725102,
+  "n_selected_real": 4,
+  "n_selected_null": 11,
+  "n_alive_real": 1008,
+  "cross_fvu_real": [
+   1.0092620849609375,
+   1.0156681537628174
+  ],
+  "cross_fvu_null": [
+   1.018966794013977,
+   1.0224767923355103
+  ],
+  "top_agreement_real": [
+   0.1459999978542328,
+   0.14900000393390656,
+   0.1599999964237213,
+   0.17900000512599945,
+   0.20800000429153442
+  ],
+  "spotify_valence": {
+   "selected": 0.1535139048999731,
+   "random_same_size": 0.09687092193535615
+  },
+  "spotify_energy": {
+   "selected": 0.2332788052762591,
+   "random_same_size": 0.14487818246641498
+  },
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.11662617969436097,
+   "lyrics_half_energy": 0.12389047460441588,
+   "audio_half_valence": 0.08993765967891655,
+   "audio_half_energy": 0.3682328478401927
+  },
+  "per_side_label_r_same_sign_frac_energy": 1.0,
+  "top_features": [
+   {
+    "feature": 50,
+    "agree": 0.20789481699466705,
+    "r_valence": -0.10912932752318433,
+    "r_energy": 0.13403275770301554,
+    "top_songs": [
+     "Godkill - Deicide",
+     "Immolation - Thy Art Is Murder",
+     "A Thunderous Consequence - Immolation",
+     "Thou Begone - Deicide",
+     "In The Minds of Evil - Deicide",
+     "Make Them Suffer - Cannibal Corpse"
+    ]
+   },
+   {
+    "feature": 377,
+    "agree": 0.17894496023654938,
+    "r_valence": -0.12686793632622798,
+    "r_energy": 0.19395968347306644,
+    "top_songs": [
+     "Stengah - Meshuggah",
+     "Holy Hell - Architects",
+     "Born In Dissonance - Meshuggah",
+     "Do Not Look Down - Meshuggah",
+     "I Am Oblivion - Bleed from Within",
+     "Closed Eye Visuals - Meshuggah"
+    ]
+   },
+   {
+    "feature": 803,
+    "agree": 0.16024689376354218,
+    "r_valence": -0.04154886499809765,
+    "r_energy": -0.12229709314455964,
+    "top_songs": [
+     "Wings - Haerts",
+     "Interlude: Moving On - Paramore",
+     "Medication - Spiritualized",
+     "I've Been Waiting For Her Demo - Mac DeMarco",
+     "Without a Word - Birdy",
+     "Keep Me In Your Heart - Warren Zevon"
+    ]
+   },
+   {
+    "feature": 652,
+    "agree": 0.1493348777294159,
+    "r_valence": 0.021792345896990837,
+    "r_energy": 0.0016283486389038796,
+    "top_songs": [
+     "Goodbye - Kristinia DeBarge",
+     "Everybody Loves The Sunshine - Takuya Kuroda",
+     "Girlfriend - Michael Jackson",
+     "trash city - Joe Strummer",
+     "Workin' Day and Night - Michael Jackson",
+     "Promise Me - The Saturdays"
+    ]
+   }
+  ],
+  "human_valence_r": 0.020661576739190505,
+  "human_valence_ci": [
+   -0.1948643030275609,
+   0.2108383232049585
+  ],
+  "human_energy_r": 0.09722984498856435,
+  "human_energy_ci": [
+   -0.08490414262415447,
+   0.31495525258544005
+  ]
+ },
+ "cc_drop_F1024": {
+  "threshold_null_p99": 0.3522487863898277,
+  "n_selected_real": 2,
+  "n_selected_null": 3,
+  "n_alive_real": 286,
+  "cross_fvu_real": [
+   0.9785548448562622,
+   0.9488775730133057
+  ],
+  "cross_fvu_null": [
+   0.9847133159637451,
+   0.980349063873291
+  ],
+  "top_agreement_real": [
+   0.30399999022483826,
+   0.3059999942779541,
+   0.3400000035762787,
+   0.375,
+   0.4090000092983246
+  ],
+  "per_side_label_r_median": {
+   "lyrics_half_valence": 0.221849842671978,
+   "lyrics_half_energy": 0.2518450433927234,
+   "audio_half_valence": 0.06248118117965157,
+   "audio_half_energy": 0.6090156896195004
+  },
+  "per_side_label_r_same_sign_frac_energy": 1.0,
+  "top_features": [
+   {
+    "feature": 99,
+    "agree": 0.4092428982257843,
+    "r_valence": -0.2047802963131681,
+    "r_energy": 0.2769750758924789,
+    "top_songs": [
+     "Uprising - Sabaton",
+     "Sins of Omission - Testament",
+     "Bastards of Bodom - Children of Bodom",
+     "Son of Earth - Samael",
+     "Paradigms Warped - Morbid Angel",
+     "Inflikted - Cavalera Conspiracy"
+    ]
+   },
+   {
+    "feature": 956,
+    "agree": 0.3745572865009308,
+    "r_valence": -0.2152198881180091,
+    "r_energy": 0.23829388257925005,
+    "top_songs": [
+     "Immortally Condemned - Suffocation",
+     "Thou Shalt Not Speak His Name (The Scythe Of Cosmic Chaos) - Sulphur Aeon",
+     "Conquer All - Behemoth",
+     "Deviation Will Not Be Tolerated - Skinless",
+     "Shadow of Eternal Sin - Thy Art Is Murder",
+     "The Chasm - At the Gates"
+    ]
+   }
+  ]
+ }
+}

@@ -250,6 +250,26 @@ def exp4(a):
     json.dump(res, open(a.out, "w"), indent=1)
 
 
+# ------------------------------------------------------------------ pairs for the mood-pair crosscoder
+def pairs(a):
+    """Song-level partner maps within each artist split: 'mood' = same full genre tag set + same BERT valence x
+    arousal quintile bin, 'genre' = same full tag set only. Always a different artist; -1 if none."""
+    S = load_songs(a.acts, a.songs, seed=a.split_seed); W, b = bert_readout(a.bert)
+    tr = np.where(S["split"] == 0)[0]
+    full = np.array(["|".join(sorted(t.strip() for t in g.split(","))) for g in S["genres_all"]])
+    fv = {g: i for i, g in enumerate(np.unique(full))}; GF = np.array([fv[g] for g in full])
+    bv = S["L"] @ W[0] + b[0]; ba = S["L"] @ W[1] + b[1]
+    qbv = np.quantile(bv[tr], [.2, .4, .6, .8]); qba = np.quantile(ba[tr], [.2, .4, .6, .8])
+    out = {"song": S["ids"]}
+    for key, grp in [("mood", GF * 25 + np.digitize(bv, qbv) * 5 + np.digitize(ba, qba)), ("genre", GF)]:
+        pm = np.full(len(S["ids"]), -1)
+        for sp in range(3):
+            idx = np.where(S["split"] == sp)[0]; p_ = partners(idx, grp, S["art"], np.random.default_rng(0))
+            pm[idx] = np.where(p_ >= 0, S["ids"][np.maximum(p_, 0)], -1)
+        out[key] = pm; print(key, (pm >= 0).sum(), "of", len(pm), "songs matched", flush=True)
+    np.savez(a.out, **out)
+
+
 # ------------------------------------------------------------------ exp2
 def exp2(a):
     from sklearn.linear_model import RidgeCV
@@ -399,7 +419,7 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cat-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
@@ -408,4 +428,4 @@ if __name__ == "__main__":
     ap.add_argument("--settings", nargs="+", default=["raw", "genre_removed"])
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs}[a.step](a)

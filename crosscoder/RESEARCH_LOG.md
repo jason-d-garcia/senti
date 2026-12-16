@@ -197,8 +197,38 @@ identity. The control is the same fit on pairs matched on genre only.
   artist identity, not genre (beyond full tag sets) and not just Spotify energy. It replicates across splits and
   predicts human arousal ratings zero-shot. Valence sharing is weak and not established.
 
-**Proposed next directions (round 5)**
-- A. *Mood-pair crosscoder.* Train the sparse crosscoder on the exp-4 mood-matched pairs instead of real pairs, with
+### 2026-12-16 (early morning): round 5, mood-pair crosscoder (the sparse analogue of exp 4)
+- Partners were matched within each artist split, always by a different artist.
+  - *Mood pairs:* same full genre tag set and same BERT valence x arousal bin. 45k of 79k songs found a partner.
+  - *Genre-only twin, used as the null:* same full genre tag set only. 61k songs found a partner.
+- Plain and modality-dropout crosscoders were trained at F256 and F1024. Features were scored by held-out
+  agreement between the two encoder halves on *real* pairs (`round4.py exp3`). Numbers:
+  `results/round4/exp5_moodpair_cc.json`.
+- Agreeing features, mood vs genre twin: 1 vs 3 (F256), 2 vs 3 (dropout F256), 4 vs 11 (F1024), 2 vs 3 (dropout
+  F1024).
+- Cross-reconstruction FVU: 0.95 to 0.98 vs 0.98 for the twin.
+- The few agreeing features are again metal and death-metal detectors.
+- **Negative.** Training a sparse crosscoder on mood-matched pairs does not produce sparse emotion features. The
+  arousal axis that CCA finds on the same pairs is spread over many features, not concentrated in a few.
+- *Caveat:* mood matching drops 43% of songs, so the mood model trains on fewer clips (226k vs 304k).
+
+**Overall lesson after rounds 4 and 5:** Cross-model emotion sharing is real for arousal, and it is low-rank and
+linear. With identity removed, CCA recovers it. Sparse dictionary objectives (crosscoders, with or without dropout,
+on real or mood-matched pairs) do not isolate it. They spend their capacity on genre and identity.
+
+**Proposed next directions after round 4**
+- A. ~~(done in round 5, negative)~~ *Mood-pair crosscoder.* Train the sparse crosscoder on the exp-4 mood-matched pairs instead of real pairs, with
   a genre-only-pair twin as its null, and test whether sparse features now separate emotions (for example sad
   ballad vs angry metal). This is the direct sparse analogue of exp 4. About 1 h.
 - B. ~~Replication on a second split~~ (done, replicates). C. ~~Valence-specific pairs~~ (done, refuted).
+
+## Open directions (for Jason's approval; none started)
+1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
+   controls) is a complete, defensible final project. Recommended.
+2. **Sparse coding *inside* the shared subspace.** Run an SAE on the 8-dim mood-pair CCA variates, to name emotion
+   directions within the shared space. Cheap, about 30 min.
+3. **Time-aligned catalogue clips.** Use Whisper-aligned lyrics, where audio and lyrics are paired clip by clip, to
+   test whether the arousal axis tracks within-song dynamics (a chorus lifting vs a verse). The data exists; about
+   1 to 2 h.
+4. **Other MERT layers.** Test whether the shared arousal axis is strongest at a different layer. This needs
+   re-extraction, about 3 h of GPU time.

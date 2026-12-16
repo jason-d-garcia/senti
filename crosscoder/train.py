@@ -110,9 +110,21 @@ def run(kind, F, lam, seed, X, split, song, a, dev):
     torch.manual_seed(seed); rng = np.random.default_rng(seed)
     if kind == "sae_lyrics": srcs = [X["lyrics"]]
     elif kind == "sae_audio": srcs = [X["audio"]]
-    elif kind in ("cc", "cc_drop"): srcs = [X["lyrics"], X["audio"]]
+    elif kind in ("cc", "cc_drop") or False: srcs = [X["lyrics"], X["audio"]]
     elif kind in ("cc_drop_genreshuf", "cc_genreshuf"): srcs = [X["lyrics"][shuffle_songs_matched(song, split, rng, a.artist_split, "genre")], X["audio"]]
     elif kind in ("cc_drop_moodshuf", "cc_moodshuf"): srcs = [X["lyrics"][shuffle_songs_matched(song, split, rng, a.artist_split, "mood")], X["audio"]]
+    elif "_pf_" in kind:                     # partner map from a file (round4.py pairs): lyrics of a matched other song
+        pm = np.load(a.pair_file); key = kind.split("_pf_")[1]
+        partner = dict(zip(pm["song"].tolist(), pm[key].tolist())); clips = {}
+        for i, s_ in enumerate(song): clips.setdefault(int(s_), []).append(i)
+        idx = np.arange(len(song)); split = split.copy()
+        for s_, dst in clips.items():
+            p_ = partner.get(s_, -1)
+            if p_ < 0 or p_ not in clips: split[dst] = 3; continue    # unmatched songs are left out
+            src = clips[p_]
+            for k, i in enumerate(dst): idx[i] = src[k % len(src)]
+        print(f"{kind}: {(split < 3).sum()} of {len(split)} clips matched", flush=True)
+        srcs = [X["lyrics"][idx], X["audio"]]
     elif kind in ("cc_songshuf", "cc_drop_songshuf"): srcs = [X["lyrics"][shuffle_songs(song, split, rng)], X["audio"]]
     else: srcs = [X["lyrics"][shuffle_pairs(song, split, rng)], X["audio"]]
     T = [torch.tensor(s, device=dev) for s in srcs]
@@ -189,6 +201,7 @@ def main():
     p.add_argument("--epochs", type=int, default=200); p.add_argument("--batch", type=int, default=256)
     p.add_argument("--lr", type=float, default=1e-3); p.add_argument("--min-words", type=int, default=3)
     p.add_argument("--split-seed", type=int, default=42)
+    p.add_argument("--pair-file", default=None, help="npz from round4.py pairs (kinds cc_pf_<key>, cc_drop_pf_<key>)")
     p.add_argument("--artist-split", default=None, help="songs.csv: split by artist instead of by song")
     a = p.parse_args()
     dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
