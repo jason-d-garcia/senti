@@ -1,0 +1,2532 @@
+{
+ "42": {
+  "heldout_r": [
+   0.485,
+   0.472,
+   0.334,
+   0.317,
+   0.202,
+   0.21,
+   0.15,
+   0.136,
+   0.122,
+   0.151,
+   0.125,
+   0.093
+  ],
+  "matched_r": [
+   0.272,
+   0.074,
+   0.065,
+   0.026,
+   0.024,
+   0.04,
+   -0.021,
+   0.026,
+   -0.004,
+   0.013,
+   0.008,
+   -0.002
+  ],
+  "real_axis_on_matched": [
+   0.105,
+   0.151,
+   0.034,
+   0.072,
+   0.057,
+   0.053,
+   0.015,
+   0.029,
+   -0.021,
+   0.035,
+   -0.011,
+   0.033
+  ],
+  "components": [
+   {
+    "comp": 1,
+    "heldout_r": 0.48526488507166304,
+    "matched_pair_cca_r": 0.2718829867453601,
+    "real_axis_on_matched_pairs_r": 0.10485938647978453,
+    "corr": {
+     "spotify_valence": 0.428,
+     "spotify_energy": 0.154,
+     "danceability": 0.389,
+     "tempo": 0.04,
+     "mode_major": -0.006,
+     "bert_valence": 0.333,
+     "bert_arousal": 0.451,
+     "year": -0.012,
+     "popularity": -0.0
+    },
+    "low_tags": [
+     [
+      "black metal",
+      10.0
+     ],
+     [
+      "melodic black metal",
+      8.2
+     ],
+     [
+      "melodic death metal",
+      7.5
+     ],
+     [
+      "doom metal",
+      6.4
+     ],
+     [
+      "death metal",
+      5.8
+     ],
+     [
+      "gothic metal",
+      5.5
+     ],
+     [
+      "female fronted metal",
+      4.6
+     ],
+     [
+      "symphonic metal",
+      3.7
+     ]
+    ],
+    "high_tags": [
+     [
+      "reggae",
+      5.6
+     ],
+     [
+      "big beat",
+      5.3
+     ],
+     [
+      "techno",
+      5.0
+     ],
+     [
+      "britney spears",
+      4.6
+     ],
+     [
+      "house",
+      4.1
+     ],
+     [
+      "disco",
+      4.0
+     ],
+     [
+      "dance",
+      3.6
+     ],
+     [
+      "sexy",
+      3.0
+     ]
+    ],
+    "low_songs": [
+     "Iridium - Dark Tranquillity",
+     "Eyrie - Ne Obliviscaris",
+     "Terrifyer - Pig Destroyer",
+     "Thirst - Numenorean",
+     "Forget Not - Ne Obliviscaris",
+     "Coma - Numenorean"
+    ],
+    "high_songs": [
+     "Jack - Breach",
+     "Do You Wanna Dance - Dream",
+     "Ice Cream Truck - Cazwell",
+     "Hit Me Hard - Noisuf-X",
+     "Coco Banana - Alexandra Stan",
+     "742617000027 - Slipknot"
+    ]
+   },
+   {
+    "comp": 2,
+    "heldout_r": 0.47222772967201726,
+    "matched_pair_cca_r": 0.07425698994440194,
+    "real_axis_on_matched_pairs_r": 0.15121968678911824,
+    "corr": {
+     "spotify_valence": -0.001,
+     "spotify_energy": -0.396,
+     "danceability": 0.092,
+     "tempo": -0.063,
+     "mode_major": 0.026,
+     "bert_valence": 0.234,
+     "bert_arousal": -0.51,
+     "year": -0.009,
+     "popularity": -0.046
+    },
+    "low_tags": [
+     [
+      "melodic black metal",
+      11.4
+     ],
+     [
+      "black metal",
+      10.8
+     ],
+     [
+      "nu metal",
+      8.5
+     ],
+     [
+      "death metal",
+      7.6
+     ],
+     [
+      "melodic death metal",
+      7.5
+     ],
+     [
+      "slipknot",
+      7.5
+     ],
+     [
+      "thrash metal",
+      5.8
+     ],
+     [
+      "alternative metal",
+      5.7
+     ]
+    ],
+    "high_tags": [
+     [
+      "soundtrack",
+      4.5
+     ],
+     [
+      "chillout",
+      3.6
+     ],
+     [
+      "downtempo",
+      3.5
+     ],
+     [
+      "soft rock",
+      3.4
+     ],
+     [
+      "progressive death metal",
+      3.4
+     ],
+     [
+      "jazz",
+      2.9
+     ],
+     [
+      "britpop",
+      2.8
+     ],
+     [
+      "art pop",
+      2.8
+     ]
+    ],
+    "low_songs": [
+     "Naysayer - Misery Index",
+     "I Ejaculate Fire - Dethklok",
+     "Rituals of Power - Misery Index",
+     "Silence Calls the Storm - Quo Vadis",
+     "Bound Sphinx - Full of Hell",
+     "The Choir Invisible - Misery Index"
+    ],
+    "high_songs": [
+     "The River - Cat Clyde",
+     "Demo Without Me - Mac DeMarco",
+     "Dreamer - Astrud Gilberto",
+     "In Mist She Was Standing - Opeth",
+     "Soldier of Fortune - Opeth",
+     "Coil - Opeth"
+    ]
+   },
+   {
+    "comp": 3,
+    "heldout_r": 0.3338802909632193,
+    "matched_pair_cca_r": 0.06516012517722676,
+    "real_axis_on_matched_pairs_r": 0.03444733918855172,
+    "corr": {
+     "spotify_valence": -0.007,
+     "spotify_energy": -0.199,
+     "danceability": -0.053,
+     "tempo": -0.059,
+     "mode_major": 0.103,
+     "bert_valence": -0.051,
+     "bert_arousal": -0.163,
+     "year": -0.005,
+     "popularity": -0.007
+    },
+    "low_tags": [
+     [
+      "female fronted metal",
+      8.3
+     ],
+     [
+      "symphonic metal",
+      7.4
+     ],
+     [
+      "gothic metal",
+      4.7
+     ],
+     [
+      "disco",
+      4.2
+     ],
+     [
+      "gothic",
+      4.1
+     ],
+     [
+      "house",
+      3.2
+     ],
+     [
+      "taylor swift",
+      3.2
+     ],
+     [
+      "alternative metal",
+      3.1
+     ]
+    ],
+    "high_tags": [
+     [
+      "lo-fi",
+      3.7
+     ],
+     [
+      "garage rock",
+      2.9
+     ],
+     [
+      "blues rock",
+      2.7
+     ],
+     [
+      "fip",
+      2.5
+     ],
+     [
+      "math rock",
+      2.2
+     ],
+     [
+      "male vocalists",
+      2.0
+     ],
+     [
+      "emo",
+      2.0
+     ],
+     [
+      "avant-garde",
+      1.9
+     ]
+    ],
+    "low_songs": [
+     "This Love, This Hate - Hollywood Undead",
+     "All I Need - Within Temptation",
+     "Again - Flyleaf",
+     "Aquarius - Within Temptation",
+     "Final Destination - Within Temptation",
+     "In the Middle of the Night - Within Temptation"
+    ],
+    "high_songs": [
+     "Doo Rags - Nas",
+     "Pressed Rat And Warthog - Cream",
+     "1000 Words - 0171",
+     "Best of All Possible Worlds - Kris Kristofferson",
+     "I Remember - A Day to Remember",
+     "A Century of Fakers - Belle and Sebastian"
+    ]
+   },
+   {
+    "comp": 4,
+    "heldout_r": 0.31664926756766176,
+    "matched_pair_cca_r": 0.02608373635089544,
+    "real_axis_on_matched_pairs_r": 0.07203751046275313,
+    "corr": {
+     "spotify_valence": 0.041,
+     "spotify_energy": 0.114,
+     "danceability": -0.054,
+     "tempo": 0.064,
+     "mode_major": 0.054,
+     "bert_valence": -0.24,
+     "bert_arousal": -0.053,
+     "year": 0.033,
+     "popularity": 0.014
+    },
+    "low_tags": [
+     [
+      "big beat",
+      9.1
+     ],
+     [
+      "techno",
+      7.7
+     ],
+     [
+      "house",
+      5.3
+     ],
+     [
+      "industrial",
+      4.6
+     ],
+     [
+      "electronica",
+      3.9
+     ],
+     [
+      "avant-garde",
+      3.5
+     ],
+     [
+      "post-rock",
+      3.3
+     ],
+     [
+      "dance",
+      3.2
+     ]
+    ],
+    "high_tags": [
+     [
+      "math rock",
+      6.7
+     ],
+     [
+      "emo",
+      6.1
+     ],
+     [
+      "jonas brothers",
+      4.6
+     ],
+     [
+      "pop rock",
+      3.8
+     ],
+     [
+      "pop punk",
+      3.6
+     ],
+     [
+      "rapcore",
+      3.2
+     ],
+     [
+      "taylor swift",
+      3.2
+     ],
+     [
+      "2010s",
+      3.1
+     ]
+    ],
+    "low_songs": [
+     "Proxy - Martin Garrix",
+     "(515) - Slipknot",
+     "Steam Machine - Daft Punk",
+     "Relaxin' With Cherry - Kid Loco",
+     "Down the River of Golden Dreams - Okkervil River",
+     "We Can Make The World Stop - The Glitch Mob"
+    ],
+    "high_songs": [
+     "*whispers* Thank You - Hot Mulligan",
+     "Instrumental - Old Gray",
+     "Action & Action - The Get Up Kids",
+     "The Last Time - Within Temptation",
+     "All You Wanted By Michelle Branch - Hot Mulligan",
+     "Headache - Tiny Moving Parts"
+    ]
+   },
+   {
+    "comp": 5,
+    "heldout_r": 0.2024300334358452,
+    "matched_pair_cca_r": 0.024140807205747863,
+    "real_axis_on_matched_pairs_r": 0.05702272712310193,
+    "corr": {
+     "spotify_valence": 0.112,
+     "spotify_energy": 0.038,
+     "danceability": 0.081,
+     "tempo": -0.026,
+     "mode_major": 0.01,
+     "bert_valence": 0.23,
+     "bert_arousal": 0.015,
+     "year": -0.017,
+     "popularity": -0.009
+    },
+    "low_tags": [
+     [
+      "electro",
+      3.3
+     ],
+     [
+      "post-rock",
+      3.3
+     ],
+     [
+      "electronica",
+      3.1
+     ],
+     [
+      "psychedelic rock",
+      2.7
+     ],
+     [
+      "horror punk",
+      2.6
+     ],
+     [
+      "electroclash",
+      2.6
+     ],
+     [
+      "gothic rock",
+      2.6
+     ],
+     [
+      "2018",
+      2.5
+     ]
+    ],
+    "high_tags": [
+     [
+      "reggae",
+      4.1
+     ],
+     [
+      "oldies",
+      3.8
+     ],
+     [
+      "black metal",
+      3.8
+     ],
+     [
+      "cover",
+      3.1
+     ],
+     [
+      "melodic black metal",
+      3.0
+     ],
+     [
+      "disco",
+      2.4
+     ],
+     [
+      "soft rock",
+      2.2
+     ],
+     [
+      "soundtrack",
+      2.1
+     ]
+    ],
+    "low_songs": [
+     "Breathe (Zeds Dead remix) - The Prodigy",
+     "Biting Down - Lorde",
+     "Anesthesia - Vein",
+     "Day of the Lords - Joy Division",
+     "742617000027 - Slipknot",
+     "Relaxin' With Cherry - Kid Loco"
+    ],
+    "high_songs": [
+     "Roaring Thunder - Iron Savior",
+     "You Will Know The Lion By His Claw - Cradle of Filth",
+     "Gilgame\u0161 - Rotting Christ",
+     "We Can't Be Beat - The Walkmen",
+     "No Other Love - Ronnie Hilton",
+     "Testify To Love - Avalon"
+    ]
+   },
+   {
+    "comp": 6,
+    "heldout_r": 0.20997444717957842,
+    "matched_pair_cca_r": 0.0399290590478669,
+    "real_axis_on_matched_pairs_r": 0.05259439905899643,
+    "corr": {
+     "spotify_valence": 0.238,
+     "spotify_energy": 0.209,
+     "danceability": 0.093,
+     "tempo": 0.071,
+     "mode_major": 0.022,
+     "bert_valence": 0.103,
+     "bert_arousal": 0.194,
+     "year": -0.018,
+     "popularity": 0.009
+    },
+    "low_tags": [
+     [
+      "rnb",
+      4.7
+     ],
+     [
+      "rap",
+      3.2
+     ],
+     [
+      "hip-hop",
+      3.1
+     ],
+     [
+      "post-rock",
+      3.0
+     ],
+     [
+      "reggae",
+      2.7
+     ],
+     [
+      "ballad",
+      2.4
+     ],
+     [
+      "2018",
+      2.4
+     ],
+     [
+      "sexy",
+      2.2
+     ]
+    ],
+    "high_tags": [
+     [
+      "disco",
+      4.0
+     ],
+     [
+      "techno",
+      3.2
+     ],
+     [
+      "rapcore",
+      3.2
+     ],
+     [
+      "house",
+      3.0
+     ],
+     [
+      "electroclash",
+      2.9
+     ],
+     [
+      "dance",
+      2.9
+     ],
+     [
+      "big beat",
+      2.9
+     ],
+     [
+      "love at first listen",
+      2.8
+     ]
+    ],
+    "low_songs": [
+     "dead in december - CONVOLK",
+     "Alive - Norman Perry",
+     "The Siren of the Woods - Therion",
+     "Flodgin - ICYTWAT",
+     "To. Lordfxxker - Jvcki Wai",
+     "worldstar - CONVOLK"
+    ],
+    "high_songs": [
+     "Bloody Nose - Hollywood Undead",
+     "Apple Pie Bed - Lawrence Arabia",
+     "Bang Bang - Hollywood Undead",
+     "Give Life Back to Music - Daft Punk",
+     "What Are You Doing New Year's Eve - Azealia Banks",
+     "City Music - Kevin Morby"
+    ]
+   },
+   {
+    "comp": 7,
+    "heldout_r": 0.1500868934168627,
+    "matched_pair_cca_r": -0.021005148781586797,
+    "real_axis_on_matched_pairs_r": 0.015097819258876544,
+    "corr": {
+     "spotify_valence": -0.04,
+     "spotify_energy": 0.035,
+     "danceability": -0.08,
+     "tempo": 0.055,
+     "mode_major": 0.044,
+     "bert_valence": -0.202,
+     "bert_arousal": -0.026,
+     "year": 0.02,
+     "popularity": 0.002
+    },
+    "low_tags": [
+     [
+      "melodic black metal",
+      3.7
+     ],
+     [
+      "black metal",
+      3.4
+     ],
+     [
+      "melodic death metal",
+      3.0
+     ],
+     [
+      "death metal",
+      2.9
+     ],
+     [
+      "icelandic",
+      2.7
+     ],
+     [
+      "electroclash",
+      2.6
+     ],
+     [
+      "sexy",
+      2.6
+     ],
+     [
+      "house",
+      2.3
+     ]
+    ],
+    "high_tags": [
+     [
+      "blues",
+      3.9
+     ],
+     [
+      "blues rock",
+      3.4
+     ],
+     [
+      "horror punk",
+      3.4
+     ],
+     [
+      "techno",
+      3.2
+     ],
+     [
+      "groove metal",
+      3.0
+     ],
+     [
+      "rapcore",
+      2.9
+     ],
+     [
+      "garage rock",
+      2.8
+     ],
+     [
+      "my chemical romance",
+      2.3
+     ]
+    ],
+    "low_songs": [
+     "Blissing Me - Bj\u00f6rk",
+     "Of the Leper Butterflies - Ne Obliviscaris",
+     "Virus (Hudson Mohawke Peaches and Guacamol remix) - Bj\u00f6rk",
+     "Silence Calls the Storm - Quo Vadis",
+     "Slow Motion - Saint Motel",
+     "The Socialites - Dirty Projectors"
+    ],
+    "high_songs": [
+     "Let You Down - Default",
+     "Brother - The Rural Alberta Advantage",
+     "Not Alone - McFly",
+     "This Time Around - Hanson",
+     "Movin' On - Glen Hansard",
+     "Drinkin' Wine Spo-Dee-O-Dee - Jerry Lee Lewis"
+    ]
+   },
+   {
+    "comp": 8,
+    "heldout_r": 0.13557195583601328,
+    "matched_pair_cca_r": 0.02573998497163757,
+    "real_axis_on_matched_pairs_r": 0.02909688108393813,
+    "corr": {
+     "spotify_valence": 0.086,
+     "spotify_energy": 0.022,
+     "danceability": 0.024,
+     "tempo": -0.027,
+     "mode_major": 0.06,
+     "bert_valence": -0.041,
+     "bert_arousal": -0.006,
+     "year": 0.011,
+     "popularity": -0.027
+    },
+    "low_tags": [
+     [
+      "rapcore",
+      5.6
+     ],
+     [
+      "techno",
+      5.3
+     ],
+     [
+      "big beat",
+      4.6
+     ],
+     [
+      "industrial",
+      4.4
+     ],
+     [
+      "ambient",
+      3.4
+     ],
+     [
+      "electronica",
+      2.6
+     ],
+     [
+      "2014",
+      2.3
+     ],
+     [
+      "dance",
+      2.3
+     ]
+    ],
+    "high_tags": [
+     [
+      "soft rock",
+      3.0
+     ],
+     [
+      "blues",
+      2.9
+     ],
+     [
+      "doom metal",
+      2.8
+     ],
+     [
+      "lo-fi",
+      2.8
+     ],
+     [
+      "garage rock",
+      2.5
+     ],
+     [
+      "neo-soul",
+      2.3
+     ],
+     [
+      "female vocalist",
+      2.2
+     ],
+     [
+      "fip",
+      2.1
+     ]
+    ],
+    "low_songs": [
+     "The Child in Us - Enigma",
+     "Hit Me Hard - Noisuf-X",
+     "742617000027 - Slipknot",
+     "Come On! - The Hives",
+     "Masquerade - RANIA",
+     "All the Wild Places - Suede"
+    ],
+    "high_songs": [
+     "Ball n' Chain - Big Mama Thornton",
+     "Until the End - Norah Jones",
+     "Treat Her Better - Mac DeMarco",
+     "I Forgot To Be Your Lover - William Bell",
+     "Shuggie II - Reptaliens",
+     "Pretty In Casts - Pig Destroyer"
+    ]
+   },
+   {
+    "comp": 9,
+    "heldout_r": 0.12189878869921568,
+    "matched_pair_cca_r": -0.004107723587336345,
+    "real_axis_on_matched_pairs_r": -0.021266460927207107,
+    "corr": {
+     "spotify_valence": 0.05,
+     "spotify_energy": 0.088,
+     "danceability": 0.001,
+     "tempo": 0.014,
+     "mode_major": 0.045,
+     "bert_valence": 0.075,
+     "bert_arousal": -0.038,
+     "year": 0.008,
+     "popularity": 0.002
+    },
+    "low_tags": [
+     [
+      "slipknot",
+      5.5
+     ],
+     [
+      "nu metal",
+      5.4
+     ],
+     [
+      "icelandic",
+      4.5
+     ],
+     [
+      "alternative metal",
+      4.2
+     ],
+     [
+      "downtempo",
+      3.2
+     ],
+     [
+      "metalcore",
+      3.0
+     ],
+     [
+      "groove metal",
+      3.0
+     ],
+     [
+      "oldies",
+      2.8
+     ]
+    ],
+    "high_tags": [
+     [
+      "black metal",
+      3.1
+     ],
+     [
+      "techno",
+      3.0
+     ],
+     [
+      "melodic black metal",
+      3.0
+     ],
+     [
+      "electroclash",
+      2.6
+     ],
+     [
+      "big beat",
+      2.6
+     ],
+     [
+      "electronica",
+      2.1
+     ],
+     [
+      "alt-country",
+      2.0
+     ],
+     [
+      "avant-garde",
+      1.9
+     ]
+    ],
+    "low_songs": [
+     "Nemesis - Emmure",
+     "Youth Decay - Sleater-Kinney",
+     "Cocoon - Bj\u00f6rk",
+     "First World Problem Child (Feat. Sam Carter) - Stray from the Path",
+     "Taking Life - Suffokate",
+     "Sail - Awolnation"
+    ],
+    "high_songs": [
+     "Love Somebody - Maroon 5",
+     "Forget Not - Ne Obliviscaris",
+     "Doesn't Mean Goodbye - Jon McLaughlin",
+     "Around the World - Daft Punk",
+     "Sunset People - Donna Summer",
+     "A Dynasty From the Ice - Rotting Christ"
+    ]
+   },
+   {
+    "comp": 10,
+    "heldout_r": 0.1509410864744367,
+    "matched_pair_cca_r": 0.012744399475519991,
+    "real_axis_on_matched_pairs_r": 0.03479111071445977,
+    "corr": {
+     "spotify_valence": -0.007,
+     "spotify_energy": 0.006,
+     "danceability": -0.048,
+     "tempo": 0.035,
+     "mode_major": 0.071,
+     "bert_valence": -0.059,
+     "bert_arousal": -0.059,
+     "year": -0.025,
+     "popularity": 0.034
+    },
+    "low_tags": [
+     [
+      "black metal",
+      6.3
+     ],
+     [
+      "symphonic metal",
+      6.0
+     ],
+     [
+      "gothic metal",
+      5.9
+     ],
+     [
+      "melodic black metal",
+      5.4
+     ],
+     [
+      "art pop",
+      3.6
+     ],
+     [
+      "doom metal",
+      3.4
+     ],
+     [
+      "psychedelic",
+      2.8
+     ],
+     [
+      "psychedelic rock",
+      2.7
+     ]
+    ],
+    "high_tags": [
+     [
+      "groove metal",
+      6.5
+     ],
+     [
+      "techno",
+      5.3
+     ],
+     [
+      "slipknot",
+      5.2
+     ],
+     [
+      "nu metal",
+      5.2
+     ],
+     [
+      "big beat",
+      4.6
+     ],
+     [
+      "thrash metal",
+      4.4
+     ],
+     [
+      "metalcore",
+      4.3
+     ],
+     [
+      "alternative metal",
+      3.5
+     ]
+    ],
+    "low_songs": [
+     "As Icicles Fall - Ne Obliviscaris",
+     "Sauna - Mount Eerie",
+     "Unguentum Sabbati - Therion",
+     "Cult Of Starry Wisdom - Sulphur Aeon",
+     "To Mega Therion - Therion",
+     "Beneath the Howling Stars - Cradle of Filth"
+    ],
+    "high_songs": [
+     "The Drop - Peter Gabriel",
+     "Last - Black Marble",
+     "One Of These Days - Owen",
+     "PLAY - Tokyo Machine",
+     "As Often as I Can - Frankie Cosmos",
+     "Don't Stop the Rock - The Chemical Brothers"
+    ]
+   },
+   {
+    "comp": 11,
+    "heldout_r": 0.125498333383677,
+    "matched_pair_cca_r": 0.00835969217943575,
+    "real_axis_on_matched_pairs_r": -0.010609803664859183,
+    "corr": {
+     "spotify_valence": 0.094,
+     "spotify_energy": 0.007,
+     "danceability": 0.143,
+     "tempo": -0.02,
+     "mode_major": -0.042,
+     "bert_valence": -0.039,
+     "bert_arousal": -0.028,
+     "year": -0.035,
+     "popularity": -0.005
+    },
+    "low_tags": [
+     [
+      "garage rock",
+      3.6
+     ],
+     [
+      "taylor swift",
+      3.5
+     ],
+     [
+      "soundtrack",
+      3.2
+     ],
+     [
+      "ballad",
+      3.1
+     ],
+     [
+      "britney spears",
+      2.8
+     ],
+     [
+      "techno",
+      2.4
+     ],
+     [
+      "jonas brothers",
+      2.2
+     ],
+     [
+      "icelandic",
+      2.1
+     ]
+    ],
+    "high_tags": [
+     [
+      "reggae",
+      6.7
+     ],
+     [
+      "soft rock",
+      2.2
+     ],
+     [
+      "electro",
+      2.1
+     ],
+     [
+      "disco",
+      2.1
+     ],
+     [
+      "rap",
+      2.1
+     ],
+     [
+      "hip-hop",
+      2.1
+     ],
+     [
+      "techno",
+      1.9
+     ],
+     [
+      "icelandic",
+      1.9
+     ]
+    ],
+    "low_songs": [
+     "Proxy - Martin Garrix",
+     "(515) - Slipknot",
+     "Devour Me, Colossus (Part I): Blackholes - Ne Obliviscaris",
+     "You Ruin Me - The Veronicas",
+     "Teenage Witch - John Maus",
+     "Hero - Capsule"
+    ],
+    "high_songs": [
+     "Hawk - Brasstronaut",
+     "Alive - Norman Perry",
+     "Under The Influence - The Chemical Brothers",
+     "Worries - Chief Keef",
+     "Wind It Up - The Prodigy",
+     "dead in december - CONVOLK"
+    ]
+   },
+   {
+    "comp": 12,
+    "heldout_r": 0.09260971744705607,
+    "matched_pair_cca_r": -0.001988108880836377,
+    "real_axis_on_matched_pairs_r": 0.03269140271679155,
+    "corr": {
+     "spotify_valence": 0.006,
+     "spotify_energy": -0.032,
+     "danceability": 0.055,
+     "tempo": 0.029,
+     "mode_major": 0.009,
+     "bert_valence": 0.013,
+     "bert_arousal": 0.037,
+     "year": 0.018,
+     "popularity": 0.037
+    },
+    "low_tags": [
+     [
+      "math rock",
+      6.3
+     ],
+     [
+      "ambient",
+      5.0
+     ],
+     [
+      "post-rock",
+      4.1
+     ],
+     [
+      "reggae",
+      2.7
+     ],
+     [
+      "hip hop",
+      2.4
+     ],
+     [
+      "hardcore",
+      2.3
+     ],
+     [
+      "big beat",
+      2.2
+     ],
+     [
+      "funk",
+      2.1
+     ]
+    ],
+    "high_tags": [
+     [
+      "groove metal",
+      2.7
+     ],
+     [
+      "green day",
+      2.7
+     ],
+     [
+      "dream pop",
+      2.5
+     ],
+     [
+      "rap",
+      2.5
+     ],
+     [
+      "electroclash",
+      2.3
+     ],
+     [
+      "hip hop",
+      2.2
+     ],
+     [
+      "hip-hop",
+      2.0
+     ],
+     [
+      "sexy",
+      1.9
+     ]
+    ],
+    "low_songs": [
+     "Clear Moon - Mount Eerie",
+     "Proxy - Martin Garrix",
+     "Sauna - Mount Eerie",
+     "The Cross Of Changes - Enigma",
+     "HERON FLOW 2 - Mick Jenkins",
+     "The Hidden Stone - Mount Eerie"
+    ],
+    "high_songs": [
+     "Radiofriendly - Astrobrite",
+     "My Favorite Mistake - Sheryl Crow",
+     "Money Convo - 21 Savage",
+     "USED TO LOVE - Luke Christopher",
+     "I've Got to See You Again - Norah Jones",
+     "Hit Me Hard - Noisuf-X"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "heldout_r": [
+   0.525,
+   0.457,
+   0.34,
+   0.313,
+   0.222,
+   0.221,
+   0.177,
+   0.141,
+   0.089,
+   0.152,
+   0.101,
+   0.106
+  ],
+  "matched_r": [
+   0.287,
+   0.098,
+   0.097,
+   0.059,
+   0.009,
+   0.028,
+   0.055,
+   0.003,
+   -0.019,
+   -0.007,
+   0.005,
+   0.005
+  ],
+  "real_axis_on_matched": [
+   0.187,
+   0.106,
+   0.047,
+   0.089,
+   0.051,
+   0.056,
+   0.009,
+   0.013,
+   0.022,
+   0.02,
+   0.014,
+   0.022
+  ],
+  "components": [
+   {
+    "comp": 1,
+    "heldout_r": 0.5252530074964276,
+    "matched_pair_cca_r": 0.28680226863559205,
+    "real_axis_on_matched_pairs_r": 0.18655041045015275,
+    "corr": {
+     "spotify_valence": -0.401,
+     "spotify_energy": -0.201,
+     "danceability": -0.423,
+     "tempo": -0.029,
+     "mode_major": 0.036,
+     "bert_valence": -0.293,
+     "bert_arousal": -0.498,
+     "year": -0.075,
+     "popularity": 0.031
+    },
+    "low_tags": [
+     [
+      "k-pop",
+      13.8
+     ],
+     [
+      "reggae",
+      6.4
+     ],
+     [
+      "trap",
+      6.3
+     ],
+     [
+      "electro",
+      4.0
+     ],
+     [
+      "hip-hop",
+      3.8
+     ],
+     [
+      "hip hop",
+      3.7
+     ],
+     [
+      "dance",
+      3.3
+     ],
+     [
+      "house",
+      3.3
+     ]
+    ],
+    "high_tags": [
+     [
+      "black metal",
+      12.7
+     ],
+     [
+      "melodic death metal",
+      11.4
+     ],
+     [
+      "death metal",
+      10.5
+     ],
+     [
+      "symphonic metal",
+      4.5
+     ],
+     [
+      "power metal",
+      4.0
+     ],
+     [
+      "female fronted metal",
+      3.8
+     ],
+     [
+      "gothic metal",
+      3.5
+     ],
+     [
+      "gothic",
+      3.3
+     ]
+    ],
+    "low_songs": [
+     "Wa$$up - Wa$$up",
+     "CRAZY DOG - Bigbang",
+     "Intro - Stand Up - Bigbang",
+     "Dominant Woman - Wa$$up",
+     "Can't Nobody - 2NE1",
+     "DMD - Famous Dex"
+    ],
+    "high_songs": [
+     "Ghost of Karelia - Wolfheart",
+     "Everlasting Fall - Wolfheart",
+     "Gale of Winter - Wolfheart",
+     "Breakwater - Wolfheart",
+     "The Hunt - Wolfheart",
+     "Resistance - Wolfheart"
+    ]
+   },
+   {
+    "comp": 2,
+    "heldout_r": 0.4567957319898291,
+    "matched_pair_cca_r": 0.09756564879880826,
+    "real_axis_on_matched_pairs_r": 0.10568295165688227,
+    "corr": {
+     "spotify_valence": -0.063,
+     "spotify_energy": -0.306,
+     "danceability": -0.022,
+     "tempo": -0.051,
+     "mode_major": 0.019,
+     "bert_valence": 0.173,
+     "bert_arousal": -0.53,
+     "year": -0.007,
+     "popularity": -0.001
+    },
+    "low_tags": [
+     [
+      "black metal",
+      12.7
+     ],
+     [
+      "death metal",
+      12.1
+     ],
+     [
+      "melodic death metal",
+      7.8
+     ],
+     [
+      "metalcore",
+      5.7
+     ],
+     [
+      "trap",
+      3.6
+     ],
+     [
+      "power metal",
+      3.5
+     ],
+     [
+      "hardcore",
+      3.4
+     ],
+     [
+      "industrial",
+      3.2
+     ]
+    ],
+    "high_tags": [
+     [
+      "progressive metal",
+      4.9
+     ],
+     [
+      "dream theater",
+      4.8
+     ],
+     [
+      "soft rock",
+      4.4
+     ],
+     [
+      "cover",
+      4.1
+     ],
+     [
+      "soundtrack",
+      3.9
+     ],
+     [
+      "downtempo",
+      3.6
+     ],
+     [
+      "female fronted metal",
+      3.6
+     ],
+     [
+      "ballad",
+      3.3
+     ]
+    ],
+    "low_songs": [
+     "All Hail Darkness And Evil - Abigor",
+     "Forging Towards the Sunset - Anaal Nathrakh",
+     "Nemesis - Wolfheart",
+     "Ghost of Karelia - Wolfheart",
+     "Resistance - Wolfheart",
+     "You Can't Save Me, So Stop Fucking Trying - Anaal Nathrakh"
+    ],
+    "high_songs": [
+     "I See the Light - Mandy Moore",
+     "I. Flight Of The Navigator - Childish Gambino",
+     "J\u00falia - C\u00e1ssia Eller",
+     "Flight Of The Navigator - Childish Gambino",
+     "Into the West - Annie Lennox",
+     "Distant Shore - \u00d3rla Fallon"
+    ]
+   },
+   {
+    "comp": 3,
+    "heldout_r": 0.3395756081852342,
+    "matched_pair_cca_r": 0.09673835261009492,
+    "real_axis_on_matched_pairs_r": 0.04746743135554703,
+    "corr": {
+     "spotify_valence": -0.041,
+     "spotify_energy": -0.33,
+     "danceability": -0.021,
+     "tempo": -0.091,
+     "mode_major": 0.089,
+     "bert_valence": -0.05,
+     "bert_arousal": -0.203,
+     "year": -0.035,
+     "popularity": 0.007
+    },
+    "low_tags": [
+     [
+      "symphonic metal",
+      7.5
+     ],
+     [
+      "gothic metal",
+      7.1
+     ],
+     [
+      "female fronted metal",
+      6.6
+     ],
+     [
+      "gothic rock",
+      5.8
+     ],
+     [
+      "gothic",
+      5.6
+     ],
+     [
+      "metal",
+      4.0
+     ],
+     [
+      "k-pop",
+      3.0
+     ],
+     [
+      "alternative metal",
+      3.0
+     ]
+    ],
+    "high_tags": [
+     [
+      "piano",
+      3.9
+     ],
+     [
+      "blues rock",
+      2.8
+     ],
+     [
+      "melancholy",
+      2.7
+     ],
+     [
+      "blues",
+      2.7
+     ],
+     [
+      "reggae",
+      2.3
+     ],
+     [
+      "hip-hop",
+      2.3
+     ],
+     [
+      "mellow",
+      2.3
+     ],
+     [
+      "hip hop",
+      2.2
+     ]
+    ],
+    "low_songs": [
+     "All I Need - Within Temptation",
+     "Again - Flyleaf",
+     "Run Like Hell - Pink Floyd",
+     "Not Enough - Lacuna Coil",
+     "Final Destination - Within Temptation",
+     "In the Middle of the Night - Within Temptation"
+    ],
+    "high_songs": [
+     "Chum - Earl Sweatshirt",
+     "I'm Not Racist - JOYNER LUCAS",
+     "Closing: The Chosen Ones - Solange",
+     "Interlude: For Us by Us - Solange",
+     "23 Beats Off - Fugazi",
+     "Interlude: No Limits - Solange"
+    ]
+   },
+   {
+    "comp": 4,
+    "heldout_r": 0.31251631633255683,
+    "matched_pair_cca_r": 0.05946570837692049,
+    "real_axis_on_matched_pairs_r": 0.08874123618398501,
+    "corr": {
+     "spotify_valence": 0.027,
+     "spotify_energy": -0.066,
+     "danceability": 0.063,
+     "tempo": -0.055,
+     "mode_major": -0.019,
+     "bert_valence": 0.268,
+     "bert_arousal": 0.045,
+     "year": -0.038,
+     "popularity": 0.034
+    },
+    "low_tags": [
+     [
+      "emo rap",
+      5.5
+     ],
+     [
+      "emocore",
+      5.2
+     ],
+     [
+      "emo",
+      5.2
+     ],
+     [
+      "jonas brothers",
+      5.0
+     ],
+     [
+      "pop rock",
+      3.8
+     ],
+     [
+      "dream theater",
+      3.3
+     ],
+     [
+      "hardcore",
+      3.2
+     ],
+     [
+      "pop punk",
+      3.2
+     ]
+    ],
+    "high_tags": [
+     [
+      "house",
+      4.5
+     ],
+     [
+      "electro",
+      4.4
+     ],
+     [
+      "black metal",
+      2.8
+     ],
+     [
+      "reggae",
+      2.7
+     ],
+     [
+      "dance",
+      2.7
+     ],
+     [
+      "pink floyd",
+      2.5
+     ],
+     [
+      "disco",
+      2.5
+     ],
+     [
+      "electronica",
+      2.4
+     ]
+    ],
+    "low_songs": [
+     "All You Wanted By Michelle Branch - Hot Mulligan",
+     "Maybe - Secondhand Serenade",
+     "There Was a Semi Fight On I-69 - Hot Mulligan",
+     "Don't Catch A Brick - With the Punches",
+     "The Last Time - Within Temptation",
+     "*whispers* Thank You - Hot Mulligan"
+    ],
+    "high_songs": [
+     "Another Wave from You - M83",
+     "Right In - Skrillex",
+     "Is There Anybody Out There? - Pink Floyd",
+     "One of These Days - Pink Floyd",
+     "MARS - Julian Jeweil",
+     "Feel The Beat - Darude"
+    ]
+   },
+   {
+    "comp": 5,
+    "heldout_r": 0.22204929760372613,
+    "matched_pair_cca_r": 0.009120246835462727,
+    "real_axis_on_matched_pairs_r": 0.051066870773854564,
+    "corr": {
+     "spotify_valence": -0.16,
+     "spotify_energy": -0.07,
+     "danceability": -0.063,
+     "tempo": 0.043,
+     "mode_major": -0.0,
+     "bert_valence": -0.247,
+     "bert_arousal": -0.059,
+     "year": 0.005,
+     "popularity": 0.01
+    },
+    "low_tags": [
+     [
+      "melodic death metal",
+      5.0
+     ],
+     [
+      "power metal",
+      4.7
+     ],
+     [
+      "reggae",
+      4.2
+     ],
+     [
+      "black metal",
+      3.6
+     ],
+     [
+      "disco",
+      3.4
+     ],
+     [
+      "oldies",
+      3.2
+     ],
+     [
+      "k-pop",
+      3.0
+     ],
+     [
+      "blues",
+      2.7
+     ]
+    ],
+    "high_tags": [
+     [
+      "emo rap",
+      6.3
+     ],
+     [
+      "ambient",
+      3.4
+     ],
+     [
+      "downtempo",
+      3.0
+     ],
+     [
+      "pink floyd",
+      2.5
+     ],
+     [
+      "trap",
+      2.5
+     ],
+     [
+      "electro",
+      2.3
+     ],
+     [
+      "psychedelic rock",
+      2.2
+     ],
+     [
+      "psychedelic",
+      2.0
+     ]
+    ],
+    "low_songs": [
+     "Hey Sis (Reprise) - RuPaul",
+     "Fantasy's Wings - Ancient Bards",
+     "I'll Always Love You - Taylor Dayne",
+     "Resistance - Wolfheart",
+     "Cheer Up, My Brother - Hnny",
+     "Always Look on the Bright Side of Life - Monty Python"
+    ],
+    "high_songs": [
+     "Day of the Lords - Joy Division",
+     "23 Beats Off - Fugazi",
+     "Polychrome - NAVVI",
+     "My Halo - Atlas Sound",
+     "Happy - The Plot in You",
+     "One of These Days - Pink Floyd"
+    ]
+   },
+   {
+    "comp": 6,
+    "heldout_r": 0.22081685249640426,
+    "matched_pair_cca_r": 0.02791694587465461,
+    "real_axis_on_matched_pairs_r": 0.055621256415071915,
+    "corr": {
+     "spotify_valence": 0.185,
+     "spotify_energy": 0.215,
+     "danceability": -0.012,
+     "tempo": 0.06,
+     "mode_major": 0.011,
+     "bert_valence": -0.005,
+     "bert_arousal": 0.109,
+     "year": -0.032,
+     "popularity": 0.008
+    },
+    "low_tags": [
+     [
+      "k-pop",
+      10.5
+     ],
+     [
+      "trap",
+      7.8
+     ],
+     [
+      "emo rap",
+      7.2
+     ],
+     [
+      "hip-hop",
+      4.3
+     ],
+     [
+      "hip hop",
+      4.1
+     ],
+     [
+      "rnb",
+      3.6
+     ],
+     [
+      "r&amp;b",
+      3.6
+     ],
+     [
+      "rap",
+      2.9
+     ]
+    ],
+    "high_tags": [
+     [
+      "jonas brothers",
+      4.2
+     ],
+     [
+      "disco",
+      3.2
+     ],
+     [
+      "garage rock",
+      2.8
+     ],
+     [
+      "electro",
+      2.6
+     ],
+     [
+      "70s",
+      2.3
+     ],
+     [
+      "funk",
+      2.2
+     ],
+     [
+      "pink floyd",
+      2.2
+     ],
+     [
+      "electronica",
+      2.0
+     ]
+    ],
+    "low_songs": [
+     "Hit That - Rico Nasty",
+     "Poppin - Rico Nasty",
+     "dead in december - CONVOLK",
+     "G3 - Maxo Kream",
+     "Roaches - Maxo Kream",
+     "Block List - Rico Nasty"
+    ],
+    "high_songs": [
+     "Oh, Loretta! - Sex on Toast",
+     "Rumors - Jake Miller",
+     "Rapper's Delight - The Sugarhill Gang",
+     "My Sunshine - Ty Segall",
+     "Rockin' Around The Christmas Tree - Jessie J",
+     "Is Vic There? - Department S"
+    ]
+   },
+   {
+    "comp": 7,
+    "heldout_r": 0.17691253489678269,
+    "matched_pair_cca_r": 0.0547333792479128,
+    "real_axis_on_matched_pairs_r": 0.008534199748463235,
+    "corr": {
+     "spotify_valence": 0.152,
+     "spotify_energy": 0.033,
+     "danceability": 0.168,
+     "tempo": -0.042,
+     "mode_major": -0.052,
+     "bert_valence": 0.212,
+     "bert_arousal": 0.074,
+     "year": 0.018,
+     "popularity": 0.013
+    },
+    "low_tags": [
+     [
+      "southern rock",
+      4.6
+     ],
+     [
+      "blues",
+      4.5
+     ],
+     [
+      "blues rock",
+      3.3
+     ],
+     [
+      "pink floyd",
+      2.9
+     ],
+     [
+      "garage rock",
+      2.7
+     ],
+     [
+      "electronica",
+      2.4
+     ],
+     [
+      "trap",
+      2.1
+     ],
+     [
+      "piano",
+      2.0
+     ]
+    ],
+    "high_tags": [
+     [
+      "black metal",
+      3.2
+     ],
+     [
+      "k-pop",
+      2.6
+     ],
+     [
+      "funk",
+      2.5
+     ],
+     [
+      "house",
+      2.4
+     ],
+     [
+      "disco",
+      2.2
+     ],
+     [
+      "canadian",
+      2.2
+     ],
+     [
+      "lo-fi",
+      2.2
+     ],
+     [
+      "2015",
+      2.0
+     ]
+    ],
+    "low_songs": [
+     "Princess of China - Coldplay",
+     "Bullet on the Brain - Zebrahead",
+     "The Black Dog Runs at Night - Angelo Badalamenti",
+     "DEADPOOL - Famous Dex",
+     "Done Somebody Wrong - The Allman Brothers Band",
+     "Sissy That Walk - RuPaul"
+    ],
+    "high_songs": [
+     "Idolatrine - Ghost",
+     "Holding - Grouper",
+     "Cosmic Girl - Jamiroquai",
+     "Cool Kids - KWAYE",
+     "All The Pretty Girls - Vera Blue",
+     "Crush - Tessa Violet"
+    ]
+   },
+   {
+    "comp": 8,
+    "heldout_r": 0.14130360668055472,
+    "matched_pair_cca_r": 0.0034875263592777906,
+    "real_axis_on_matched_pairs_r": 0.013062459249741967,
+    "corr": {
+     "spotify_valence": 0.054,
+     "spotify_energy": -0.018,
+     "danceability": 0.021,
+     "tempo": -0.003,
+     "mode_major": 0.048,
+     "bert_valence": -0.056,
+     "bert_arousal": -0.019,
+     "year": 0.033,
+     "popularity": -0.01
+    },
+    "low_tags": [
+     [
+      "k-pop",
+      5.1
+     ],
+     [
+      "electro",
+      4.7
+     ],
+     [
+      "leonard cohen",
+      3.5
+     ],
+     [
+      "industrial",
+      3.4
+     ],
+     [
+      "dance",
+      3.0
+     ],
+     [
+      "electronica",
+      2.8
+     ],
+     [
+      "gothic",
+      2.2
+     ],
+     [
+      "gothic rock",
+      2.2
+     ]
+    ],
+    "high_tags": [
+     [
+      "southern rock",
+      5.8
+     ],
+     [
+      "blues",
+      5.1
+     ],
+     [
+      "blues rock",
+      3.8
+     ],
+     [
+      "garage rock",
+      3.0
+     ],
+     [
+      "death metal",
+      3.0
+     ],
+     [
+      "lo-fi",
+      2.9
+     ],
+     [
+      "jazz",
+      2.6
+     ],
+     [
+      "black metal",
+      2.4
+     ]
+    ],
+    "low_songs": [
+     "Let the Dream Come True - DJ Bobo",
+     "Everybody Dance - RuPaul",
+     "Snow of '85 - Klimt 1918",
+     "Come On! - The Hives",
+     "Feel The Beat - Darude",
+     "Main Event - Matt Pop 80's Tribute - RuPaul"
+    ],
+    "high_songs": [
+     "I Forgot To Be Your Lover - William Bell",
+     "Easier Said - TOPS",
+     "Walk Me Home - Mandy Moore",
+     "Officially Missing You - Tamia",
+     "oneofone_rwrk - eli filosov [ p h i l o ]",
+     "My Cake - Haley Reinhart"
+    ]
+   },
+   {
+    "comp": 9,
+    "heldout_r": 0.0889376750511975,
+    "matched_pair_cca_r": -0.018516831892614997,
+    "real_axis_on_matched_pairs_r": 0.022307109412156252,
+    "corr": {
+     "spotify_valence": -0.036,
+     "spotify_energy": -0.067,
+     "danceability": -0.02,
+     "tempo": -0.005,
+     "mode_major": 0.036,
+     "bert_valence": -0.083,
+     "bert_arousal": -0.051,
+     "year": -0.002,
+     "popularity": -0.046
+    },
+    "low_tags": [
+     [
+      "melodic death metal",
+      5.9
+     ],
+     [
+      "epic",
+      4.2
+     ],
+     [
+      "black metal",
+      4.0
+     ],
+     [
+      "power metal",
+      3.5
+     ],
+     [
+      "heavy metal",
+      3.4
+     ],
+     [
+      "death metal",
+      3.0
+     ],
+     [
+      "symphonic metal",
+      2.7
+     ],
+     [
+      "u2",
+      2.6
+     ]
+    ],
+    "high_tags": [
+     [
+      "metalcore",
+      5.7
+     ],
+     [
+      "death metal",
+      3.6
+     ],
+     [
+      "melancholy",
+      2.7
+     ],
+     [
+      "alternative metal",
+      2.4
+     ],
+     [
+      "mellow",
+      2.3
+     ],
+     [
+      "trap",
+      2.1
+     ],
+     [
+      "hardcore",
+      2.1
+     ],
+     [
+      "experimental",
+      1.9
+     ]
+    ],
+    "low_songs": [
+     "Gale of Winter - Wolfheart",
+     "Did It All for Love - Phenomena",
+     "She Hangs Brightly - Mazzy Star",
+     "People Lullaby - Big Red Machine",
+     "Awaken from the Dark Slumber (Spring) - Wintersun",
+     "The Luciferian Crown (Venom Of God) - Archgoat"
+    ],
+    "high_songs": [
+     "Goodbye Cruel World - Pink Floyd",
+     "Cut Me Open - Blood Youth",
+     "Paterson & Leo - Pinegrove",
+     "Unanswered - Suicide Silence",
+     "You Are My Heart - Rex Williams",
+     "Fuck Everything - Suicide Silence"
+    ]
+   },
+   {
+    "comp": 10,
+    "heldout_r": 0.15175785502798503,
+    "matched_pair_cca_r": -0.00669388267902264,
+    "real_axis_on_matched_pairs_r": 0.020203101775509172,
+    "corr": {
+     "spotify_valence": 0.017,
+     "spotify_energy": -0.012,
+     "danceability": 0.054,
+     "tempo": -0.066,
+     "mode_major": -0.031,
+     "bert_valence": -0.102,
+     "bert_arousal": 0.018,
+     "year": -0.028,
+     "popularity": -0.051
+    },
+    "low_tags": [
+     [
+      "k-pop",
+      8.8
+     ],
+     [
+      "electro",
+      3.3
+     ],
+     [
+      "jonas brothers",
+      3.0
+     ],
+     [
+      "pink floyd",
+      2.5
+     ],
+     [
+      "electronica",
+      2.4
+     ],
+     [
+      "pop rock",
+      2.4
+     ],
+     [
+      "house",
+      2.4
+     ],
+     [
+      "shoegaze",
+      2.3
+     ]
+    ],
+    "high_tags": [
+     [
+      "depeche mode",
+      5.1
+     ],
+     [
+      "synth pop",
+      3.7
+     ],
+     [
+      "reggae",
+      3.4
+     ],
+     [
+      "trip-hop",
+      3.0
+     ],
+     [
+      "synthpop",
+      2.4
+     ],
+     [
+      "u2",
+      2.3
+     ],
+     [
+      "alternative metal",
+      2.3
+     ],
+     [
+      "blues",
+      2.3
+     ]
+    ],
+    "low_songs": [
+     "Hero - Capsule",
+     "Eva (demo) - Yeule",
+     "Falling - DAY6",
+     "Another Wave from You - M83",
+     "My Tears Are Becoming a Sea - M83",
+     "With You, Friends (Long Drive) - Skrillex"
+    ],
+    "high_songs": [
+     "Delivery - Son Lux",
+     "Corrupt - Depeche Mode",
+     "Overdriver - Astrobrite",
+     "Rush - Depeche Mode",
+     "Sister Midnight - Iggy Pop",
+     "To Live Is to Hide - Lacuna Coil"
+    ]
+   },
+   {
+    "comp": 11,
+    "heldout_r": 0.10100764351752871,
+    "matched_pair_cca_r": 0.004696774269947459,
+    "real_axis_on_matched_pairs_r": 0.013792582873876635,
+    "corr": {
+     "spotify_valence": -0.078,
+     "spotify_energy": -0.102,
+     "danceability": -0.094,
+     "tempo": 0.005,
+     "mode_major": 0.008,
+     "bert_valence": 0.042,
+     "bert_arousal": 0.055,
+     "year": -0.013,
+     "popularity": -0.004
+    },
+    "low_tags": [
+     [
+      "reggae",
+      3.8
+     ],
+     [
+      "emo rap",
+      3.5
+     ],
+     [
+      "house",
+      3.4
+     ],
+     [
+      "disco",
+      2.7
+     ],
+     [
+      "funk",
+      2.5
+     ],
+     [
+      "electro",
+      2.3
+     ],
+     [
+      "synth pop",
+      2.2
+     ],
+     [
+      "dance",
+      2.1
+     ]
+    ],
+    "high_tags": [
+     [
+      "k-pop",
+      3.9
+     ],
+     [
+      "soundtrack",
+      3.2
+     ],
+     [
+      "pink floyd",
+      3.2
+     ],
+     [
+      "piano",
+      3.1
+     ],
+     [
+      "beautiful",
+      2.3
+     ],
+     [
+      "jonas brothers",
+      2.2
+     ],
+     [
+      "punk rock",
+      2.1
+     ],
+     [
+      "emocore",
+      2.1
+     ]
+    ],
+    "low_songs": [
+     "Feel The Beat - Darude",
+     "Clear - Cybotron",
+     "The One - The Radio Dept.",
+     "Let's Turn The Night - RuPaul",
+     "Pulse - Maya Jane Coles",
+     "Shine On - R.I.O."
+    ],
+    "high_songs": [
+     "Ugly - 2NE1",
+     "Eclipse (All Yours) - Metric",
+     "One of These Days - Pink Floyd",
+     "A Spanish Piece - Pink Floyd",
+     "Deepthroat - CupcakKe",
+     "Dear Justice Letter - Fugazi"
+    ]
+   },
+   {
+    "comp": 12,
+    "heldout_r": 0.10632907508823294,
+    "matched_pair_cca_r": 0.004662604116279177,
+    "real_axis_on_matched_pairs_r": 0.02197261723742859,
+    "corr": {
+     "spotify_valence": 0.014,
+     "spotify_energy": -0.015,
+     "danceability": 0.109,
+     "tempo": 0.002,
+     "mode_major": -0.017,
+     "bert_valence": 0.006,
+     "bert_arousal": -0.002,
+     "year": -0.009,
+     "popularity": -0.0
+    },
+    "low_tags": [
+     [
+      "ambient",
+      4.4
+     ],
+     [
+      "experimental",
+      2.9
+     ],
+     [
+      "shoegaze",
+      2.7
+     ],
+     [
+      "screamo",
+      2.5
+     ],
+     [
+      "ballad",
+      2.1
+     ],
+     [
+      "psychedelic rock",
+      2.0
+     ],
+     [
+      "lo-fi",
+      2.0
+     ],
+     [
+      "downtempo",
+      1.9
+     ]
+    ],
+    "high_tags": [
+     [
+      "emo rap",
+      5.5
+     ],
+     [
+      "trap",
+      5.1
+     ],
+     [
+      "leonard cohen",
+      3.1
+     ],
+     [
+      "melancholy",
+      3.1
+     ],
+     [
+      "cover",
+      2.5
+     ],
+     [
+      "electropop",
+      2.3
+     ],
+     [
+      "electro",
+      2.3
+     ],
+     [
+      "industrial",
+      2.0
+     ]
+    ],
+    "low_songs": [
+     "One of These Days - Pink Floyd",
+     "(Something) - The Microphones",
+     "Hide - Whirr",
+     "Another Wave from You - M83",
+     "Roquentin - Saetia",
+     "Empty Spaces - Pink Floyd"
+    ],
+    "high_songs": [
+     "FckBoi - Jiggly Caliente",
+     "Motivation - Babyfather",
+     "G3 - Maxo Kream",
+     "I Can't Forget - Leonard Cohen",
+     "Mad Rich - Rico Nasty",
+     "dead in december - CONVOLK"
+    ]
+   }
+  ]
+ },
+ "seed_match_abs_cos": [
+  0.295,
+  0.34,
+  0.617,
+  0.706,
+  0.739,
+  0.627,
+  0.819,
+  0.462,
+  0.557,
+  0.483,
+  0.451,
+  0.585
+ ]
+}

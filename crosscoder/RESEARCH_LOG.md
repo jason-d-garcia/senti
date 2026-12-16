@@ -505,6 +505,40 @@ first genre, release decade and popularity tercile (Music4All `id_metadata.csv`)
   era and popularity, and the directions organize as a valence x arousal circumplex that predicts human ratings.
   Removing a single direction is a weak tool for removing shared structure, except for sad.
 
+### 2026-12-16 (afternoon): round 12, label-free discovery of shared axes (Jason's question)
+Jason's question was whether this technique can discover *new* labels. None of the models saw the Last.fm tags:
+MERT is self-supervised, BERT was trained on valence/arousal only, and CCA uses no labels.
+- *Method (`round4.py exp12`, `results/round4/exp12_discovery.json`):*
+  - Regress genre (top-30 first tags), release decade and popularity out of both models' song means.
+  - Use artist splits and whiten each side, then run CCA on real pairs and keep the top 12 components.
+  - *Check:* held-out canonical r, the same axes scored on matched pairs of different songs (same genre, decade and
+    popularity tercile), a CCA fit on matched pairs, and stability across splits 42 and 7.
+  - *Naming afterwards:* the Last.fm tags (all of them) most enriched at each end of each axis, metadata
+    correlations, and top songs.
+- *Generalization:* held-out r is 0.49, 0.47, 0.33, 0.32, then 0.20 or below (split 7: 0.53, 0.46, 0.34, 0.31).
+  Scored on matched different-song pairs, these axes keep only 0.10 to 0.19 (comps 1 and 2) and under 0.09 after
+  that. Most of their strength is specific to the song (topic, voice, scene), not to its covariate cell.
+  - Components past 4 are weak (r 0.12 to 0.21) and unstable across splits (match |cos| 0.45 to 0.8), so only the
+    first four are interpreted.
+
+| Axis | held-out r | low end (enriched tags; songs) | high end | correlates | reading |
+|---|---|---|---|---|---|
+| 1 | 0.49 | black, death and doom metal | reggae, house, disco, dance, big beat | Spotify valence 0.43, danceability 0.39, BERT arousal 0.45 | **valence / dark-vs-danceable** (known) |
+| 2 | 0.47 | black metal, nu metal, thrash | chillout, downtempo, soundtrack, soft rock, jazz (Opeth acoustic, Astrud Gilberto) | BERT arousal -0.51, Spotify energy -0.40 | **arousal / intensity** (known) |
+| 3 | 0.33 | female-fronted, symphonic and gothic metal; Taylor Swift (Within Temptation, Flyleaf) | lo-fi, garage, blues rock, emo; "male vocalists" | weak | **new, not an emotion: vocalist gender and vocal style** |
+| 4 | 0.32 | techno, house, industrial, electronica, post-rock (Daft Punk, Martin Garrix) | emo, math rock, pop punk, pop rock (The Get Up Kids, Michelle Branch) | BERT valence -0.24 | **new, not an emotion: instrumental/electronic vs wordy guitar-vocal songs** |
+
+- **Recovered:** the two known emotion axes, valence and arousal, come out first with no labels at all. Even with
+  first-genre regressed out, both are still entangled with subgenre (extreme metal sits at one end of each).
+- **New:** two non-emotional shared axes, *voice* (female vs male, singer style) and *how vocal or wordy* a track is.
+  Both make sense as things a lyrics model and an audio model would agree on.
+- **Not found:** no new emotion category such as nostalgia or tension appears as a stable shared axis. The love/topic
+  direction from round 10 is not among the top 4 unsupervised axes.
+- *Caveats:*
+  - Last.fm tags are mostly genre names, so the naming leans toward genre words.
+  - Regressing out the first tag leaves subgenre.
+  - The love/topic direction from round 10 may lie within the weak, unstable components.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.

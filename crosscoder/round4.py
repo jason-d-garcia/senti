@@ -749,6 +749,68 @@ def exp11(a):
     json.dump(res, open(a.out, "w"), indent=1)
 
 
+# ------------------------------------------------------------------ exp12: label-free discovery of shared axes
+def exp12(a):
+    """Discover shared lyrics-audio axes without labels, then name them afterwards. Song means; genre (top-30 first
+    tags), release decade and popularity regressed out of both models; artist split; whiten; CCA on real pairs.
+    For each of the top components: held-out canonical correlation vs a CCA fit on matched pairs of *different*
+    songs (same genre + decade + popularity tercile, different artist; tests whether the axis is about the song
+    itself or about its covariate cell), on 2 split seeds with component matching across seeds.
+    Naming (post hoc, held-out songs): Last.fm tags most enriched at each end (tags with >= 40 test songs),
+    correlations with BERT V/A and Spotify valence/energy/danceability/acousticness-free metadata, and top songs."""
+    import re
+    tags = {r["id"]: [t.strip() for t in r["tags"].split(",") if t.strip()] for r in csv.DictReader(open(a.tag_tsv), delimiter="\t")}
+    md = {r["id"]: r for r in csv.DictReader(open(a.meta_tsv), delimiter="\t")}
+    rows = {int(r["song"]): r for r in csv.DictReader(open(a.songs))}
+    Wb, bb = bert_readout(a.bert); res = {}
+    comps_by_seed = {}
+    for seed in a.seeds_split:
+        S = load_songs(a.acts, a.songs, seed=seed); tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+        ids = [rows[int(s_)]["id"] for s_ in S["ids"]]
+        fget = lambda k_, dflt=0.0: np.array([float(md[i][k_]) if i in md and md[i][k_] not in ("", None) else dflt for i in ids])
+        year, pop = fget("release", 2000), fget("popularity", 0)
+        vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]
+        dec = (year // 10).astype(int); dvoc = sorted(set(dec[tr]))
+        Cv = np.c_[onehot(S["genre"], vocab), onehot(dec, dvoc), pop]
+        Lr, Ar = residualize(S["L"][tr], Cv[tr], S["L"], Cv), residualize(S["A"][tr], Cv[tr], S["A"], Cv)
+        wl, wa = Whiten(Lr[tr], a.k), Whiten(Ar[tr], a.k); X, Y = wl(Lr), wa(Ar)
+        Wx, Wy = cca_fit(X[tr], Y[tr], 1e-2); K = a.ncomp
+        real = cca_test(Wx, Wy, X[te], Y[te], K)
+        qp = np.quantile(pop[tr], [1 / 3, 2 / 3]); key = np.array([f"{g}|{d}|{t}" for g, d, t in zip(S["genre"], dec, np.digitize(pop, qp))])
+        kid = {k_: i for i, k_ in enumerate(np.unique(key))}; grp = np.array([kid[k_] for k_ in key])
+        ptr = partners(tr, grp, S["art"], np.random.default_rng(0)); pte = partners(te, grp, S["art"], np.random.default_rng(1))
+        ok, ok2 = ptr >= 0, pte >= 0
+        Mx, My = cca_fit(X[ptr[ok]], Y[tr][ok], 1e-2); matched = cca_test(Mx, My, X[pte[ok2]], Y[te][ok2], K)
+        # real-pair components evaluated on matched pairs (does the axis survive swapping in another song of the same cell?)
+        real_on_matched = cca_test(Wx, Wy, X[pte[ok2]], Y[te][ok2], K)
+        U, V = X @ Wx[:, :K], Y @ Wy[:, :K]; Z = (U / U[tr].std(0) + V / V[tr].std(0)) / 2
+        comps_by_seed[seed] = Wx[:, :K]
+        bv, ba = S["L"] @ Wb[0] + bb[0], S["L"] @ Wb[1] + bb[1]
+        meta_cols = {"spotify_valence": S["v"], "spotify_energy": S["e"], "danceability": fget("danceability"), "tempo": fget("tempo"),
+                     "mode_major": fget("mode"), "bert_valence": bv, "bert_arousal": ba, "year": year, "popularity": pop}
+        tcount = defaultdict(int)
+        for i in te:
+            for t in set(tags.get(ids[i], [])): tcount[t] += 1
+        vocab_t = [t for t, c in tcount.items() if c >= 40]
+        tmat = np.array([[t in set(tags.get(ids[i], [])) for t in vocab_t] for i in te])
+        comps = []
+        for j in range(K):
+            z = Z[te, j]; o = np.argsort(z); n5 = max(20, len(te) // 20); lo, hi = o[:n5], o[-n5:]
+            base = tmat.mean(0) + 1e-3
+            def enr(sel): r_ = (tmat[sel].mean(0) + 1e-3) / base; best = np.argsort(-r_)[:8]; return [[vocab_t[b_], round(float(r_[b_]), 1)] for b_ in best if tmat[sel][:, b_].sum() >= 4]
+            nm = lambda i: f"{rows[int(S['ids'][te][i])]['title']} - {rows[int(S['ids'][te][i])]['artist']}"
+            comps.append({"comp": j + 1, "heldout_r": real[j], "matched_pair_cca_r": matched[j], "real_axis_on_matched_pairs_r": real_on_matched[j],
+                          "corr": {k_: round(float(np.corrcoef(z, v_[te])[0, 1]), 3) for k_, v_ in meta_cols.items()},
+                          "low_tags": enr(lo), "high_tags": enr(hi), "low_songs": [nm(i) for i in lo[:6]], "high_songs": [nm(i) for i in hi[-6:]]})
+            print(seed, json.dumps(comps[-1]), flush=True)
+        res[str(seed)] = {"heldout_r": np.round(real, 3).tolist(), "matched_r": np.round(matched, 3).tolist(),
+                          "real_axis_on_matched": np.round(real_on_matched, 3).tolist(), "components": comps}
+    if len(comps_by_seed) == 2:   # stability: principal angles between seeds' lyrics-side subspaces, per component
+        A_, B_ = list(comps_by_seed.values())
+        res["seed_match_abs_cos"] = np.round(np.abs((A_ / np.linalg.norm(A_, axis=0)).T @ (B_ / np.linalg.norm(B_, axis=0))).max(1), 3).tolist()
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
 # ------------------------------------------------------------------ pairs for the mood-pair crosscoder
 def pairs(a):
     """Song-level partner maps within each artist split: 'mood' = same full genre tag set + same BERT valence x
@@ -918,7 +980,7 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cat-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
@@ -930,8 +992,9 @@ if __name__ == "__main__":
     ap.add_argument("--moodpair-space", action="store_true")
     ap.add_argument("--match-by", default="genre", choices=["genre", "genre_decade", "genre_decade_pop"])
     ap.add_argument("--seeds-split", type=int, nargs="+", default=[42, 7, 13])
+    ap.add_argument("--tag-tsv"); ap.add_argument("--meta-tsv"); ap.add_argument("--ncomp", type=int, default=12)
     ap.add_argument("--tags"); ap.add_argument("--m-atoms", type=int, default=3)
     ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12}[a.step](a)
