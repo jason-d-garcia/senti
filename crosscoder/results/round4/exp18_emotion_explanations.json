@@ -1,0 +1,1561 @@
+{
+ "42": {
+  "summary": {
+   "named_signed_share": [
+    0.7385267896896116,
+    0.8650847239455444,
+    2000
+   ],
+   "named_profile_corr": [
+    0.6019398248747914,
+    0.6821579593780187,
+    2000
+   ],
+   "matched_null_signed_share": [
+    0.6662063175207122,
+    0.7565957157465142,
+    2000
+   ],
+   "matched_null_profile_corr": [
+    0.5108913119215384,
+    0.5606004979989807,
+    2000
+   ],
+   "random_dirs_signed_share": [
+    0.7729873177025698,
+    0.8404029544703145,
+    2000
+   ],
+   "random_dirs_profile_corr": [
+    0.6047357992061022,
+    0.6527362558946921,
+    2000
+   ],
+   "named_profile_corr_random_song": [
+    -0.0003082747132066048,
+    -0.002087349432465405,
+    2000
+   ],
+   "rank_after_top2": [
+    3.7195,
+    1.0,
+    2000
+   ],
+   "rank_after_random2": [
+    1.136,
+    0.0,
+    2000
+   ],
+   "top_tag_both_carry": [
+    0.0,
+    0.0,
+    1605
+   ],
+   "top_tag_either_carries": [
+    0.032398753894081,
+    0.0,
+    1605
+   ],
+   "top_tag_base_rate": [
+    0.0074993911693250655,
+    0.0061288305190744215,
+    1605
+   ],
+   "crossmodal_qlyr_x_paud": [
+    0.3034262515679773,
+    0.3654592548729253,
+    2000
+   ],
+   "va_spotify_sign_agree": [
+    0.7316455696202532,
+    1.0,
+    395
+   ],
+   "va_spotify_sign_agree_random": [
+    0.5063291139240507,
+    1.0,
+    395
+   ]
+  },
+  "cases": [
+   {
+    "query": "Return of the Fly - Misfits",
+    "query_tags": [
+     "horror punk",
+     "punk",
+     "punk rock"
+    ],
+    "pick": "The Troubled Story of Boris Becker's Balls - Give Us Barabba",
+    "pick_tags": [
+     "avant-garde metal",
+     "progressive metal"
+    ],
+    "because": [
+     {
+      "concept": "epic",
+      "query_z": -1.6,
+      "pick_z": -1.2,
+      "query_lyrics_z": -1.8,
+      "pick_audio_z": -0.95
+     },
+     {
+      "concept": "valence",
+      "query_z": 0.59,
+      "pick_z": 1.23,
+      "query_lyrics_z": 1.38,
+      "pick_audio_z": 0.76
+     },
+     {
+      "concept": "party",
+      "query_z": 0.6,
+      "pick_z": 0.86,
+      "query_lyrics_z": 0.79,
+      "pick_audio_z": 0.68
+     }
+    ],
+    "against": [
+     {
+      "concept": "psychedelic",
+      "query_z": 0.95,
+      "pick_z": -0.32
+     }
+    ]
+   },
+   {
+    "query": "Doo Dah - Homeshake",
+    "query_tags": [
+     "chillwave",
+     "indie",
+     "lo fi",
+     "lo-fi",
+     "psychedelic"
+    ],
+    "pick": "Eating Like A Kid - Mac DeMarco",
+    "pick_tags": [
+     "experimental",
+     "indie",
+     "lo-fi",
+     "post-punk"
+    ],
+    "because": [
+     {
+      "concept": "psychedelic",
+      "query_z": 1.71,
+      "pick_z": 1.72,
+      "query_lyrics_z": 1.85,
+      "pick_audio_z": 0.22
+     },
+     {
+      "concept": "chill",
+      "query_z": 1.46,
+      "pick_z": 1.75,
+      "query_lyrics_z": 1.47,
+      "pick_audio_z": 0.6
+     },
+     {
+      "concept": "arousal",
+      "query_z": -1.56,
+      "pick_z": -1.07,
+      "query_lyrics_z": -1.39,
+      "pick_audio_z": -1.53
+     }
+    ],
+    "against": [
+     {
+      "concept": "valence",
+      "query_z": 0.17,
+      "pick_z": -0.45
+     }
+    ]
+   },
+   {
+    "query": "Bank Head (Prod. Kingdom) - Extended - Kelela",
+    "query_tags": [
+     "alternative",
+     "electronic",
+     "experimental",
+     "rnb"
+    ],
+    "pick": "Invitation - Britney Spears",
+    "pick_tags": [
+     "glory",
+     "heaven",
+     "pop",
+     "sexy"
+    ],
+    "because": [
+     {
+      "concept": "sexy",
+      "query_z": 1.06,
+      "pick_z": 2.27,
+      "query_lyrics_z": 1.6,
+      "pick_audio_z": 0.8
+     },
+     {
+      "concept": "party",
+      "query_z": 1.21,
+      "pick_z": 1.45,
+      "query_lyrics_z": 1.07,
+      "pick_audio_z": 0.63
+     },
+     {
+      "concept": "beautiful",
+      "query_z": -0.3,
+      "pick_z": -0.91,
+      "query_lyrics_z": -0.9,
+      "pick_audio_z": -0.41
+     }
+    ],
+    "against": [
+     {
+      "concept": "arousal",
+      "query_z": -0.01,
+      "pick_z": 0.48
+     }
+    ]
+   },
+   {
+    "query": "Teardrops on my Guitar - Pop Version - Taylor Swift",
+    "query_tags": [
+     "acoustic",
+     "country",
+     "female vocalists",
+     "pop",
+     "singer-songwriter"
+    ],
+    "pick": "With You - Jessica Simpson",
+    "pick_tags": [
+     "female vocalists",
+     "jessica simpson",
+     "love",
+     "pop"
+    ],
+    "because": [
+     {
+      "concept": "epic",
+      "query_z": -0.45,
+      "pick_z": -0.82,
+      "query_lyrics_z": 0.06,
+      "pick_audio_z": -0.77
+     },
+     {
+      "concept": "chill",
+      "query_z": 0.59,
+      "pick_z": 0.44,
+      "query_lyrics_z": -0.48,
+      "pick_audio_z": 0.42
+     },
+     {
+      "concept": "sexy",
+      "query_z": 0.62,
+      "pick_z": 0.4,
+      "query_lyrics_z": 0.1,
+      "pick_audio_z": 0.47
+     }
+    ],
+    "against": [
+     {
+      "concept": "melancholic",
+      "query_z": 0.62,
+      "pick_z": -0.67
+     }
+    ]
+   },
+   {
+    "query": "She Knows - Thin Lizzy",
+    "query_tags": [
+     "classic rock",
+     "hard rock"
+    ],
+    "pick": "Girl, You Have No Faith in Medicine - The White Stripes",
+    "pick_tags": [
+     "alternative",
+     "alternative rock",
+     "garage rock",
+     "indie",
+     "rock"
+    ],
+    "because": [
+     {
+      "concept": "epic",
+      "query_z": -1.03,
+      "pick_z": -2.03,
+      "query_lyrics_z": -1.69,
+      "pick_audio_z": -2.32
+     },
+     {
+      "concept": "melancholic",
+      "query_z": -1.31,
+      "pick_z": -1.02,
+      "query_lyrics_z": -0.85,
+      "pick_audio_z": -1.53
+     },
+     {
+      "concept": "beautiful",
+      "query_z": -0.91,
+      "pick_z": -1.35,
+      "query_lyrics_z": -0.2,
+      "pick_audio_z": -2.13
+     }
+    ],
+    "against": [
+     {
+      "concept": "psychedelic",
+      "query_z": -0.75,
+      "pick_z": 0.96
+     }
+    ]
+   },
+   {
+    "query": "Dark Lady - Scorpions",
+    "query_tags": [
+     "70s",
+     "classic rock",
+     "hard rock",
+     "heavy metal",
+     "rock"
+    ],
+    "pick": "Always Too Late - Annie",
+    "pick_tags": [
+     "dance",
+     "electronic",
+     "electropop",
+     "female vocalists",
+     "pop"
+    ],
+    "because": [
+     {
+      "concept": "psychedelic",
+      "query_z": 1.82,
+      "pick_z": 1.08,
+      "query_lyrics_z": 2.21,
+      "pick_audio_z": 0.91
+     },
+     {
+      "concept": "epic",
+      "query_z": -0.68,
+      "pick_z": -0.87,
+      "query_lyrics_z": -1.0,
+      "pick_audio_z": -0.59
+     },
+     {
+      "concept": "beautiful",
+      "query_z": -0.26,
+      "pick_z": -1.1,
+      "query_lyrics_z": -0.23,
+      "pick_audio_z": -1.51
+     }
+    ],
+    "against": [
+     {
+      "concept": "arousal",
+      "query_z": -0.55,
+      "pick_z": 0.32
+     }
+    ]
+   },
+   {
+    "query": "Oh My Sweet Carolina - Ryan Adams",
+    "query_tags": [
+     "alt-country",
+     "country",
+     "mellow",
+     "singer-songwriter"
+    ],
+    "pick": "Hello Sunshine - Super Furry Animals",
+    "pick_tags": [
+     "alternative",
+     "britpop",
+     "indie",
+     "indie rock",
+     "rock",
+     "the oc"
+    ],
+    "because": [
+     {
+      "concept": "epic",
+      "query_z": -0.81,
+      "pick_z": -2.01,
+      "query_lyrics_z": -0.98,
+      "pick_audio_z": -1.09
+     },
+     {
+      "concept": "chillout",
+      "query_z": 0.89,
+      "pick_z": 0.97,
+      "query_lyrics_z": 0.84,
+      "pick_audio_z": 0.11
+     },
+     {
+      "concept": "chill",
+      "query_z": 0.94,
+      "pick_z": 0.64,
+      "query_lyrics_z": 1.23,
+      "pick_audio_z": 1.09
+     }
+    ],
+    "against": [
+     {
+      "concept": "beautiful",
+      "query_z": 0.22,
+      "pick_z": -0.24
+     }
+    ]
+   },
+   {
+    "query": "Sick - Chelsea Wolfe",
+    "query_tags": [
+     "alternative",
+     "ethereal",
+     "female vocalists",
+     "folk",
+     "psychedelic rock"
+    ],
+    "pick": "The Game Of Life - Scorpions",
+    "pick_tags": [
+     "classic rock",
+     "hard rock",
+     "heavy metal",
+     "rock"
+    ],
+    "because": [
+     {
+      "concept": "psychedelic",
+      "query_z": -1.47,
+      "pick_z": -1.19,
+      "query_lyrics_z": -2.81,
+      "pick_audio_z": -0.72
+     },
+     {
+      "concept": "valence",
+      "query_z": -1.52,
+      "pick_z": -0.14,
+      "query_lyrics_z": -1.16,
+      "pick_audio_z": 0.24
+     },
+     {
+      "concept": "chillout",
+      "query_z": 1.25,
+      "pick_z": 0.13,
+      "query_lyrics_z": -1.15,
+      "pick_audio_z": 0.47
+     }
+    ],
+    "against": [
+     {
+      "concept": "sexy",
+      "query_z": 0.48,
+      "pick_z": -0.5
+     }
+    ]
+   },
+   {
+    "query": "One Man Show - Jonas Brothers",
+    "query_tags": [
+     "disney",
+     "jonas brothers",
+     "pop",
+     "pop rock"
+    ],
+    "pick": "Thank You for the Venom - My Chemical Romance",
+    "pick_tags": [
+     "alternative",
+     "emo",
+     "my chemical romance",
+     "punk",
+     "punk rock",
+     "rock"
+    ],
+    "because": [
+     {
+      "concept": "arousal",
+      "query_z": 1.47,
+      "pick_z": 1.16,
+      "query_lyrics_z": 1.18,
+      "pick_audio_z": 2.29
+     },
+     {
+      "concept": "psychedelic",
+      "query_z": -0.85,
+      "pick_z": -0.99,
+      "query_lyrics_z": -1.3,
+      "pick_audio_z": -1.19
+     },
+     {
+      "concept": "chillout",
+      "query_z": -0.54,
+      "pick_z": -0.98,
+      "query_lyrics_z": -0.89,
+      "pick_audio_z": -1.12
+     }
+    ],
+    "against": [
+     {
+      "concept": "party",
+      "query_z": 0.54,
+      "pick_z": -0.34
+     }
+    ]
+   },
+   {
+    "query": "What If... - Modern Baseball",
+    "query_tags": [
+     "emo",
+     "indie",
+     "pop punk",
+     "punk"
+    ],
+    "pick": "Losing Sleep - Comeback Kid",
+    "pick_tags": [
+     "canadian",
+     "hardcore",
+     "hardcore punk",
+     "melodic hardcore"
+    ],
+    "because": [
+     {
+      "concept": "psychedelic",
+      "query_z": -1.25,
+      "pick_z": -1.48,
+      "query_lyrics_z": -1.51,
+      "pick_audio_z": -2.44
+     },
+     {
+      "concept": "epic",
+      "query_z": -0.68,
+      "pick_z": -0.93,
+      "query_lyrics_z": -0.76,
+      "pick_audio_z": -1.32
+     },
+     {
+      "concept": "sexy",
+      "query_z": -0.53,
+      "pick_z": -0.72,
+      "query_lyrics_z": -0.44,
+      "pick_audio_z": -0.53
+     }
+    ],
+    "against": [
+     {
+      "concept": "party",
+      "query_z": 0.24,
+      "pick_z": -0.03
+     }
+    ]
+   },
+   {
+    "query": "You Said You'd Grow Old With Me - Michael Schulte",
+    "query_tags": [
+     "acoustic",
+     "german",
+     "pop",
+     "singer-songwriter"
+    ],
+    "pick": "Doesn't Mean Goodbye - Jon McLaughlin",
+    "pick_tags": [
+     "6 of 10 stars",
+     "drama",
+     "elegant",
+     "emotion",
+     "sad"
+    ],
+    "because": [
+     {
+      "concept": "psychedelic",
+      "query_z": -1.53,
+      "pick_z": -1.56,
+      "query_lyrics_z": -2.05,
+      "pick_audio_z": -2.32
+     },
+     {
+      "concept": "sexy",
+      "query_z": -1.29,
+      "pick_z": -1.64,
+      "query_lyrics_z": -0.13,
+      "pick_audio_z": -2.89
+     },
+     {
+      "concept": "beautiful",
+      "query_z": 0.93,
+      "pick_z": 1.87,
+      "query_lyrics_z": 0.2,
+      "pick_audio_z": 3.2
+     }
+    ],
+    "against": [
+     {
+      "concept": "chill",
+      "query_z": -1.28,
+      "pick_z": 0.93
+     }
+    ]
+   },
+   {
+    "query": "Izabella - Jimi Hendrix",
+    "query_tags": [
+     "blues",
+     "classic rock",
+     "guitar",
+     "jimi hendrix",
+     "rock"
+    ],
+    "pick": "Wanted - Todrick Hall",
+    "pick_tags": [
+     "2018",
+     "american idol",
+     "pop",
+     "rap",
+     "soul"
+    ],
+    "because": [
+     {
+      "concept": "psychedelic",
+      "query_z": -1.85,
+      "pick_z": -1.01,
+      "query_lyrics_z": -1.95,
+      "pick_audio_z": -1.6
+     },
+     {
+      "concept": "chill",
+      "query_z": -1.0,
+      "pick_z": -0.78,
+      "query_lyrics_z": -2.61,
+      "pick_audio_z": -0.69
+     },
+     {
+      "concept": "valence",
+      "query_z": -0.71,
+      "pick_z": -1.09,
+      "query_lyrics_z": -0.67,
+      "pick_audio_z": -0.09
+     }
+    ],
+    "against": [
+     {
+      "concept": "epic",
+      "query_z": 1.27,
+      "pick_z": -0.33
+     }
+    ]
+   },
+   {
+    "query": "Shoulda Woulda Coulda - Beverley Knight",
+    "query_tags": [
+     "british",
+     "female vocalists",
+     "pop",
+     "rnb",
+     "soul"
+    ],
+    "pick": "I Can't Lie - Maroon 5",
+    "pick_tags": [
+     "maroon 5",
+     "pop",
+     "rock"
+    ],
+    "because": [
+     {
+      "concept": "party",
+      "query_z": -0.99,
+      "pick_z": -0.99,
+      "query_lyrics_z": -1.49,
+      "pick_audio_z": -1.19
+     },
+     {
+      "concept": "melancholic",
+      "query_z": 0.38,
+      "pick_z": 1.08,
+      "query_lyrics_z": 1.08,
+      "pick_audio_z": -0.27
+     },
+     {
+      "concept": "valence",
+      "query_z": -0.28,
+      "pick_z": -0.45,
+      "query_lyrics_z": -0.56,
+      "pick_audio_z": 1.35
+     }
+    ],
+    "against": [
+     {
+      "concept": "epic",
+      "query_z": 0.53,
+      "pick_z": -0.17
+     }
+    ]
+   },
+   {
+    "query": "Celestial (The Tower) - Isis",
+    "query_tags": [
+     "post-metal",
+     "progressive metal",
+     "sludge"
+    ],
+    "pick": "Skin Ticket - Slipknot",
+    "pick_tags": [
+     "alternative metal",
+     "heavy metal",
+     "metal",
+     "nu metal"
+    ],
+    "because": [
+     {
+      "concept": "arousal",
+      "query_z": 0.52,
+      "pick_z": 1.36,
+      "query_lyrics_z": 0.62,
+      "pick_audio_z": 1.31
+     },
+     {
+      "concept": "valence",
+      "query_z": -0.64,
+      "pick_z": -0.81,
+      "query_lyrics_z": -0.72,
+      "pick_audio_z": -1.37
+     },
+     {
+      "concept": "beautiful",
+      "query_z": -0.53,
+      "pick_z": -0.98,
+      "query_lyrics_z": -0.63,
+      "pick_audio_z": -0.43
+     }
+    ],
+    "against": [
+     {
+      "concept": "psychedelic",
+      "query_z": 0.81,
+      "pick_z": -0.37
+     }
+    ]
+   },
+   {
+    "query": "Cold Blooded - Khalid",
+    "query_tags": [
+     "alternative",
+     "chill",
+     "pop",
+     "soul"
+    ],
+    "pick": "Agnosia - Valleyheart",
+    "pick_tags": [
+     "alternative rock",
+     "emo",
+     "melodic hardcore"
+    ],
+    "because": [
+     {
+      "concept": "valence",
+      "query_z": -0.85,
+      "pick_z": -0.42,
+      "query_lyrics_z": -1.38,
+      "pick_audio_z": 0.02
+     },
+     {
+      "concept": "party",
+      "query_z": -0.14,
+      "pick_z": -1.09,
+      "query_lyrics_z": 0.22,
+      "pick_audio_z": -1.12
+     },
+     {
+      "concept": "chillout",
+      "query_z": 0.24,
+      "pick_z": 0.43,
+      "query_lyrics_z": 0.08,
+      "pick_audio_z": 0.46
+     }
+    ],
+    "against": [
+     {
+      "concept": "beautiful",
+      "query_z": -0.76,
+      "pick_z": 0.71
+     }
+    ]
+   }
+  ]
+ },
+ "7": {
+  "summary": {
+   "named_signed_share": [
+    0.7309519170564003,
+    0.8556766262527125,
+    2000
+   ],
+   "named_profile_corr": [
+    0.5946901013640125,
+    0.6753745460581271,
+    2000
+   ],
+   "matched_null_signed_share": [
+    0.6474150072814248,
+    0.7555108869156936,
+    2000
+   ],
+   "matched_null_profile_corr": [
+    0.48851769909509013,
+    0.5437810968062544,
+    2000
+   ],
+   "random_dirs_signed_share": [
+    0.795131161872095,
+    0.8572873101724547,
+    2000
+   ],
+   "random_dirs_profile_corr": [
+    0.627683602837335,
+    0.6721063311392705,
+    2000
+   ],
+   "named_profile_corr_random_song": [
+    0.0058735569786240146,
+    0.006393941302810773,
+    2000
+   ],
+   "rank_after_top2": [
+    3.5245,
+    1.0,
+    2000
+   ],
+   "rank_after_random2": [
+    1.2605,
+    0.0,
+    2000
+   ],
+   "top_tag_both_carry": [
+    0.0011947431302270011,
+    0.0,
+    1674
+   ],
+   "top_tag_either_carries": [
+    0.05017921146953405,
+    0.0,
+    1674
+   ],
+   "top_tag_base_rate": [
+    0.009177595805515344,
+    0.005626255860683188,
+    1674
+   ],
+   "crossmodal_qlyr_x_paud": [
+    0.3170750294453806,
+    0.3878511285808043,
+    2000
+   ],
+   "va_spotify_sign_agree": [
+    0.7085889570552147,
+    1.0,
+    326
+   ],
+   "va_spotify_sign_agree_random": [
+    0.5153374233128835,
+    1.0,
+    326
+   ]
+  },
+  "cases": [
+   {
+    "query": "Good Life - Inner City",
+    "query_tags": [
+     "1988",
+     "80s",
+     "90s",
+     "dance",
+     "detroit techno",
+     "house"
+    ],
+    "pick": "Love Is All Around - DJ Bobo",
+    "pick_tags": [
+     "90s",
+     "dance",
+     "eurodance",
+     "party"
+    ],
+    "because": [
+     {
+      "concept": "party",
+      "query_z": 2.37,
+      "pick_z": 2.66,
+      "query_lyrics_z": 1.77,
+      "pick_audio_z": 3.69
+     },
+     {
+      "concept": "valence",
+      "query_z": 2.21,
+      "pick_z": 1.92,
+      "query_lyrics_z": 2.01,
+      "pick_audio_z": 1.93
+     },
+     {
+      "concept": "melancholic",
+      "query_z": -1.27,
+      "pick_z": -0.93,
+      "query_lyrics_z": -0.3,
+      "pick_audio_z": -1.31
+     }
+    ],
+    "against": [
+     {
+      "concept": "chillout",
+      "query_z": 0.23,
+      "pick_z": 0.06
+     }
+    ]
+   },
+   {
+    "query": "Over Myself - Kiesza",
+    "query_tags": [
+     "dance",
+     "electronic",
+     "female vocalists",
+     "house",
+     "pop"
+    ],
+    "pick": "FU - WaaX",
+    "pick_tags": [
+     "grunge",
+     "indie",
+     "indie rock",
+     "rock"
+    ],
+    "because": [
+     {
+      "concept": "valence",
+      "query_z": -0.89,
+      "pick_z": -1.16,
+      "query_lyrics_z": -1.14,
+      "pick_audio_z": -0.56
+     },
+     {
+      "concept": "melancholic",
+      "query_z": -0.79,
+      "pick_z": -0.58,
+      "query_lyrics_z": -0.24,
+      "pick_audio_z": -0.72
+     },
+     {
+      "concept": "beautiful",
+      "query_z": -0.48,
+      "pick_z": -0.77,
+      "query_lyrics_z": -0.45,
+      "pick_audio_z": -0.4
+     }
+    ],
+    "against": [
+     {
+      "concept": "psychedelic",
+      "query_z": 0.34,
+      "pick_z": -0.41
+     }
+    ]
+   },
+   {
+    "query": "Brighter! - Cass McCombs",
+    "query_tags": [
+     "alternative",
+     "fip",
+     "folk",
+     "indie",
+     "singer-songwriter"
+    ],
+    "pick": "Adventure of a Lifetime - Coldplay",
+    "pick_tags": [
+     "alternative",
+     "british",
+     "pop",
+     "rock"
+    ],
+    "because": [
+     {
+      "concept": "psychedelic",
+      "query_z": 1.54,
+      "pick_z": 1.17,
+      "query_lyrics_z": 1.46,
+      "pick_audio_z": 1.55
+     },
+     {
+      "concept": "chillout",
+      "query_z": 0.58,
+      "pick_z": 0.5,
+      "query_lyrics_z": 0.22,
+      "pick_audio_z": 0.2
+     },
+     {
+      "concept": "valence",
+      "query_z": 0.51,
+      "pick_z": 0.32,
+      "query_lyrics_z": 0.27,
+      "pick_audio_z": 0.67
+     }
+    ],
+    "against": [
+     {
+      "concept": "melancholic",
+      "query_z": -0.26,
+      "pick_z": 0.53
+     }
+    ]
+   },
+   {
+    "query": "el dorado - Matt Champion",
+    "query_tags": [
+     "alternative",
+     "alternative hip hop",
+     "hip hop"
+    ],
+    "pick": "Disappear - Speech Patterns",
+    "pick_tags": [
+     "alternative rock",
+     "post-hardcore"
+    ],
+    "because": [
+     {
+      "concept": "arousal",
+      "query_z": -0.85,
+      "pick_z": -1.24,
+      "query_lyrics_z": -1.11,
+      "pick_audio_z": -2.0
+     },
+     {
+      "concept": "psychedelic",
+      "query_z": 0.79,
+      "pick_z": 1.2,
+      "query_lyrics_z": 0.5,
+      "pick_audio_z": 1.47
+     },
+     {
+      "concept": "chill",
+      "query_z": 0.93,
+      "pick_z": 0.95,
+      "query_lyrics_z": 0.7,
+      "pick_audio_z": 1.24
+     }
+    ],
+    "against": [
+     {
+      "concept": "sexy",
+      "query_z": 1.36,
+      "pick_z": -0.11
+     }
+    ]
+   },
+   {
+    "query": "& It Was U - How to Dress Well",
+    "query_tags": [
+     "alternative rnb",
+     "indie",
+     "rnb",
+     "soul"
+    ],
+    "pick": "Ready to Jump - OMNIKID",
+    "pick_tags": [
+     "electronic"
+    ],
+    "because": [
+     {
+      "concept": "melancholic",
+      "query_z": -0.35,
+      "pick_z": -0.65,
+      "query_lyrics_z": 0.37,
+      "pick_audio_z": -1.61
+     },
+     {
+      "concept": "epic",
+      "query_z": -0.24,
+      "pick_z": -0.26,
+      "query_lyrics_z": -0.36,
+      "pick_audio_z": 0.11
+     },
+     {
+      "concept": "psychedelic",
+      "query_z": -0.21,
+      "pick_z": -0.22,
+      "query_lyrics_z": 0.53,
+      "pick_audio_z": -0.31
+     }
+    ],
+    "against": [
+     {
+      "concept": "party",
+      "query_z": -0.5,
+      "pick_z": 1.1
+     }
+    ]
+   },
+   {
+    "query": "God's Whisper - Raury",
+    "query_tags": [
+     "2014 single",
+     "indie",
+     "indie pop",
+     "pop"
+    ],
+    "pick": "All You Zombies - The Hooters",
+    "pick_tags": [
+     "80s",
+     "classic rock",
+     "pop",
+     "rock"
+    ],
+    "because": [
+     {
+      "concept": "chill",
+      "query_z": -1.15,
+      "pick_z": -0.88,
+      "query_lyrics_z": -2.3,
+      "pick_audio_z": -0.01
+     },
+     {
+      "concept": "epic",
+      "query_z": 1.6,
+      "pick_z": 0.52,
+      "query_lyrics_z": 2.3,
+      "pick_audio_z": 0.49
+     },
+     {
+      "concept": "melancholic",
+      "query_z": -1.51,
+      "pick_z": -0.43,
+      "query_lyrics_z": -1.48,
+      "pick_audio_z": -0.47
+     }
+    ],
+    "against": [
+     {
+      "concept": "psychedelic",
+      "query_z": 0.27,
+      "pick_z": -0.48
+     }
+    ]
+   },
+   {
+    "query": "Could Never Be Heaven - Brand New",
+    "query_tags": [
+     "2017",
+     "alternative",
+     "emo",
+     "indie rock",
+     "rock"
+    ],
+    "pick": "Nantucket Sleighride (To Owen Coffin) - Mountain",
+    "pick_tags": [
+     "70s",
+     "blues rock",
+     "classic rock",
+     "hard rock"
+    ],
+    "because": [
+     {
+      "concept": "beautiful",
+      "query_z": 2.34,
+      "pick_z": 1.25,
+      "query_lyrics_z": 1.74,
+      "pick_audio_z": -0.24
+     },
+     {
+      "concept": "arousal",
+      "query_z": -1.76,
+      "pick_z": -0.69,
+      "query_lyrics_z": -0.69,
+      "pick_audio_z": 0.21
+     },
+     {
+      "concept": "party",
+      "query_z": -1.13,
+      "pick_z": -0.92,
+      "query_lyrics_z": -0.66,
+      "pick_audio_z": -0.62
+     }
+    ],
+    "against": [
+     {
+      "concept": "valence",
+      "query_z": -0.56,
+      "pick_z": 0.24
+     }
+    ]
+   },
+   {
+    "query": "Down - Jason Walker",
+    "query_tags": [
+     "acoustic",
+     "dance",
+     "male vocalists",
+     "piano rock",
+     "rock",
+     "sad"
+    ],
+    "pick": "The Glow Pt. 2 - The Microphones",
+    "pick_tags": [
+     "experimental",
+     "folk",
+     "indie",
+     "lo-fi"
+    ],
+    "because": [
+     {
+      "concept": "valence",
+      "query_z": -1.33,
+      "pick_z": -1.94,
+      "query_lyrics_z": -1.4,
+      "pick_audio_z": -2.28
+     },
+     {
+      "concept": "arousal",
+      "query_z": -0.66,
+      "pick_z": -1.4,
+      "query_lyrics_z": 0.19,
+      "pick_audio_z": -2.83
+     },
+     {
+      "concept": "beautiful",
+      "query_z": 0.43,
+      "pick_z": 1.69,
+      "query_lyrics_z": -0.39,
+      "pick_audio_z": 3.35
+     }
+    ],
+    "against": [
+     {
+      "concept": "chill",
+      "query_z": 0.33,
+      "pick_z": -1.11
+     }
+    ]
+   },
+   {
+    "query": "Democracy - Leonard Cohen",
+    "query_tags": [
+     "canadian",
+     "folk",
+     "leonard cohen",
+     "political",
+     "rock",
+     "singer-songwriter"
+    ],
+    "pick": "Do They Know It's Christmas? - Band Aid",
+    "pick_tags": [
+     "80s",
+     "christmas",
+     "pop",
+     "xmas"
+    ],
+    "because": [
+     {
+      "concept": "epic",
+      "query_z": 1.4,
+      "pick_z": 1.41,
+      "query_lyrics_z": 1.04,
+      "pick_audio_z": 1.8
+     },
+     {
+      "concept": "sexy",
+      "query_z": -1.12,
+      "pick_z": -1.32,
+      "query_lyrics_z": -1.64,
+      "pick_audio_z": -0.84
+     },
+     {
+      "concept": "party",
+      "query_z": -0.61,
+      "pick_z": -1.32,
+      "query_lyrics_z": -0.88,
+      "pick_audio_z": -0.78
+     }
+    ],
+    "against": [
+     {
+      "concept": "psychedelic",
+      "query_z": -1.39,
+      "pick_z": 1.03
+     }
+    ]
+   },
+   {
+    "query": "My Philosophy - Boogie Down Productions",
+    "query_tags": [
+     "hip hop",
+     "hip-hop",
+     "rap"
+    ],
+    "pick": "A Day at the Races - Jurassic 5",
+    "pick_tags": [
+     "dj shadow",
+     "hip hop",
+     "hip-hop",
+     "rap"
+    ],
+    "because": [
+     {
+      "concept": "beautiful",
+      "query_z": -1.33,
+      "pick_z": -1.19,
+      "query_lyrics_z": -1.73,
+      "pick_audio_z": -1.0
+     },
+     {
+      "concept": "melancholic",
+      "query_z": -1.08,
+      "pick_z": -0.68,
+      "query_lyrics_z": -1.33,
+      "pick_audio_z": -0.34
+     },
+     {
+      "concept": "valence",
+      "query_z": 0.67,
+      "pick_z": 1.08,
+      "query_lyrics_z": -0.77,
+      "pick_audio_z": 2.52
+     }
+    ],
+    "against": [
+     {
+      "concept": "psychedelic",
+      "query_z": -0.64,
+      "pick_z": 0.21
+     }
+    ]
+   },
+   {
+    "query": "I Care for U - Usher",
+    "query_tags": [
+     "being in love is doing no harm",
+     "can you feel this sexual energy",
+     "electronic",
+     "good song",
+     "soul",
+     "usher"
+    ],
+    "pick": "Wasteland - Tierra Whack",
+    "pick_tags": [
+     "hip hop",
+     "hip-hop",
+     "rap",
+     "rnb"
+    ],
+    "because": [
+     {
+      "concept": "sexy",
+      "query_z": 1.0,
+      "pick_z": 0.36,
+      "query_lyrics_z": 0.98,
+      "pick_audio_z": 0.49
+     },
+     {
+      "concept": "melancholic",
+      "query_z": -0.56,
+      "pick_z": -0.44,
+      "query_lyrics_z": -1.11,
+      "pick_audio_z": -0.1
+     },
+     {
+      "concept": "psychedelic",
+      "query_z": 0.45,
+      "pick_z": 0.36,
+      "query_lyrics_z": -0.17,
+      "pick_audio_z": -0.33
+     }
+    ],
+    "against": [
+     {
+      "concept": "arousal",
+      "query_z": 0.3,
+      "pick_z": -0.66
+     }
+    ]
+   },
+   {
+    "query": "Hollywood Factory - Skating Polly",
+    "query_tags": [
+     "oklahoma",
+     "punk",
+     "punk rock",
+     "riot grrrl",
+     "rock"
+    ],
+    "pick": "Bunny's Blues - LOST UNDER HEAVEN",
+    "pick_tags": [
+     "2019",
+     "alternative",
+     "indie",
+     "indietronica",
+     "the netherlands"
+    ],
+    "because": [
+     {
+      "concept": "chill",
+      "query_z": 0.85,
+      "pick_z": 0.66,
+      "query_lyrics_z": 1.34,
+      "pick_audio_z": 2.1
+     },
+     {
+      "concept": "valence",
+      "query_z": -0.27,
+      "pick_z": -0.86,
+      "query_lyrics_z": 0.01,
+      "pick_audio_z": -0.82
+     },
+     {
+      "concept": "sexy",
+      "query_z": 0.38,
+      "pick_z": 0.61,
+      "query_lyrics_z": -0.52,
+      "pick_audio_z": 0.12
+     }
+    ],
+    "against": [
+     {
+      "concept": "melancholic",
+      "query_z": -0.43,
+      "pick_z": 0.45
+     }
+    ]
+   },
+   {
+    "query": "Lonely Planet - The The",
+    "query_tags": [
+     "80s",
+     "johnny marr",
+     "pop",
+     "rock"
+    ],
+    "pick": "Hitler in My Heart - Antony and the Johnsons",
+    "pick_tags": [
+     "alternative",
+     "beautiful",
+     "chamber pop",
+     "indie",
+     "melancholy",
+     "singer-songwriter"
+    ],
+    "because": [
+     {
+      "concept": "chill",
+      "query_z": -1.1,
+      "pick_z": -1.45,
+      "query_lyrics_z": -0.7,
+      "pick_audio_z": -0.65
+     },
+     {
+      "concept": "beautiful",
+      "query_z": 0.82,
+      "pick_z": 1.44,
+      "query_lyrics_z": 1.01,
+      "pick_audio_z": 2.05
+     },
+     {
+      "concept": "melancholic",
+      "query_z": 0.72,
+      "pick_z": 1.28,
+      "query_lyrics_z": 0.38,
+      "pick_audio_z": 2.34
+     }
+    ],
+    "against": [
+     {
+      "concept": "psychedelic",
+      "query_z": 0.05,
+      "pick_z": 0.39
+     }
+    ]
+   },
+   {
+    "query": "Patches - Clarence Carter",
+    "query_tags": [
+     "70s",
+     "blues",
+     "clarence carter",
+     "oldies",
+     "soul"
+    ],
+    "pick": "John The Fisherman - Primus",
+    "pick_tags": [
+     "alternative",
+     "alternative metal",
+     "alternative rock",
+     "funk metal",
+     "primus",
+     "rock"
+    ],
+    "because": [
+     {
+      "concept": "chillout",
+      "query_z": -1.11,
+      "pick_z": -0.73,
+      "query_lyrics_z": -1.21,
+      "pick_audio_z": -0.76
+     },
+     {
+      "concept": "party",
+      "query_z": -1.01,
+      "pick_z": -0.32,
+      "query_lyrics_z": -1.68,
+      "pick_audio_z": 0.21
+     },
+     {
+      "concept": "valence",
+      "query_z": 0.32,
+      "pick_z": 0.99,
+      "query_lyrics_z": -0.65,
+      "pick_audio_z": 1.34
+     }
+    ],
+    "against": [
+     {
+      "concept": "sexy",
+      "query_z": -1.07,
+      "pick_z": 0.58
+     }
+    ]
+   },
+   {
+    "query": "11 Second Burp - Hot Mulligan",
+    "query_tags": [
+     "emo",
+     "pop punk"
+    ],
+    "pick": "We Heart Our Hive - Q and Not U",
+    "pick_tags": [
+     "dance punk",
+     "dance to this naked",
+     "danceable",
+     "dc punk",
+     "indie rock",
+     "post punk"
+    ],
+    "because": [
+     {
+      "concept": "psychedelic",
+      "query_z": 1.25,
+      "pick_z": 0.98,
+      "query_lyrics_z": 0.61,
+      "pick_audio_z": 1.39
+     },
+     {
+      "concept": "party",
+      "query_z": -1.44,
+      "pick_z": -0.74,
+      "query_lyrics_z": -1.65,
+      "pick_audio_z": -1.12
+     },
+     {
+      "concept": "valence",
+      "query_z": 0.75,
+      "pick_z": 0.94,
+      "query_lyrics_z": 0.42,
+      "pick_audio_z": 1.39
+     }
+    ],
+    "against": [
+     {
+      "concept": "arousal",
+      "query_z": -0.5,
+      "pick_z": 0.27
+     }
+    ]
+   }
+  ]
+ }
+}

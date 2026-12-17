@@ -1185,6 +1185,94 @@ def exp17(a):
     json.dump(res, open(a.out, "w"), indent=1)
 
 
+# ------------------------------------------------------------------ exp18: explaining picks with named emotion directions
+def exp18(a):
+    """Explain song picks with named emotion directions instead of crosscoder features. Shared space as exp17
+    (real-pair CCA, top 32, genre removed). Concepts: valence and arousal (lyrics side: BERT readout; audio side:
+    Spotify valence/energy), plus the 8 tags that transfer beyond V/A in round 17. Each concept has a lyrics-side and
+    an audio-side unit direction; a song's concept score is (lyrics score + audio score)/2, standardized on train.
+    Pick = nearest held-out song by another artist in Z = (U+V)/2. Explanation = concepts with the largest
+    z_query * z_pick. Checks: share of the pick's similarity captured by the 10 named directions vs 10 random unit
+    directions and vs 10 directions from matched random-song masks (genre+decade+popularity); faithfulness (pick rank
+    after projecting out the top-2 concepts vs 2 random named concepts); validity (when the top concept is a tag,
+    how often query and pick carry that tag vs random held-out songs; when it is valence/arousal, whether Spotify
+    valence/energy of query and pick agree in sign); cross-modal form (query lyrics score x pick audio score)."""
+    WORDS = ["beautiful", "chill", "chillout", "epic", "melancholic", "party", "psychedelic", "sexy"]
+    tags = {r["id"]: set(t.strip().lower() for t in r["tags"].split(",") if t.strip()) for r in csv.DictReader(open(a.tag_tsv), delimiter="\t")}
+    md_ = {r["id"]: r for r in csv.DictReader(open(a.meta_tsv), delimiter="\t")}
+    rows = {int(r["song"]): r for r in csv.DictReader(open(a.songs))}; Wb, bb = bert_readout(a.bert); res = {}
+    for seed in a.seeds_split:
+        S = load_songs(a.acts, a.songs, seed=seed); tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+        ids = [rows[int(s_)]["id"] for s_ in S["ids"]]; TG = [tags.get(i, set()) for i in ids]
+        T = np.array([[w in t for w in WORDS] for t in TG])
+        fget = lambda k_, d_: np.array([float(md_[i][k_]) if i in md_ and md_[i][k_] not in ("", None) else d_ for i in ids])
+        year, pop = fget("release", 2000), fget("popularity", 0); qp = np.quantile(pop[tr], [1 / 3, 2 / 3])
+        mkey = np.array([f"{g}|{int(y // 10)}|{t}" for g, y, t in zip(S["genre"], year, np.digitize(pop, qp))], dtype=object)
+        wl, wa = Whiten(S["L"][tr], a.k), Whiten(S["A"][tr], a.k); X, Y = wl(S["L"]), wa(S["A"])
+        Wx, Wy = cca_fit(X[tr], Y[tr], 1e-3); d = a.dshared
+        U, V = X @ Wx[:, :d], Y @ Wy[:, :d]; U, V = (U - U[tr].mean(0)) / U[tr].std(0), (V - V[tr].mean(0)) / V[tr].std(0)
+        vocab = sorted(np.unique(S["genre"][tr]), key=lambda g: -(S["genre"][tr] == g).sum())[:30]; OH = onehot(S["genre"], vocab)
+        Ug, Vg = residualize(U[tr], OH[tr], U, OH), residualize(V[tr], OH[tr], V, OH)
+        bv, ba = S["L"] @ Wb[0] + bb[0], S["L"] @ Wb[1] + bb[1]
+        reg = lambda Z, y: np.linalg.lstsq(np.c_[Z[tr], np.ones(len(tr))], y[tr], rcond=None)[0][:-1]
+        mdir = lambda Z, m: Z[tr][m[tr]].mean(0) - Z[tr][~m[tr]].mean(0)
+        un = lambda v_: v_ / np.linalg.norm(v_)
+        names = ["valence", "arousal"] + WORDS
+        DL = [un(reg(Ug, bv)), un(reg(Ug, ba))] + [un(mdir(Ug, T[:, j])) for j in range(len(WORDS))]
+        DA = [un(reg(Vg, S["v"])), un(reg(Vg, S["e"]))] + [un(mdir(Vg, T[:, j])) for j in range(len(WORDS))]
+        rng = np.random.default_rng(seed)
+        def rand_mask(m):
+            out = np.zeros(len(m), bool)
+            for sp in (tr, va, te):
+                for g_ in np.unique(mkey[sp][m[sp]]):
+                    need = int((mkey[sp][m[sp]] == g_).sum()); pool = sp[(mkey[sp] == g_) & ~m[sp]]
+                    if len(pool): out[rng.choice(pool, min(need, len(pool)), replace=False)] = True
+            return out
+        mask_for = [bv > np.quantile(bv[tr], .75), ba > np.quantile(ba[tr], .75)] + [T[:, j] for j in range(len(WORDS))]
+        nulls = [rand_mask(m) for m in mask_for]
+        NL = [un(mdir(Ug, m)) for m in nulls]; NA = [un(mdir(Vg, m)) for m in nulls]
+        Z = (Ug + Vg) / 2; Zn = Z / np.linalg.norm(Z, axis=1, keepdims=True)
+        def scores(DLs, DAs):
+            sl, sa = np.c_[[Ug @ x for x in DLs]].T, np.c_[[Vg @ x for x in DAs]].T
+            sl, sa = (sl - sl[tr].mean(0)) / sl[tr].std(0), (sa - sa[tr].mean(0)) / sa[tr].std(0); return sl, sa
+        SL, SA = scores(DL, DA); SC = (SL + SA) / 2
+        NSL, NSA = scores(NL, NA); NSC = (NSL + NSA) / 2
+        Rd = [un(rng.standard_normal(d)) for _ in range(len(names))]; RSL, RSA = scores(Rd, Rd); RSC = (RSL + RSA) / 2
+        def share(C, q, b):                     # fraction of z-scored similarity explained by the concept scores
+            v_ = C[q] * C[b]; return float(v_.sum() / (np.abs(v_).sum() + 1e-9)), float(np.corrcoef(C[q], C[b])[0, 1])
+        Q = rng.choice(te, min(a.n_queries, len(te)), replace=False); st = defaultdict(list); cases = []
+        base_tag = T[te].mean(0)
+        for q in Q:
+            sim = Zn[te] @ Zn[q]; sim[S["art"][te] == S["art"][q]] = -9; bi = int(np.argmax(sim)); b = te[bi]
+            for nm, C in [("named", SC), ("matched_null", NSC), ("random_dirs", RSC)]:
+                sh, cr = share(C, q, b); st[f"{nm}_signed_share"].append(sh); st[f"{nm}_profile_corr"].append(cr)
+            r_ = te[rng.integers(len(te))]; st["named_profile_corr_random_song"].append(share(SC, q, r_)[1])
+            con = SC[q] * SC[b]; order = np.argsort(-con); top2 = order[:2]
+            def rank_after(cols):
+                Qm, _ = np.linalg.qr(np.c_[[ (DL[c] + DA[c]) / 2 for c in cols]].T); Z2 = Z - (Z @ Qm) @ Qm.T
+                Z2 = Z2 / np.linalg.norm(Z2, axis=1, keepdims=True); s2 = Z2[te] @ Z2[q]; s2[S["art"][te] == S["art"][q]] = -9
+                return int((s2 > s2[bi]).sum())
+            st["rank_after_top2"].append(rank_after(top2)); st["rank_after_random2"].append(rank_after(rng.choice(len(names), 2, replace=False)))
+            c0 = int(order[0])
+            if c0 >= 2:
+                j = c0 - 2; st["top_tag_both_carry"].append(float(T[q, j] and T[b, j])); st["top_tag_either_carries"].append(float(T[q, j] or T[b, j]))
+                st["top_tag_base_rate"].append(float(base_tag[j]))
+            else:
+                y = S["v"] if c0 == 0 else S["e"]; mu = y[tr].mean()
+                st["va_spotify_sign_agree"].append(float(np.sign(y[q] - mu) == np.sign(y[b] - mu)))
+                st["va_spotify_sign_agree_random"].append(float(np.sign(y[q] - mu) == np.sign(y[r_] - mu)))
+            st["crossmodal_qlyr_x_paud"].append(float(np.corrcoef(SL[q], SA[b])[0, 1]))
+            if len(cases) < a.n_cases:
+                cases.append({"query": f"{rows[int(S['ids'][q])]['title']} - {rows[int(S['ids'][q])]['artist']}", "query_tags": sorted(TG[q])[:6],
+                              "pick": f"{rows[int(S['ids'][b])]['title']} - {rows[int(S['ids'][b])]['artist']}", "pick_tags": sorted(TG[b])[:6],
+                              "because": [{"concept": names[c], "query_z": round(float(SC[q, c]), 2), "pick_z": round(float(SC[b, c]), 2),
+                                           "query_lyrics_z": round(float(SL[q, c]), 2), "pick_audio_z": round(float(SA[b, c]), 2)} for c in order[:3]],
+                              "against": [{"concept": names[c], "query_z": round(float(SC[q, c]), 2), "pick_z": round(float(SC[b, c]), 2)} for c in order[-1:]]})
+        res[str(seed)] = {"summary": {k_: [float(np.nanmean(v_)), float(np.nanmedian(v_)), len(v_)] for k_, v_ in st.items()}, "cases": cases}
+        print(seed, json.dumps(res[str(seed)]["summary"]), flush=True)
+    json.dump(res, open(a.out, "w"), indent=1)
+
+
 # ------------------------------------------------------------------ pairs for the mood-pair crosscoder
 def pairs(a):
     """Song-level partner maps within each artist split: 'mood' = same full genre tag set + same BERT valence x
@@ -1354,7 +1442,7 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12", "exp13", "exp14", "exp16", "exp17"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12", "exp13", "exp14", "exp16", "exp17", "exp18"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cat-acts"); ap.add_argument("--ref-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
@@ -1374,4 +1462,4 @@ if __name__ == "__main__":
     ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12, "exp13": exp13, "exp14": exp14, "exp16": exp16, "exp17": exp17}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12, "exp13": exp13, "exp14": exp14, "exp16": exp16, "exp17": exp17, "exp18": exp18}[a.step](a)

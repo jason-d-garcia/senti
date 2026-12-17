@@ -754,6 +754,49 @@ This is feature-level explanation in the style used for LLM outputs (`round4.py 
   - Chillout and psychedelic are half genre names (genre is regressed out, but only the first tag).
   - Tags are sparse (152 to 1,519 songs).
 
+### 2026-12-16 (evening): round 18, explaining picks with named emotion directions (Jason approved)
+(`round4.py exp18`, `results/round4/exp18_emotion_explanations.json`, splits 42 and 7, 2,000 held-out queries each)
+- *Method:*
+  - Genre-removed shared CCA space (32 dims).
+  - Ten named concepts: valence and arousal (lyrics side: BERT readout; audio side: Spotify valence/energy), plus the
+    8 beyond-V/A tags from round 17.
+  - Each concept has its own lyrics-side and audio-side direction. A song's concept score is the mean of the two
+    sides, z-scored.
+  - Pick = nearest held-out song by another artist.
+  - Explanation = the concepts with the largest query z × pick z, plus the concept that most disagrees.
+- *Readable examples (split 42):*
+  - Homeshake "Doo Dah" -> Mac DeMarco "Eating Like A Kid": **psychedelic** (+1.7 / +1.7), **chill** (+1.5 / +1.8),
+    **low arousal** (-1.6 / -1.1).
+  - Kelela "Bank Head" -> Britney Spears "Invitation": **sexy** (+1.1 / +2.3), **party** (+1.2 / +1.5).
+  - Jonas Brothers "One Man Show" -> My Chemical Romance "Thank You for the Venom": **high arousal** (+1.5 / +1.2;
+    the pick's audio side +2.3).
+  - Ryan Adams "Oh My Sweet Carolina" -> Super Furry Animals "Hello Sunshine": **chill/chillout**, not epic.
+  - Each explanation also gives a cross-modal form: the query's *lyrics* score next to the pick's *audio* score.
+- *Checks:*
+
+| | split 42 | split 7 |
+|---|---|---|
+| query-pick correlation of the 10 named concept scores | 0.60 | 0.60 |
+| same, query vs a random song | 0.00 | 0.01 |
+| same with matched-null directions (genre+decade+popularity random-song masks) | 0.51 | 0.49 |
+| same with 10 **random unit directions** of the space | 0.61 | 0.63 |
+| pick's mean rank after projecting out the top-2 concepts / 2 random concepts | 3.7 / 1.1 | 3.5 / 1.3 |
+| top concept is valence or arousal: query and pick agree on Spotify valence/energy sign (vs random song) | 0.73 (0.51) | 0.71 (0.52) |
+| query *lyrics* profile vs pick *audio* profile correlation | 0.30 | 0.32 |
+
+- **Reading:**
+  - The emotion explanations are *valid where they can be checked*. When the explanation says "both are
+    high/low-valence or high/low-arousal", independent Spotify metadata agrees 71 to 73% of the time, vs 51% for
+    random songs.
+  - They are more emotion-specific than matched-null directions (profile correlation 0.60 vs 0.50).
+  - They are *not* more specific than random directions. Near neighbours are close in every direction, so any set of
+    10 directions shows agreement.
+  - They are *not* very faithful. Ten concepts in a 32-dim space carry only a small part of the pick: removing the
+    top two moves it from #1 to about #4, vs about #1 for random concepts.
+  - So the emotion profile is an honest *description* of what two picked songs share emotionally, checked against
+    metadata. It is not the mechanism of the pick; that is mostly genre and scene (round 16).
+  - The tag-level check could not be run: the explaining tag is almost never on both songs (base rate under 1%).
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.
