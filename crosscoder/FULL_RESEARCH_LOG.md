@@ -1,4 +1,4 @@
-# Senti crosscoder: full research log (rounds 0 to 18)
+# Senti crosscoder: full research log (rounds 0 to 19)
 
 *DL final project (proposal 5, the smaller version). Compiled 2026-12-16 evening (America/Denver). Due Thu 2026-12-17
 at midnight MT.*
@@ -24,6 +24,17 @@ How this document is organized:
 ---
 
 ## Part 0. Bottom line
+
+> **Update 2026-12-17 (round 19, confirmatory).**
+> - An independent review flagged several claims as overstated. See its claim audit in
+>   `reviews/REVIEW_research_directions_2026-12-16.md` and adopt its wording for points 2 to 7 below.
+> - A frozen run on a never-used artist split, with a stricter null (full genre tag set + decade + popularity,
+>   mood-tagged negatives), confirms the core result:
+>   - Audio predicts BERT's V/A readout: R² 0.08 [0.06, 0.10] and 0.11 [0.09, 0.13].
+>   - **Sad, calm, love and happy** tag directions transfer zero-shot from lyrics to audio under every null.
+>   - Energetic and dark fail.
+> - The human-study arousal correlations are matched by a plain MERT energy probe (0.74), so they show the
+>   directions are arousal, not something beyond it.
 
 1. **Crosscoders mostly share song identity and genre, not emotion.**
    - Most of a crosscoder's "shared" features disappear against a song-level null, which keeps within-song
@@ -93,7 +104,8 @@ How this document is organized:
 | 15 | CLAP vs BERT × MERT | Sparse shared features = intensity; less emotion than BERT × MERT |
 | 16 | Crosscoder explanations of picks (Jason) | Faithful but genre-level; nulls equal |
 | 17 | More emotions beyond V × A (Jason) | **5 more shared families on both splits** |
-| 18 | Named-emotion explanations of picks (Jason) | Valid vs metadata; descriptive, not causal |
+| 18 | Named-emotion explanations of picks (Jason) | Valid vs metadata; descriptive, not causal (review: baseline circular) |
+| 19 (12-17) | Frozen confirmatory checks from the review: fresh split, strict null, human baselines | **Core result confirmed for sad, calm, love, happy**; human arousal r is generic |
 
 ---
 
@@ -1239,6 +1251,86 @@ This is feature-level explanation in the style used for LLM outputs (`round4.py 
   - So the emotion profile is an honest *description* of what two picked songs share emotionally, checked against
     metadata. It is not the mechanism of the pick; that is mostly genre and scene (round 16).
   - The tag-level check could not be run: the explaining tag is almost never on both songs (base rate under 1%).
+
+### 2026-12-17 (afternoon): round 19, frozen confirmatory checks from the independent review
+These are the three checks the independent review recommended (`reviews/REVIEW_research_directions_2026-12-16.md`,
+directions 2 to 4) and Jason approved. The analysis was fixed in `round4.py exp19`'s docstring before running.
+*Data:* `results/round4/exp19_confirmatory.json`. Split seed 2027 was never used before (earlier splits were 42, 7
+and 13). CIs are 95%, from bootstraps over held-out artists (300 to 1,000 resamples). The matched nulls use 50
+draws, so the smallest possible p is 1/51 = 0.02.
+- **Check 1: fresh artist split (seed 2027).**
+  - *Audio predicts BERT's own readout beyond first genre + Spotify energy* (held-out R²):
+    - valence **0.079 [0.058, 0.099]**
+    - arousal **0.113 [0.091, 0.134]**
+    - 100 random lyrics directions as targets: mean 0.004, max 0.033
+    - This replicates exp2 (0.09 / 0.13).
+  - *Genre-removed CCA:*
+    - held-out r1 to r3: **0.51 [0.47, 0.54]**, 0.48, 0.38
+    - CCA fit and tested on genre + decade + popularity matched different-song pairs: 0.32, 0.19, 0.11
+    - the real axes scored on matched test pairs: 0.18, 0.23, 0.15
+  - *Zero-shot lyrics->audio transfer of the tag directions (genre removed; round-11b null, first genre + decade +
+    popularity):*
+
+| | sad | calm | love | energetic | happy | dark |
+|---|---|---|---|---|---|---|
+| AUC [CI] | **0.74 [0.70, 0.78]** | **0.68 [0.65, 0.72]** | **0.65 [0.60, 0.70]** | 0.64 [0.55, 0.71] | 0.62 [0.51, 0.74] | 0.65 [0.55, 0.75] |
+| null mean / p95 | 0.54 / 0.59 | 0.56 / 0.58 | 0.52 / 0.55 | 0.56 / 0.61 | 0.50 / 0.56 | 0.61 / 0.70 |
+| p | 0.02 | 0.02 | 0.02 | 0.04 | 0.02 | 0.22 |
+| test positives | 116 | 252 | 213 | 70 | 53 | 45 |
+
+  - The round-11b result replicates on untouched artists, with "dark" again failing.
+- **Check 2: stricter null.** Null masks are matched on the *full* genre tag set + decade + popularity tercile,
+  50 draws. A second variant trains and tests only on songs that carry some mood tag, which answers "the kind of
+  song people mood-tag". Seeds 2027 and 42; entries are AUC (p).
+
+| | sad | calm | love | happy | energetic | dark |
+|---|---|---|---|---|---|---|
+| 2027, all songs | 0.74 (0.02) | 0.68 (0.02) | 0.65 (0.02) | 0.62 (0.02) | 0.64 (0.04) | 0.65 (0.14) |
+| 2027, mood-tagged only | 0.72 (0.02) | 0.71 (0.02) | 0.66 (0.02) | 0.70 (0.04) | 0.66 (0.20) | 0.68 (0.08) |
+| 42, all songs | 0.76 (0.02) | 0.73 (0.02) | 0.65 (0.02) | 0.63 (0.04) | 0.64 (0.02) | 0.72 (0.04) |
+| 42, mood-tagged only | 0.70 (0.02) | 0.69 (0.02) | 0.65 (0.02) | 0.72 (0.02) | 0.68 (0.06) | 0.75 (0.02) |
+
+  - **Sad, calm, love and happy beat the strictest null in all four settings.** Energetic fails the mood-tagged-only
+    test, and dark is inconsistent.
+  - The two seeds share tagged songs, so they are not fully independent. Fixed split plus 50 draws gives p ≥ 0.02.
+- **Check 3: human-study baselines** (seed-2027 space; 79 songs after removing titles seen in training).
+  - |r| of the tag directions with human arousal (HA) and valence (HV), against 1,000 random unit directions and 50
+    matched-null directions per tag:
+
+| | r [CI] | random dirs mean / p95 | matched-null dirs mean / p95 |
+|---|---|---|---|
+| audio sad vs HA | -0.72 [-0.82, -0.60] | 0.19 / 0.44 | 0.56 / 0.67 |
+| audio calm vs HA | -0.72 [-0.81, -0.61] | 0.19 / 0.44 | 0.55 / 0.62 |
+| audio happy vs HA | 0.52 [0.34, 0.69] | 0.19 / 0.44 | 0.13 / 0.27 |
+| audio happy vs HV | 0.51 [0.30, 0.67] | 0.13 / 0.30 | 0.34 / 0.47 |
+| audio sad vs HV | -0.39 [-0.58, -0.18] | 0.13 / 0.30 | 0.20 / 0.30 |
+| lyrics calm vs HA | -0.48 [-0.64, -0.28] | 0.14 / 0.31 | 0.34 / 0.43 |
+| lyrics sad vs HA | -0.45 [-0.65, -0.23] | 0.14 / 0.31 | 0.28 / 0.39 |
+| lyrics happy vs HV | 0.22 [0.01, 0.42] | 0.09 / 0.23 | 0.13 / 0.23 |
+
+  - *Plain probes, for scale:*
+    - MERT Spotify-energy probe vs HA: **0.74 [0.63, 0.83]**
+    - MERT Spotify-valence probe vs HV: 0.32 [0.10, 0.50]
+    - BERT arousal readout vs HA: 0.45 [0.26, 0.61]
+    - BERT valence readout vs HV: **0.46 [0.24, 0.63]**
+  - **Reading:**
+    - Every audio-side direction and the lyrics-side sad and calm directions beat both random and matched-null
+      directions for arousal.
+    - But matched-null audio directions already reach about 0.55. A plain MERT energy probe does as well as the
+      best tag direction (0.74 vs 0.72).
+    - So the human arousal check confirms the directions *are* arousal directions. It does not show they add
+      anything beyond what MERT already encodes as energy.
+    - Lyrics-side happy vs human valence is weak (0.22, CI touching 0), while BERT's own valence readout gets 0.46.
+- **Net (updates Part 0 of the full log):**
+  1. The core positive result survives every check the review asked for. Audio predicts the lyric model's V/A readout
+     (fresh-split CIs exclude zero). Tag directions for **sad, calm, love and happy** transfer zero-shot from lyrics to
+     audio on untouched artists, beyond a null matched on full genre tag set, decade and popularity, and beyond the
+     "mood-taggable song" confound.
+  2. Energetic and dark do not survive.
+  3. The human-study arousal correlations are real but generic: matched-null directions and a plain energy probe
+     match them.
+  4. Wording for the report: "a dense, low-dimensional shared affect signal (arousal strongest; sad, calm, love and
+     happy directions transfer across models under strict nulls)".
 
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched

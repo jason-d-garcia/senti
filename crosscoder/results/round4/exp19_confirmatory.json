@@ -1,0 +1,600 @@
+{
+ "frozen_spec": "Three checks recommended by the independent review, analysis fixed before running (2026-12-17):\n    CHECK 1, fresh artist split (seed 2027, never used before): headline numbers with 95% CIs from 1000 bootstraps\n      over held-out artists. (a) audio predicts BERT's V/A readout beyond first genre + Spotify energy (held-out R2;\n      baseline: 100 random lyrics-whitened directions as targets). (b) genre-removed real-pair CCA held-out r1..r3 vs\n      CCA on genre+decade+popularity matched different-song pairs. (c) zero-shot lyrics->audio transfer AUC of the six\n      tag directions (genre removed) vs 50 genre+decade+popularity matched random-song masks.\n    CHECK 2, stricter transfer null (seeds 2027 and 42): null masks matched on the FULL genre tag set + decade +\n      popularity tercile, 50 draws; and a mood-tagged-only variant (train and test restricted to songs carrying any of\n      the six mood families, nulls drawn inside that pool with the same matching).\n    CHECK 3, human-study baselines (83 songs; seed 2027 space, not genre-removed, as round 11): r of the sad / calm /\n      happy / energetic directions (lyrics and audio side) with human valence and arousal, with bootstrap CIs, placed in\n      the distribution of 1000 random unit directions and of 50 matched-null directions per tag; plain probes: MERT\n      Spotify-energy ridge probe, BERT arousal/valence readouts.",
+ "2027": {
+  "check1": {
+   "bert_valence": {
+    "r2": 0.07867141704875857,
+    "ci": [
+     0.0576499734894855,
+     0.0988354376724727
+    ],
+    "pct_above_random": 1.0
+   },
+   "bert_arousal": {
+    "r2": 0.11319150104076037,
+    "ci": [
+     0.0910113073171775,
+     0.13433783604766195
+    ],
+    "pct_above_random": 1.0
+   },
+   "random_lyrics_directions_r2": [
+    0.0044874578600733106,
+    0.011571894202636152,
+    0.03310508083790076
+   ],
+   "cca_genre_removed_heldout_r1_3": [
+    0.5065772988250175,
+    0.4767113997617737,
+    0.37804228025313596
+   ],
+   "cca_r1_ci": [
+    0.4695670758972508,
+    0.5378767203495989
+   ],
+   "cca_matched_pairs_fit_and_test_r1_3": [
+    0.3180345858614007,
+    0.1853134729263959,
+    0.11077264675708845
+   ],
+   "real_axes_on_matched_test_pairs_r1_3": [
+    0.17496130870789314,
+    0.22504668685729673,
+    0.14528279184469728
+   ],
+   "transfer_first_genre_null": {
+    "sad": {
+     "n_test_pos": 116,
+     "auc": 0.7435840625697215,
+     "ci": [
+      0.6970958781370693,
+      0.7787983934516812
+     ],
+     "null_mean": 0.5414836178780353,
+     "null_p95": 0.5850027611806617,
+     "p_vs_null": 0.0196078431372549
+    },
+    "happy": {
+     "n_test_pos": 53,
+     "auc": 0.6214579168321452,
+     "ci": [
+      0.5070148296590509,
+      0.7407376299888037
+     ],
+     "null_mean": 0.4995373509816563,
+     "null_p95": 0.5639188505834313,
+     "p_vs_null": 0.0196078431372549
+    },
+    "calm": {
+     "n_test_pos": 252,
+     "auc": 0.6820270962627843,
+     "ci": [
+      0.6455589994317952,
+      0.7220257131538321
+     ],
+     "null_mean": 0.5569501655123471,
+     "null_p95": 0.5799591665094636,
+     "p_vs_null": 0.0196078431372549
+    },
+    "love": {
+     "n_test_pos": 213,
+     "auc": 0.654146725424678,
+     "ci": [
+      0.5975160676231894,
+      0.6990461990679013
+     ],
+     "null_mean": 0.5161672708971579,
+     "null_p95": 0.5460183258865217,
+     "p_vs_null": 0.0196078431372549
+    },
+    "dark": {
+     "n_test_pos": 45,
+     "auc": 0.6523636027616069,
+     "ci": [
+      0.5499621482554123,
+      0.7462015072692416
+     ],
+     "null_mean": 0.6135897857752305,
+     "null_p95": 0.6985816552584355,
+     "p_vs_null": 0.21568627450980393
+    },
+    "energetic": {
+     "n_test_pos": 70,
+     "auc": 0.6383971128966363,
+     "ci": [
+      0.5493812464578289,
+      0.7081503253347887
+     ],
+     "null_mean": 0.5563301427808336,
+     "null_p95": 0.6096372551142679,
+     "p_vs_null": 0.0392156862745098
+    }
+   }
+  },
+  "check3": {
+   "n": 79,
+   "lyr_random_dirs_abs_r": {
+    "hv": [
+     0.09156102442677641,
+     0.22484686637569623
+    ],
+    "ha": [
+     0.14359000916689163,
+     0.3104258104001566
+    ]
+   },
+   "lyr_sad_hv": {
+    "r": -0.2057536428231928,
+    "ci": [
+     -0.42148217235685215,
+     0.018998907825020585
+    ],
+    "pct_vs_random_dirs": 0.93,
+    "matched_null_abs_r_mean_p95": [
+     0.14085964207491863,
+     0.2271274224667259
+    ],
+    "pct_vs_matched_null": 0.86
+   },
+   "lyr_sad_ha": {
+    "r": -0.45449407523038754,
+    "ci": [
+     -0.6446012088143817,
+     -0.23079815807963702
+    ],
+    "pct_vs_random_dirs": 1.0,
+    "matched_null_abs_r_mean_p95": [
+     0.2795002952354686,
+     0.3930233335975144
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "lyr_happy_hv": {
+    "r": 0.2184722711427376,
+    "ci": [
+     0.011659729426808117,
+     0.4177974401598561
+    ],
+    "pct_vs_random_dirs": 0.945,
+    "matched_null_abs_r_mean_p95": [
+     0.12705757190656206,
+     0.23365253203812572
+    ],
+    "pct_vs_matched_null": 0.9
+   },
+   "lyr_happy_ha": {
+    "r": 0.2868752077700976,
+    "ci": [
+     0.09174875632312407,
+     0.46423018230253776
+    ],
+    "pct_vs_random_dirs": 0.911,
+    "matched_null_abs_r_mean_p95": [
+     0.10316925532104787,
+     0.21045211636620392
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "lyr_calm_hv": {
+    "r": 0.06563209126068549,
+    "ci": [
+     -0.140213351402881,
+     0.2698514353703627
+    ],
+    "pct_vs_random_dirs": 0.428,
+    "matched_null_abs_r_mean_p95": [
+     0.10319387136608904,
+     0.18235254460607148
+    ],
+    "pct_vs_matched_null": 0.26
+   },
+   "lyr_calm_ha": {
+    "r": -0.4764421615266603,
+    "ci": [
+     -0.6375404747289571,
+     -0.2840642404691225
+    ],
+    "pct_vs_random_dirs": 1.0,
+    "matched_null_abs_r_mean_p95": [
+     0.3430652643343394,
+     0.4253720705444154
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "lyr_energetic_hv": {
+    "r": 0.15811379289062708,
+    "ci": [
+     -0.06882142765150925,
+     0.3786089397761744
+    ],
+    "pct_vs_random_dirs": 0.837,
+    "matched_null_abs_r_mean_p95": [
+     0.07744088095881632,
+     0.18300774696694352
+    ],
+    "pct_vs_matched_null": 0.9
+   },
+   "lyr_energetic_ha": {
+    "r": 0.0683616090079311,
+    "ci": [
+     -0.1577083246756643,
+     0.28212959061946574
+    ],
+    "pct_vs_random_dirs": 0.268,
+    "matched_null_abs_r_mean_p95": [
+     0.0870321660706645,
+     0.19978206386884617
+    ],
+    "pct_vs_matched_null": 0.44
+   },
+   "aud_random_dirs_abs_r": {
+    "hv": [
+     0.1264172768472751,
+     0.29569475745133966
+    ],
+    "ha": [
+     0.1852390784566212,
+     0.43817990579963384
+    ]
+   },
+   "aud_sad_hv": {
+    "r": -0.3942589920227085,
+    "ci": [
+     -0.5801575094100504,
+     -0.18148330121339212
+    ],
+    "pct_vs_random_dirs": 0.994,
+    "matched_null_abs_r_mean_p95": [
+     0.2008546289602957,
+     0.30019762976348935
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "aud_sad_ha": {
+    "r": -0.7231004281256302,
+    "ci": [
+     -0.8168489429680554,
+     -0.5976662125091089
+    ],
+    "pct_vs_random_dirs": 1.0,
+    "matched_null_abs_r_mean_p95": [
+     0.5565939513743241,
+     0.6728055719990561
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "aud_happy_hv": {
+    "r": 0.5076349499888498,
+    "ci": [
+     0.29764200225427695,
+     0.6645612710314777
+    ],
+    "pct_vs_random_dirs": 1.0,
+    "matched_null_abs_r_mean_p95": [
+     0.3352619427492835,
+     0.4647611182172205
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "aud_happy_ha": {
+    "r": 0.5229059950421641,
+    "ci": [
+     0.3392677608361593,
+     0.6883868394729044
+    ],
+    "pct_vs_random_dirs": 0.99,
+    "matched_null_abs_r_mean_p95": [
+     0.1297299973359887,
+     0.26484708764532555
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "aud_calm_hv": {
+    "r": -0.28450967018815393,
+    "ci": [
+     -0.4813813181113996,
+     -0.07096598940235695
+    ],
+    "pct_vs_random_dirs": 0.94,
+    "matched_null_abs_r_mean_p95": [
+     0.10549087453397003,
+     0.17642134007426674
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "aud_calm_ha": {
+    "r": -0.71796474059876,
+    "ci": [
+     -0.8069029899486951,
+     -0.6059997789608317
+    ],
+    "pct_vs_random_dirs": 1.0,
+    "matched_null_abs_r_mean_p95": [
+     0.5520671323577173,
+     0.6203047741510056
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "aud_energetic_hv": {
+    "r": 0.2427438078652822,
+    "ci": [
+     0.02292351452738608,
+     0.43199494581852144
+    ],
+    "pct_vs_random_dirs": 0.884,
+    "matched_null_abs_r_mean_p95": [
+     0.09253259243026411,
+     0.18501292064722974
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "aud_energetic_ha": {
+    "r": 0.3080638345685454,
+    "ci": [
+     0.08816704872633944,
+     0.49427099681186876
+    ],
+    "pct_vs_random_dirs": 0.807,
+    "matched_null_abs_r_mean_p95": [
+     0.08931167383085314,
+     0.1709654028481481
+    ],
+    "pct_vs_matched_null": 1.0
+   },
+   "mert_energy_probe_hv": {
+    "r": 0.3566132515830686,
+    "ci": [
+     0.1484739177206442,
+     0.5287420325660217
+    ]
+   },
+   "mert_energy_probe_ha": {
+    "r": 0.7396869094458335,
+    "ci": [
+     0.6290558005622748,
+     0.8257771943764771
+    ]
+   },
+   "mert_spotify_valence_probe_hv": {
+    "r": 0.3152364776817873,
+    "ci": [
+     0.09607620862940676,
+     0.49862619031085464
+    ]
+   },
+   "mert_spotify_valence_probe_ha": {
+    "r": 0.5786697379702928,
+    "ci": [
+     0.41325580384353416,
+     0.7340144778919737
+    ]
+   },
+   "bert_arousal_readout_hv": {
+    "r": 0.14184776411400055,
+    "ci": [
+     -0.06532503915915758,
+     0.32913366258839183
+    ]
+   },
+   "bert_arousal_readout_ha": {
+    "r": 0.45047579103011276,
+    "ci": [
+     0.25524663332701664,
+     0.6140776855485832
+    ]
+   },
+   "bert_valence_readout_hv": {
+    "r": 0.4570571392524631,
+    "ci": [
+     0.24448018509508124,
+     0.6340019850357596
+    ]
+   },
+   "bert_valence_readout_ha": {
+    "r": 0.10391128381155842,
+    "ci": [
+     -0.09864240262157829,
+     0.2899961644329409
+    ]
+   }
+  },
+  "check2_full_tagset_null": {
+   "sad": {
+    "all": {
+     "auc": 0.7435840625697215,
+     "null_mean": 0.5559571253877357,
+     "null_p95": 0.5887354226318301,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.7175566998380004,
+     "null_mean": 0.5241666666666667,
+     "null_p95": 0.5990499739718896,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "happy": {
+    "all": {
+     "auc": 0.6214579168321452,
+     "null_mean": 0.5016438532037608,
+     "null_p95": 0.6046158993047326,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.7034529160821141,
+     "null_mean": 0.5182214285714286,
+     "null_p95": 0.6604464285714285,
+     "p_vs_null": 0.0392156862745098,
+     "n_null": 50
+    }
+   },
+   "calm": {
+    "all": {
+     "auc": 0.6820270962627843,
+     "null_mean": 0.5481989461587695,
+     "null_p95": 0.5832684424472154,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.7112016908212561,
+     "null_mean": 0.5451994385690038,
+     "null_p95": 0.5772326674500587,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "love": {
+    "all": {
+     "auc": 0.654146725424678,
+     "null_mean": 0.5397978394913423,
+     "null_p95": 0.5715656480158375,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6545485336870924,
+     "null_mean": 0.5652594437525944,
+     "null_p95": 0.5979147640791477,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "dark": {
+    "all": {
+     "auc": 0.6523636027616069,
+     "null_mean": 0.5729592803030302,
+     "null_p95": 0.6636606720102813,
+     "p_vs_null": 0.13725490196078433,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6770947859403631,
+     "null_mean": 0.5245703493862134,
+     "null_p95": 0.7013810198300282,
+     "p_vs_null": 0.0784313725490196,
+     "n_null": 50
+    }
+   },
+   "energetic": {
+    "all": {
+     "auc": 0.6383971128966363,
+     "null_mean": 0.5700427301804023,
+     "null_p95": 0.6209993552546743,
+     "p_vs_null": 0.0392156862745098,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6610591900311527,
+     "null_mean": 0.5940736489717839,
+     "null_p95": 0.6828407460545194,
+     "p_vs_null": 0.19607843137254902,
+     "n_null": 50
+    }
+   }
+  }
+ },
+ "42": {
+  "check2_full_tagset_null": {
+   "sad": {
+    "all": {
+     "auc": 0.7563263497117221,
+     "null_mean": 0.546929631325853,
+     "null_p95": 0.595955919395466,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.7015995587424159,
+     "null_mean": 0.45670409474331036,
+     "null_p95": 0.531051337914083,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "happy": {
+    "all": {
+     "auc": 0.628527413595287,
+     "null_mean": 0.5165457504739972,
+     "null_p95": 0.6087420026491901,
+     "p_vs_null": 0.0392156862745098,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.7231872070581749,
+     "null_mean": 0.500428500249128,
+     "null_p95": 0.5842266353477116,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "calm": {
+    "all": {
+     "auc": 0.727750439303984,
+     "null_mean": 0.5368642386678916,
+     "null_p95": 0.5701187488858722,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.68761289562554,
+     "null_mean": 0.5276121950094552,
+     "null_p95": 0.5734860015681934,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "love": {
+    "all": {
+     "auc": 0.6498985293368296,
+     "null_mean": 0.5481463880380083,
+     "null_p95": 0.5767830643901039,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6531601223502632,
+     "null_mean": 0.5883551825692617,
+     "null_p95": 0.6198506606896192,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "dark": {
+    "all": {
+     "auc": 0.7228357741284281,
+     "null_mean": 0.5626839598997493,
+     "null_p95": 0.6407915622389306,
+     "p_vs_null": 0.0392156862745098,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.748989143239199,
+     "null_mean": 0.513909224011713,
+     "null_p95": 0.7041936833298472,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "energetic": {
+    "all": {
+     "auc": 0.6414839490400015,
+     "null_mean": 0.546595800430725,
+     "null_p95": 0.6025791457286431,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6772757999098693,
+     "null_mean": 0.5323872287240087,
+     "null_p95": 0.654408589932962,
+     "p_vs_null": 0.058823529411764705,
+     "n_null": 50
+    }
+   }
+  }
+ }
+}

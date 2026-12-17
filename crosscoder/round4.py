@@ -1273,6 +1273,140 @@ def exp18(a):
     json.dump(res, open(a.out, "w"), indent=1)
 
 
+# ------------------------------------------------------------------ exp19: frozen confirmatory checks (review 2026-12-16)
+def exp19(a):
+    """Three checks recommended by the independent review, analysis fixed before running (2026-12-17):
+    CHECK 1, fresh artist split (seed 2027, never used before): headline numbers with 95% CIs from 1000 bootstraps
+      over held-out artists. (a) audio predicts BERT's V/A readout beyond first genre + Spotify energy (held-out R2;
+      baseline: 100 random lyrics-whitened directions as targets). (b) genre-removed real-pair CCA held-out r1..r3 vs
+      CCA on genre+decade+popularity matched different-song pairs. (c) zero-shot lyrics->audio transfer AUC of the six
+      tag directions (genre removed) vs 50 genre+decade+popularity matched random-song masks.
+    CHECK 2, stricter transfer null (seeds 2027 and 42): null masks matched on the FULL genre tag set + decade +
+      popularity tercile, 50 draws; and a mood-tagged-only variant (train and test restricted to songs carrying any of
+      the six mood families, nulls drawn inside that pool with the same matching).
+    CHECK 3, human-study baselines (83 songs; seed 2027 space, not genre-removed, as round 11): r of the sad / calm /
+      happy / energetic directions (lyrics and audio side) with human valence and arousal, with bootstrap CIs, placed in
+      the distribution of 1000 random unit directions and of 50 matched-null directions per tag; plain probes: MERT
+      Spotify-energy ridge probe, BERT arousal/valence readouts."""
+    from sklearn.linear_model import LogisticRegression, Ridge
+    from sklearn.metrics import roc_auc_score
+    rows_id = {int(r["song"]): r["id"] for r in csv.DictReader(open(a.songs))}
+    tg = {r["id"]: r for r in csv.DictReader(open(a.tags))}; fams = ["sad", "happy", "calm", "love", "dark", "energetic"]
+    Wb, bb = bert_readout(a.bert); res = {"frozen_spec": exp19.__doc__}
+    for seed in a.seeds_split:
+        S = load_songs(a.acts, a.songs, seed=seed); tr, va, te = (np.where(S["split"] == k)[0] for k in range(3))
+        ids = [rows_id[int(s_)] for s_ in S["ids"]]
+        T = np.array([[int(tg[i][f]) if i in tg else 0 for f in fams] for i in ids]).astype(bool)
+        g = lambda i, k_, d_: float(tg[i][k_]) if i in tg and tg[i].get(k_) not in ("", None) else d_
+        yr = np.array([int(g(i, "year", 0) // 10) for i in ids]); pop = np.array([g(i, "popularity", 0) for i in ids])
+        pt = np.digitize(pop, np.quantile(pop[tr], [1 / 3, 2 / 3]))
+        full = np.array(["|".join(sorted(t.strip() for t in x.split(","))) for x in S["genres_all"]])
+        key1 = np.array([f"{ge}|{y}|{p}" for ge, y, p in zip(S["genre"], yr, pt)], dtype=object)
+        keyF = np.array([f"{ge}|{y}|{p}" for ge, y, p in zip(full, yr, pt)], dtype=object)
+        rng = np.random.default_rng(seed); out = {}
+        wl, wa = Whiten(S["L"][tr], a.k), Whiten(S["A"][tr], a.k); X, Y = wl(S["L"]), wa(S["A"])
+        vocab = sorted(np.unique(S["genre"][tr]), key=lambda x: -(S["genre"][tr] == x).sum())[:30]; OH = onehot(S["genre"], vocab)
+        tea = S["art"][te]; uart = np.unique(tea); art_ix = {x: np.where(tea == x)[0] for x in uart}
+        def boot(stat, nb=1000):
+            vals = []
+            for _ in range(nb):
+                pick = np.concatenate([art_ix[x] for x in rng.choice(uart, len(uart))]); v_ = stat(pick)
+                if v_ is not None and np.isfinite(v_): vals.append(v_)
+            return [float(np.quantile(vals, .025)), float(np.quantile(vals, .975))]
+        Wx, Wy = cca_fit(X[tr], Y[tr], 1e-3); d = a.dshared
+        U, V = X @ Wx[:, :d], Y @ Wy[:, :d]; mu, sdu, mv, sdv = U[tr].mean(0), U[tr].std(0), V[tr].mean(0), V[tr].std(0)
+        U, V = (U - mu) / sdu, (V - mv) / sdv
+        Ug, Vg = residualize(U[tr], OH[tr], U, OH), residualize(V[tr], OH[tr], V, OH)
+        bv, ba = S["L"] @ Wb[0] + bb[0], S["L"] @ Wb[1] + bb[1]
+        mdir = lambda Z, m: Z[tr][m[tr]].mean(0) - Z[tr][~m[tr]].mean(0)
+        def rand_mask(m, key, pool_mask=None):
+            o = np.zeros(len(m), bool); ok = np.ones(len(m), bool) if pool_mask is None else pool_mask
+            for sp in (tr, va, te):
+                for k_ in np.unique(key[sp][m[sp]]):
+                    need = int((key[sp][m[sp]] == k_).sum()); pool = sp[(key[sp] == k_) & ~m[sp] & ok[sp]]
+                    if len(pool): o[rng.choice(pool, min(need, len(pool)), replace=False)] = True
+            return o
+        def xfer_scores(m, A_, B_, sub=None):
+            trs, tes = (tr, te) if sub is None else (tr[sub[tr]], te[sub[te]])
+            if m[tes].sum() < 5: return None, None
+            clf = LogisticRegression(max_iter=300).fit(A_[trs], m[trs]); return tes, clf.decision_function(B_[tes])
+        def auc_of(m, A_, B_, sub=None):
+            tes, sc = xfer_scores(m, A_, B_, sub); return None if tes is None else float(roc_auc_score(m[tes], sc))
+        if seed == a.seeds_split[0]:
+            # ---- CHECK 1a: audio predicts BERT readout beyond genre + energy
+            C1 = np.c_[OH, S["e"]]; Yr = residualize(Y[tr], C1[tr], Y, C1)
+            def r2_target(t):
+                tr_ = residualize(t[tr][:, None], C1[tr], t[:, None], C1)[:, 0]
+                p_ = Ridge(alpha=10.0).fit(Yr[tr], tr_[tr]).predict(Yr)
+                return tr_, p_
+            c1 = {}
+            for nm, t in [("bert_valence", bv), ("bert_arousal", ba)]:
+                y_, p_ = r2_target(t); r2 = lambda ix: float(1 - ((y_[te][ix] - p_[te][ix]) ** 2).sum() / ((y_[te][ix] - y_[te][ix].mean()) ** 2).sum())
+                c1[nm] = {"r2": r2(np.arange(len(te))), "ci": boot(r2, 300)}
+            rnd = []
+            for _ in range(100):
+                w = rng.standard_normal(X.shape[1]); y_, p_ = r2_target(X @ w); rnd.append(float(1 - ((y_[te] - p_[te]) ** 2).sum() / ((y_[te] - y_[te].mean()) ** 2).sum()))
+            c1["random_lyrics_directions_r2"] = [float(np.mean(rnd)), float(np.quantile(rnd, .95)), float(np.max(rnd))]
+            for nm in ("bert_valence", "bert_arousal"): c1[nm]["pct_above_random"] = float(np.mean(np.array(rnd) < c1[nm]["r2"]))
+            # ---- CHECK 1b: genre-removed CCA, real vs matched pairs
+            Xg, Yg = residualize(X[tr], OH[tr], X, OH), residualize(Y[tr], OH[tr], Y, OH)
+            Wx2, Wy2 = cca_fit(Xg[tr], Yg[tr], 1e-2); real3 = cca_test(Wx2, Wy2, Xg[te], Yg[te], 3)
+            kid = {k_: i for i, k_ in enumerate(np.unique(key1))}; grp = np.array([kid[k_] for k_ in key1])
+            ptr = partners(tr, grp, S["art"], rng); ok = ptr >= 0; Wx3, Wy3 = cca_fit(Xg[ptr[ok]], Yg[tr][ok], 1e-2)
+            pte = partners(te, grp, S["art"], rng); okt = pte >= 0
+            c1["cca_genre_removed_heldout_r1_3"] = real3
+            c1["cca_r1_ci"] = boot(lambda ix: float(np.corrcoef((Xg[te] @ Wx2[:, 0])[ix], (Yg[te] @ Wy2[:, 0])[ix])[0, 1]), 300)
+            c1["cca_matched_pairs_fit_and_test_r1_3"] = cca_test(Wx3, Wy3, Xg[pte[okt]], Yg[te][okt], 3)
+            c1["real_axes_on_matched_test_pairs_r1_3"] = cca_test(Wx2, Wy2, Xg[pte[okt]], Yg[te][okt], 3)
+            # ---- CHECK 1c: transfer with the round-11b null
+            tc = {}
+            for j, f in enumerate(fams):
+                m = T[:, j]; tes, sc = xfer_scores(m, Ug, Vg)
+                if tes is None: continue
+                aucf = lambda ix: float(roc_auc_score(m[tes][ix], sc[ix])) if 0 < m[tes][ix].sum() < len(ix) else None
+                nl = [auc_of(rand_mask(m, key1), Ug, Vg) for _ in range(a.draws)]; nl = [x for x in nl if x is not None]
+                tc[f] = {"n_test_pos": int(m[te].sum()), "auc": aucf(np.arange(len(tes))), "ci": boot(aucf, 300),
+                         "null_mean": float(np.mean(nl)), "null_p95": float(np.quantile(nl, .95)), "p_vs_null": float((1 + sum(x >= aucf(np.arange(len(tes))) for x in nl)) / (1 + len(nl)))}
+            c1["transfer_first_genre_null"] = tc; out["check1"] = c1
+            print(seed, "check1", json.dumps(c1), flush=True)
+            # ---- CHECK 3: human study baselines
+            C = load_catalogue(a.cat_acts, a.cat_songs, a.study, S["train_titles"])
+            Uc, Vc = ((wl(C["L"]) @ Wx[:, :d]) - mu) / sdu, ((wa(C["A"]) @ Wy[:, :d]) - mv) / sdv
+            c3 = {"n": int(C["n"])}
+            cr = lambda x, y: float(np.corrcoef(x, y)[0, 1])
+            for side, Zc, Zm in [("lyr", Uc, U), ("aud", Vc, V)]:
+                rr = {h: [] for h in ("hv", "ha")}
+                for _ in range(1000):
+                    w = rng.standard_normal(d); w /= np.linalg.norm(w)
+                    for h in rr: rr[h].append(abs(cr(Zc @ w, C[h])))
+                c3[f"{side}_random_dirs_abs_r"] = {h: [float(np.mean(v_)), float(np.quantile(v_, .95))] for h, v_ in rr.items()}
+                for j, f in enumerate(fams):
+                    if f not in ("sad", "calm", "happy", "energetic"): continue
+                    m = T[:, j]; dd = mdir(Zm, m); nd = [mdir(Zm, rand_mask(m, key1)) for _ in range(50)]
+                    for h in ("hv", "ha"):
+                        r_ = cr(Zc @ dd, C[h]); nr = [abs(cr(Zc @ x, C[h])) for x in nd]
+                        c3[f"{side}_{f}_{h}"] = {"r": r_, "ci": boot_ci(Zc @ dd, C[h]), "pct_vs_random_dirs": float(np.mean(np.array(rr[h]) < abs(r_))),
+                                                 "matched_null_abs_r_mean_p95": [float(np.mean(nr)), float(np.quantile(nr, .95))], "pct_vs_matched_null": float(np.mean(np.array(nr) < abs(r_)))}
+            ep = Ridge(alpha=10.0).fit(Y[tr], S["e"][tr]).predict(wa(C["A"])); vp = Ridge(alpha=10.0).fit(Y[tr], S["v"][tr]).predict(wa(C["A"]))
+            cbv, cba = C["L"] @ Wb[0] + bb[0], C["L"] @ Wb[1] + bb[1]
+            for nm, x in [("mert_energy_probe", ep), ("mert_spotify_valence_probe", vp), ("bert_arousal_readout", cba), ("bert_valence_readout", cbv)]:
+                for h in ("hv", "ha"): c3[f"{nm}_{h}"] = {"r": cr(x, C[h]), "ci": boot_ci(x, C[h])}
+            out["check3"] = c3; print(seed, "check3", json.dumps(c3), flush=True)
+        # ---- CHECK 2: stricter null (full tag set + decade + popularity), all songs and mood-tagged only
+        anym = T.any(1); c2 = {}
+        for j, f in enumerate(fams):
+            m = T[:, j]; row = {}
+            for nm, sub in [("all", None), ("mood_tagged_only", anym)]:
+                r_ = auc_of(m, Ug, Vg, sub)
+                nl = [auc_of(rand_mask(m, keyF, sub), Ug, Vg, sub) for _ in range(a.draws)]; nl = [x for x in nl if x is not None]
+                row[nm] = {"auc": r_, "null_mean": float(np.mean(nl)) if nl else None, "null_p95": float(np.quantile(nl, .95)) if nl else None,
+                           "p_vs_null": float((1 + sum(x >= r_ for x in nl)) / (1 + len(nl))) if nl and r_ is not None else None, "n_null": len(nl)}
+            c2[f] = row
+        out["check2_full_tagset_null"] = c2; print(seed, "check2", json.dumps(c2), flush=True)
+        res[str(seed)] = out
+        json.dump(res, open(a.out, "w"), indent=1)
+
+
 # ------------------------------------------------------------------ pairs for the mood-pair crosscoder
 def pairs(a):
     """Song-level partner maps within each artist split: 'mood' = same full genre tag set + same BERT valence x
@@ -1442,7 +1576,7 @@ def exp3(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12", "exp13", "exp14", "exp16", "exp17", "exp18"])
+    ap.add_argument("step", choices=["exp1", "exp2", "exp3", "exp4", "pairs", "exp6", "exp7", "exp8", "exp9", "exp10", "exp11", "exp12", "exp13", "exp14", "exp16", "exp17", "exp18", "exp19"])
     ap.add_argument("--acts", required=True); ap.add_argument("--songs", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cat-acts"); ap.add_argument("--ref-acts"); ap.add_argument("--cat-songs"); ap.add_argument("--study"); ap.add_argument("--bert")
     ap.add_argument("--k", type=int, default=128); ap.add_argument("--kprobe", type=int, default=8)
@@ -1462,4 +1596,4 @@ if __name__ == "__main__":
     ap.add_argument("--knn", type=int, default=10); ap.add_argument("--bands", type=int, default=5)
     ap.add_argument("--split-seed", type=int, default=42); ap.add_argument("--valence-only", action="store_true")
     a = ap.parse_args()
-    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12, "exp13": exp13, "exp14": exp14, "exp16": exp16, "exp17": exp17, "exp18": exp18}[a.step](a)
+    {"exp1": exp1, "exp2": exp2, "exp3": exp3, "exp4": exp4, "pairs": pairs, "exp6": exp6, "exp7": exp7, "exp8": exp8, "exp9": exp9, "exp10": exp10, "exp11": exp11, "exp12": exp12, "exp13": exp13, "exp14": exp14, "exp16": exp16, "exp17": exp17, "exp18": exp18, "exp19": exp19}[a.step](a)
