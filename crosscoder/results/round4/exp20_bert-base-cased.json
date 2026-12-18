@@ -1,0 +1,292 @@
+{
+ "frozen_spec": "Three checks recommended by the independent review, analysis fixed before running (2026-12-17):\n    CHECK 1, fresh artist split (seed 2027, never used before): headline numbers with 95% CIs from 1000 bootstraps\n      over held-out artists. (a) audio predicts BERT's V/A readout beyond first genre + Spotify energy (held-out R2;\n      baseline: 100 random lyrics-whitened directions as targets). (b) genre-removed real-pair CCA held-out r1..r3 vs\n      CCA on genre+decade+popularity matched different-song pairs. (c) zero-shot lyrics->audio transfer AUC of the six\n      tag directions (genre removed) vs 50 genre+decade+popularity matched random-song masks.\n    CHECK 2, stricter transfer null (seeds 2027 and 42): null masks matched on the FULL genre tag set + decade +\n      popularity tercile, 50 draws; and a mood-tagged-only variant (train and test restricted to songs carrying any of\n      the six mood families, nulls drawn inside that pool with the same matching).\n    CHECK 3, human-study baselines (83 songs; seed 2027 space, not genre-removed, as round 11): r of the sad / calm /\n      happy / energetic directions (lyrics and audio side) with human valence and arousal, with bootstrap CIs, placed in\n      the distribution of 1000 random unit directions and of 50 matched-null directions per tag; plain probes: MERT\n      Spotify-energy ridge probe, BERT arousal/valence readouts.",
+ "2027": {
+  "check1": {
+   "cca_genre_removed_heldout_r1_3": [
+    0.5186005245946474,
+    0.48874436352477657,
+    0.41132174810385064
+   ],
+   "cca_r1_ci": [
+    0.4769692873740146,
+    0.5533071477577145
+   ],
+   "cca_matched_pairs_fit_and_test_r1_3": [
+    0.2907231340261595,
+    0.20326282568087392,
+    0.11063800744934572
+   ],
+   "real_axes_on_matched_test_pairs_r1_3": [
+    0.1727045169369589,
+    0.21311201940058938,
+    0.12303933251636727
+   ],
+   "transfer_first_genre_null": {
+    "sad": {
+     "n_test_pos": 116,
+     "auc": 0.7405256079724336,
+     "ci": [
+      0.7049503804986051,
+      0.7751210794352164
+     ],
+     "null_mean": 0.5496729935332195,
+     "null_p95": 0.5875233322415805,
+     "p_vs_null": 0.0196078431372549
+    },
+    "happy": {
+     "n_test_pos": 53,
+     "auc": 0.6334396883841885,
+     "ci": [
+      0.5249528624694474,
+      0.7558293736226184
+     ],
+     "null_mean": 0.5079862960013147,
+     "null_p95": 0.5791307315963136,
+     "p_vs_null": 0.0196078431372549
+    },
+    "calm": {
+     "n_test_pos": 252,
+     "auc": 0.670368356437175,
+     "ci": [
+      0.6213723320838159,
+      0.7199917395812891
+     ],
+     "null_mean": 0.5572156421519749,
+     "null_p95": 0.585560914495019,
+     "p_vs_null": 0.0196078431372549
+    },
+    "love": {
+     "n_test_pos": 213,
+     "auc": 0.6439113120554661,
+     "ci": [
+      0.5993038119404878,
+      0.6864728227402271
+     ],
+     "null_mean": 0.5186136055735509,
+     "null_p95": 0.5535647550745121,
+     "p_vs_null": 0.0196078431372549
+    },
+    "dark": {
+     "n_test_pos": 45,
+     "auc": 0.6712301823030111,
+     "ci": [
+      0.5722588775912426,
+      0.7619351803241801
+     ],
+     "null_mean": 0.5826420544763755,
+     "null_p95": 0.6429142067867815,
+     "p_vs_null": 0.058823529411764705
+    },
+    "energetic": {
+     "n_test_pos": 70,
+     "auc": 0.6091022061827591,
+     "ci": [
+      0.537635553186805,
+      0.6747250944115382
+     ],
+     "null_mean": 0.5560768295147762,
+     "null_p95": 0.6122796118642355,
+     "p_vs_null": 0.09803921568627451
+    }
+   }
+  },
+  "check2_full_tagset_null": {
+   "sad": {
+    "all": {
+     "auc": 0.7405256079724336,
+     "null_mean": 0.5698288892865665,
+     "null_p95": 0.6174476184084944,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.7011397824577643,
+     "null_mean": 0.5058719416970328,
+     "null_p95": 0.6004207877841401,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "happy": {
+    "all": {
+     "auc": 0.6334396883841885,
+     "null_mean": 0.49513451054752317,
+     "null_p95": 0.5834822133996997,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.7120136284250008,
+     "null_mean": 0.5168142857142857,
+     "null_p95": 0.6117797619047618,
+     "p_vs_null": 0.0392156862745098,
+     "n_null": 50
+    }
+   },
+   "calm": {
+    "all": {
+     "auc": 0.670368356437175,
+     "null_mean": 0.5464612184802262,
+     "null_p95": 0.5752664618684422,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6724680814354727,
+     "null_mean": 0.5471007964486225,
+     "null_p95": 0.587870479174827,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "love": {
+    "all": {
+     "auc": 0.6439113120554661,
+     "null_mean": 0.5492484865868236,
+     "null_p95": 0.5837848746652157,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6161713097556616,
+     "null_mean": 0.5384394631243946,
+     "null_p95": 0.56591600940916,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "dark": {
+    "all": {
+     "auc": 0.6712301823030111,
+     "null_mean": 0.6027009774080087,
+     "null_p95": 0.6955661525974024,
+     "p_vs_null": 0.1568627450980392,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.698184241212727,
+     "null_mean": 0.4345561850802644,
+     "null_p95": 0.6432365439093484,
+     "p_vs_null": 0.058823529411764705,
+     "n_null": 50
+    }
+   },
+   "energetic": {
+    "all": {
+     "auc": 0.6091022061827591,
+     "null_mean": 0.572163436619006,
+     "null_p95": 0.6138626566035827,
+     "p_vs_null": 0.09803921568627451,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6484868713840676,
+     "null_mean": 0.6191391678622669,
+     "null_p95": 0.7020612147297943,
+     "p_vs_null": 0.3333333333333333,
+     "n_null": 50
+    }
+   }
+  }
+ },
+ "42": {
+  "check2_full_tagset_null": {
+   "sad": {
+    "all": {
+     "auc": 0.7474790220000879,
+     "null_mean": 0.5335362720403023,
+     "null_p95": 0.5905121364781315,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6758135686707115,
+     "null_mean": 0.48165912518853693,
+     "null_p95": 0.5627925814200323,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "happy": {
+    "all": {
+     "auc": 0.6665313068028,
+     "null_mean": 0.5255521310396772,
+     "null_p95": 0.6082380288640515,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.7403206112883532,
+     "null_mean": 0.5146430350914656,
+     "null_p95": 0.6011566659548722,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "calm": {
+    "all": {
+     "auc": 0.715588655327439,
+     "null_mean": 0.5415716629871882,
+     "null_p95": 0.582477740297375,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6590944789130606,
+     "null_mean": 0.5159568285595683,
+     "null_p95": 0.5708292975416264,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "love": {
+    "all": {
+     "auc": 0.6694513528768476,
+     "null_mean": 0.561438527594579,
+     "null_p95": 0.5888899246975897,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.6693252952055768,
+     "null_mean": 0.5663233339414632,
+     "null_p95": 0.5944303995412963,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    }
+   },
+   "dark": {
+    "all": {
+     "auc": 0.7171109067840576,
+     "null_mean": 0.5929210526315789,
+     "null_p95": 0.6808030492898914,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.7250151230539017,
+     "null_mean": 0.5793348671825977,
+     "null_p95": 0.7457644844174858,
+     "p_vs_null": 0.13725490196078433,
+     "n_null": 50
+    }
+   },
+   "energetic": {
+    "all": {
+     "auc": 0.6644402407643999,
+     "null_mean": 0.5654033381191672,
+     "null_p95": 0.6241555994257,
+     "p_vs_null": 0.0196078431372549,
+     "n_null": 50
+    },
+    "mood_tagged_only": {
+     "auc": 0.7026250563316809,
+     "null_mean": 0.598534257470742,
+     "null_p95": 0.6964549483013294,
+     "p_vs_null": 0.058823529411764705,
+     "n_null": 50
+    }
+   }
+  }
+ }
+}

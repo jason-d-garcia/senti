@@ -877,6 +877,63 @@ draws, so the smallest possible p is 1/51 = 0.02.
   4. Wording for the report: "a dense, low-dimensional shared affect signal (arousal strongest; sad, calm, love and
      happy directions transfer across models under strict nulls)".
 
+### 2026-12-18: round 20, is the shared affect trained in? Base text encoders (Jason's request)
+The review's main open question was this: Senti's lyrics BERT was *fine-tuned on valence/arousal*, so part of the
+shared affect could be trained in. The frozen protocol (exp19 checks 1b, 1c and 2; the readout and human checks need
+the fine-tuned space, so they are skipped) was rerun with lyrics embeddings from two text models never trained on
+emotion. Everything else is identical: same windows, same clips, same MERT, same splits (2027, 42), same nulls.
+- *Models:*
+  - **bert-base-cased** (masked mean of the last layer), the exact network Senti's model was fine-tuned *from*.
+  - **all-mpnet-base-v2**, a general sentence encoder.
+  - Code: `extract_text.py`, `slurm/basetext.sbatch`. Data: `results/round4/exp20_{bert-base-cased,all-mpnet-base-v2}.json`.
+- *Results (split 2027; matched null = first genre + decade + popularity, 50 draws):*
+
+| | fine-tuned BERT (round 19) | base BERT | MPNet |
+|---|---|---|---|
+| genre-removed CCA r1 [CI] | 0.51 [0.47, 0.54] | 0.52 [0.48, 0.55] | 0.51 [0.47, 0.55] |
+| CCA on matched different-song pairs, r1 | 0.32 | 0.29 | 0.28 |
+| transfer AUC, sad | 0.74 | 0.74 | 0.72 |
+| calm | 0.68 | 0.67 | 0.66 |
+| love | 0.65 | 0.64 | 0.65 |
+| happy | 0.62 | 0.63 | 0.63 |
+| all four, p vs matched null | 0.02 | 0.02 | 0.02 |
+
+  - *Strictest null* (full genre tag set + decade + popularity, all songs and mood-tagged-only, seeds 2027 and 42):
+    - Base BERT passes for sad, calm, love and happy in all 4 settings.
+    - MPNet passes in 15 of 16. The exception is happy on 2027 with all songs, p = 0.08, while mood-tagged-only gives
+      0.71 (p = 0.02).
+    - Energetic fails again for both. Dark is inconsistent, as before.
+- **Verdict: the shared affect is not trained in.**
+  - Lyrics models that never saw an emotion label give the same cross-model emotion transfer as the
+    emotion-fine-tuned model, within noise, under the same strict nulls.
+  - Fine-tuning on valence/arousal added essentially nothing to what is shared with MERT. The shared affect is
+    emergent from lyrics text and audio.
+  - This strengthens the report's core claim and removes the main caveat the review raised.
+
+### 2026-12-18: checkpoint before stage 2, natural-language autoencoder (NLAE) on MERT
+- **Goal:** read MERT's activations as text and rebuild them from that text, then check whether the confirmed
+  emotion directions survive the text bottleneck and what they miss.
+  - AV (activation verbalizer): MERT -> text.
+  - AR (activation reconstructor): text -> MERT.
+- **Plan, cheapest first:**
+  1. **2a, bag-of-words NLAE** (running, round 21, about 1 GPU-hour or less).
+     - Text = Last.fm tags, the only free text about the sound.
+     - AV = MERT -> top-8 predicted tags. AR = MPNet(caption) -> ridge -> MERT.
+     - Measures: variance explained by AR on true captions (the ceiling of words), on the round trip, and on a
+       shuffled-caption null; plus the emotion directions' projection correlation and transfer AUC through the
+       bottleneck.
+  2. **2b, LM verbalizer** (the expensive step, several GPU-hours on P100).
+     - A small instruction LM (Qwen2.5-0.5B or 1.5B, fp16 with LoRA) with a linear adapter mapping MERT song means
+       to a few soft-prompt tokens.
+     - Supervised warm start: generate the song's tag caption (and Spotify descriptors as words).
+     - Then a reconstruction-driven phase: the AR score of the generated text is the reward, or select-best-of-n as a
+       cheap stand-in for RL.
+     - Compare with 2a on the same metrics.
+  3. **2c, analysis.** Which emotion directions are describable (survive the round trip), what each direction's
+     descriptions say, and the residual (MERT variance with no words).
+- **Decision rule:** if 2a's round trip keeps less than half of the emotion directions' projection variance, 2b is
+  the place to look for gains. If 2a already keeps most of it, 2b mainly adds fluent descriptions.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.
