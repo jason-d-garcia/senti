@@ -1,0 +1,144 @@
+{
+ "fve": {
+  "true_caption": 0.02504296904460923,
+  "round_trip": 0.04472227676071028,
+  "shuffled_caption": -0.056193951951583276,
+  "direct_ridge_tagscores_upper": 0.031203274654533764
+ },
+ "examples": [
+  {
+   "song": 55682,
+   "true_tags": "soul, british, 2017, female vocalists, pop, alternative",
+   "verbalized": "pop, female vocalists, rock, soul, 80s, country, classic rock, 70s"
+  },
+  {
+   "song": 22964,
+   "true_tags": "pop, mid, rock",
+   "verbalized": "rock, pop, 80s, classic rock, alternative, 70s, indie, singer-songwriter"
+  },
+  {
+   "song": 65593,
+   "true_tags": "gothic metal, female fronted metal, metal, gothic",
+   "verbalized": "rock, pop, female vocalists, metal, symphonic metal, classic rock, alternative, gothic metal"
+  },
+  {
+   "song": 48256,
+   "true_tags": "pop, indie, german, female vocalist",
+   "verbalized": "pop, female vocalists, indie, soul, rnb, singer-songwriter, hip-hop, folk"
+  },
+  {
+   "song": 15650,
+   "true_tags": "soul, female vocalists, 6 of 10 stars",
+   "verbalized": "pop, female vocalists, soul, rnb, metal, 80s, 90s, dance"
+  },
+  {
+   "song": 14314,
+   "true_tags": "acoustic, singer-songwriter, pop, jack johnson",
+   "verbalized": "indie, folk, singer-songwriter, acoustic, alternative, electronic, indie rock, rock"
+  },
+  {
+   "song": 57678,
+   "true_tags": "60s, 1965, folk rock, rock",
+   "verbalized": "rock, indie, classic rock, indie rock, 70s, folk, pop, singer-songwriter"
+  },
+  {
+   "song": 5105,
+   "true_tags": "garage rock, timj",
+   "verbalized": "rock, female vocalists, pop, hard rock, punk, alternative, metal, indie rock"
+  },
+  {
+   "song": 45324,
+   "true_tags": "electronic, dance, progressive house, vibe, electronic, dance, electro",
+   "verbalized": "electronic, dance, rap, hip-hop, pop, hip hop, synthpop, house"
+  },
+  {
+   "song": 8798,
+   "true_tags": "progressive rock, classic rock, rock, psychedelic rock, pink floyd",
+   "verbalized": "rock, classic rock, electronic, experimental, singer-songwriter, folk, 70s, hard rock"
+  },
+  {
+   "song": 24309,
+   "true_tags": "gothic rock",
+   "verbalized": "rock, indie, alternative, alternative rock, electronic, indie rock, pop, progressive metal"
+  },
+  {
+   "song": 32775,
+   "true_tags": "punk rock, rock, alternative rock, punk",
+   "verbalized": "rock, alternative, alternative rock, pop, punk, indie, punk rock, metal"
+  }
+ ],
+ "emotion_through_bottleneck": {
+  "sad": {
+   "real": {
+    "proj_corr_with_real": 1.0,
+    "xfer_auc": 0.7435840625697215
+   },
+   "true_caption": {
+    "proj_corr_with_real": 0.3773754998324335,
+    "xfer_auc": 0.8641316922415859
+   },
+   "round_trip": {
+    "proj_corr_with_real": 0.5621475242521169,
+    "xfer_auc": 0.5649428386094515
+   },
+   "shuffled_caption": {
+    "proj_corr_with_real": -0.010756261941358565,
+    "xfer_auc": 0.4297056405298429
+   }
+  },
+  "happy": {
+   "real": {
+    "proj_corr_with_real": 1.0,
+    "xfer_auc": 0.6214579168321452
+   },
+   "true_caption": {
+    "proj_corr_with_real": 0.36872679476359177,
+    "xfer_auc": 0.7972657328064943
+   },
+   "round_trip": {
+    "proj_corr_with_real": 0.5011797952834989,
+    "xfer_auc": 0.5238827671160953
+   },
+   "shuffled_caption": {
+    "proj_corr_with_real": 0.008245659497758774,
+    "xfer_auc": 0.44323355255038965
+   }
+  },
+  "calm": {
+   "real": {
+    "proj_corr_with_real": 1.0,
+    "xfer_auc": 0.6820270962627843
+   },
+   "true_caption": {
+    "proj_corr_with_real": 0.3901106905641646,
+    "xfer_auc": 0.7818340003480075
+   },
+   "round_trip": {
+    "proj_corr_with_real": 0.5918080177104567,
+    "xfer_auc": 0.5674221332869323
+   },
+   "shuffled_caption": {
+    "proj_corr_with_real": 0.007137578034137858,
+    "xfer_auc": 0.38868201767105537
+   }
+  },
+  "love": {
+   "real": {
+    "proj_corr_with_real": 1.0,
+    "xfer_auc": 0.654146725424678
+   },
+   "true_caption": {
+    "proj_corr_with_real": 0.4094276354617754,
+    "xfer_auc": 0.7256164781959629
+   },
+   "round_trip": {
+    "proj_corr_with_real": 0.4097391872134068,
+    "xfer_auc": 0.3992161235079284
+   },
+   "shuffled_caption": {
+    "proj_corr_with_real": -0.01764486618852938,
+    "xfer_auc": 0.34875958787435896
+   }
+  }
+ }
+}

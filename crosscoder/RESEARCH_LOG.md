@@ -934,6 +934,37 @@ emotion. Everything else is identical: same windows, same clips, same MERT, same
 - **Decision rule:** if 2a's round trip keeps less than half of the emotion directions' projection variance, 2b is
   the place to look for gains. If 2a already keeps most of it, 2b mainly adds fluent descriptions.
 
+### 2026-12-18: round 21, NLAE stage 2a (bag-of-words autoencoder on MERT)
+(`round4.py exp21`, `results/round4/exp21_nlae_bow.json`, split 2027)
+- *Variance of whitened MERT explained on held-out artists:*
+  - AR(true tag caption): **0.025**
+  - AR(AV(activation)) round trip: 0.045
+  - shuffled-caption null: -0.056
+  - a direct ridge from all 300 tag indicators: 0.031
+  - Tags carry only about 3% of MERT's (whitened) variance. Most of MERT has no tag-level words. The round trip
+    scores slightly *above* true captions because AV is a linear read of MERT, so it leaks non-verbal information
+    through which tags it ranks.
+- *Emotion directions through the bottleneck.* Correlation of each audio-side direction's projection, real vs
+  reconstructed (label-free):
+
+| | true caption | round trip | shuffled |
+|---|---|---|---|
+| sad | 0.38 | 0.56 | -0.01 |
+| calm | 0.39 | 0.59 | 0.01 |
+| happy | 0.37 | 0.50 | 0.01 |
+| love | 0.41 | 0.41 | -0.02 |
+
+  - Transfer AUC on true-caption reconstructions (0.73 to 0.86) is **circular**: the captions contain the mood
+    tags that define the labels. Do not use it.
+  - On round-trip reconstructions the transfer AUC is 0.52 to 0.57 (love 0.40).
+- *Verbalizer quality:* AV captions collapse toward frequent tags ("pop, rock, 80s, classic rock"). They get gross
+  attributes right (female vocals, gothic/symphonic metal, acoustic singer-songwriter) but are generic.
+- **Reading:**
+  - Emotion directions are partly describable in tag words: r of about 0.4 with true tags, so about 15% of their
+    variance.
+  - By the decision rule, the round trip keeps well under half of the emotion-projection variance (r² 0.17 to 0.35),
+    so stage 2b, an LM verbalizer with richer descriptions, is worth running.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.
