@@ -1,0 +1,20 @@
+date,hours,category,activity,evidence,status
+2026-10-12,1.0,research/reading,"Read on Russell's valence-arousal circumplex and the MERGE bimodal music-emotion dataset",repo commits 10-12,ESTIMATE - Jason to confirm
+2026-10-12,1.5,prep,"Prepared MERGE lyrics + valence/arousal labels; set up BERT fine-tuning pipeline",repo commits 10-12 23:10-23:44,ESTIMATE - Jason to confirm
+2026-10-12,2.0,modeling/analysis,"Trained BERT valence/arousal regressor on MERGE (Senti lyrics model)",commit 'BERT valence/arousal regressor trained on MERGE',ESTIMATE - Jason to confirm
+2026-10-14,1.5,prep,"Collected Billboard year-end lyrics; whole-lyric scoring",commit 10-14 18:06,ESTIMATE - Jason to confirm
+2026-10-17,2.0,modeling/analysis,"Compared BERT vs DeBERTa vs RoBERTa regressors on whole-song scores",commit 10-17 19:16,ESTIMATE - Jason to confirm
+2026-10-23,1.5,prep,"Built human listening study (valence/arousal ratings) for evaluation",commits 10-23/24 (listening study),ESTIMATE - Jason to confirm
+2026-10-24,1.5,prep,"Ran listening study; collected and cleaned ratings",commits 10-24,ESTIMATE - Jason to confirm
+2026-10-27,2.0,modeling/analysis,"MERT audio model + lyrics/audio fusion results on MERGE test set",commits 10-27 19:40,ESTIMATE - Jason to confirm
+2026-10-28,3.0,modeling/analysis,"Fine-tuned MERT end to end on MERGE (Modal); compared with frozen head; checked models vs listening study",commits 10-28 00:13-22:05,ESTIMATE - Jason to confirm
+2026-12-07,1.5,research/reading,"Read crosscoder / sparse dictionary learning papers; chose project (crosscoder between lyrics and audio models)",RESEARCH_LOG 12-07,ESTIMATE - Jason to confirm
+2026-12-07,1.5,prep,"Crosscoder pipeline: paired activation extraction (MERT layer 6 + BERT pooler)",RESEARCH_LOG 12-07; commits 12-07,ESTIMATE - Jason to confirm
+2026-12-14,2.5,prep,"Music4All access; ORC GPU setup; 15k-song and catalogue activation extraction",RESEARCH_LOG 12-14; commits 12-14,ESTIMATE - Jason to confirm
+2026-12-14,3.0,modeling/analysis,"Crosscoder sweeps (80 runs/dataset) on catalogue and Music4All 15k; probes",RESULTS.md sec 1-5,ESTIMATE - Jason to confirm
+2026-12-15,1.5,prep,"Full Music4All extraction (84k songs, 420k clips); deduplication",RESULTS.md sec 6/9a,ESTIMATE - Jason to confirm
+2026-12-15,3.0,modeling/analysis,"Full-scale crosscoders; follow-ups (residual, within-genre); stacked crosscoders",RESULTS.md sec 6-9; commits 12-15,ESTIMATE - Jason to confirm
+2026-12-16,1.0,research/reading,"Literature review on shared emotion representations",LIT_REVIEW_shared_emotion.md,ESTIMATE - Jason to confirm
+2026-12-16,8.0,modeling/analysis,"Rounds 3-18: song-level nulls, CCA ladder, mood-pair CCA, Fourier/graph-Fourier, shared-space SAE, LEACE emotion directions, discovery, clustering, CLAP comparison, explanations",RESEARCH_LOG rounds 3-18; 14 commits 12-16,ESTIMATE - Jason to confirm
+2026-12-17,2.5,modeling/analysis,"Independent review; frozen confirmatory run on a fresh artist split, stricter nulls, human-study baselines (round 19)",RESEARCH_LOG round 19; commit 12-17,ESTIMATE - Jason to confirm
+2026-12-17,1.5,writeup,"Compiled research log; wrote final report",FULL_RESEARCH_LOG.md; this report,ESTIMATE - Jason to confirm

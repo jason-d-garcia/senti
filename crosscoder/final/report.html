@@ -1,0 +1,104 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Do a lyrics model and an audio model share emotion features?</title>
+<style>
+@page{size:letter;margin:0.8in 0.85in}
+body{font-family:Georgia,'Times New Roman',serif;font-size:10.6pt;line-height:1.42;color:#111}
+h1{font-size:16pt;margin:0 0 2pt}.sub{color:#444;font-size:10pt;margin-bottom:10pt}
+h2{font-size:12pt;margin:13pt 0 4pt;border-bottom:1px solid #bbb;padding-bottom:1pt}
+p{margin:0 0 6pt;text-align:justify}ul{margin:0 0 6pt 16pt;padding:0}li{margin-bottom:2pt}
+table{border-collapse:collapse;font-size:9.3pt;margin:4pt 0 8pt;width:100%}td,th{border:1px solid #bbb;padding:2pt 5pt;text-align:left}th{background:#f0f0f0}
+.tier{font-weight:bold}
+</style></head><body>
+<h1>Do a lyrics model and an audio model share emotion features?</h1>
+<div class="sub">Crosscoders, nulls, and a dense shared affect signal between BERT and MERT &middot; Jason Garcia &middot; Deep Learning final project, December 2026</div>
+
+<h2>1. Problem</h2>
+<p>Senti is my music-emotion app. It places songs on Russell's valence&ndash;arousal map using two deep models I built during the semester: a BERT regressor fine-tuned on MERGE lyrics to predict valence and arousal, and an audio model built on MERT-v1-95M (a self-supervised music transformer), also fine-tuned on MERGE. The two models are trained separately, on different modalities. The question for this project is mechanistic: <i>do they represent the same things, and in particular, do they share emotion features?</i> The tool I set out to use is the <b>crosscoder</b>, a sparse autoencoder trained jointly on paired activations of two models, which has been used in LLM interpretability to find features shared between models. The ambitious version of the goal was to find sparse, interpretable features that fire for "sad" in both a song's lyrics and its sound.</p>
+
+<h2>2. Data and exploratory analysis</h2>
+<ul>
+<li><b>Senti catalogue:</b> 2,568 songs with Whisper-aligned lyrics, so every 10-second clip is paired with the words sung in it. A human listening study I ran gave valence and arousal ratings for 83 songs (79 to 83 usable after removing titles seen in training).</li>
+<li><b>Music4All:</b> I started with a 15k-song English subset, then extracted the full English set (84k songs, 420k clips). Deduplicating versions of the same song left 79,100 songs and 395,348 clips. Each 10 s clip (5 s hop) gets a MERT layer-6 mean-pooled embedding and the BERT pooler embedding of a 160-token lyric window, plus Last.fm tags, Spotify metadata (valence, energy, danceability, year, popularity) and artist identity.</li>
+<li><b>What the EDA showed:</b>
+  <ul>
+  <li>Emotion probes are far stronger on audio than on lyrics. A MERT energy probe reaches r 0.74 with human arousal. Valence is weak everywhere.</li>
+  <li>Genre dominates both embedding spaces. Genre-matched song pairs alone give a large share of cross-model correlation.</li>
+  <li>The raw 84k set holds many versions of the same song, and clips within one song are highly redundant. Both facts turned out to drive the results.</li>
+  </ul></li>
+</ul>
+<p>Every analysis uses <b>artist-disjoint</b> train/validation/test splits, so no test artist is ever seen in training.</p>
+
+<h2>3. Technical approach</h2>
+<p>I ran 19 rounds of experiments on BYU's ORC cluster (P100 GPUs) and logged each round. They fall into three phases.</p>
+<p><b>Phase 1: crosscoders.</b>
+<ul>
+<li>Acausal L1 crosscoders (decoder-norm-weighted sparsity) on paired clip activations, with single-model SAEs as baselines. Sweep: F &isin; {512 to 4096} &times; &lambda; &isin; {0.02 to 0.5}, 80 runs per dataset.</li>
+<li>Variants: residual crosscoders, within-genre crosscoders, hierarchical "stacked" crosscoders (cluster on level-1 codes, retrain inside each cluster, to level 4), a meta-SAE on decoder directions, crosscoders with modality dropout, and crosscoders trained on mood-matched pairs.</li>
+</ul></p>
+<p><b>Phase 2: controls, after an independent review.</b> I added a ladder of nulls that became the standard for every later claim:
+<ul>
+<li>a <i>song-level</i> shuffled null, which keeps within-song repetition</li>
+<li>matched-pairing nulls, pairing different songs with the same genre, mood, decade and popularity</li>
+<li>size-matched random subsets for any clustering or hierarchy</li>
+<li>random-feature and random-direction baselines</li>
+<li>held-out agreement of each feature's lyrics-side and audio-side encoder, instead of decoder norms</li>
+</ul></p>
+<p><b>Phase 3: dense methods.</b>
+<ul>
+<li>Whitened ridge CCA, including CCA on mood-matched pairs.</li>
+<li>LEACE concept erasure and emotion-tag directions, tested by <i>zero-shot transfer</i>: fit a direction on the lyrics side and score it on the audio side.</li>
+<li>Within-song Fourier spectra and graph-Fourier transforms of the codes.</li>
+<li>An SAE inside the shared CCA space.</li>
+<li>Label-free discovery: CCA after regressing out genre, decade and popularity, then UMAP + HDBSCAN.</li>
+<li>A comparison with CLAP, a jointly trained audio&ndash;text model.</li>
+<li>Feature-level "explanations" of song recommendations.</li>
+<li>A final frozen confirmatory run on a never-used artist split.</li>
+</ul></p>
+
+<h2>4. Results</h2>
+<p class="tier">Strong: crosscoder "sharing" is mostly song identity and genre.</p>
+<ul>
+<li>Against a clip-level null, the crosscoder appears to find 4&ndash;7&times; more shared features than chance. Against a song-level null, most of that excess disappears (741 vs 666 shared features at level 1, none at levels 2&ndash;3). The shared features bind song and artist identity.</li>
+<li>Hierarchical stacking appeared to give increasingly emotional features at each level, but random song subsets of the same size do exactly the same. The "refinement" was a data-size effect.</li>
+<li>Scoring by held-out encoder agreement, dropout crosscoders give 111 agreeing features vs 3 for the song null. Only 11 beat a genre-matched null and 3&ndash;7 a mood-matched null, and those are genre detectors.</li>
+<li>Methods lesson: cross-model crosscoder studies need an item-level null and size-matched controls, or they overstate both sharing and refinement.</li>
+</ul>
+
+<p class="tier">Confirmed: a dense, low-dimensional shared affect signal.</p>
+<p>These numbers come from the frozen run on a fresh artist split, with 95% CIs from bootstrapping held-out artists:</p>
+<table><tr><th>Test</th><th>Result</th><th>Baseline / null</th></tr>
+<tr><td>MERT predicts BERT's own valence / arousal readout, beyond genre and energy (held-out R&sup2;)</td><td>0.079 [0.058, 0.099] / 0.113 [0.091, 0.134]</td><td>random lyric directions: max 0.033</td></tr>
+<tr><td>Genre-removed CCA, first canonical correlation</td><td>0.51 [0.47, 0.54]</td><td>CCA on matched different-song pairs: 0.32</td></tr>
+<tr><td>Zero-shot lyrics&rarr;audio transfer AUC, "sad" direction</td><td>0.74 [0.70, 0.78]</td><td>matched null mean 0.54, p95 0.59</td></tr>
+<tr><td>"calm" / "love" / "happy"</td><td>0.68 / 0.65 / 0.62</td><td>null means 0.50&ndash;0.56, all p = 0.02 (the minimum with 50 draws)</td></tr>
+</table>
+<ul>
+<li><b>Strictest null.</b> The sad, calm, love and happy directions also beat a null matched on the full genre tag set, decade and popularity, on two splits. They still do when only mood-tagged songs are used, which rules out "the kind of song people tag" as the explanation. "Energetic" and "dark" do not survive.</li>
+<li><b>Human ratings.</b> On the human study, the audio-side sad and calm directions correlate &minus;0.72 with human arousal. That beats random directions, but matched-null directions (about 0.55) and a plain MERT energy probe (0.74) come close or match it. So these directions are genuinely arousal directions, not something beyond arousal.</li>
+<li><b>Earlier mood-pair CCA.</b> It gave an arousal axis whose extremes are ballads vs Eurodance, consistent with this picture.</li>
+</ul>
+
+<p class="tier">Suggestive (not confirmed under strict tests).</p>
+<ul>
+<li><b>Valence vs arousal.</b> Shared valence seems to require that lyrics and music agree in mood, while arousal is shared regardless. However, the congruence split is selected on the outcome.</li>
+<li><b>Beyond valence and arousal.</b> Some tags still transfer after projecting out a linear valence&ndash;arousal plane: sensual/party, epic, tender/melancholic, chill and dreamy. This used only 5 null draws and a linear plane.</li>
+<li><b>Label-free discovery.</b> CCA rediscovers a metal-vs-dance valence-like axis and an arousal axis first. It also finds non-emotion shared axes, such as vocalist style and how vocal a track is.</li>
+</ul>
+
+<p class="tier">Negative results (each tested and refuted).</p>
+<ul>
+<li>Sparse shared emotion features did not appear in crosscoders, mood-pair crosscoders, SAEs inside the shared space, emotion-word directions, or high graph-Fourier bands.</li>
+<li>Within-song time courses of the two models are uncorrelated (r &asymp; 0.02, equal to the nulls), so the sharing is between songs, not moment to moment.</li>
+<li>CLAP, despite joint training, gives a few sparse shared features that survive strict nulls, but they encode heaviness and intensity, and it shows no more shared emotion than BERT&times;MERT.</li>
+<li>Crosscoder explanations of recommendations are faithful: removing the top 3 features moves the pick from #1 to about #1,450. But they are genre-level, and the null crosscoders explain picks equally well.</li>
+</ul>
+
+<h2>5. Conclusion</h2>
+<p>The two separately trained models do share emotion, but not in the form I went looking for. The shared signal is a dense, low-dimensional affect subspace, strongest for arousal. In that subspace, directions for sad, calm, love and happy transfer zero-shot from lyrics to audio on unseen artists and survive every null I could construct. Sparse dictionaries split this subspace into genre and scene pieces instead of isolating it, which matches the recent interpretability literature on multi-dimensional features. The most transferable lesson is methodological: without item-level and matched-pairing nulls, crosscoders between models of the same items overstate sharing by an order of magnitude.</p>
+<p><b>Limitations and next steps.</b>
+<ul>
+<li>The lyrics model was itself fine-tuned on valence and arousal, so part of the shared affect may be trained in. Swapping in a general text encoder is the key follow-up.</li>
+<li>Last.fm tags are noisy, and the human study is small (83 songs).</li>
+<li>An external replication on MERGE or PMEmo, and a layer sweep, are the natural next experiments.</li>
+</ul></p>
+<p style="font-size:9pt;color:#555">Code, every round's raw results and the full research log are on the senti GitHub repo, branch <code>claude/project-thread-w7c447</code> (<code>crosscoder/FULL_RESEARCH_LOG.md</code>).</p>
+</body></html>
