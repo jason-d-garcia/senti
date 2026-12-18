@@ -1,0 +1,181 @@
+{
+ "fve": {
+  "true_description": 0.036738676225137934,
+  "generated": 0.062321728775272534,
+  "generated_from_other_song": -0.05209854930329283
+ },
+ "emotion_projection_corr": {
+  "sad": {
+   "true_description": 0.5910510770321812,
+   "generated": 0.7044310049065919,
+   "generated_from_other_song": 0.021685293901736614
+  },
+  "happy": {
+   "true_description": 0.5372131033019694,
+   "generated": 0.6461348208527399,
+   "generated_from_other_song": 0.042237034273662065
+  },
+  "calm": {
+   "true_description": 0.5264262166178602,
+   "generated": 0.6222668456415069,
+   "generated_from_other_song": 0.03753494519547366
+  },
+  "love": {
+   "true_description": 0.45822279524952775,
+   "generated": 0.5588282402904723,
+   "generated_from_other_song": 0.008412407002823004
+  }
+ },
+ "examples": [
+  {
+   "title_artist": "Bad Girl (feat. Missy Elliott) - Danity Kane",
+   "true": "tags: rnb, pop, pop, rnb, female vocalists. sound: high energy, dark mood, danceable, fast.",
+   "generated": "tags: hip-hop, rap, female vocalists. sound: high energy, neutral mood, danceable, mid tempo.",
+   "from_other_song": "tags: jazz, female vocalists. sound: calm, dark mood, somewhat danceable, slow."
+  },
+  {
+   "title_artist": "You're So Dark - Arctic Monkeys",
+   "true": "tags: indie rock, holy shit, me possua, love at first listen. sound: moderate energy, bright mood, somewhat danceable, fast.",
+   "generated": "tags: indie, british, alternative rock. sound: moderate energy, neutral mood, somewhat danceable, slow.",
+   "from_other_song": "tags: pop, 80s, female vocalists. sound: moderate energy, bright mood, danceable, mid tempo."
+  },
+  {
+   "title_artist": "Higher Ground - TNGHT",
+   "true": "tags: trap, electronic. sound: moderate energy, neutral mood, danceable, fast.",
+   "generated": "tags: electronic, hip-hop, dance. sound: high energy, bright mood, somewhat danceable, fast.",
+   "from_other_song": "tags: pop, indie, female vocalists. sound: calm, dark mood, somewhat danceable, slow."
+  },
+  {
+   "title_artist": "Enola Gay - Remastered - Orchestral Manoeuvres in the Dark",
+   "true": "tags: new wave, synthpop, 80s, electronic, synth pop. sound: moderate energy, bright mood, somewhat danceable, fast.",
+   "generated": "tags: new wave, 80s, synthpop. sound: moderate energy, bright mood, somewhat danceable, fast.",
+   "from_other_song": "tags: rock, alternative, 90s. sound: moderate energy, bright mood, somewhat danceable, fast."
+  },
+  {
+   "title_artist": "Green Card - Oh Land",
+   "true": "tags: indie pop, indie, female vocalists, danish, catchy as hell. sound: moderate energy, dark mood, somewhat danceable, fast.",
+   "generated": "tags: pop, indie rock, alternative, female vocalists. sound: moderate energy, dark mood, somewhat danceable, fast.",
+   "from_other_song": "tags: rock, 90s, classic rock. sound: moderate energy, neutral mood, not danceable, mid tempo."
+  },
+  {
+   "title_artist": "Apocalypticists - Kriegsmaschine",
+   "true": "tags: black metal, black metal, orthodox black metal, polish black metal. sound: high energy, dark mood, not danceable, mid tempo.",
+   "generated": "tags: black metal, death metal. sound: high energy, dark mood, not danceable, fast.",
+   "from_other_song": "tags: rock, psychedelic, 60s. sound: moderate energy, bright mood, somewhat danceable, mid tempo."
+  },
+  {
+   "title_artist": "I'm Jealous - Shania Twain",
+   "true": "tags: country, pop. sound: calm, dark mood, not danceable, fast.",
+   "generated": "tags: pop, female vocalists, 2018. sound: calm, dark mood, somewhat danceable, fast.",
+   "from_other_song": "tags: hip-hop, rap, 2013. sound: moderate energy, bright mood, danceable, slow."
+  },
+  {
+   "title_artist": "As Time Goes By - Jimmy Durante",
+   "true": "tags: oldies, jazz, easy listening, soundtrack, mellow. sound: calm, dark mood, not danceable, slow.",
+   "generated": "tags: jazz, 1950s, oldies. sound: calm, neutral mood, somewhat danceable, slow.",
+   "from_other_song": "tags: indie, 80s, pop. sound: moderate energy, neutral mood, somewhat danceable, mid tempo."
+  },
+  {
+   "title_artist": "Favorite Secret - Capsize",
+   "true": "tags: melodic hardcore, hardcore, post-hardcore, hardcore punk. sound: high energy, dark mood, not danceable, fast.",
+   "generated": "tags: post-hardcore, hardcore, metalcore. sound: high energy, dark mood, not danceable, fast.",
+   "from_other_song": "tags: classic rock, 70s, rock. sound: moderate energy, bright mood, danceable, slow."
+  },
+  {
+   "title_artist": "Black Fawn Temple - Black Tongue",
+   "true": "tags: deathcore, downtempo, doom metal, hardcore, downtempo deathcore, beatdown. sound: calm, dark mood, not danceable, slow.",
+   "generated": "tags: post-hardcore, death metal. sound: calm, dark mood, not danceable, slow.",
+   "from_other_song": "tags: pop, rnb, female vocalists. sound: high energy, bright mood, danceable, slow."
+  },
+  {
+   "title_artist": "Hell To The Heavens - Leaves' Eyes",
+   "true": "tags: symphonic metal, female fronted metal, gothic metal. sound: high energy, dark mood, not danceable, fast.",
+   "generated": "tags: symphonic metal, gothic metal. sound: high energy, neutral mood, somewhat danceable, fast.",
+   "from_other_song": "tags: indie, electronic, alternative. sound: moderate energy, bright mood, danceable, fast."
+  },
+  {
+   "title_artist": "Coming Around - Travis",
+   "true": "tags: indie, rock, scottish, pop. sound: moderate energy, bright mood, not danceable, mid tempo.",
+   "generated": "tags: indie, rock, alternative, british. sound: moderate energy, neutral mood, somewhat danceable, mid tempo.",
+   "from_other_song": "tags: progressive metal, progressive rock. sound: high energy, neutral mood, not danceable, mid tempo."
+  },
+  {
+   "title_artist": "Ichi, Ni, San, Shi - Zebrahead",
+   "true": "tags: punk rock, pop punk, rapcore, punk, rock. sound: high energy, neutral mood, somewhat danceable, slow.",
+   "generated": "tags: metalcore, metal. sound: high energy, neutral mood, not danceable, slow.",
+   "from_other_song": "tags: death metal, progressive death metal. sound: high energy, dark mood, not danceable, fast."
+  },
+  {
+   "title_artist": "Revolving - 2:54",
+   "true": "tags: shoegaze, indie, post-punk, indie rock, post-punk revival. sound: moderate energy, dark mood, somewhat danceable, slow.",
+   "generated": "tags: dream pop, shoegaze, alternative rock. sound: moderate energy, neutral mood, somewhat danceable, slow.",
+   "from_other_song": "tags: alternative metal, metal. sound: high energy, neutral mood, somewhat danceable, fast."
+  },
+  {
+   "title_artist": "Skin to Bone - Linkin Park",
+   "true": "tags: alternative rock, rock, alternative, electronic rock. sound: high energy, bright mood, somewhat danceable, fast.",
+   "generated": "tags: indie rock, alternative rock. sound: high energy, neutral mood, somewhat danceable, fast.",
+   "from_other_song": "tags: soul, rnb, female vocalists. sound: calm, dark mood, somewhat danceable, mid tempo."
+  },
+  {
+   "title_artist": "The pallid scourge - Kriegsmaschine",
+   "true": "tags: black metal, orthodox black metal, polish, polish black metal, poland. sound: high energy, dark mood, not danceable, fast.",
+   "generated": "tags: black metal, post-hardcore. sound: high energy, dark mood, not danceable, fast.",
+   "from_other_song": "tags: 60s, pop, female vocalists. sound: calm, neutral mood, somewhat danceable, mid tempo."
+  },
+  {
+   "title_artist": "If You Leave and If You Marry - Kevin Morby",
+   "true": "tags: folk, singer-songwriter, 2013, lo-fi, rock, justin sullivan. sound: calm, dark mood, somewhat danceable, mid tempo.",
+   "generated": "tags: folk, acoustic, singer-songwriter. sound: calm, neutral mood, somewhat danceable, slow.",
+   "from_other_song": "tags: electronic, pop, indie. sound: moderate energy, neutral mood, somewhat danceable, fast."
+  },
+  {
+   "title_artist": "Fillip - Muse",
+   "true": "tags: alternative rock, rock, progressive rock, alternative, muse, british. sound: moderate energy, dark mood, not danceable, mid tempo.",
+   "generated": "tags: indie, folk, indie rock. sound: calm, dark mood, not danceable, slow.",
+   "from_other_song": "tags: pop, indie rock, female vocalists. sound: moderate energy, neutral mood, danceable, fast."
+  },
+  {
+   "title_artist": "Transform All Suffering Into Plagues - Rotting Christ",
+   "true": "tags: black metal, melodic black metal, greece. sound: high energy, dark mood, not danceable, fast.",
+   "generated": "tags: black metal, norwegian black metal. sound: high energy, dark mood, not danceable, fast.",
+   "from_other_song": "tags: symphonic metal, female vocalists. sound: moderate energy, dark mood, not danceable, fast."
+  },
+  {
+   "title_artist": "Here Comes Trouble - Chronixx",
+   "true": "tags: reggae, played, mj-island dreamin, 2013 single. sound: moderate energy, bright mood, danceable, slow.",
+   "generated": "tags: pop, 90s, dance. sound: moderate energy, bright mood, somewhat danceable, slow.",
+   "from_other_song": "tags: rock, alternative rock. sound: moderate energy, neutral mood, somewhat danceable, mid tempo."
+  },
+  {
+   "title_artist": "III - Foster the People",
+   "true": "tags: 2017, indie, indie pop, alternative, electronic, american. sound: moderate energy, dark mood, not danceable, slow.",
+   "generated": "tags: indie, electronic, pop. sound: calm, dark mood, somewhat danceable, fast.",
+   "from_other_song": "tags: death metal, technical death metal. sound: high energy, dark mood, not danceable, fast."
+  },
+  {
+   "title_artist": "Crush the Industry - Dethklok",
+   "true": "tags: melodic death metal, crush, 8 of 10 stars, doublebass, death metal, melodic death metal, blacker than the blackest black times infinity. sound: high energy, neutral mood, somewhat danceable, slow.",
+   "generated": "tags: melodic death metal, metal. sound: high energy, neutral mood, not danceable, fast.",
+   "from_other_song": "tags: heavy metal, hard rock, classic rock. sound: moderate energy, neutral mood, not danceable, fast."
+  },
+  {
+   "title_artist": "Peeling Off The Bark - Pinegrove",
+   "true": "tags: indie rock, 2015, indie, alt-country, emo. sound: calm, dark mood, not danceable, slow.",
+   "generated": "tags: folk, indie, singer-songwriter. sound: calm, dark mood, somewhat danceable, slow.",
+   "from_other_song": "tags: 70s, rock, british. sound: calm, bright mood, somewhat danceable, mid tempo."
+  },
+  {
+   "title_artist": "MARY JANE - Night Lovell",
+   "true": "tags: cloud rap, hip-hop, 2019, rap, trap. sound: calm, dark mood, danceable, mid tempo.",
+   "generated": "tags: cloud rap, hip-hop, trap, 2018. sound: calm, dark mood, danceable, fast.",
+   "from_other_song": "tags: folk, indie, acoustic. sound: calm, neutral mood, somewhat danceable, slow."
+  },
+  {
+   "title_artist": "Habibi - Dolly Style",
+   "true": "tags: sweden, eurovision song contest, eurovision, esc, preselection, eurovision 2019. sound: moderate energy, bright mood, danceable, slow.",
+   "generated": "tags: pop, dance, female vocalists. sound: moderate energy, bright mood, danceable, slow.",
+   "from_other_song": "tags: pop punk, alternative rock. sound: high energy, neutral mood, not danceable, slow."
+  }
+ ]
+}

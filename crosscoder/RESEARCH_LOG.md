@@ -965,6 +965,54 @@ emotion. Everything else is identical: same windows, same clips, same MERT, same
   - By the decision rule, the round trip keeps well under half of the emotion-projection variance (r² 0.17 to 0.35),
     so stage 2b, an LM verbalizer with richer descriptions, is worth running.
 
+### 2026-12-18: round 22, NLAE stage 2b (LM verbalizer reading MERT)
+(`nlae.py`, `slurm/round22.sbatch`, `results/round4/exp22_nlae_lm.json` + `_adapter.pt`; split 2027; 3,000
+held-out songs evaluated)
+- *Setup:*
+  - Frozen Qwen2.5-0.5B-Instruct, ClipCap-style (frozen LM, trained adapter only).
+  - A trained MLP adapter maps the standardized MERT song mean to 8 soft-prompt tokens.
+  - Target text per song: up to 8 Last.fm tags plus Spotify tercile words (energy, mood brightness, danceability,
+    tempo).
+  - 2 epochs on training artists; validation loss 1.13 -> 1.06.
+  - AR: MPNet -> ridge -> whitened MERT, fit on true descriptions of training songs.
+  - Null: the verbalizer fed another song's MERT.
+- *Results:*
+
+| | true description | **generated from MERT** | generated from another song |
+|---|---|---|---|
+| variance of whitened MERT explained | 0.037 | 0.062 | -0.052 |
+| sad direction, projection r (real vs rebuilt) | 0.59 | **0.70** | 0.02 |
+| happy | 0.54 | **0.65** | 0.04 |
+| calm | 0.53 | **0.62** | 0.04 |
+| love | 0.46 | **0.56** | 0.01 |
+| bag-of-words round trip (round 21), for comparison | | 0.41 to 0.59 | |
+
+- *Examples (held-out artists):*
+  - OMD "Enola Gay": "new wave, 80s, synthpop; moderate energy, bright mood, somewhat danceable, fast". This
+    matches the true description exactly.
+  - Kriegsmaschine: "black metal, death metal; high energy, dark mood, not danceable".
+  - Black Tongue (downtempo deathcore): "calm, dark mood, not danceable, slow". It correctly catches that the
+    downtempo song is slow and low-energy despite the genre.
+  - Jimmy Durante "As Time Goes By": "jazz, 1950s, oldies; calm, slow".
+  - Danity Kane: "hip-hop, rap, female vocalists; high energy, danceable".
+  - The null descriptions are fluent but unrelated.
+- **Reading:**
+  - The LM verbalizer gives readable, mostly correct descriptions of the *sound* from MERT alone.
+  - Through text, it keeps **56 to 70% correlation (r² 0.31 to 0.49) of each confirmed emotion direction's
+    projection**. That beats the bag-of-words round trip and even the true descriptions: the verbalizer writes the
+    description MERT "expects", which removes tag noise.
+  - Overall MERT variance through text stays small (6%). Most of MERT is not in this vocabulary (production, timbre,
+    voice detail), and that is what the descriptions miss.
+- *Caveats:*
+  - The descriptions include Spotify-derived mood words, which are themselves audio features, so "dark/bright mood"
+    is a vocabulary choice, not a discovery.
+  - One seed; the "mood" word is often hedged to "neutral".
+- *Next (stage 2c, not started):*
+  - Per emotion direction, which words and descriptions move it, found by editing generated descriptions and
+    re-encoding.
+  - A reconstruction-driven phase (best-of-n generation scored by AR) to push FVE up.
+  - Free-form descriptions instead of a template, e.g. from a larger LM's captions as targets.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.
