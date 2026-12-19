@@ -1,0 +1,360 @@
+{
+ "base": {
+  "template_valid": 0.9993333333333333,
+  "distinct_frac": 0.7733333333333333,
+  "tag_f1": 0.29168949013949014,
+  "AR_reward_mpnet_own_proj_r": {
+   "sad": 0.6918449115758722,
+   "happy": 0.6440904690165242,
+   "calm": 0.6143508928975344,
+   "love": 0.5395845908375494
+  },
+  "AR_reward_mpnet_own_fve": 0.05878158049810511,
+  "AR_reward_mpnet_wrong_song_proj_r": {
+   "sad": -0.00472593174827404,
+   "happy": 0.026731868273781115,
+   "calm": -0.02574771948931216,
+   "love": -0.04391272182059992
+  },
+  "AR_reward_mpnet_wrong_song_fve": -0.053944972014351666,
+  "AR_heldout_bert_own_proj_r": {
+   "sad": 0.7017285665261674,
+   "happy": 0.6433915975748788,
+   "calm": 0.6220209841780828,
+   "love": 0.5432802995837612
+  },
+  "AR_heldout_bert_own_fve": 0.0559614893826631,
+  "AR_heldout_bert_wrong_song_proj_r": {
+   "sad": 0.000622364114897557,
+   "happy": 0.028686644171002404,
+   "calm": -0.017332770863327063,
+   "love": -0.041166684318183704
+  },
+  "AR_heldout_bert_wrong_song_fve": -0.05444521020900517,
+  "examples": [
+   {
+    "song": "Watch That Grandad Go - Bauhaus",
+    "true": "tags: post-punk, gothic rock. sound: high energy, bright mood, danceable, mid tempo.",
+    "generated": "tags: 70s, rock, psychedelic. sound: moderate energy, bright mood, danceable, mid tempo."
+   },
+   {
+    "song": "Your Makeup Is Terrible - Alaska Thunderfuck",
+    "true": "tags: pop, dance, drag queen, house. sound: high energy, bright mood, somewhat danceable, mid tempo.",
+    "generated": "tags: pop, dance, electronic. sound: high energy, bright mood, somewhat danceable, mid tempo."
+   },
+   {
+    "song": "People-Vultures - King Gizzard & The Lizard Wizard",
+    "true": "tags: psychedelic rock, acid rock. sound: high energy, dark mood, not danceable, slow.",
+    "generated": "tags: indie rock, indie, rock. sound: high energy, neutral mood, not danceable, slow."
+   },
+   {
+    "song": "Let This Haunt You - Slaves",
+    "true": "tags: rock, soul, alternative rock, pop, post-hardcore, post-hardcore, punk, alternative rock. sound: high energy, neutral mood, not danceable, slow.",
+    "generated": "tags: post-hardcore, alternative rock. sound: high energy, neutral mood, not danceable, slow."
+   },
+   {
+    "song": "Until the Sun Explodes - The Pains of Being Pure at Heart",
+    "true": "tags: indie pop, twee, shoegaze, indie rock, dream pop, american. sound: moderate energy, neutral mood, not danceable, fast.",
+    "generated": "tags: indie, indie rock, indie pop. sound: moderate energy, neutral mood, somewhat danceable, slow."
+   },
+   {
+    "song": "Let's Go Rain - Jeff Tweedy",
+    "true": "tags: colbert, singer-songwriter, alt-country, indie. sound: calm, bright mood, danceable, slow.",
+    "generated": "tags: 70s, rock, classic rock. sound: calm, neutral mood, somewhat danceable, slow."
+   },
+   {
+    "song": "Moving on and Getting Over - John Mayer",
+    "true": "tags: pop soul, mellow, pop, folk pop. sound: calm, bright mood, danceable, slow.",
+    "generated": "tags: soul, funk. sound: calm, bright mood, danceable, slow."
+   },
+   {
+    "song": "The Final War (Battle of Actium) - Ex Deo",
+    "true": "tags: death metal, epic death metal, melodic death metal. sound: high energy, dark mood, somewhat danceable, mid tempo.",
+    "generated": "tags: death metal, technical death metal. sound: high energy, dark mood, not danceable, mid tempo."
+   },
+   {
+    "song": "For Emily, Whenever I May Find Her - Simon & Garfunkel",
+    "true": "tags: folk, 60s, pop, mellow. sound: calm, neutral mood, not danceable, mid tempo.",
+    "generated": "tags: folk, singer-songwriter, 60s. sound: calm, dark mood, not danceable, slow."
+   },
+   {
+    "song": "Deja Vu - Dave Rodgers",
+    "true": "tags: eurobeat, anime. sound: high energy, bright mood, somewhat danceable, slow.",
+    "generated": "tags: pop, dance, 90s. sound: high energy, bright mood, somewhat danceable, fast."
+   },
+   {
+    "song": "Reason to Believe - Arch Enemy",
+    "true": "tags: power metal, melodic death metal, death metal, swedish. sound: high energy, dark mood, not danceable, fast.",
+    "generated": "tags: symphonic metal, metal. sound: high energy, dark mood, not danceable, fast."
+   },
+   {
+    "song": "BEAUTY ROUTINE - Mothers",
+    "true": "tags: folk rock, indie folk, folk, post-punk. sound: calm, dark mood, not danceable, slow.",
+    "generated": "tags: indie, indie rock, folk. sound: calm, dark mood, not danceable, slow."
+   },
+   {
+    "song": "Simon Says - NCT 127",
+    "true": "tags: k-pop, rap, kpop, korean. sound: moderate energy, bright mood, danceable, fast.",
+    "generated": "tags: hip-hop, rap, hip hop. sound: moderate energy, bright mood, danceable, fast."
+   },
+   {
+    "song": "The Celestials - The Smashing Pumpkins",
+    "true": "tags: alternative, alternative rock, rock, grunge. sound: moderate energy, neutral mood, not danceable, mid tempo.",
+    "generated": "tags: rock, alternative, indie, british. sound: moderate energy, neutral mood, somewhat danceable, mid tempo."
+   },
+   {
+    "song": "Union - Deptford Goth",
+    "true": "tags: alternative rnb, indie, electronic, ambient pop, electronic, indie, lo-fi. sound: calm, neutral mood, danceable, mid tempo.",
+    "generated": "tags: electronic, indie, ambient, synthpop. sound: moderate energy, dark mood, somewhat danceable, mid tempo."
+   }
+  ]
+ },
+ "best_of_n": {
+  "template_valid": 0.9993333333333333,
+  "distinct_frac": 0.6603333333333333,
+  "tag_f1": 0.21521798941798942,
+  "AR_reward_mpnet_own_proj_r": {
+   "sad": 0.8542581485024918,
+   "happy": 0.798310717443679,
+   "calm": 0.7846800371535106,
+   "love": 0.7813626127856123
+  },
+  "AR_reward_mpnet_own_fve": 0.05136638735247023,
+  "AR_reward_mpnet_wrong_song_proj_r": {
+   "sad": 0.008132923335187819,
+   "happy": 0.030057955968387944,
+   "calm": -0.024165020579687144,
+   "love": -0.02187757470815538
+  },
+  "AR_reward_mpnet_wrong_song_fve": -0.05626815828514764,
+  "AR_heldout_bert_own_proj_r": {
+   "sad": 0.84435928644582,
+   "happy": 0.7773411325830605,
+   "calm": 0.7744746552032427,
+   "love": 0.7688705349269327
+  },
+  "AR_heldout_bert_own_fve": 0.04695906205042644,
+  "AR_heldout_bert_wrong_song_proj_r": {
+   "sad": 0.008131974056647765,
+   "happy": 0.029074028418213417,
+   "calm": -0.021028470189175967,
+   "love": -0.02465260654569786
+  },
+  "AR_heldout_bert_wrong_song_fve": -0.05453346176313656,
+  "examples": [
+   {
+    "song": "Watch That Grandad Go - Bauhaus",
+    "true": "tags: post-punk, gothic rock. sound: high energy, bright mood, danceable, mid tempo.",
+    "generated": "tags: 70s, psychedelic. sound: high energy, bright mood, danceable, mid tempo."
+   },
+   {
+    "song": "Your Makeup Is Terrible - Alaska Thunderfuck",
+    "true": "tags: pop, dance, drag queen, house. sound: high energy, bright mood, somewhat danceable, mid tempo.",
+    "generated": "tags: dance, electronic. sound: high energy, bright mood, danceable, mid tempo."
+   },
+   {
+    "song": "People-Vultures - King Gizzard & The Lizard Wizard",
+    "true": "tags: psychedelic rock, acid rock. sound: high energy, dark mood, not danceable, slow.",
+    "generated": "tags: heavy metal, punk rock. sound: high energy, neutral mood, not danceable, slow."
+   },
+   {
+    "song": "Let This Haunt You - Slaves",
+    "true": "tags: rock, soul, alternative rock, pop, post-hardcore, post-hardcore, punk, alternative rock. sound: high energy, neutral mood, not danceable, slow.",
+    "generated": "tags: pop rock, alternative metal. sound: high energy, dark mood, not danceable, fast."
+   },
+   {
+    "song": "Until the Sun Explodes - The Pains of Being Pure at Heart",
+    "true": "tags: indie pop, twee, shoegaze, indie rock, dream pop, american. sound: moderate energy, neutral mood, not danceable, fast.",
+    "generated": "tags: indie pop, alternative rock. sound: moderate energy, bright mood, somewhat danceable, fast."
+   },
+   {
+    "song": "Let's Go Rain - Jeff Tweedy",
+    "true": "tags: colbert, singer-songwriter, alt-country, indie. sound: calm, bright mood, danceable, slow.",
+    "generated": "tags: 70s, folk. sound: calm, bright mood, somewhat danceable, mid tempo."
+   },
+   {
+    "song": "Moving on and Getting Over - John Mayer",
+    "true": "tags: pop soul, mellow, pop, folk pop. sound: calm, bright mood, danceable, slow.",
+    "generated": "tags: soul, funk. sound: calm, bright mood, danceable, slow."
+   },
+   {
+    "song": "The Final War (Battle of Actium) - Ex Deo",
+    "true": "tags: death metal, epic death metal, melodic death metal. sound: high energy, dark mood, somewhat danceable, mid tempo.",
+    "generated": "tags: heavy metal, death metal. sound: high energy, dark mood, not danceable, mid tempo."
+   },
+   {
+    "song": "For Emily, Whenever I May Find Her - Simon & Garfunkel",
+    "true": "tags: folk, 60s, pop, mellow. sound: calm, neutral mood, not danceable, mid tempo.",
+    "generated": "tags: folk, country. sound: calm, dark mood, not danceable, slow."
+   },
+   {
+    "song": "Deja Vu - Dave Rodgers",
+    "true": "tags: eurobeat, anime. sound: high energy, bright mood, somewhat danceable, slow.",
+    "generated": "tags: pop, dance. sound: high energy, bright mood, somewhat danceable, fast."
+   },
+   {
+    "song": "Reason to Believe - Arch Enemy",
+    "true": "tags: power metal, melodic death metal, death metal, swedish. sound: high energy, dark mood, not danceable, fast.",
+    "generated": "tags: heavy metal, symphonic metal. sound: high energy, dark mood, not danceable, fast."
+   },
+   {
+    "song": "BEAUTY ROUTINE - Mothers",
+    "true": "tags: folk rock, indie folk, folk, post-punk. sound: calm, dark mood, not danceable, slow.",
+    "generated": "tags: indie, folk. sound: calm, dark mood, not danceable, slow."
+   },
+   {
+    "song": "Simon Says - NCT 127",
+    "true": "tags: k-pop, rap, kpop, korean. sound: moderate energy, bright mood, danceable, fast.",
+    "generated": "tags: hip-hop, rap. sound: moderate energy, bright mood, danceable, fast."
+   },
+   {
+    "song": "The Celestials - The Smashing Pumpkins",
+    "true": "tags: alternative, alternative rock, rock, grunge. sound: moderate energy, neutral mood, not danceable, mid tempo.",
+    "generated": "tags: alternative rock, hard rock. sound: moderate energy, neutral mood, somewhat danceable, mid tempo."
+   },
+   {
+    "song": "Union - Deptford Goth",
+    "true": "tags: alternative rnb, indie, electronic, ambient pop, electronic, indie, lo-fi. sound: calm, neutral mood, danceable, mid tempo.",
+    "generated": "tags: indie, electronic. sound: moderate energy, neutral mood, somewhat danceable, mid tempo."
+   }
+  ],
+  "history": [
+   {
+    "round": 0,
+    "valid_frac": 0.9905833333333334,
+    "mean_reward_chosen": -1.4273314916975648,
+    "mean_reward_all_valid": -2.701460807574843
+   },
+   {
+    "round": 1,
+    "valid_frac": 0.9973125,
+    "mean_reward_chosen": -1.126014738809333,
+    "mean_reward_all_valid": -1.884685371182251
+   }
+  ]
+ },
+ "random_of_n": {
+  "template_valid": 0.9996666666666667,
+  "distinct_frac": 0.5606666666666666,
+  "tag_f1": 0.23068730158730158,
+  "AR_reward_mpnet_own_proj_r": {
+   "sad": 0.6653721204385591,
+   "happy": 0.6208152204866528,
+   "calm": 0.6286819390108194,
+   "love": 0.46875244546000105
+  },
+  "AR_reward_mpnet_own_fve": 0.048146842216272745,
+  "AR_reward_mpnet_wrong_song_proj_r": {
+   "sad": -0.004110739837414107,
+   "happy": 0.025782563914698884,
+   "calm": -0.02064676187532821,
+   "love": -0.04503100204272034
+  },
+  "AR_reward_mpnet_wrong_song_fve": -0.05126304056478781,
+  "AR_heldout_bert_own_proj_r": {
+   "sad": 0.6760909890618635,
+   "happy": 0.6215925627244934,
+   "calm": 0.6302173082310325,
+   "love": 0.4733964323459048
+  },
+  "AR_heldout_bert_own_fve": 0.04594278427564835,
+  "AR_heldout_bert_wrong_song_proj_r": {
+   "sad": -0.004429240108073968,
+   "happy": 0.026729202507820845,
+   "calm": -0.019044377967501514,
+   "love": -0.039051529046292145
+  },
+  "AR_heldout_bert_wrong_song_fve": -0.05009454010624714,
+  "examples": [
+   {
+    "song": "Watch That Grandad Go - Bauhaus",
+    "true": "tags: post-punk, gothic rock. sound: high energy, bright mood, danceable, mid tempo.",
+    "generated": "tags: indie, rock. sound: moderate energy, bright mood, danceable, mid tempo."
+   },
+   {
+    "song": "Your Makeup Is Terrible - Alaska Thunderfuck",
+    "true": "tags: pop, dance, drag queen, house. sound: high energy, bright mood, somewhat danceable, mid tempo.",
+    "generated": "tags: pop, british. sound: high energy, bright mood, somewhat danceable, mid tempo."
+   },
+   {
+    "song": "People-Vultures - King Gizzard & The Lizard Wizard",
+    "true": "tags: psychedelic rock, acid rock. sound: high energy, dark mood, not danceable, slow.",
+    "generated": "tags: punk rock, alternative. sound: high energy, neutral mood, not danceable, fast."
+   },
+   {
+    "song": "Let This Haunt You - Slaves",
+    "true": "tags: rock, soul, alternative rock, pop, post-hardcore, post-hardcore, punk, alternative rock. sound: high energy, neutral mood, not danceable, slow.",
+    "generated": "tags: alternative rock, post-hardcore. sound: high energy, neutral mood, not danceable, fast."
+   },
+   {
+    "song": "Until the Sun Explodes - The Pains of Being Pure at Heart",
+    "true": "tags: indie pop, twee, shoegaze, indie rock, dream pop, american. sound: moderate energy, neutral mood, not danceable, fast.",
+    "generated": "tags: indie rock, alternative. sound: moderate energy, neutral mood, somewhat danceable, slow."
+   },
+   {
+    "song": "Let's Go Rain - Jeff Tweedy",
+    "true": "tags: colbert, singer-songwriter, alt-country, indie. sound: calm, bright mood, danceable, slow.",
+    "generated": "tags: rock, classic rock. sound: calm, neutral mood, somewhat danceable, slow."
+   },
+   {
+    "song": "Moving on and Getting Over - John Mayer",
+    "true": "tags: pop soul, mellow, pop, folk pop. sound: calm, bright mood, danceable, slow.",
+    "generated": "tags: soul, funk. sound: calm, bright mood, danceable, slow."
+   },
+   {
+    "song": "The Final War (Battle of Actium) - Ex Deo",
+    "true": "tags: death metal, epic death metal, melodic death metal. sound: high energy, dark mood, somewhat danceable, mid tempo.",
+    "generated": "tags: thrash metal, heavy metal. sound: high energy, dark mood, not danceable, mid tempo."
+   },
+   {
+    "song": "For Emily, Whenever I May Find Her - Simon & Garfunkel",
+    "true": "tags: folk, 60s, pop, mellow. sound: calm, neutral mood, not danceable, mid tempo.",
+    "generated": "tags: pop, singer-songwriter. sound: calm, dark mood, not danceable, slow."
+   },
+   {
+    "song": "Deja Vu - Dave Rodgers",
+    "true": "tags: eurobeat, anime. sound: high energy, bright mood, somewhat danceable, slow.",
+    "generated": "tags: pop, dance. sound: high energy, bright mood, somewhat danceable, fast."
+   },
+   {
+    "song": "Reason to Believe - Arch Enemy",
+    "true": "tags: power metal, melodic death metal, death metal, swedish. sound: high energy, dark mood, not danceable, fast.",
+    "generated": "tags: black metal, symphonic black metal. sound: high energy, dark mood, not danceable, fast."
+   },
+   {
+    "song": "BEAUTY ROUTINE - Mothers",
+    "true": "tags: folk rock, indie folk, folk, post-punk. sound: calm, dark mood, not danceable, slow.",
+    "generated": "tags: indie, alternative. sound: calm, dark mood, not danceable, slow."
+   },
+   {
+    "song": "Simon Says - NCT 127",
+    "true": "tags: k-pop, rap, kpop, korean. sound: moderate energy, bright mood, danceable, fast.",
+    "generated": "tags: hip-hop, rap. sound: moderate energy, bright mood, danceable, fast."
+   },
+   {
+    "song": "The Celestials - The Smashing Pumpkins",
+    "true": "tags: alternative, alternative rock, rock, grunge. sound: moderate energy, neutral mood, not danceable, mid tempo.",
+    "generated": "tags: rock, alternative. sound: moderate energy, neutral mood, somewhat danceable, mid tempo."
+   },
+   {
+    "song": "Union - Deptford Goth",
+    "true": "tags: alternative rnb, indie, electronic, ambient pop, electronic, indie, lo-fi. sound: calm, neutral mood, danceable, mid tempo.",
+    "generated": "tags: indie, electronic. sound: moderate energy, neutral mood, somewhat danceable, mid tempo."
+   }
+  ],
+  "history": [
+   {
+    "round": 0,
+    "valid_frac": 0.9901458333333333,
+    "mean_reward_chosen": -2.689108487803096,
+    "mean_reward_all_valid": -2.696376742471126
+   },
+   {
+    "round": 1,
+    "valid_frac": 0.9967708333333334,
+    "mean_reward_chosen": -2.649346139567986,
+    "mean_reward_all_valid": -2.6720137327823696
+   }
+  ]
+ }
+}

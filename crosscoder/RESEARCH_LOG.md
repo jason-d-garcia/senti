@@ -1013,6 +1013,48 @@ held-out songs evaluated)
   - A reconstruction-driven phase (best-of-n generation scored by AR) to push FVE up.
   - Free-form descriptions instead of a template, e.g. from a larger LM's captions as targets.
 
+### 2026-12-18: round 23, post-training the verbalizer toward MERT's emotion signal (Jason's request)
+(`nlae_post.py`, `slurm/round23.sbatch`, `results/round4/exp23_nlae_post.json`; adapters `exp23_nlae_post_{best_of_n,random_of_n}.pt`
+on ORC; 3,000 held-out songs evaluated, split 2027)
+- *Method: expert iteration from the round-22 adapter.*
+  - 2 rounds × 8,000 training songs × 6 sampled descriptions (temperature 0.9).
+  - Reward = minus the squared error, z-scored per direction, between the real song's projections on the sad /
+    happy / calm / love audio directions and those of AR(description). AR = MPNet -> ridge -> MERT.
+  - Only template-valid samples count. Fine-tune on the best sample per song.
+  - *Control arm:* identical, but trained on a random valid sample per song.
+  - *Anti-gaming check:* AR2 = base-BERT -> ridge, never used in the reward.
+- *Results:*
+
+| | before (round 22) | **best-of-n** | random-of-n (control) |
+|---|---|---|---|
+| projection r via reward AR, sad / happy / calm / love | 0.69 / 0.64 / 0.61 / 0.54 | **0.85 / 0.80 / 0.78 / 0.78** | 0.67 / 0.62 / 0.63 / 0.47 |
+| projection r via **held-out AR2** | 0.70 / 0.64 / 0.62 / 0.54 | **0.84 / 0.78 / 0.77 / 0.77** | 0.68 / 0.62 / 0.63 / 0.47 |
+| wrong-song descriptions, projection r | about 0 | about 0 | about 0 |
+| variance of MERT explained (AR / AR2) | 0.059 / 0.056 | 0.051 / 0.047 | 0.048 / 0.046 |
+| tag F1 vs true tags | 0.29 | 0.22 | 0.23 |
+| template valid / distinct descriptions | 1.00 / 0.77 | 1.00 / 0.66 | 1.00 / 0.56 |
+| reward of chosen vs all valid samples, round 1 -> 2 | | -1.43 vs -2.70 -> -1.13 vs -1.88 | no gap |
+
+- **Reading:**
+  - Reward selection works and is not reward gaming. The emotion content of the descriptions rises from r 0.54 to
+    0.70 to r 0.77 to 0.85, i.e. 59 to 72% of each emotion direction's variance now passes through the text.
+  - The gain is the same under the held-out reconstructor the reward never saw.
+  - Plain self-training on random samples gives no gain, so the improvement comes from selection, not from extra
+    training.
+  - Descriptions of the wrong song still carry nothing.
+- *Cost:*
+  - Tag accuracy drops (F1 0.29 -> 0.22), but the random arm drops almost as much (0.23), so most of the loss is
+    self-training drift.
+  - Descriptions become a little less varied (0.77 -> 0.66 distinct). The describer lists fewer genre tags and
+    commits to clearer sound and mood words, e.g. "neutral mood" becomes "bright" or "dark".
+  - Overall MERT variance through text dips slightly (0.059 -> 0.051). The text now spends its capacity on emotion.
+- *Caveats:*
+  - The mood vocabulary is Spotify-derived (audio features).
+  - One seed per arm.
+  - Whether the sharper mood words agree better with human ratings is untested.
+  - Next steps: score the post-trained descriptions' mood words against the 83-song human study and Spotify; add a
+    KL or tag-accuracy term to the reward to stop tag drift.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.
