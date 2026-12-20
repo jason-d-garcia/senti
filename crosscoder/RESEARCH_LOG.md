@@ -1055,6 +1055,34 @@ on ORC; 3,000 held-out songs evaluated, split 2027)
   - Next steps: score the post-trained descriptions' mood words against the 83-song human study and Spotify; add a
     KL or tag-accuracy term to the reward to stop tag drift.
 
+### 2026-12-19: round 24, post-training with a genre-drift penalty (Jason's request)
+(`nlae_post.py --arms mood_genre_2 mood_genre_5 genre_only`, `slurm/round24.sbatch`, `results/round4/exp24_nlae_genre.json`.
+Same base adapter, same 3,000 evaluation songs and settings as round 23. Reward = mood reward + λ × tag F1 against
+the training song's true tags.)
+
+| arm | held-out AR projection r, sad / happy / calm / love | tag F1 | distinct | FVE (AR2) |
+|---|---|---|---|---|
+| base (round 22) | 0.70 / 0.64 / 0.62 / 0.54 | **0.292** | 0.77 | 0.056 |
+| mood only (round 23) | **0.84 / 0.78 / 0.77 / 0.77** | 0.215 | 0.66 | 0.047 |
+| mood + 2 × genre | **0.84 / 0.78 / 0.78 / 0.73** | 0.241 | 0.64 | 0.049 |
+| mood + 5 × genre | 0.82 / 0.76 / 0.74 / 0.68 | 0.252 | 0.56 | 0.049 |
+| genre only | 0.67 / 0.62 / 0.63 / 0.51 | 0.251 | 0.62 | 0.049 |
+| random pick (round 23) | 0.68 / 0.62 / 0.63 / 0.47 | 0.231 | 0.56 | 0.046 |
+
+Wrong-song descriptions are at |r| ≤ 0.04 in every arm.
+
+- **Reading:**
+  - With λ = 2 the mood gains are fully kept (love a little lower) and a third of the genre loss is recovered.
+  - λ = 5 recovers a bit more genre but starts to give mood back.
+  - Even the genre-only arm reaches only F1 0.25, below the base 0.29. So the remaining loss is not caused by the
+    mood reward: it comes from self-training on the describer's own samples. Every self-trained arm shortens its
+    tag list from 3 or 4 tags to 2, and F1 against up to 8 true tags penalizes short lists.
+  - Some genre fixes are visible, e.g. Bauhaus "70s, psychedelic" -> "new wave, 70s" and Arch Enemy -> "black
+    metal, symphonic death metal". Others are not: Slaves still loses "post-hardcore".
+- *Next fix (not run):* anchor the describer by mixing the supervised loss on true descriptions into each
+  self-training round, or add a KL penalty to the base describer. That targets the self-training drift directly,
+  rather than selection.
+
 ## Open directions (for Jason's approval; none started)
 1. **Write up.** The arousal-axis result plus the methods story (song-level and matched-pairing nulls, size-matched
    controls) is a complete, defensible final project. Recommended.

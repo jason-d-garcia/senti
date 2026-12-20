@@ -18,6 +18,7 @@ ap = argparse.ArgumentParser()
 for k in ["acts", "songs", "tag_tsv", "meta_tsv", "tags", "adapter", "out"]: ap.add_argument("--" + k.replace("_", "-"))
 ap.add_argument("--lm", default="Qwen/Qwen2.5-0.5B-Instruct"); ap.add_argument("--rounds", type=int, default=2)
 ap.add_argument("--n-songs", type=int, default=8000); ap.add_argument("--n-samples", type=int, default=6)
+ap.add_argument("--arms", nargs="+", default=["best_of_n", "random_of_n"])
 ap.add_argument("--n-eval", type=int, default=3000); ap.add_argument("--seed", type=int, default=2027); a = ap.parse_args()
 from transformers import AutoModelForCausalLM, AutoTokenizer, AutoModel
 from sklearn.linear_model import Ridge
@@ -81,6 +82,18 @@ def proj(P, idx):
     Vp = ((P @ Wy[:, :32]) - mv) / sv; return residualize(V[tr], OH[tr], Vp, OH[idx]) @ Dirs.T
 def reward(texts, idx):
     return -(((proj(ar1.predict(enc1(texts)), idx) - PR[idx]) / psd) ** 2).sum(1)
+def tagf1_each(gen_, idx):
+    f = []
+    for g, i in zip(gen_, idx):
+        m = re.match(r"^tags: ([^.]+)\.", g); gt = set(x.strip() for x in m.group(1).split(",")) if m else set(); tt = set(tags.get(ids[i], [])[:8])
+        f.append(0.0 if not gt or not tt else 2 * len(gt & tt) / (len(gt) + len(tt)))
+    return np.array(f)
+def arm_reward(arm, texts, idx):
+    """best_of_n: mood only. mood_genre_<lam>: mood + lam * tag F1 vs the training song's true tags. genre_only: F1."""
+    if arm == "genre_only": return tagf1_each(texts, idx)
+    r = reward(texts, idx)
+    if arm.startswith("mood_genre_"): r = r + float(arm.split("_")[-1]) * tagf1_each(texts, idx)
+    return r
 def tagf1(gen_, idx):
     f = []
     for g, i in zip(gen_, idx):
@@ -99,16 +112,17 @@ def evaluate(adapter, name):
     r["examples"] = [{"song": f"{rows[int(S['ids'][i])]['title']} - {rows[int(S['ids'][i])]['artist']}", "true": desc[i], "generated": x} for i, x in list(zip(ev, g))[:15]]
     print(name, json.dumps({k: v for k, v in r.items() if k != "examples"}), flush=True); return r
 res = {"base": evaluate(new_adapter(), "base")}
-for arm in ["best_of_n", "random_of_n"]:
+for arm in a.arms:
     ad = new_adapter(); opt = torch.optim.AdamW(ad.parameters(), lr=2e-4, weight_decay=0.01); hist = []
     for rd in range(a.rounds):
         songs = rng.choice(tr, a.n_songs, replace=False); samples = generate(ad, songs, n=a.n_samples, sample=True)
         flat = [x for s_ in samples for x in s_]; rep = np.repeat(songs, a.n_samples)
-        rw = reward(flat, rep).reshape(len(songs), a.n_samples); valid = np.array([[bool(TEMPLATE.match(x)) for x in s_] for s_ in samples])
+        rw = arm_reward(arm, flat, rep).reshape(len(songs), a.n_samples); valid = np.array([[bool(TEMPLATE.match(x)) for x in s_] for s_ in samples])
         rw[~valid] = -np.inf; keep = valid.any(1)
-        pick = np.argmax(rw, 1) if arm == "best_of_n" else np.array([rng.choice(np.where(v)[0]) if v.any() else 0 for v in valid])
+        pick = np.argmax(rw, 1) if arm != "random_of_n" else np.array([rng.choice(np.where(v)[0]) if v.any() else 0 for v in valid])
         tsongs = songs[keep]; ttexts = [samples[i][pick[i]] for i in np.where(keep)[0]]
-        hist.append({"round": rd, "valid_frac": float(valid.mean()), "mean_reward_chosen": float(np.mean(rw[keep, pick[keep]])), "mean_reward_all_valid": float(np.mean(rw[valid]))})
+        hist.append({"round": rd, "valid_frac": float(valid.mean()), "mean_reward_chosen": float(np.mean(rw[keep, pick[keep]])), "mean_reward_all_valid": float(np.mean(rw[valid])),
+                     "mood_reward_chosen": float(np.mean(reward([ttexts[i] for i in range(len(ttexts))], tsongs))), "tag_f1_chosen": float(np.mean(tagf1_each(ttexts, tsongs)))})
         print(arm, hist[-1], flush=True)
         for ep in range(2):
             perm = rng.permutation(len(tsongs))
