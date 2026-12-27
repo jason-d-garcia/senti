@@ -97,6 +97,23 @@ flowchart LR
 - **senti 2 (trial, `/v2`).** Pick where you are and where you want to end up; a dynamic-programming pass lines up six
   previewed songs that step from one feeling to the other.
 
+## Your music (Spotify and Apple Music)
+
+Listeners can link their own library from **Your music** in the banner. senti reads their saved songs, matches them
+to songs it has already scored (title + artist, since Spotify no longer returns ISRCs to development-mode apps), shows
+how many are on the map and how the library spreads over the 16 emotions, and lets them search those songs, play only
+from them, add any song to one of their playlists, or turn the spot under the light into a "senti · Elated" playlist.
+Saved songs stay in the browser; the only thing sent to senti is an optional, explicit list of unscored titles and
+artists (`api/score-requests.js` → `score:requests` in Redis) so the most-wanted songs can be scored next.
+
+- **Spotify** (`src/music/spotify.ts`): Authorization Code + PKCE in the browser, no secret. Needs `VITE_SPOTIFY_CLIENT_ID`
+  and the redirect URIs `https://playsenti.com/` (and `http://127.0.0.1:5173/` for local dev) on the Spotify app. Since
+  February 2026 a development-mode app needs a Premium owner and allows five allow-listed accounts, so the button only
+  shows with `?music` (remembered per browser) unless `VITE_MUSIC_PUBLIC=1`.
+- **Apple Music** (`src/music/apple.ts`): MusicKit on the web v3 with a developer token from `api/apple-token.js`, which
+  needs `APPLE_TEAM_ID`, `APPLE_KEY_ID` and `APPLE_MUSICKIT_KEY` (a MusicKit key from a paid Apple Developer account).
+  Without them the Apple Music button stays disabled.
+
 ## Repository layout
 
 ```
