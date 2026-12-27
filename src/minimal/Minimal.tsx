@@ -13,6 +13,8 @@ import { AppleMusicLogo, GitHubLogo, SpotifyLogo } from "./logos";
 import { VibePicker } from "./VibePicker";
 import { SongSearch } from "./SongSearch";
 import { WhyHere } from "./WhyHere";
+import { AddToPlaylist, Library } from "./Library";
+import { useMusic } from "../music/useMusic";
 import { share, sharedSongKey, songLink } from "../share";
 import "./minimal.css";
 
@@ -114,6 +116,16 @@ const TOUCH = typeof window !== "undefined" && window.matchMedia("(pointer: coar
 const REPO = "https://github.com/jason-d-garcia/senti";
 /** The song search box is hidden until there's a proper place for it; ?search shows it for trying out. */
 const SEARCH = typeof window !== "undefined" && new URLSearchParams(window.location.search).has("search");
+/** Linking Spotify / Apple Music is for invited testers while Spotify caps the app at five accounts: ?music turns it
+ *  on for this browser (remembered), and VITE_MUSIC_PUBLIC=1 turns it on for everyone. */
+const MUSIC = (() => {
+  if (typeof window === "undefined") return false;
+  if (import.meta.env.VITE_MUSIC_PUBLIC === "1") return true;
+  try {
+    if (new URLSearchParams(window.location.search).has("music")) localStorage.setItem("senti:music", "1");
+    return localStorage.getItem("senti:music") === "1";
+  } catch { return false; }
+})();
 
 export default function Minimal() {
   // The catalogue arrives one emotion at a time, for the part of the map in view (see ../songs.ts).
@@ -131,6 +143,20 @@ export default function Minimal() {
     const list = await need([sec]);
     const seen = new Set(list.map(songKey));
     return [...list, ...testSongs.filter((s) => sectionOf(s) === sec && !seen.has(songKey(s)))];
+  };
+
+  // The listener's own Spotify or Apple Music library, matched against the scored catalogue.
+  const music = useMusic(songs);
+  const [libraryOpen, setLibraryOpen] = useState(false);
+  const [onlyMine, setOnlyMine] = useState(false);
+  useEffect(() => { if (music.justConnected) setLibraryOpen(true); }, [music.justConnected]);
+  // Matching a library needs every section, not just the ones near the light.
+  useEffect(() => { if (music.provider) void need(SECTIONS); }, [music.provider, need]);
+  /** Songs to play from: their own saved songs when that's switched on and there are some here. */
+  const fromMine = <T extends PlacedSong>(list: T[]) => {
+    if (!onlyMine) return list;
+    const own = list.filter((s) => music.saved.has(songKey(s)));
+    return own.length ? own : list;
   };
 
   const [dot, setDot] = useState<Pt>({ valence: 0.55, arousal: 0.45 });
@@ -185,7 +211,7 @@ export default function Minimal() {
     setFinding(true); setNotFound(false); setPick(null);
     audio.current?.pause();
     const done = votedSongs();
-    const inSection = await songsIn(section);
+    const inSection = fromMine(await songsIn(section));
     const fresh = inSection.filter((s) => !done.has(songKey(s)));
     const queue = shuffle(fresh.length ? fresh : inSection);
     for (let i = 0, tries = 0; i < queue.length && tries < TRIES; i++) {
@@ -224,7 +250,7 @@ export default function Minimal() {
   /** Nearest unplayed songs in the same emotion, a little shuffled so the radio doesn't always run one way. */
   const radioQueue = async (from: PlacedSong) => {
     const d = (s: PlacedSong) => Math.hypot(s.valence - from.valence, s.arousal - from.arousal);
-    const all = await songsIn(sectionOf(from));
+    const all = fromMine(await songsIn(sectionOf(from)));
     let pool = all.filter((s) => !played.current.has(s.id));
     if (!pool.length) { played.current.clear(); played.current.add(from.id); pool = all.filter((s) => s.id !== from.id); }
     return shuffle(pool.sort((a, b) => d(a) - d(b)).slice(0, 12));
@@ -460,6 +486,11 @@ export default function Minimal() {
       <header className="banner">
         <span className="brand" translate="no" tabIndex={0} aria-label="senti"><span className="logo-s" aria-hidden="true">s</span><span className="logo-rest" aria-hidden="true"><span>enti</span></span><svg className="logo-dots" viewBox="0 -2.5 6 27" aria-hidden="true"><circle cx="3" cy="2.64" r="2.22" fill="#eef1f8"/><circle cx="3" cy="7.92" r="2.22" fill="#eef1f8"/><circle cx="3" cy="14.08" r="2.22" fill="#eef1f8"/><circle cx="3" cy="19.36" r="2.22" fill="#eef1f8"/></svg></span>
         <nav aria-label="About senti">
+          {(MUSIC || music.provider) && (
+            <button type="button" className="banner-share" onClick={() => setLibraryOpen(true)} aria-haspopup="dialog">
+              {music.provider?.id === "apple" ? <AppleMusicLogo /> : <SpotifyLogo />} Your music
+            </button>
+          )}
           <a href="about.html">About</a>
           <a href={REPO} target="_blank" rel="noreferrer" className="banner-icon" aria-label="Code on GitHub" title="Code on GitHub"><GitHubLogo /></a>
           <button type="button" className="banner-share" onClick={shareSite} aria-label="Share senti">
@@ -568,8 +599,9 @@ export default function Minimal() {
                   <svg className="why-chip-chev" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
                 </button>
                 <div className="links">
-                  <a href={spotifySearchUrl(pick.song)} target="_blank" rel="noreferrer" onClick={touched}><SpotifyLogo /> Spotify</a>
+                  <a href={(music.provider?.id === "spotify" && music.saved.get(songKey(pick.song))?.url) || spotifySearchUrl(pick.song)} target="_blank" rel="noreferrer" onClick={touched}><SpotifyLogo /> Spotify</a>
                   <a href={pick.preview.pageUrl} target="_blank" rel="noreferrer" onClick={touched}><AppleMusicLogo /> Apple Music</a>
+                  {music.provider && <AddToPlaylist key={pick.song.id} music={music} song={pick.song} onDone={flash} />}
                   <button type="button" className="share-btn radio-btn" aria-pressed={radio} onClick={() => setRadio((r) => !r)}
                     title={radio ? "Radio on: the next song plays when this one ends" : "Radio off"}>
                     <span aria-hidden="true">📻</span> Radio
@@ -616,6 +648,28 @@ export default function Minimal() {
         )}
       </main>
 
+      {libraryOpen && (
+        <>
+          <div className="library-scrim" onClick={() => setLibraryOpen(false)} aria-hidden="true" />
+          <Library
+            music={music}
+            ready={SECTIONS.every((n) => n in shards)}
+            onlyMine={onlyMine}
+            setOnlyMine={setOnlyMine}
+            onPick={(s) => { setLibraryOpen(false); showSong(s); }}
+            onClose={() => setLibraryOpen(false)}
+            color={(s) => COLOR[emotionAt(s.valence, s.arousal)?.mood ?? "mixed"]}
+            nameColor={labelColor}
+            spot={{
+              name: section,
+              songs: async () => {
+                const d = (s: PlacedSong) => Math.hypot(s.valence - dot.valence, s.arousal - dot.arousal);
+                return fromMine(await songsIn(section)).sort((a, b) => d(a) - d(b)).slice(0, 25);
+              },
+            }}
+          />
+        </>
+      )}
       {shareNote && <div className="toast" aria-hidden="true">{shareNote}</div>}
       {/* Always mounted, so screen readers announce changes to it. */}
       <p className="sr-only" role="status">
